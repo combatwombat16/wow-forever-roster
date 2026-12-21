@@ -1,6 +1,6 @@
 {
   "staticNamespace": "static-1.60.1_70399-forever-us",
-  "updatedAt": "2026-11-18T15:00:20Z",
+  "updatedAt": "2026-12-21T14:00:44Z",
   "specs": {
     "6": {
       "treeId": 1112,
@@ -644,6 +644,625 @@
               "spellId": 11426,
               "spellName": "Ice Barrier",
               "description": "Shield yourself, absorbing 480 damage and increasing your Frost damage by 15% for 1 min. While shielded, your Frost damage is increased by an additional 5% and you do not lose casting time when you take damage.",
+              "castTime": "Instant"
+            }
+          ]
+        }
+      ]
+    },
+    "8": {
+      "treeId": 1112,
+      "classId": 8,
+      "className": "Mage",
+      "specId": 8,
+      "specName": "Fire",
+      "name": "Fire",
+      "nodes": [
+        {
+          "id": 105796,
+          "displayRow": 1,
+          "displayCol": 8,
+          "rawPositionX": 5620,
+          "rawPositionY": 2130,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135326,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135813.jpg",
+              "spellId": 18459,
+              "spellName": "Incineration",
+              "description": "Increases the critical strike chance of your Fire Blast, Ice Lance, Arcane Blast, and Scorch spells by 2%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 135326,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135813.jpg",
+              "spellId": 18459,
+              "spellName": "Incineration",
+              "description": "Increases the critical strike chance of your Fire Blast, Ice Lance, Arcane Blast, and Scorch spells by 4%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 3,
+              "talentId": 135326,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135813.jpg",
+              "spellId": 18459,
+              "spellName": "Incineration",
+              "description": "Increases the critical strike chance of your Fire Blast, Ice Lance, Arcane Blast, and Scorch spells by 6%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 4,
+              "talentId": 135326,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135813.jpg",
+              "spellId": 18459,
+              "spellName": "Incineration",
+              "description": "Increases the critical strike chance of your Fire Blast, Ice Lance, Arcane Blast, and Scorch spells by 8%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 5,
+              "talentId": 135326,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135813.jpg",
+              "spellId": 18459,
+              "spellName": "Incineration",
+              "description": "Increases the critical strike chance of your Fire Blast, Ice Lance, Arcane Blast, and Scorch spells by 10%.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 105795,
+          "displayRow": 1,
+          "displayCol": 9,
+          "rawPositionX": 6220,
+          "rawPositionY": 2130,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135325,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135812.jpg",
+              "spellId": 11069,
+              "spellName": "Accelerant",
+              "description": "Reduces the casting time of your Fireball, Frostfire Bolt, and Arcane Wrath spells by 0.1 sec.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 135325,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135812.jpg",
+              "spellId": 11069,
+              "spellName": "Accelerant",
+              "description": "Reduces the casting time of your Fireball, Frostfire Bolt, and Arcane Wrath spells by 0.2 sec.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 3,
+              "talentId": 135325,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135812.jpg",
+              "spellId": 11069,
+              "spellName": "Accelerant",
+              "description": "Reduces the casting time of your Fireball, Frostfire Bolt, and Arcane Wrath spells by 0.3 sec.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 4,
+              "talentId": 135325,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135812.jpg",
+              "spellId": 11069,
+              "spellName": "Accelerant",
+              "description": "Reduces the casting time of your Fireball, Frostfire Bolt, and Arcane Wrath spells by 0.4 sec.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 5,
+              "talentId": 135325,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135812.jpg",
+              "spellId": 11069,
+              "spellName": "Accelerant",
+              "description": "Reduces the casting time of your Fireball, Frostfire Bolt, and Arcane Wrath spells by 0.5 sec.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 105794,
+          "displayRow": 2,
+          "displayCol": 7,
+          "rawPositionX": 5020,
+          "rawPositionY": 2730,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135324,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135818.jpg",
+              "spellId": 11119,
+              "spellName": "Ignite",
+              "description": "Your critical strikes from Fire damage spells cause the target to burn for an additional 8% of your spell's damage over 4 sec.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 135324,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135818.jpg",
+              "spellId": 11119,
+              "spellName": "Ignite",
+              "description": "Your critical strikes from Fire damage spells cause the target to burn for an additional 16% of your spell's damage over 4 sec.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 3,
+              "talentId": 135324,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135818.jpg",
+              "spellId": 11119,
+              "spellName": "Ignite",
+              "description": "Your critical strikes from Fire damage spells cause the target to burn for an additional 24% of your spell's damage over 4 sec.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 4,
+              "talentId": 135324,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135818.jpg",
+              "spellId": 11119,
+              "spellName": "Ignite",
+              "description": "Your critical strikes from Fire damage spells cause the target to burn for an additional 32% of your spell's damage over 4 sec.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 5,
+              "talentId": 135324,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135818.jpg",
+              "spellId": 11119,
+              "spellName": "Ignite",
+              "description": "Your critical strikes from Fire damage spells cause the target to burn for an additional 40% of your spell's damage over 4 sec.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 105793,
+          "displayRow": 2,
+          "displayCol": 8,
+          "rawPositionX": 5620,
+          "rawPositionY": 2730,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135323,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135815.jpg",
+              "spellId": 11100,
+              "spellName": "Flame Throwing",
+              "description": "Increases the range of your Fire spells by 3 yards.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 135323,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135815.jpg",
+              "spellId": 11100,
+              "spellName": "Flame Throwing",
+              "description": "Increases the range of your Fire spells by 6 yards.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 105792,
+          "displayRow": 2,
+          "displayCol": 9,
+          "rawPositionX": 6220,
+          "rawPositionY": 2730,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135322,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135821.jpg",
+              "spellId": 11103,
+              "spellName": "Impact",
+              "description": "Gives your Fire spells a 3% chance to stun the target for 2 sec.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 135322,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135821.jpg",
+              "spellId": 11103,
+              "spellName": "Impact",
+              "description": "Gives your Fire spells a 7% chance to stun the target for 2 sec.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 3,
+              "talentId": 135322,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135821.jpg",
+              "spellId": 11103,
+              "spellName": "Impact",
+              "description": "Gives your Fire spells a 10% chance to stun the target for 2 sec.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 105789,
+          "displayRow": 3,
+          "displayCol": 7,
+          "rawPositionX": 5020,
+          "rawPositionY": 3330,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135319,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135805.jpg",
+              "spellId": 11083,
+              "spellName": "Burning Soul",
+              "description": "Gives your Fire spells a 23% chance to not lose casting time when you take damage and reduces the threat caused by your Fire spells by 10%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 135319,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135805.jpg",
+              "spellId": 11083,
+              "spellName": "Burning Soul",
+              "description": "Gives your Fire spells a 47% chance to not lose casting time when you take damage and reduces the threat caused by your Fire spells by 20%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 3,
+              "talentId": 135319,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135805.jpg",
+              "spellId": 11083,
+              "spellName": "Burning Soul",
+              "description": "Gives your Fire spells a 70% chance to not lose casting time when you take damage and reduces the threat caused by your Fire spells by 30%.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 105791,
+          "displayRow": 3,
+          "displayCol": 8,
+          "rawPositionX": 5620,
+          "rawPositionY": 3330,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135321,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135826.jpg",
+              "spellId": 11108,
+              "spellName": "Improved Flamestrike",
+              "description": "Increases the critical strike chance of your Flamestrike spell by 5%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 135321,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135826.jpg",
+              "spellId": 11108,
+              "spellName": "Improved Flamestrike",
+              "description": "Increases the critical strike chance of your Flamestrike spell by 10%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 3,
+              "talentId": 135321,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135826.jpg",
+              "spellId": 11108,
+              "spellName": "Improved Flamestrike",
+              "description": "Increases the critical strike chance of your Flamestrike spell by 15%.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 105790,
+          "displayRow": 3,
+          "displayCol": 9,
+          "rawPositionX": 6220,
+          "rawPositionY": 3330,
+          "unlocks": [
+            105786
+          ],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135320,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135808.jpg",
+              "spellId": 11366,
+              "spellName": "Pyroblast",
+              "description": "Hurls an immense fiery boulder that causes 409 to 447 Fire damage and an additional 236 Fire damage over 12 sec.",
+              "castTime": "6 sec cast"
+            }
+          ]
+        },
+        {
+          "id": 105797,
+          "displayRow": 3,
+          "displayCol": 10,
+          "rawPositionX": 6820,
+          "rawPositionY": 3330,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135327,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135819.jpg",
+              "spellId": 11078,
+              "spellName": "Improved Fire Blast",
+              "description": "Reduces the cooldown of your Fire Blast spell by 1 sec and increases its range by 8 yards.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 135327,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135819.jpg",
+              "spellId": 11078,
+              "spellName": "Improved Fire Blast",
+              "description": "Reduces the cooldown of your Fire Blast spell by 2 sec and increases its range by 15 yards.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 105788,
+          "displayRow": 4,
+          "displayCol": 7,
+          "rawPositionX": 5020,
+          "rawPositionY": 3930,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135318,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135827.jpg",
+              "spellId": 11095,
+              "spellName": "Improved Scorch",
+              "description": "Your Scorch spell has a 33% chance to cause your target to be vulnerable to Fire damage. This vulnerability increases all Fire damage you deal to your target by 3% and lasts 30 sec, stacking up to 5 times.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 135318,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135827.jpg",
+              "spellId": 11095,
+              "spellName": "Improved Scorch",
+              "description": "Your Scorch spell has a 67% chance to cause your target to be vulnerable to Fire damage. This vulnerability increases all Fire damage you deal to your target by 3% and lasts 30 sec, stacking up to 5 times.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 3,
+              "talentId": 135318,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135827.jpg",
+              "spellId": 11095,
+              "spellName": "Improved Scorch",
+              "description": "Your Scorch spell has a 100% chance to cause your target to be vulnerable to Fire damage. This vulnerability increases all Fire damage you deal to your target by 3% and lasts 30 sec, stacking up to 5 times.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 105787,
+          "displayRow": 4,
+          "displayCol": 8,
+          "rawPositionX": 5620,
+          "rawPositionY": 3930,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135317,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135806.jpg",
+              "spellId": 11094,
+              "spellName": "Improved Fire Ward",
+              "description": "Causes your Fire Ward to have a 10% chance to reflect Fire spells while active.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 135317,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135806.jpg",
+              "spellId": 11094,
+              "spellName": "Improved Fire Ward",
+              "description": "Causes your Fire Ward to have a 20% chance to reflect Fire spells while active.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 105786,
+          "displayRow": 4,
+          "displayCol": 9,
+          "rawPositionX": 6220,
+          "rawPositionY": 3930,
+          "unlocks": [],
+          "lockedBy": [
+            105790
+          ],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135316,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135809.jpg",
+              "spellId": 400624,
+              "spellName": "Heating Up",
+              "description": "Non-periodic critical strikes with Fireball, Frostfire Bolt, Fire Blast, and Scorch reduce the cast time of your next Pyroblast cast within 20 sec by 25%, stacking up to 3 times. Fire Blast grants an additional stack every time it deals damage.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 105785,
+          "displayRow": 4,
+          "displayCol": 10,
+          "rawPositionX": 6820,
+          "rawPositionY": 3930,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135315,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135820.jpg",
+              "spellId": 29074,
+              "spellName": "Master of Elements",
+              "description": "Your Fire and Frost critical strikes will refund 10% of their base mana cost.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 135315,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135820.jpg",
+              "spellId": 29074,
+              "spellName": "Master of Elements",
+              "description": "Your Fire and Frost critical strikes will refund 20% of their base mana cost.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 3,
+              "talentId": 135315,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135820.jpg",
+              "spellId": 29074,
+              "spellName": "Master of Elements",
+              "description": "Your Fire and Frost critical strikes will refund 30% of their base mana cost.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 105784,
+          "displayRow": 5,
+          "displayCol": 8,
+          "rawPositionX": 5620,
+          "rawPositionY": 4530,
+          "unlocks": [
+            105781
+          ],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135314,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136115.jpg",
+              "spellId": 11115,
+              "spellName": "Critical Mass",
+              "description": "Increases the critical strike chance of your Fire spells by 2%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 135314,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136115.jpg",
+              "spellId": 11115,
+              "spellName": "Critical Mass",
+              "description": "Increases the critical strike chance of your Fire spells by 4%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 3,
+              "talentId": 135314,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136115.jpg",
+              "spellId": 11115,
+              "spellName": "Critical Mass",
+              "description": "Increases the critical strike chance of your Fire spells by 6%.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 105783,
+          "displayRow": 5,
+          "displayCol": 9,
+          "rawPositionX": 6220,
+          "rawPositionY": 4530,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135313,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135903.jpg",
+              "spellId": 11113,
+              "spellName": "Blast Wave",
+              "description": "A wave of flame radiates outward from the caster, damaging all enemies caught within the blast for 193 to 228 Fire damage, and Dazing them for 50% reduced movement speed for 6 sec.",
+              "castTime": "Instant"
+            }
+          ]
+        },
+        {
+          "id": 105782,
+          "displayRow": 6,
+          "displayCol": 9,
+          "rawPositionX": 6220,
+          "rawPositionY": 5130,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135312,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135817.jpg",
+              "spellId": 11124,
+              "spellName": "Fire Power",
+              "description": "Increases the damage done by your Fire spells by 1% per your Fire effects on the target, up to a maximum increase of 4%. Effects which mix multiple schools of magic do not qualify.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 135312,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135817.jpg",
+              "spellId": 11124,
+              "spellName": "Fire Power",
+              "description": "Increases the damage done by your Fire spells by 2% per your Fire effects on the target, up to a maximum increase of 8%. Effects which mix multiple schools of magic do not qualify.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 3,
+              "talentId": 135312,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135817.jpg",
+              "spellId": 11124,
+              "spellName": "Fire Power",
+              "description": "Increases the damage done by your Fire spells by 3% per your Fire effects on the target, up to a maximum increase of 12%. Effects which mix multiple schools of magic do not qualify.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 105781,
+          "displayRow": 7,
+          "displayCol": 8,
+          "rawPositionX": 5620,
+          "rawPositionY": 5730,
+          "unlocks": [],
+          "lockedBy": [
+            105784
+          ],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135311,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135824.jpg",
+              "spellId": 11129,
+              "spellName": "Combustion",
+              "description": "When activated, this spell causes each of your Fire damage spell hits to increase your critical strike chance with Fire damage spells by 10%.  This effect lasts until you have caused 3 non-periodic critical strikes with Fire spells.",
               "castTime": "Instant"
             }
           ]
@@ -6006,6 +6625,607 @@
         }
       ]
     },
+    "184": {
+      "treeId": 1100,
+      "classId": 2,
+      "className": "Paladin",
+      "specId": 184,
+      "specName": "Retribution",
+      "name": "Retribution",
+      "nodes": [
+        {
+          "id": 105707,
+          "displayRow": 1,
+          "displayCol": 15,
+          "rawPositionX": 9680,
+          "rawPositionY": 2130,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135237,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132269.jpg",
+              "spellId": 20060,
+              "spellName": "Deflection",
+              "description": "Increases your Parry chance by 1%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 135237,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132269.jpg",
+              "spellId": 20060,
+              "spellName": "Deflection",
+              "description": "Increases your Parry chance by 2%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 3,
+              "talentId": 135237,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132269.jpg",
+              "spellId": 20060,
+              "spellName": "Deflection",
+              "description": "Increases your Parry chance by 3%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 4,
+              "talentId": 135237,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132269.jpg",
+              "spellId": 20060,
+              "spellName": "Deflection",
+              "description": "Increases your Parry chance by 4%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 5,
+              "talentId": 135237,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132269.jpg",
+              "spellId": 20060,
+              "spellName": "Deflection",
+              "description": "Increases your Parry chance by 5%.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 105706,
+          "displayRow": 1,
+          "displayCol": 16,
+          "rawPositionX": 10280,
+          "rawPositionY": 2130,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135236,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135863.jpg",
+              "spellId": 20101,
+              "spellName": "Benediction",
+              "description": "Reduces the Mana cost of all instant cast spells and abilities by 2%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 135236,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135863.jpg",
+              "spellId": 20101,
+              "spellName": "Benediction",
+              "description": "Reduces the Mana cost of all instant cast spells and abilities by 4%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 3,
+              "talentId": 135236,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135863.jpg",
+              "spellId": 20101,
+              "spellName": "Benediction",
+              "description": "Reduces the Mana cost of all instant cast spells and abilities by 6%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 4,
+              "talentId": 135236,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135863.jpg",
+              "spellId": 20101,
+              "spellName": "Benediction",
+              "description": "Reduces the Mana cost of all instant cast spells and abilities by 8%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 5,
+              "talentId": 135236,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135863.jpg",
+              "spellId": 20101,
+              "spellName": "Benediction",
+              "description": "Reduces the Mana cost of all instant cast spells and abilities by 10%.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 105705,
+          "displayRow": 2,
+          "displayCol": 14,
+          "rawPositionX": 9080,
+          "rawPositionY": 2730,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135235,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135959.jpg",
+              "spellId": 25956,
+              "spellName": "Improved Judgement",
+              "description": "Decreases the cooldown of your Judgement ability by 1 sec.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 135235,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135959.jpg",
+              "spellId": 25956,
+              "spellName": "Improved Judgement",
+              "description": "Decreases the cooldown of your Judgement ability by 2 sec.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 105703,
+          "displayRow": 2,
+          "displayCol": 15,
+          "rawPositionX": 9680,
+          "rawPositionY": 2730,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135233,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135957.jpg",
+              "spellId": 20117,
+              "spellName": "Conviction",
+              "description": "Improves your chance to get a critical strike with all spells and attacks by 2%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 135233,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135957.jpg",
+              "spellId": 20117,
+              "spellName": "Conviction",
+              "description": "Improves your chance to get a critical strike with all spells and attacks by 4%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 3,
+              "talentId": 135233,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135957.jpg",
+              "spellId": 20117,
+              "spellName": "Conviction",
+              "description": "Improves your chance to get a critical strike with all spells and attacks by 6%.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 105701,
+          "displayRow": 2,
+          "displayCol": 16,
+          "rawPositionX": 10280,
+          "rawPositionY": 2730,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135231,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/236255.jpg",
+              "spellId": 1311074,
+              "spellName": "Sanctified Judgement",
+              "description": "Gives your Judgement ability a 33% chance to return 20% of the Mana cost of the judged seal.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 135231,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/236255.jpg",
+              "spellId": 1311074,
+              "spellName": "Sanctified Judgement",
+              "description": "Gives your Judgement ability a 66% chance to return 40% of the Mana cost of the judged seal.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 3,
+              "talentId": 135231,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/236255.jpg",
+              "spellId": 1311074,
+              "spellName": "Sanctified Judgement",
+              "description": "Gives your Judgement ability a 100% chance to return 60% of the Mana cost of the judged seal.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 105702,
+          "displayRow": 3,
+          "displayCol": 14,
+          "rawPositionX": 9080,
+          "rawPositionY": 3330,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135232,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135985.jpg",
+              "spellId": 9452,
+              "spellName": "Vindication",
+              "description": "Gives your damaging melee attacks a chance to reduce the target's Attack Power by 68 for 30 sec.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 135232,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135985.jpg",
+              "spellId": 9452,
+              "spellName": "Vindication",
+              "description": "Gives your damaging melee attacks a chance to reduce the target's Attack Power by 136 for 30 sec.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 3,
+              "talentId": 135232,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135985.jpg",
+              "spellId": 9452,
+              "spellName": "Vindication",
+              "description": "Gives your damaging melee attacks a chance to reduce the target's Attack Power by 204 for 30 sec.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 105331,
+          "displayRow": 3,
+          "displayCol": 15,
+          "rawPositionX": 9680,
+          "rawPositionY": 3330,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 134826,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135984.jpg",
+              "spellId": 9453,
+              "spellName": "Unyielding Faith",
+              "description": "Reduces the duration of Fear and Disorient effects on you by 15%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 134826,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135984.jpg",
+              "spellId": 9453,
+              "spellName": "Unyielding Faith",
+              "description": "Reduces the duration of Fear and Disorient effects on you by 30%.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 105696,
+          "displayRow": 3,
+          "displayCol": 16,
+          "rawPositionX": 10280,
+          "rawPositionY": 3330,
+          "unlocks": [
+            105693
+          ],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135226,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132347.jpg",
+              "spellId": 20375,
+              "spellName": "Seal of Command",
+              "description": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 109 to 113 Holy damage, 219 to 230 if the target is stunned or incapacitated.",
+              "castTime": "Instant"
+            }
+          ]
+        },
+        {
+          "id": 105699,
+          "displayRow": 3,
+          "displayCol": 17,
+          "rawPositionX": 10880,
+          "rawPositionY": 3330,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135229,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135937.jpg",
+              "spellId": 26022,
+              "spellName": "Pursuit of Justice",
+              "description": "Increases movement speed and mounted movement speed by 8%.  This does not stack with other movement speed increasing effects.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 135229,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135937.jpg",
+              "spellId": 26022,
+              "spellName": "Pursuit of Justice",
+              "description": "Increases movement speed and mounted movement speed by 15%.  This does not stack with other movement speed increasing effects.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 105698,
+          "displayRow": 4,
+          "displayCol": 14,
+          "rawPositionX": 9080,
+          "rawPositionY": 3930,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135228,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135904.jpg",
+              "spellId": 9799,
+              "spellName": "Eye for an Eye",
+              "description": "All critical strikes against you cause 5% of the damage taken to the attacker as well. The damage caused by Eye for an Eye will not exceed 50% of the Paladin's total health.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 135228,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135904.jpg",
+              "spellId": 9799,
+              "spellName": "Eye for an Eye",
+              "description": "All critical strikes against you cause 10% of the damage taken to the attacker as well. The damage caused by Eye for an Eye will not exceed 50% of the Paladin's total health.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 105700,
+          "displayRow": 4,
+          "displayCol": 15,
+          "rawPositionX": 9680,
+          "rawPositionY": 3930,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135230,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135278.jpg",
+              "spellId": 1311087,
+              "spellName": "Sacred Arbiter",
+              "description": "Increases the damage of your Holy Strike ability by 20% and causes it to refresh all Judgement effects on the target.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 105697,
+          "displayRow": 4,
+          "displayCol": 17,
+          "rawPositionX": 10880,
+          "rawPositionY": 3930,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135227,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133041.jpg",
+              "spellId": 20111,
+              "spellName": "Two-Handed Weapon Specialization",
+              "description": "Increases the Physical and Holy damage you deal by 2%, and reduces all threat you generate by 7% while a two-handed melee weapon is equipped.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 135227,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133041.jpg",
+              "spellId": 20111,
+              "spellName": "Two-Handed Weapon Specialization",
+              "description": "Increases the Physical and Holy damage you deal by 4%, and reduces all threat you generate by 14% while a two-handed melee weapon is equipped.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 3,
+              "talentId": 135227,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133041.jpg",
+              "spellId": 20111,
+              "spellName": "Two-Handed Weapon Specialization",
+              "description": "Increases the Physical and Holy damage you deal by 6%, and reduces all threat you generate by 20% while a two-handed melee weapon is equipped.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 113629,
+          "displayRow": 5,
+          "displayCol": 14,
+          "rawPositionX": 9080,
+          "rawPositionY": 4530,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 145960,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135983.jpg",
+              "spellId": 1328370,
+              "spellName": "Turn Evil",
+              "description": "Reduces the cast time of your Turn Undead spell by 0.5 sec, its cooldown by 5 sec, and allows it to affect Demons.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 145960,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135983.jpg",
+              "spellId": 1328370,
+              "spellName": "Turn Evil",
+              "description": "Reduces the cast time of your Turn Undead spell by 1.0 sec, its cooldown by 10 sec, and allows it to affect Demons.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 105694,
+          "displayRow": 5,
+          "displayCol": 15,
+          "rawPositionX": 9680,
+          "rawPositionY": 4530,
+          "unlocks": [
+            105692
+          ],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135224,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135942.jpg",
+              "spellId": 20066,
+              "spellName": "Repentance",
+              "description": "Puts the enemy target in a state of meditation, incapacitating them for up to 6 sec. Any damage caused will awaken the target. Only works against Humanoids.",
+              "castTime": "Instant"
+            }
+          ]
+        },
+        {
+          "id": 105693,
+          "displayRow": 5,
+          "displayCol": 16,
+          "rawPositionX": 10280,
+          "rawPositionY": 4530,
+          "unlocks": [],
+          "lockedBy": [
+            105696
+          ],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135223,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132275.jpg",
+              "spellId": 20049,
+              "spellName": "Vengeance",
+              "description": "Increases your Physical and Holy damage dealt by 1% for 30 sec after landing a non-periodic critical strike.  Stacks up to 5 times.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 135223,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132275.jpg",
+              "spellId": 20049,
+              "spellName": "Vengeance",
+              "description": "Increases your Physical and Holy damage dealt by 2% for 30 sec after landing a non-periodic critical strike.  Stacks up to 5 times.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 3,
+              "talentId": 135223,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132275.jpg",
+              "spellId": 20049,
+              "spellName": "Vengeance",
+              "description": "Increases your Physical and Holy damage dealt by 3% for 30 sec after landing a non-periodic critical strike.  Stacks up to 5 times.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 110882,
+          "displayRow": 6,
+          "displayCol": 16,
+          "rawPositionX": 10280,
+          "rawPositionY": 5130,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 142634,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/236251.jpg",
+              "spellId": 1311084,
+              "spellName": "Champion of the Light",
+              "description": "Increases your spell damage by up to 12% of your Intellect, and reduces the cast time of your Hammer of Wrath by 0.2 sec.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 142634,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/236251.jpg",
+              "spellId": 1311084,
+              "spellName": "Champion of the Light",
+              "description": "Increases your spell damage by up to 24% of your Intellect, and reduces the cast time of your Hammer of Wrath by 0.4 sec.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 3,
+              "talentId": 142634,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/236251.jpg",
+              "spellId": 1311084,
+              "spellName": "Champion of the Light",
+              "description": "Increases your spell damage by up to 36% of your Intellect, and reduces the cast time of your Hammer of Wrath by 0.6 sec.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 4,
+              "talentId": 142634,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/236251.jpg",
+              "spellId": 1311084,
+              "spellName": "Champion of the Light",
+              "description": "Increases your spell damage by up to 48% of your Intellect, and reduces the cast time of your Hammer of Wrath by 0.8 sec.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 5,
+              "talentId": 142634,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/236251.jpg",
+              "spellId": 1311084,
+              "spellName": "Champion of the Light",
+              "description": "Increases your spell damage by up to 60% of your Intellect, and reduces the cast time of your Hammer of Wrath by 1.0 sec.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 105692,
+          "displayRow": 7,
+          "displayCol": 15,
+          "rawPositionX": 9680,
+          "rawPositionY": 5730,
+          "unlocks": [],
+          "lockedBy": [
+            105694
+          ],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135222,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135878.jpg",
+              "spellId": 1310735,
+              "spellName": "Unsealed Wrath",
+              "description": "Your melee attacks store a copy of your active Seal for 15 sec, stacking up to 3 times. Landing an attack with a different Seal consumes all stacks, giving the stored Seal its normal chance to activate once per stack.",
+              "castTime": "Passive"
+            }
+          ]
+        }
+      ]
+    },
     "237": {
       "treeId": 1112,
       "classId": 8,
@@ -8609,6 +9829,1337 @@
         }
       ]
     },
+    "267": {
+      "treeId": 1100,
+      "classId": 2,
+      "className": "Paladin",
+      "specId": 267,
+      "specName": "Protection",
+      "name": "Protection",
+      "nodes": [
+        {
+          "id": 105332,
+          "displayRow": 1,
+          "displayCol": 8,
+          "rawPositionX": 5620,
+          "rawPositionY": 2130,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 134827,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136090.jpg",
+              "spellId": 20257,
+              "spellName": "Divine Intellect",
+              "description": "Increases your total Intellect by 2%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 134827,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136090.jpg",
+              "spellId": 20257,
+              "spellName": "Divine Intellect",
+              "description": "Increases your total Intellect by 4%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 3,
+              "talentId": 134827,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136090.jpg",
+              "spellId": 20257,
+              "spellName": "Divine Intellect",
+              "description": "Increases your total Intellect by 6%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 4,
+              "talentId": 134827,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136090.jpg",
+              "spellId": 20257,
+              "spellName": "Divine Intellect",
+              "description": "Increases your total Intellect by 8%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 5,
+              "talentId": 134827,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136090.jpg",
+              "spellId": 20257,
+              "spellName": "Divine Intellect",
+              "description": "Increases your total Intellect by 10%.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 105626,
+          "displayRow": 1,
+          "displayCol": 9,
+          "rawPositionX": 6220,
+          "rawPositionY": 2130,
+          "unlocks": [
+            110874
+          ],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135151,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132110.jpg",
+              "spellId": 20127,
+              "spellName": "Redoubt",
+              "description": "Damaging melee attacks against you have a 10% chance to increase your chance to block by 6%.  Lasts 10 sec or 5 blocks.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 135151,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132110.jpg",
+              "spellId": 20127,
+              "spellName": "Redoubt",
+              "description": "Damaging melee attacks against you have a 10% chance to increase your chance to block by 12%.  Lasts 10 sec or 5 blocks.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 3,
+              "talentId": 135151,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132110.jpg",
+              "spellId": 20127,
+              "spellName": "Redoubt",
+              "description": "Damaging melee attacks against you have a 10% chance to increase your chance to block by 18%.  Lasts 10 sec or 5 blocks.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 4,
+              "talentId": 135151,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132110.jpg",
+              "spellId": 20127,
+              "spellName": "Redoubt",
+              "description": "Damaging melee attacks against you have a 10% chance to increase your chance to block by 24%.  Lasts 10 sec or 5 blocks.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 5,
+              "talentId": 135151,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132110.jpg",
+              "spellId": 20127,
+              "spellName": "Redoubt",
+              "description": "Damaging melee attacks against you have a 10% chance to increase your chance to block by 30%.  Lasts 10 sec or 5 blocks.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 105638,
+          "displayRow": 2,
+          "displayCol": 7,
+          "rawPositionX": 5020,
+          "rawPositionY": 2730,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135163,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132282.jpg",
+              "spellId": 20189,
+              "spellName": "Precision",
+              "description": "Improves your chance to hit by 1%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 135163,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132282.jpg",
+              "spellId": 20189,
+              "spellName": "Precision",
+              "description": "Improves your chance to hit by 2%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 3,
+              "talentId": 135163,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132282.jpg",
+              "spellId": 20189,
+              "spellName": "Precision",
+              "description": "Improves your chance to hit by 3%.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 105637,
+          "displayRow": 2,
+          "displayCol": 8,
+          "rawPositionX": 5620,
+          "rawPositionY": 2730,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135162,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135964.jpg",
+              "spellId": 20174,
+              "spellName": "Guardian's Favor",
+              "description": "Reduces the cooldown of your Blessing of Protection by 1 min and increases the duration of your Blessing of Freedom by 3 sec.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 135162,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135964.jpg",
+              "spellId": 20174,
+              "spellName": "Guardian's Favor",
+              "description": "Reduces the cooldown of your Blessing of Protection by 2 min and increases the duration of your Blessing of Freedom by 6 sec.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 105632,
+          "displayRow": 2,
+          "displayCol": 10,
+          "rawPositionX": 6820,
+          "rawPositionY": 2730,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135157,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135896.jpg",
+              "spellId": 1224697,
+              "spellName": "Sacred Duty",
+              "description": "Reduces the cooldown of your Divine Shield, Divine Protection, and Templar's Bulwark spells by 30 sec, and reduces the duration of Forbearance by 5 sec.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 135157,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135896.jpg",
+              "spellId": 1224697,
+              "spellName": "Sacred Duty",
+              "description": "Reduces the cooldown of your Divine Shield, Divine Protection, and Templar's Bulwark spells by 60 sec, and reduces the duration of Forbearance by 10 sec.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 105625,
+          "displayRow": 3,
+          "displayCol": 7,
+          "rawPositionX": 5020,
+          "rawPositionY": 3330,
+          "unlocks": [
+            110878
+          ],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135150,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/236264.jpg",
+              "spellId": 1311015,
+              "spellName": "Templar's Bulwark",
+              "description": "When activated, this ability grants you an absorb shield equal to 100% of your maximum health for 8 sec. Applies Forbearance for 1 min. Cannot be cast while Forbearance is active.",
+              "castTime": "Instant"
+            }
+          ]
+        },
+        {
+          "id": 105633,
+          "displayRow": 3,
+          "displayCol": 8,
+          "rawPositionX": 5620,
+          "rawPositionY": 3330,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135158,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135963.jpg",
+              "spellId": 20487,
+              "spellName": "Improved Hammer of Justice",
+              "description": "Decreases the cooldown of your Hammer of Justice spell by 5 sec.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 135158,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135963.jpg",
+              "spellId": 20487,
+              "spellName": "Improved Hammer of Justice",
+              "description": "Decreases the cooldown of your Hammer of Justice spell by 10 sec.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 3,
+              "talentId": 135158,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135963.jpg",
+              "spellId": 20487,
+              "spellName": "Improved Hammer of Justice",
+              "description": "Decreases the cooldown of your Hammer of Justice spell by 15 sec.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 110874,
+          "displayRow": 3,
+          "displayCol": 9,
+          "rawPositionX": 6220,
+          "rawPositionY": 3330,
+          "unlocks": [],
+          "lockedBy": [
+            105626
+          ],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 142626,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134952.jpg",
+              "spellId": 20150,
+              "spellName": "Shield Specialization",
+              "description": "Increases the amount of damage absorbed by your shield by 15%, and gives your blocks a 50% chance to restore 4% of your maximum Mana.  May only occur once every 3 sec.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 142626,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134952.jpg",
+              "spellId": 20150,
+              "spellName": "Shield Specialization",
+              "description": "Increases the amount of damage absorbed by your shield by 30%, and gives your blocks a 100% chance to restore 4% of your maximum Mana.  May only occur once every 3 sec.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 105630,
+          "displayRow": 3,
+          "displayCol": 10,
+          "rawPositionX": 6820,
+          "rawPositionY": 3330,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135155,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135892.jpg",
+              "spellId": 20143,
+              "spellName": "Toughness",
+              "description": "Increases your armor value from items by 2%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 135155,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135892.jpg",
+              "spellId": 20143,
+              "spellName": "Toughness",
+              "description": "Increases your armor value from items by 4%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 3,
+              "talentId": 135155,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135892.jpg",
+              "spellId": 20143,
+              "spellName": "Toughness",
+              "description": "Increases your armor value from items by 6%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 4,
+              "talentId": 135155,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135892.jpg",
+              "spellId": 20143,
+              "spellName": "Toughness",
+              "description": "Increases your armor value from items by 8%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 5,
+              "talentId": 135155,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135892.jpg",
+              "spellId": 20143,
+              "spellName": "Toughness",
+              "description": "Increases your armor value from items by 10%.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 110878,
+          "displayRow": 4,
+          "displayCol": 7,
+          "rawPositionX": 5020,
+          "rawPositionY": 3930,
+          "unlocks": [],
+          "lockedBy": [
+            105625
+          ],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 142630,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/236258.jpg",
+              "spellId": 1310994,
+              "spellName": "Swift Judgement",
+              "description": "Unleash the energy of a Seal spell upon an enemy. Does not consume the Seal. Refer to individual Seals for Judgement effect. Does not share a cooldown with your Judgement ability.",
+              "castTime": "Instant"
+            }
+          ]
+        },
+        {
+          "id": 105634,
+          "displayRow": 4,
+          "displayCol": 8,
+          "rawPositionX": 5620,
+          "rawPositionY": 3930,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135159,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135962.jpg",
+              "spellId": 20468,
+              "spellName": "Improved Righteous Fury",
+              "description": "While Righteous Fury is active, all damage taken is reduced by 4%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 135159,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135962.jpg",
+              "spellId": 20468,
+              "spellName": "Improved Righteous Fury",
+              "description": "While Righteous Fury is active, all damage taken is reduced by 8%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 3,
+              "talentId": 135159,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135962.jpg",
+              "spellId": 20468,
+              "spellName": "Improved Righteous Fury",
+              "description": "While Righteous Fury is active, all damage taken is reduced by 12%.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 105636,
+          "displayRow": 4,
+          "displayCol": 9,
+          "rawPositionX": 6220,
+          "rawPositionY": 3930,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135161,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135994.jpg",
+              "spellId": 20096,
+              "spellName": "Anticipation",
+              "description": "Increases your Defense Skill by 4.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 135161,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135994.jpg",
+              "spellId": 20096,
+              "spellName": "Anticipation",
+              "description": "Increases your Defense Skill by 8.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 3,
+              "talentId": 135161,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135994.jpg",
+              "spellId": 20096,
+              "spellName": "Anticipation",
+              "description": "Increases your Defense Skill by 12.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 4,
+              "talentId": 135161,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135994.jpg",
+              "spellId": 20096,
+              "spellName": "Anticipation",
+              "description": "Increases your Defense Skill by 16.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 5,
+              "talentId": 135161,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135994.jpg",
+              "spellId": 20096,
+              "spellName": "Anticipation",
+              "description": "Increases your Defense Skill by 20.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 105639,
+          "displayRow": 5,
+          "displayCol": 7,
+          "rawPositionX": 5020,
+          "rawPositionY": 4530,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135164,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135978.jpg",
+              "spellId": 1328546,
+              "spellName": "Stoicism",
+              "description": "Reduces the duration of Stun and Charm effects on you by 10%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 135164,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135978.jpg",
+              "spellId": 1328546,
+              "spellName": "Stoicism",
+              "description": "Reduces the duration of Stun and Charm effects on you by 20%.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 105628,
+          "displayRow": 5,
+          "displayCol": 8,
+          "rawPositionX": 5620,
+          "rawPositionY": 4530,
+          "unlocks": [
+            110875
+          ],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135153,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135880.jpg",
+              "spellId": 20925,
+              "spellName": "Holy Shield",
+              "description": "Increases chance to block by 30% for 10 sec, and deals 74 Holy damage for each attack blocked while active.  Damage caused by Holy Shield causes 20% additional threat. Each block expends a charge. 4 charges.",
+              "castTime": "Instant"
+            }
+          ]
+        },
+        {
+          "id": 105627,
+          "displayRow": 5,
+          "displayCol": 9,
+          "rawPositionX": 6220,
+          "rawPositionY": 4530,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135152,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135882.jpg",
+              "spellId": 20177,
+              "spellName": "Reckoning",
+              "description": "Gives you a 8% chance after Blocking and a 20% chance after receiving a non-periodic critical strike to gain an extra attack. Stores up to 4 extra attacks. Cannot occur from Blocks more than once every 1.5 sec.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 135152,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135882.jpg",
+              "spellId": 20177,
+              "spellName": "Reckoning",
+              "description": "Gives you a 16% chance after Blocking and a 40% chance after receiving a non-periodic critical strike to gain an extra attack. Stores up to 4 extra attacks. Cannot occur from Blocks more than once every 1.5 sec.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 3,
+              "talentId": 135152,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135882.jpg",
+              "spellId": 20177,
+              "spellName": "Reckoning",
+              "description": "Gives you a 24% chance after Blocking and a 60% chance after receiving a non-periodic critical strike to gain an extra attack. Stores up to 4 extra attacks. Cannot occur from Blocks more than once every 1.5 sec.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 4,
+              "talentId": 135152,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135882.jpg",
+              "spellId": 20177,
+              "spellName": "Reckoning",
+              "description": "Gives you a 32% chance after Blocking and a 80% chance after receiving a non-periodic critical strike to gain an extra attack. Stores up to 4 extra attacks. Cannot occur from Blocks more than once every 1.5 sec.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 5,
+              "talentId": 135152,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135882.jpg",
+              "spellId": 20177,
+              "spellName": "Reckoning",
+              "description": "Gives you a 40% chance after Blocking and a 100% chance after receiving a non-periodic critical strike to gain an extra attack. Stores up to 4 extra attacks. Cannot occur from Blocks more than once every 1.5 sec.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 110879,
+          "displayRow": 6,
+          "displayCol": 9,
+          "rawPositionX": 6220,
+          "rawPositionY": 5130,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 142631,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135925.jpg",
+              "spellId": 1311034,
+              "spellName": "Iron Creed",
+              "description": "Increases the threat generated by your Holy Strike ability by 10%. While Righteous Fury is active, Holy Strike also reduces your damage taken by 2% for 6 sec.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 142631,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135925.jpg",
+              "spellId": 1311034,
+              "spellName": "Iron Creed",
+              "description": "Increases the threat generated by your Holy Strike ability by 20%. While Righteous Fury is active, Holy Strike also reduces your damage taken by 4% for 6 sec.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 3,
+              "talentId": 142631,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135925.jpg",
+              "spellId": 1311034,
+              "spellName": "Iron Creed",
+              "description": "Increases the threat generated by your Holy Strike ability by 30%. While Righteous Fury is active, Holy Strike also reduces your damage taken by 6% for 6 sec.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 110875,
+          "displayRow": 7,
+          "displayCol": 8,
+          "rawPositionX": 5620,
+          "rawPositionY": 5730,
+          "unlocks": [],
+          "lockedBy": [
+            105628
+          ],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 142627,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135911.jpg",
+              "spellId": 1328544,
+              "spellName": "Shieldsworn",
+              "description": "Reduces the cooldown of your Holy Strike ability by 4 sec. Additionally, Holy Strike now strikes with your shield, triggering your active Holy Shield and Shield Specialization talents without consuming their charges or triggering their cooldowns, and allowing you to Block spells for 6 sec.",
+              "castTime": "Passive"
+            }
+          ]
+        }
+      ]
+    },
+    "354": {
+      "treeId": 1116,
+      "classId": 9,
+      "className": "Warlock",
+      "specId": 354,
+      "specName": "Demonology",
+      "name": "Demonology",
+      "nodes": [
+        {
+          "id": 105905,
+          "displayRow": 1,
+          "displayCol": 7,
+          "rawPositionX": 5020,
+          "rawPositionY": 2130,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135436,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136168.jpg",
+              "spellId": 18703,
+              "spellName": "Improved Health Funnel",
+              "description": "Increases the amount of health transferred by your Health Funnel spell by 20%, reduces its health cost by 15%, and reduces all threat your Health Funnel generates by 50%. Allows Health Funnel to be used regardless of your demon's health.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 135436,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136168.jpg",
+              "spellId": 18703,
+              "spellName": "Improved Health Funnel",
+              "description": "Increases the amount of health transferred by your Health Funnel spell by 40%, reduces its health cost by 30%, and reduces all threat your Health Funnel generates by 100%. Allows Health Funnel to be used regardless of your demon's health.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 105908,
+          "displayRow": 1,
+          "displayCol": 8,
+          "rawPositionX": 5620,
+          "rawPositionY": 2130,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135439,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136218.jpg",
+              "spellId": 18694,
+              "spellName": "Improved Imp",
+              "description": "Increases the damage of your Imp's Firebolt spell by 10% and the effect of its Fire Shield spell by 10%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 135439,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136218.jpg",
+              "spellId": 18694,
+              "spellName": "Improved Imp",
+              "description": "Increases the damage of your Imp's Firebolt spell by 20% and the effect of its Fire Shield spell by 20%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 3,
+              "talentId": 135439,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136218.jpg",
+              "spellId": 18694,
+              "spellName": "Improved Imp",
+              "description": "Increases the damage of your Imp's Firebolt spell by 30% and the effect of its Fire Shield spell by 30%.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 105907,
+          "displayRow": 1,
+          "displayCol": 9,
+          "rawPositionX": 6220,
+          "rawPositionY": 2130,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135438,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136172.jpg",
+              "spellId": 18697,
+              "spellName": "Demonic Embrace",
+              "description": "Increases your total Stamina by 3%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 135438,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136172.jpg",
+              "spellId": 18697,
+              "spellName": "Demonic Embrace",
+              "description": "Increases your total Stamina by 6%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 3,
+              "talentId": 135438,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136172.jpg",
+              "spellId": 18697,
+              "spellName": "Demonic Embrace",
+              "description": "Increases your total Stamina by 9%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 4,
+              "talentId": 135438,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136172.jpg",
+              "spellId": 18697,
+              "spellName": "Demonic Embrace",
+              "description": "Increases your total Stamina by 12%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 5,
+              "talentId": 135438,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136172.jpg",
+              "spellId": 18697,
+              "spellName": "Demonic Embrace",
+              "description": "Increases your total Stamina by 15%.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 105906,
+          "displayRow": 1,
+          "displayCol": 10,
+          "rawPositionX": 6820,
+          "rawPositionY": 2130,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135437,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136206.jpg",
+              "spellId": 18769,
+              "spellName": "Unholy Power",
+              "description": "Increases all damage done by your Imp, Voidwalker, Succubus, Incubus, and Felhunter pets by 2%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 135437,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136206.jpg",
+              "spellId": 18769,
+              "spellName": "Unholy Power",
+              "description": "Increases all damage done by your Imp, Voidwalker, Succubus, Incubus, and Felhunter pets by 4%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 3,
+              "talentId": 135437,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136206.jpg",
+              "spellId": 18769,
+              "spellName": "Unholy Power",
+              "description": "Increases all damage done by your Imp, Voidwalker, Succubus, Incubus, and Felhunter pets by 6%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 4,
+              "talentId": 135437,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136206.jpg",
+              "spellId": 18769,
+              "spellName": "Unholy Power",
+              "description": "Increases all damage done by your Imp, Voidwalker, Succubus, Incubus, and Felhunter pets by 8%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 5,
+              "talentId": 135437,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136206.jpg",
+              "spellId": 18769,
+              "spellName": "Unholy Power",
+              "description": "Increases all damage done by your Imp, Voidwalker, Succubus, Incubus, and Felhunter pets by 10%.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 105902,
+          "displayRow": 2,
+          "displayCol": 7,
+          "rawPositionX": 5020,
+          "rawPositionY": 2730,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135433,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136185.jpg",
+              "spellId": 1235316,
+              "spellName": "Demonic Aegis",
+              "description": "Increases the effectiveness of your Demon Skin and Demon Armor spells by 15%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 135433,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136185.jpg",
+              "spellId": 1235316,
+              "spellName": "Demonic Aegis",
+              "description": "Increases the effectiveness of your Demon Skin and Demon Armor spells by 30%.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 105904,
+          "displayRow": 2,
+          "displayCol": 8,
+          "rawPositionX": 5620,
+          "rawPositionY": 2730,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135435,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136221.jpg",
+              "spellId": 18705,
+              "spellName": "Improved Voidwalker",
+              "description": "Increases the effectiveness of your Voidwalker's Torment, Consume Shadows, Sacrifice, and Suffering spells by 10%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 135435,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136221.jpg",
+              "spellId": 18705,
+              "spellName": "Improved Voidwalker",
+              "description": "Increases the effectiveness of your Voidwalker's Torment, Consume Shadows, Sacrifice, and Suffering spells by 20%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 3,
+              "talentId": 135435,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136221.jpg",
+              "spellId": 18705,
+              "spellName": "Improved Voidwalker",
+              "description": "Increases the effectiveness of your Voidwalker's Torment, Consume Shadows, Sacrifice, and Suffering spells by 30%.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 105903,
+          "displayRow": 2,
+          "displayCol": 9,
+          "rawPositionX": 6220,
+          "rawPositionY": 2730,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135434,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136150.jpg",
+              "spellId": 18731,
+              "spellName": "Fel Vitality",
+              "description": "Increases the maximum health and Mana of your Imp, Voidwalker, Succubus, Incubus, and Felhunter by 5%, and increases your maximum Mana by 5%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 135434,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136150.jpg",
+              "spellId": 18731,
+              "spellName": "Fel Vitality",
+              "description": "Increases the maximum health and Mana of your Imp, Voidwalker, Succubus, Incubus, and Felhunter by 10%, and increases your maximum Mana by 10%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 3,
+              "talentId": 135434,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136150.jpg",
+              "spellId": 18731,
+              "spellName": "Fel Vitality",
+              "description": "Increases the maximum health and Mana of your Imp, Voidwalker, Succubus, Incubus, and Felhunter by 15%, and increases your maximum Mana by 15%.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 105899,
+          "displayRow": 2,
+          "displayCol": 10,
+          "rawPositionX": 6820,
+          "rawPositionY": 2730,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135430,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/237564.jpg",
+              "spellId": 1225214,
+              "spellName": "Demonic Energies",
+              "description": "You heal your pet for 8% of all spell damage you deal. When you gain Mana from Life Tap, your summoned demon gains 50% of the Mana you gain.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 135430,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/237564.jpg",
+              "spellId": 1225214,
+              "spellName": "Demonic Energies",
+              "description": "You heal your pet for 15% of all spell damage you deal. When you gain Mana from Life Tap, your summoned demon gains 100% of the Mana you gain.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 105901,
+          "displayRow": 3,
+          "displayCol": 7,
+          "rawPositionX": 5020,
+          "rawPositionY": 3330,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135432,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/4352493.jpg",
+              "spellId": 18754,
+              "spellName": "Improved Sayaad",
+              "description": "Increases the effect of your Succubus' and Incubus' Lash of Pain and Soothing Kiss spells by 10%, and increases the duration of your Succubus' and Incubus' Seduction and Lesser Invisibility spells by 10%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 135432,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/4352493.jpg",
+              "spellId": 18754,
+              "spellName": "Improved Sayaad",
+              "description": "Increases the effect of your Succubus' and Incubus' Lash of Pain and Soothing Kiss spells by 20%, and increases the duration of your Succubus' and Incubus' Seduction and Lesser Invisibility spells by 20%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 3,
+              "talentId": 135432,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/4352493.jpg",
+              "spellId": 18754,
+              "spellName": "Improved Sayaad",
+              "description": "Increases the effect of your Succubus' and Incubus' Lash of Pain and Soothing Kiss spells by 30%, and increases the duration of your Succubus' and Incubus' Seduction and Lesser Invisibility spells by 30%.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 105900,
+          "displayRow": 3,
+          "displayCol": 8,
+          "rawPositionX": 5620,
+          "rawPositionY": 3330,
+          "unlocks": [
+            105892
+          ],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135431,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136184.jpg",
+              "spellId": 18788,
+              "spellName": "Demonic Sacrifice",
+              "description": "When activated, sacrifices your summoned Demon to enhance the opposing aspect of your power, granting you an effect that lasts 2 hrs. The effect is canceled if any Demon is summoned.\r\n\r\nImp: Increases your Shadow damage by 15%.\r\n\r\nVoidwalker: Restores 2% of your total Mana every 4 sec.\r\n\r\nSuccubus/Incubus: Increases your Fire damage by 15%.\r\n\r\nFelhunter: Restores 3% of your total Health every 4 sec.",
+              "castTime": "Instant"
+            }
+          ]
+        },
+        {
+          "id": 105898,
+          "displayRow": 3,
+          "displayCol": 9,
+          "rawPositionX": 6220,
+          "rawPositionY": 3330,
+          "unlocks": [
+            105895
+          ],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135429,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136164.jpg",
+              "spellId": 18709,
+              "spellName": "Master Summoner",
+              "description": "Reduces the casting time of your Imp, Voidwalker, Succubus, Incubus, and Felhunter Summoning spells by 2 sec and the Mana cost by 20%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 135429,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136164.jpg",
+              "spellId": 18709,
+              "spellName": "Master Summoner",
+              "description": "Reduces the casting time of your Imp, Voidwalker, Succubus, Incubus, and Felhunter Summoning spells by 4 sec and the Mana cost by 40%.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 105897,
+          "displayRow": 4,
+          "displayCol": 7,
+          "rawPositionX": 5020,
+          "rawPositionY": 3930,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135428,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135808.jpg",
+              "spellId": 440870,
+              "spellName": "Decimation",
+              "description": "Reduces the cooldown of your Soul Fire spell by 45%. When you cast Shadow Bolt or Searing Pain on an enemy below 35% health, they deal 3% increased damage, and for the next 10 sec your Soul Fire spell has its cast time reduced by 20% and costs no Soul Shards.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 135428,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135808.jpg",
+              "spellId": 440870,
+              "spellName": "Decimation",
+              "description": "Reduces the cooldown of your Soul Fire spell by 90%. When you cast Shadow Bolt or Searing Pain on an enemy below 35% health, they deal 6% increased damage, and for the next 10 sec your Soul Fire spell has its cast time reduced by 40% and costs no Soul Shards.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 105895,
+          "displayRow": 4,
+          "displayCol": 9,
+          "rawPositionX": 6220,
+          "rawPositionY": 3930,
+          "unlocks": [],
+          "lockedBy": [
+            105898
+          ],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135426,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136082.jpg",
+              "spellId": 18708,
+              "spellName": "Fel Domination",
+              "description": "Your next Imp, Voidwalker, Succubus, Incubus, or Felhunter Summon spell has its casting time reduced by 5.5 sec and its Mana cost reduced by 50%.",
+              "castTime": "Instant"
+            }
+          ]
+        },
+        {
+          "id": 105896,
+          "displayRow": 4,
+          "displayCol": 10,
+          "rawPositionX": 6820,
+          "rawPositionY": 3930,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135427,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/4226151.jpg",
+              "spellId": 1293695,
+              "spellName": "Demonic Brand",
+              "description": "Your Searing Pain generates 17% less threat and brands the target for 10 sec. Your pet's next 2 attacks against the target deal 90 to 93 Fire or Shadow damage based on the pet. If Shadow damage is dealt, it has high threat.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 135427,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/4226151.jpg",
+              "spellId": 1293695,
+              "spellName": "Demonic Brand",
+              "description": "Your Searing Pain generates 33% less threat and brands the target for 10 sec. Your pet's next 4 attacks against the target deal 90 to 93 Fire or Shadow damage based on the pet. If Shadow damage is dealt, it has high threat.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 3,
+              "talentId": 135427,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/4226151.jpg",
+              "spellId": 1293695,
+              "spellName": "Demonic Brand",
+              "description": "Your Searing Pain generates 50% less threat and brands the target for 10 sec. Your pet's next 6 attacks against the target deal 90 to 93 Fire or Shadow damage based on the pet. If Shadow damage is dealt, it has high threat.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 105894,
+          "displayRow": 5,
+          "displayCol": 7,
+          "rawPositionX": 5020,
+          "rawPositionY": 4530,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135425,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136217.jpg",
+              "spellId": 1225217,
+              "spellName": "Improved Felhunter",
+              "description": "Increases the Attack Power reduction of your Felhunter's Tainted Blood, the healing of its Devour Magic, and the detection level of its Paranoia by 10%, and reduces the cooldown of its Spell Lock by 2 sec.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 135425,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136217.jpg",
+              "spellId": 1225217,
+              "spellName": "Improved Felhunter",
+              "description": "Increases the Attack Power reduction of your Felhunter's Tainted Blood, the healing of its Devour Magic, and the detection level of its Paranoia by 20%, and reduces the cooldown of its Spell Lock by 4 sec.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 3,
+              "talentId": 135425,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136217.jpg",
+              "spellId": 1225217,
+              "spellName": "Improved Felhunter",
+              "description": "Increases the Attack Power reduction of your Felhunter's Tainted Blood, the healing of its Devour Magic, and the detection level of its Paranoia by 30%, and reduces the cooldown of its Spell Lock by 6 sec.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 105892,
+          "displayRow": 5,
+          "displayCol": 8,
+          "rawPositionX": 5620,
+          "rawPositionY": 4530,
+          "unlocks": [
+            105890
+          ],
+          "lockedBy": [
+            105900
+          ],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135423,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136160.jpg",
+              "spellId": 19028,
+              "spellName": "Soul Link",
+              "description": "When active, 30% of all damage taken by the caster is taken by your Imp, Voidwalker, Succubus, Incubus, or Felhunter Demon instead. In addition, both the Demon and the master will inflict 3% more damage. Lasts as long as the Demon is active.",
+              "castTime": "Instant"
+            }
+          ]
+        },
+        {
+          "id": 105893,
+          "displayRow": 5,
+          "displayCol": 9,
+          "rawPositionX": 6220,
+          "rawPositionY": 4530,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135424,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136165.jpg",
+              "spellId": 412732,
+              "spellName": "Demonic Knowledge",
+              "description": "Increases your spell damage and your Demon pet's spell damage by up to 33% of your level while you have a summoned Demon pet active.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 135424,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136165.jpg",
+              "spellId": 412732,
+              "spellName": "Demonic Knowledge",
+              "description": "Increases your spell damage and your Demon pet's spell damage by up to 67% of your level while you have a summoned Demon pet active.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 3,
+              "talentId": 135424,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136165.jpg",
+              "spellId": 412732,
+              "spellName": "Demonic Knowledge",
+              "description": "Increases your spell damage and your Demon pet's spell damage by up to 100% of your level while you have a summoned Demon pet active.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 105891,
+          "displayRow": 6,
+          "displayCol": 9,
+          "rawPositionX": 6220,
+          "rawPositionY": 5130,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135422,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136203.jpg",
+              "spellId": 23785,
+              "spellName": "Master Demonologist",
+              "description": "Grants both the Warlock and the summoned demon an effect as long as that demon is active.\r\n\r\nImp - Increases Fire damage done by 2%.\r\n\r\nVoidwalker - Reduces Physical damage taken by 2%.\r\n\r\nSuccubus/Incubus - Increases Shadow damage done by 2%.\r\n\r\nFelhunter - Reduces Magic damage taken by 2%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 135422,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136203.jpg",
+              "spellId": 23785,
+              "spellName": "Master Demonologist",
+              "description": "Grants both the Warlock and the summoned demon an effect as long as that demon is active.\r\n\r\nImp - Increases Fire damage done by 4%.\r\n\r\nVoidwalker - Reduces Physical damage taken by 4%.\r\n\r\nSuccubus/Incubus - Increases Shadow damage done by 4%.\r\n\r\nFelhunter - Reduces Magic damage taken by 4%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 3,
+              "talentId": 135422,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136203.jpg",
+              "spellId": 23785,
+              "spellName": "Master Demonologist",
+              "description": "Grants both the Warlock and the summoned demon an effect as long as that demon is active.\r\n\r\nImp - Increases Fire damage done by 6%.\r\n\r\nVoidwalker - Reduces Physical damage taken by 6%.\r\n\r\nSuccubus/Incubus - Increases Shadow damage done by 6%.\r\n\r\nFelhunter - Reduces Magic damage taken by 6%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 4,
+              "talentId": 135422,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136203.jpg",
+              "spellId": 23785,
+              "spellName": "Master Demonologist",
+              "description": "Grants both the Warlock and the summoned demon an effect as long as that demon is active.\r\n\r\nImp - Increases Fire damage done by 8%.\r\n\r\nVoidwalker - Reduces Physical damage taken by 8%.\r\n\r\nSuccubus/Incubus - Increases Shadow damage done by 8%.\r\n\r\nFelhunter - Reduces Magic damage taken by 8%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 5,
+              "talentId": 135422,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136203.jpg",
+              "spellId": 23785,
+              "spellName": "Master Demonologist",
+              "description": "Grants both the Warlock and the summoned demon an effect as long as that demon is active.\r\n\r\nImp - Increases Fire damage done by 10%.\r\n\r\nVoidwalker - Reduces Physical damage taken by 10%.\r\n\r\nSuccubus/Incubus - Increases Shadow damage done by 10%.\r\n\r\nFelhunter - Reduces Magic damage taken by 10%.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 105890,
+          "displayRow": 7,
+          "displayCol": 8,
+          "rawPositionX": 5620,
+          "rawPositionY": 5730,
+          "unlocks": [],
+          "lockedBy": [
+            105892
+          ],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 135421,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/5927650.jpg",
+              "spellId": 425464,
+              "spellName": "Demonic Pact",
+              "description": "Your Demonic Sacrifice effect is no longer cancelled by summoning a different Demon pet. Resummoning the sacrificed pet will still cancel the effect.\r\n",
+              "castTime": "Passive"
+            }
+          ]
+        }
+      ]
+    },
     "355": {
       "treeId": 1116,
       "classId": 9,
@@ -11163,6 +13714,663 @@
               "spellName": "Lightning Mastery",
               "description": "Gain mastery over Lightning, reducing the cast time of your Lightning Bolt spell by 0.5 sec, and removing the cooldown from your Chain Lightning spell. Lasts 15 sec.",
               "castTime": "Instant"
+            }
+          ]
+        }
+      ]
+    },
+    "573": {
+      "treeId": 1089,
+      "classId": 11,
+      "className": "Druid",
+      "specId": 573,
+      "specName": "Restoration",
+      "name": "Restoration",
+      "nodes": [
+        {
+          "id": 104957,
+          "displayRow": 1,
+          "displayCol": 15,
+          "rawPositionX": 9680,
+          "rawPositionY": 2130,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 134418,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136042.jpg",
+              "spellId": 17063,
+              "spellName": "Nature's Focus",
+              "description": "Gives your Arcane and Nature spells a 14% chance to not lose casting time when you take damage.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 134418,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136042.jpg",
+              "spellId": 17063,
+              "spellName": "Nature's Focus",
+              "description": "Gives your Arcane and Nature spells a 28% chance to not lose casting time when you take damage.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 3,
+              "talentId": 134418,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136042.jpg",
+              "spellId": 17063,
+              "spellName": "Nature's Focus",
+              "description": "Gives your Arcane and Nature spells a 42% chance to not lose casting time when you take damage.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 4,
+              "talentId": 134418,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136042.jpg",
+              "spellId": 17063,
+              "spellName": "Nature's Focus",
+              "description": "Gives your Arcane and Nature spells a 56% chance to not lose casting time when you take damage.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 5,
+              "talentId": 134418,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136042.jpg",
+              "spellId": 17063,
+              "spellName": "Nature's Focus",
+              "description": "Gives your Arcane and Nature spells a 70% chance to not lose casting time when you take damage.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 104958,
+          "displayRow": 1,
+          "displayCol": 16,
+          "rawPositionX": 10280,
+          "rawPositionY": 2130,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 134419,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135879.jpg",
+              "spellId": 17003,
+              "spellName": "Heart of the Wild",
+              "description": "Increases your Intellect by 2%.  In addition, while in Bear Form or Dire Bear Form your Stamina is increased by 4% and while in Cat Form your Strength is increased by 2%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 134419,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135879.jpg",
+              "spellId": 17003,
+              "spellName": "Heart of the Wild",
+              "description": "Increases your Intellect by 4%.  In addition, while in Bear Form or Dire Bear Form your Stamina is increased by 8% and while in Cat Form your Strength is increased by 4%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 3,
+              "talentId": 134419,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135879.jpg",
+              "spellId": 17003,
+              "spellName": "Heart of the Wild",
+              "description": "Increases your Intellect by 6%.  In addition, while in Bear Form or Dire Bear Form your Stamina is increased by 12% and while in Cat Form your Strength is increased by 6%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 4,
+              "talentId": 134419,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135879.jpg",
+              "spellId": 17003,
+              "spellName": "Heart of the Wild",
+              "description": "Increases your Intellect by 8%.  In addition, while in Bear Form or Dire Bear Form your Stamina is increased by 16% and while in Cat Form your Strength is increased by 8%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 5,
+              "talentId": 134419,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135879.jpg",
+              "spellId": 17003,
+              "spellName": "Heart of the Wild",
+              "description": "Increases your Intellect by 10%.  In addition, while in Bear Form or Dire Bear Form your Stamina is increased by 20% and while in Cat Form your Strength is increased by 10%.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 104922,
+          "displayRow": 2,
+          "displayCol": 14,
+          "rawPositionX": 9080,
+          "rawPositionY": 2730,
+          "unlocks": [
+            104921
+          ],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 134383,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136041.jpg",
+              "spellId": 17069,
+              "spellName": "Naturalist",
+              "description": "Reduces the cast time of your Healing Touch and Wild Growth spells by 0.1 sec and increases all damage you deal by 2%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 134383,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136041.jpg",
+              "spellId": 17069,
+              "spellName": "Naturalist",
+              "description": "Reduces the cast time of your Healing Touch and Wild Growth spells by 0.2 sec and increases all damage you deal by 4%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 3,
+              "talentId": 134383,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136041.jpg",
+              "spellId": 17069,
+              "spellName": "Naturalist",
+              "description": "Reduces the cast time of your Healing Touch and Wild Growth spells by 0.3 sec and increases all damage you deal by 6%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 4,
+              "talentId": 134383,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136041.jpg",
+              "spellId": 17069,
+              "spellName": "Naturalist",
+              "description": "Reduces the cast time of your Healing Touch and Wild Growth spells by 0.4 sec and increases all damage you deal by 8%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 5,
+              "talentId": 134383,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136041.jpg",
+              "spellId": 17069,
+              "spellName": "Naturalist",
+              "description": "Reduces the cast time of your Healing Touch and Wild Growth spells by 0.5 sec and increases all damage you deal by 10%.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 104920,
+          "displayRow": 2,
+          "displayCol": 15,
+          "rawPositionX": 9680,
+          "rawPositionY": 2730,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 134381,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135863.jpg",
+              "spellId": 17106,
+              "spellName": "Reflection",
+              "description": "Allows 17% of your Mana regeneration to continue while casting.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 134381,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135863.jpg",
+              "spellId": 17106,
+              "spellName": "Reflection",
+              "description": "Allows 33% of your Mana regeneration to continue while casting.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 3,
+              "talentId": 134381,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135863.jpg",
+              "spellId": 17106,
+              "spellName": "Reflection",
+              "description": "Allows 50% of your Mana regeneration to continue while casting.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 104919,
+          "displayRow": 2,
+          "displayCol": 16,
+          "rawPositionX": 10280,
+          "rawPositionY": 2730,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 134380,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136116.jpg",
+              "spellId": 16833,
+              "spellName": "Natural Shapeshifter",
+              "description": "Reduces the mana cost of all shapeshifting by 10%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 134380,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136116.jpg",
+              "spellId": 16833,
+              "spellName": "Natural Shapeshifter",
+              "description": "Reduces the mana cost of all shapeshifting by 20%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 3,
+              "talentId": 134380,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136116.jpg",
+              "spellId": 16833,
+              "spellName": "Natural Shapeshifter",
+              "description": "Reduces the mana cost of all shapeshifting by 30%.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 104917,
+          "displayRow": 3,
+          "displayCol": 15,
+          "rawPositionX": 9680,
+          "rawPositionY": 3330,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 134378,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132150.jpg",
+              "spellId": 17118,
+              "spellName": "Subtlety",
+              "description": "Reduces the threat generated by your Nature and Arcane spells by 10%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 134378,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132150.jpg",
+              "spellId": 17118,
+              "spellName": "Subtlety",
+              "description": "Reduces the threat generated by your Nature and Arcane spells by 20%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 3,
+              "talentId": 134378,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132150.jpg",
+              "spellId": 17118,
+              "spellName": "Subtlety",
+              "description": "Reduces the threat generated by your Nature and Arcane spells by 30%.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 104916,
+          "displayRow": 3,
+          "displayCol": 16,
+          "rawPositionX": 10280,
+          "rawPositionY": 3330,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 134377,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136074.jpg",
+              "spellId": 17104,
+              "spellName": "Gift of Nature",
+              "description": "Increases the effect of all your healing spells by 2%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 134377,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136074.jpg",
+              "spellId": 17104,
+              "spellName": "Gift of Nature",
+              "description": "Increases the effect of all your healing spells by 4%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 3,
+              "talentId": 134377,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136074.jpg",
+              "spellId": 17104,
+              "spellName": "Gift of Nature",
+              "description": "Increases the effect of all your healing spells by 6%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 4,
+              "talentId": 134377,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136074.jpg",
+              "spellId": 17104,
+              "spellName": "Gift of Nature",
+              "description": "Increases the effect of all your healing spells by 8%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 5,
+              "talentId": 134377,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136074.jpg",
+              "spellId": 17104,
+              "spellName": "Gift of Nature",
+              "description": "Increases the effect of all your healing spells by 10%.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 104918,
+          "displayRow": 3,
+          "displayCol": 17,
+          "rawPositionX": 10880,
+          "rawPositionY": 3330,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 134379,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134206.jpg",
+              "spellId": 1328621,
+              "spellName": "Bloom",
+              "description": "When your Rejuvenation or Regrowth spell expires due to its duration, the target is instantly healed for an amount equal to 100% of your Spirit. If either spell expires due to being dispelled, the target is healed for 50% of your Spirit instead.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 104915,
+          "displayRow": 4,
+          "displayCol": 15,
+          "rawPositionX": 9680,
+          "rawPositionY": 3930,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 134376,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135900.jpg",
+              "spellId": 24968,
+              "spellName": "Tranquil Spirit",
+              "description": "Reduces the mana cost of your Healing Touch and Tranquility spells by 2%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 134376,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135900.jpg",
+              "spellId": 24968,
+              "spellName": "Tranquil Spirit",
+              "description": "Reduces the mana cost of your Healing Touch and Tranquility spells by 4%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 3,
+              "talentId": 134376,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135900.jpg",
+              "spellId": 24968,
+              "spellName": "Tranquil Spirit",
+              "description": "Reduces the mana cost of your Healing Touch and Tranquility spells by 6%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 4,
+              "talentId": 134376,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135900.jpg",
+              "spellId": 24968,
+              "spellName": "Tranquil Spirit",
+              "description": "Reduces the mana cost of your Healing Touch and Tranquility spells by 8%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 5,
+              "talentId": 134376,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135900.jpg",
+              "spellId": 24968,
+              "spellName": "Tranquil Spirit",
+              "description": "Reduces the mana cost of your Healing Touch and Tranquility spells by 10%.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 104914,
+          "displayRow": 4,
+          "displayCol": 16,
+          "rawPositionX": 10280,
+          "rawPositionY": 3930,
+          "unlocks": [
+            104913
+          ],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 134375,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136081.jpg",
+              "spellId": 17111,
+              "spellName": "Improved Rejuvenation",
+              "description": "Increases the effect of your Rejuvenation spell by 5%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 134375,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136081.jpg",
+              "spellId": 17111,
+              "spellName": "Improved Rejuvenation",
+              "description": "Increases the effect of your Rejuvenation spell by 10%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 3,
+              "talentId": 134375,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136081.jpg",
+              "spellId": 17111,
+              "spellName": "Improved Rejuvenation",
+              "description": "Increases the effect of your Rejuvenation spell by 15%.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 104912,
+          "displayRow": 4,
+          "displayCol": 17,
+          "rawPositionX": 10880,
+          "rawPositionY": 3930,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 134373,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134914.jpg",
+              "spellId": 18562,
+              "spellName": "Swiftmend",
+              "description": "Instantly heals a target with your active Rejuvenation or Regrowth effect for an amount equal to the full duration of the periodic effect.",
+              "castTime": "Instant"
+            }
+          ]
+        },
+        {
+          "id": 104921,
+          "displayRow": 5,
+          "displayCol": 14,
+          "rawPositionX": 9080,
+          "rawPositionY": 4530,
+          "unlocks": [],
+          "lockedBy": [
+            104922
+          ],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 134382,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136076.jpg",
+              "spellId": 17116,
+              "spellName": "Nature's Swiftness",
+              "description": "When activated, your next Nature spell becomes an instant cast spell.",
+              "castTime": "Instant"
+            }
+          ]
+        },
+        {
+          "id": 104911,
+          "displayRow": 5,
+          "displayCol": 15,
+          "rawPositionX": 9680,
+          "rawPositionY": 4530,
+          "unlocks": [
+            104910
+          ],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 134372,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136037.jpg",
+              "spellId": 1309631,
+              "spellName": "Living Spirit",
+              "description": "Increases your Spirit by 5%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 134372,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136037.jpg",
+              "spellId": 1309631,
+              "spellName": "Living Spirit",
+              "description": "Increases your Spirit by 10%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 3,
+              "talentId": 134372,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136037.jpg",
+              "spellId": 1309631,
+              "spellName": "Living Spirit",
+              "description": "Increases your Spirit by 15%.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 104909,
+          "displayRow": 5,
+          "displayCol": 17,
+          "rawPositionX": 10880,
+          "rawPositionY": 4530,
+          "unlocks": [],
+          "lockedBy": [],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 134370,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136107.jpg",
+              "spellId": 17123,
+              "spellName": "Improved Tranquility",
+              "description": "Reduces threat caused by Tranquility by 50% and its cooldown by 30%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 134370,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136107.jpg",
+              "spellId": 17123,
+              "spellName": "Improved Tranquility",
+              "description": "Reduces threat caused by Tranquility by 100% and its cooldown by 60%.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 104913,
+          "displayRow": 6,
+          "displayCol": 16,
+          "rawPositionX": 10280,
+          "rawPositionY": 5130,
+          "unlocks": [],
+          "lockedBy": [
+            104914
+          ],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 134374,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136085.jpg",
+              "spellId": 17074,
+              "spellName": "Improved Regrowth",
+              "description": "Increases the critical effect chance of your Regrowth spell by 10%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 2,
+              "talentId": 134374,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136085.jpg",
+              "spellId": 17074,
+              "spellName": "Improved Regrowth",
+              "description": "Increases the critical effect chance of your Regrowth spell by 20%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 3,
+              "talentId": 134374,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136085.jpg",
+              "spellId": 17074,
+              "spellName": "Improved Regrowth",
+              "description": "Increases the critical effect chance of your Regrowth spell by 30%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 4,
+              "talentId": 134374,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136085.jpg",
+              "spellId": 17074,
+              "spellName": "Improved Regrowth",
+              "description": "Increases the critical effect chance of your Regrowth spell by 40%.",
+              "castTime": "Passive"
+            },
+            {
+              "rank": 5,
+              "talentId": 134374,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136085.jpg",
+              "spellId": 17074,
+              "spellName": "Improved Regrowth",
+              "description": "Increases the critical effect chance of your Regrowth spell by 50%.",
+              "castTime": "Passive"
+            }
+          ]
+        },
+        {
+          "id": 104910,
+          "displayRow": 7,
+          "displayCol": 15,
+          "rawPositionX": 9680,
+          "rawPositionY": 5730,
+          "unlocks": [],
+          "lockedBy": [
+            104911
+          ],
+          "ranks": [
+            {
+              "rank": 1,
+              "talentId": 134371,
+              "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/236153.jpg",
+              "spellId": 408120,
+              "spellName": "Wild Growth",
+              "description": "Heals the target and their party for 336 over 7 sec. Party members must be within 43 yards of target. The amount healed is applied quickly at first, and slows down as Wild Growth reaches its full duration.",
+              "castTime": "3 sec cast"
             }
           ]
         }

@@ -10,7 +10,7 @@
     {
       "slot": "Head",
       "name": "Nightscape Headband",
-      "ilvl": 41,
+      "ilvl": null,
       "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132513.jpg",
       "itemId": 8176,
       "quality": "UNCOMMON",
@@ -50,10 +50,10 @@
     },
     {
       "slot": "Neck",
-      "name": "Amberglow Talisman",
-      "ilvl": 44,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133294.jpg",
-      "itemId": 10824,
+      "name": "Woven Ivy Necklace",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134196.jpg",
+      "itemId": 19159,
       "quality": "RARE",
       "itemClass": {
         "id": 4,
@@ -66,8 +66,8 @@
       "enchants": [],
       "stats": [
         {
-          "value": 1,
-          "displayString": "+1 Agility",
+          "value": 9,
+          "displayString": "+9 Agility",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -77,8 +77,8 @@
           }
         },
         {
-          "value": 7,
-          "displayString": "+7 Stamina",
+          "value": 6,
+          "displayString": "+6 Strength",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -89,12 +89,12 @@
         },
         {
           "value": 10,
-          "displayString": "+10 Spirit",
-          "isEquipBonus": true,
+          "displayString": "+10 Stamina",
+          "isEquipBonus": false,
           "color": {
-            "r": 0,
+            "r": 255,
             "g": 255,
-            "b": 0,
+            "b": 255,
             "a": 1.0
           }
         }
@@ -102,11 +102,11 @@
     },
     {
       "slot": "Shoulders",
-      "name": "Nightscape Shoulders",
-      "ilvl": 42,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135038.jpg",
-      "itemId": 8192,
-      "quality": "UNCOMMON",
+      "name": "Skulker's Leather Shoulder",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/2357691.jpg",
+      "itemId": 252535,
+      "quality": "RARE",
       "itemClass": {
         "id": 4,
         "name": "Armor"
@@ -129,8 +129,8 @@
           }
         },
         {
-          "value": 5,
-          "displayString": "+5 Stamina",
+          "value": 9,
+          "displayString": "+9 Strength",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -138,15 +138,37 @@
             "b": 255,
             "a": 1.0
           }
+        },
+        {
+          "value": 7,
+          "displayString": "+7 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 6,
+          "displayString": "+6 Spirit",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
         }
       ]
     },
     {
       "slot": "Shirt",
-      "name": "Thug Shirt",
-      "ilvl": 1,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135018.jpg",
-      "itemId": 2105,
+      "name": "Sweat-Stained Shirt",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135009.jpg",
+      "itemId": 270334,
       "quality": "COMMON",
       "itemClass": {
         "id": 4,
@@ -162,7 +184,7 @@
     {
       "slot": "Chest",
       "name": "Jangdor's Handcrafted Tunic",
-      "ilvl": 48,
+      "ilvl": null,
       "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132723.jpg",
       "itemId": 19042,
       "quality": "UNCOMMON",
@@ -214,7 +236,7 @@
     {
       "slot": "Waist",
       "name": "Larcenist's Belt",
-      "ilvl": 36,
+      "ilvl": null,
       "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132493.jpg",
       "itemId": 279846,
       "quality": "UNCOMMON",
@@ -255,7 +277,7 @@
     {
       "slot": "Legs",
       "name": "Triprunner Dungarees",
-      "ilvl": 37,
+      "ilvl": null,
       "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134588.jpg",
       "itemId": 9624,
       "quality": "RARE",
@@ -308,42 +330,10 @@
     },
     {
       "slot": "Feet",
-      "name": "Nightscape Boots",
-      "ilvl": 47,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132539.jpg",
-      "itemId": 8197,
-      "quality": "UNCOMMON",
-      "itemClass": {
-        "id": 4,
-        "name": "Armor"
-      },
-      "itemSubclass": {
-        "id": 2,
-        "name": "Leather"
-      },
-      "enchants": [
-        "Enchanted: Stamina +5 and Armor +40"
-      ],
-      "stats": [
-        {
-          "value": 12,
-          "displayString": "+12 Agility",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        }
-      ]
-    },
-    {
-      "slot": "Wrist",
-      "name": "Oathbound Bracers",
-      "ilvl": 39,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132611.jpg",
-      "itemId": 274599,
+      "name": "Worn Running Boots",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132536.jpg",
+      "itemId": 9398,
       "quality": "RARE",
       "itemClass": {
         "id": 4,
@@ -356,8 +346,8 @@
       "enchants": [],
       "stats": [
         {
-          "value": 6,
-          "displayString": "+6 Agility",
+          "value": 13,
+          "displayString": "+13 Agility",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -367,24 +357,24 @@
           }
         },
         {
-          "value": 9,
-          "displayString": "+9 Hit",
-          "isEquipBonus": true,
+          "value": 10,
+          "displayString": "+10 Stamina",
+          "isEquipBonus": false,
           "color": {
-            "r": 0,
+            "r": 255,
             "g": 255,
-            "b": 0,
+            "b": 255,
             "a": 1.0
           }
         }
       ]
     },
     {
-      "slot": "Hands",
-      "name": "Glyphed Mitts",
-      "ilvl": 38,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132948.jpg",
-      "itemId": 6419,
+      "slot": "Wrist",
+      "name": "Heraldic Bracers",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132602.jpg",
+      "itemId": 8118,
       "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
@@ -394,13 +384,11 @@
         "id": 2,
         "name": "Leather"
       },
-      "enchants": [
-        "Enchanted: Attack Power +6 and Armor +24"
-      ],
+      "enchants": [],
       "stats": [
         {
-          "value": 7,
-          "displayString": "+7 Agility",
+          "value": 8,
+          "displayString": "+8 Agility",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -410,8 +398,49 @@
           }
         },
         {
-          "value": 8,
-          "displayString": "+8 Strength",
+          "value": 5,
+          "displayString": "+5 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "slot": "Hands",
+      "name": "Rageclaw Gloves of the Monkey",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132956.jpg",
+      "itemId": 15383,
+      "quality": "UNCOMMON",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 2,
+        "name": "Leather"
+      },
+      "enchants": [],
+      "stats": [
+        {
+          "value": 10,
+          "displayString": "+10 Agility",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 10,
+          "displayString": "+10 Stamina",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -425,7 +454,7 @@
     {
       "slot": "Ring 1",
       "name": "Pyrewood Signet Ring",
-      "ilvl": 25,
+      "ilvl": null,
       "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133344.jpg",
       "itemId": 277210,
       "quality": "RARE",
@@ -476,10 +505,10 @@
     },
     {
       "slot": "Ring 2",
-      "name": "Bloodsport Band",
-      "ilvl": 45,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133346.jpg",
-      "itemId": 275044,
+      "name": "Masons Fraternity Ring",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133345.jpg",
+      "itemId": 9533,
       "quality": "RARE",
       "itemClass": {
         "id": 4,
@@ -492,8 +521,8 @@
       "enchants": [],
       "stats": [
         {
-          "value": 6,
-          "displayString": "+6 Stamina",
+          "value": 14,
+          "displayString": "+14 Agility",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -503,19 +532,38 @@
           }
         },
         {
-          "value": 22,
-          "displayString": "+22 Attack Power",
-          "isEquipBonus": true,
+          "value": 5,
+          "displayString": "+5 Stamina",
+          "isEquipBonus": false,
           "color": {
-            "r": 0,
+            "r": 255,
             "g": 255,
-            "b": 0,
+            "b": 255,
             "a": 1.0
           }
-        },
+        }
+      ]
+    },
+    {
+      "slot": "Trinket 1",
+      "name": "Rune of the Guard Captain",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134420.jpg",
+      "itemId": 19120,
+      "quality": "UNCOMMON",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 0,
+        "name": "Miscellaneous"
+      },
+      "enchants": [],
+      "stats": [
         {
-          "value": 5,
-          "displayString": "+5 Health Per 5 Sec.",
+          "value": 7,
+          "displayString": "+7 Hit",
           "isEquipBonus": true,
           "color": {
             "r": 0,
@@ -527,30 +575,12 @@
       ]
     },
     {
-      "slot": "Trinket 1",
-      "name": "Transformative Cocoon",
-      "ilvl": 30,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/237431.jpg",
-      "itemId": 276895,
-      "quality": "UNCOMMON",
-      "itemClass": {
-        "id": 4,
-        "name": "Armor"
-      },
-      "itemSubclass": {
-        "id": 0,
-        "name": "Miscellaneous"
-      },
-      "enchants": [],
-      "stats": []
-    },
-    {
       "slot": "Trinket 2",
-      "name": "Dog Whistle",
-      "ilvl": 30,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132161.jpg",
-      "itemId": 3456,
-      "quality": "RARE",
+      "name": "Jewel of the Guard Captain",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134891.jpg",
+      "itemId": 270225,
+      "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
         "name": "Armor"
@@ -562,9 +592,9 @@
       "enchants": [],
       "stats": [
         {
-          "value": 5,
-          "displayString": "+5 Shadow Resistance",
-          "isEquipBonus": false,
+          "value": 7,
+          "displayString": "+7 Critical Strike",
+          "isEquipBonus": true,
           "color": {
             "r": 0,
             "g": 255,
@@ -576,10 +606,10 @@
     },
     {
       "slot": "Back",
-      "name": "Darktide Cape",
-      "ilvl": 42,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133758.jpg",
-      "itemId": 4114,
+      "name": "Ebonhold Cloak",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133757.jpg",
+      "itemId": 8266,
       "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
@@ -592,8 +622,8 @@
       "enchants": [],
       "stats": [
         {
-          "value": 6,
-          "displayString": "+6 Agility",
+          "value": 7,
+          "displayString": "+7 Agility",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -603,13 +633,24 @@
           }
         },
         {
-          "value": 7,
-          "displayString": "+7 Stamina",
+          "value": 4,
+          "displayString": "+4 Stamina",
           "isEquipBonus": false,
           "color": {
             "r": 255,
             "g": 255,
             "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 9,
+          "displayString": "+9 Spirit",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
             "a": 1.0
           }
         }
@@ -618,7 +659,7 @@
     {
       "slot": "Main Hand",
       "name": "Vanquisher's Sword",
-      "ilvl": 44,
+      "ilvl": null,
       "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135345.jpg",
       "itemId": 10823,
       "quality": "RARE",
@@ -630,9 +671,7 @@
         "id": 7,
         "name": "Sword"
       },
-      "enchants": [
-        "Instant Poison III (51 |4Charge:Charges;)"
-      ],
+      "enchants": [],
       "stats": [
         {
           "value": 22,
@@ -650,7 +689,7 @@
     {
       "slot": "Off Hand",
       "name": "Sword of Omen",
-      "ilvl": 44,
+      "ilvl": null,
       "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135317.jpg",
       "itemId": 6802,
       "quality": "RARE",
@@ -662,9 +701,7 @@
         "id": 7,
         "name": "Sword"
       },
-      "enchants": [
-        "Deadly Poison II (95 |4Charge:Charges;)"
-      ],
+      "enchants": [],
       "stats": [
         {
           "value": 3,
@@ -703,35 +740,35 @@
     },
     {
       "slot": "Ranged",
-      "name": "Gravespike Repeater",
-      "ilvl": 31,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135535.jpg",
-      "itemId": 273033,
+      "name": "Gutcutter Hatchet",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135422.jpg",
+      "itemId": 274643,
       "quality": "RARE",
       "itemClass": {
         "id": 2,
         "name": "Weapon"
       },
       "itemSubclass": {
-        "id": 18,
-        "name": "Crossbow"
+        "id": 16,
+        "name": "Thrown"
       },
       "enchants": [],
       "stats": [
         {
-          "value": 8,
-          "displayString": "+8 Attack Power",
-          "isEquipBonus": true,
+          "value": 6,
+          "displayString": "+6 Stamina",
+          "isEquipBonus": false,
           "color": {
-            "r": 0,
+            "r": 255,
             "g": 255,
-            "b": 0,
+            "b": 255,
             "a": 1.0
           }
         },
         {
-          "value": 9,
-          "displayString": "+9 Attack Power Vs Humanoids",
+          "value": 12,
+          "displayString": "+12 Attack Power",
           "isEquipBonus": true,
           "color": {
             "r": 0,
@@ -745,8 +782,8 @@
   ],
   "achievementPoints": 0,
   "stats": {
-    "health": 2068,
-    "power": 100,
+    "health": 3455,
+    "power": 105,
     "powerType": {
       "id": 3,
       "name": "Energy"
@@ -757,25 +794,25 @@
       "ratingNormalized": 0
     },
     "strength": {
-      "base": 64,
-      "effective": 90
+      "base": 72,
+      "effective": 105
     },
     "agility": {
-      "base": 92,
-      "effective": 185
+      "base": 107,
+      "effective": 229
     },
     "intellect": {
-      "base": 27,
-      "effective": 27
+      "base": 29,
+      "effective": 29
     },
     "stamina": {
-      "base": 59,
-      "effective": 137
+      "base": 67,
+      "effective": 172
     },
     "meleeCrit": {
-      "value": 13.695499,
-      "ratingBonus": 0.0,
-      "ratingNormalized": 0
+      "value": 14.689001,
+      "ratingBonus": 0.5,
+      "ratingNormalized": 7
     },
     "meleeHaste": {
       "value": 0.0,
@@ -787,7 +824,7 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "bonusArmor": 88,
+    "bonusArmor": 24,
     "lifesteal": {
       "value": 0.0,
       "ratingBonus": 0.0,
@@ -802,35 +839,35 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "attackPower": 409,
-    "mainHandDamageMin": 110.27144,
-    "mainHandDamageMax": 150.27144,
+    "attackPower": 472,
+    "mainHandDamageMin": 120.17143,
+    "mainHandDamageMax": 160.17143,
     "mainHandSpeed": 2.2,
-    "mainHandDps": 59.21429,
-    "offHandDamageMin": 70.88036,
-    "offHandDamageMax": 97.130356,
+    "mainHandDps": 63.714287,
+    "offHandDamageMin": 103.057144,
+    "offHandDamageMax": 138.05714,
     "offHandSpeed": 1.9,
-    "offHandDps": 44.213345,
-    "spellPower": 0,
+    "offHandDps": 63.45113,
+    "spellPower": 8,
     "spellPenetration": 0,
     "spellCrit": {
-      "value": 4.9999995,
-      "ratingBonus": 0.0,
-      "ratingNormalized": 0
+      "value": 5.5,
+      "ratingBonus": 0.5,
+      "ratingNormalized": 7
     },
     "manaRegen": 0.0,
     "manaRegenCombat": 0.0,
     "armor": {
-      "base": 88,
-      "effective": 1156
+      "base": 24,
+      "effective": 1219
     },
     "dodge": {
-      "value": 17.511,
+      "value": 18.378,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "parry": {
-      "value": 10.639999,
+      "value": 10.599999,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -840,9 +877,9 @@
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 4.9999995,
-      "ratingBonus": 0.0,
-      "ratingNormalized": 0
+      "value": 9.129001,
+      "ratingBonus": 0.5,
+      "ratingNormalized": 7
     },
     "rangedHaste": {
       "value": 0.0,
@@ -855,20 +892,20 @@
       "ratingNormalized": 0
     },
     "spirit": {
-      "base": 43,
-      "effective": 53
+      "base": 47,
+      "effective": 62
     },
     "defense": {
-      "base": 216,
-      "effective": 216
+      "base": 250,
+      "effective": 250
     },
     "fireResistance": {
       "base": 0,
       "effective": 0
     },
     "shadowResistance": {
-      "base": 5,
-      "effective": 5
+      "base": 0,
+      "effective": 0
     },
     "natureResistance": {
       "base": 0,
@@ -883,40 +920,49 @@
       "effective": 0
     },
     "movementSpeed": 100.0,
-    "rangedAttackPower": 459,
-    "rangedDamageMin": 103.40715,
-    "rangedDamageMax": 118.40715,
+    "rangedAttackPower": 544,
+    "rangedDamageMin": 117.714294,
+    "rangedDamageMax": 153.7143,
     "expertise": 1.0,
     "offHandExpertise": 1.0,
     "armorPenetration": 0.0,
-    "spellHealing": 0,
+    "spellHealing": 8,
     "meleeHit": {
-      "value": 4.3,
-      "ratingBonus": 1.3,
-      "ratingNormalized": 13
+      "value": 4.1,
+      "ratingBonus": 1.1,
+      "ratingNormalized": 11
     },
     "offHandHit": {
-      "value": 4.3,
-      "ratingBonus": 1.3,
-      "ratingNormalized": 13
+      "value": 4.1,
+      "ratingBonus": 1.1,
+      "ratingNormalized": 11
     },
     "rangedHit": {
-      "value": 1.3,
-      "ratingBonus": 1.3,
-      "ratingNormalized": 13
+      "value": 1.1,
+      "ratingBonus": 1.1,
+      "ratingNormalized": 11
     },
     "spellHit": {
-      "value": 4.3,
-      "ratingBonus": 1.3,
-      "ratingNormalized": 13
+      "value": 4.1,
+      "ratingBonus": 1.1,
+      "ratingNormalized": 11
     }
   },
   "talents": [
     {
       "specId": 253,
       "specName": "Assassination",
-      "spentPoints": 8,
+      "spentPoints": 17,
       "talents": [
+        {
+          "rank": 2,
+          "talentId": 135253,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132151.jpg",
+          "spellId": 14144,
+          "spellName": "Remorseless Attacks",
+          "description": "After killing a non-trivial enemy, gives you a 40% increased critical strike chance on your next Sinister Strike, Backstab, Ambush, Mutilate, or Ghostly Strike. Lasts 20 sec.",
+          "castTime": "Passive"
+        },
         {
           "rank": 5,
           "talentId": 135252,
@@ -934,6 +980,42 @@
           "spellName": "Ruthlessness",
           "description": "Gives your finishing moves a 60% chance to add a Combo Point to your target.",
           "castTime": "Passive"
+        },
+        {
+          "rank": 3,
+          "talentId": 135269,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132306.jpg",
+          "spellId": 14165,
+          "spellName": "Improved Slice and Dice",
+          "description": "Increases the duration of your Slice and Dice ability by 45%.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 1,
+          "talentId": 135250,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136023.jpg",
+          "spellId": 14983,
+          "spellName": "Vigor",
+          "description": "Increases your maximum Energy by 5.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 2,
+          "talentId": 135246,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132109.jpg",
+          "spellId": 14128,
+          "spellName": "Lethality",
+          "description": "Increases the critical strike damage bonus of your Sinister Strike, Gouge, Backstab, Mutilate, Ghostly Strike, and Hemorrhage abilities by 20%.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 1,
+          "talentId": 135245,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135988.jpg",
+          "spellId": 14177,
+          "spellName": "Cold Blood",
+          "description": "When activated, increases the critical strike chance of your next Sinister Strike, Backstab, Ambush, Eviscerate, or Mutilate by 100%.",
+          "castTime": "Instant"
         }
       ]
     },
@@ -1029,7 +1111,7 @@
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132275.jpg",
           "spellId": 18427,
           "spellName": "Aggression",
-          "description": "Increases the damage of your Sinister Strike and Eviscerate abilities by 15%.",
+          "description": "Increases the damage of your Sinister Strike and Eviscerate abilities by 30%.",
           "castTime": "Passive"
         },
         {
@@ -1038,7 +1120,7 @@
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132147.jpg",
           "spellId": 13715,
           "spellName": "Dual Wield Specialization",
-          "description": "Increases the damage done by your off-hand weapon by 50%.",
+          "description": "Increases the damage done by your off-hand weapon by 100%.",
           "castTime": "Passive"
         },
         {
@@ -1088,14 +1170,30 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136247.jpg",
         "tiers": [
           {
-            "skillPoints": 225,
-            "maxSkillPoints": 225,
+            "skillPoints": 237,
+            "maxSkillPoints": 300,
             "tierId": 2945,
             "tierName": "Leatherworking",
             "knownRecipes": [
               {
+                "id": 8056,
+                "name": "Quickdraw Quiver"
+              },
+              {
+                "id": 8057,
+                "name": "Thick Leather Ammo Pouch"
+              },
+              {
                 "id": 4419,
                 "name": "Deviate Scale Belt"
+              },
+              {
+                "id": 10756,
+                "name": "Cured Rugged Hide"
+              },
+              {
+                "id": 12196,
+                "name": "Rugged Leather"
               },
               {
                 "id": 1353,
@@ -1142,8 +1240,24 @@
                 "name": "Dark Leather Cloak"
               },
               {
+                "id": 5698,
+                "name": "Wild Leather Leggings"
+              },
+              {
                 "id": 1708,
                 "name": "Light Leather"
+              },
+              {
+                "id": 10757,
+                "name": "Rugged Armor Kit"
+              },
+              {
+                "id": 5695,
+                "name": "Wild Leather Boots"
+              },
+              {
+                "id": 5701,
+                "name": "Feathered Breastplate"
               },
               {
                 "id": 2162,
@@ -1182,12 +1296,40 @@
                 "name": "Nightscape Shoulders"
               },
               {
+                "id": 5676,
+                "name": "Tough Scorpid Breastplate"
+              },
+              {
                 "id": 5677,
                 "name": "Wild Leather Shoulders"
               },
               {
+                "id": 5679,
+                "name": "Tough Scorpid Bracers"
+              },
+              {
+                "id": 5680,
+                "name": "Tough Scorpid Gloves"
+              },
+              {
                 "id": 5681,
                 "name": "Wild Leather Vest"
+              },
+              {
+                "id": 5684,
+                "name": "Wolfshead Helm"
+              },
+              {
+                "id": 5685,
+                "name": "Nightscape Pants"
+              },
+              {
+                "id": 5687,
+                "name": "Turtle Scale Helm"
+              },
+              {
+                "id": 5690,
+                "name": "Turtle Scale Leggings"
               },
               {
                 "id": 5691,
@@ -1246,6 +1388,14 @@
                 "name": "Frost Leather Cloak"
               },
               {
+                "id": 5053,
+                "name": "Dusky Bracers"
+              },
+              {
+                "id": 5055,
+                "name": "Dusky Belt"
+              },
+              {
                 "id": 2172,
                 "name": "Fine Leather Belt"
               },
@@ -1272,6 +1422,14 @@
               {
                 "id": 2180,
                 "name": "Barbaric Gloves"
+              },
+              {
+                "id": 2183,
+                "name": "Green Leather Belt"
+              },
+              {
+                "id": 2185,
+                "name": "Green Leather Bracers"
               },
               {
                 "id": 2186,
@@ -1306,6 +1464,10 @@
                 "name": "Thick Leather"
               },
               {
+                "id": 4010,
+                "name": "Barbaric Harness"
+              },
+              {
                 "id": 5666,
                 "name": "Cured Thick Hide"
               },
@@ -1322,8 +1484,16 @@
                 "name": "Nightscape Headband"
               },
               {
+                "id": 5674,
+                "name": "Turtle Scale Bracers"
+              },
+              {
                 "id": 5682,
                 "name": "Wild Leather Helmet"
+              },
+              {
+                "id": 5699,
+                "name": "Wild Leather Cloak"
               },
               {
                 "id": 5050,
@@ -1338,12 +1508,28 @@
                 "name": "Dark Leather Pants"
               },
               {
+                "id": 4160,
+                "name": "Guardian Pants"
+              },
+              {
                 "id": 4163,
                 "name": "Barbaric Shoulders"
               },
               {
+                "id": 4165,
+                "name": "Guardian Gloves"
+              },
+              {
                 "id": 52647,
                 "name": "Camp Tent"
+              },
+              {
+                "id": 55119,
+                "name": "Skulker's Leather Shoulders"
+              },
+              {
+                "id": 55134,
+                "name": "Forceful Thick Armor Kit"
               },
               {
                 "id": 55136,
@@ -1435,7 +1621,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134366.jpg",
         "tiers": [
           {
-            "skillPoints": 246,
+            "skillPoints": 300,
             "maxSkillPoints": 300,
             "tierId": 2947,
             "tierName": "Skinning",
@@ -1615,8 +1801,8 @@
       "factionId": 577,
       "factionName": "Everlook",
       "standing": {
-        "raw": 4782,
-        "value": 1782,
+        "raw": 6195,
+        "value": 3195,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1626,8 +1812,8 @@
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 10616,
-        "value": 1616,
+        "raw": 11332,
+        "value": 2332,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -1637,8 +1823,8 @@
       "factionId": 87,
       "factionName": "Bloodsail Buccaneers",
       "standing": {
-        "raw": -18925,
-        "value": 23075,
+        "raw": -19800,
+        "value": 22200,
         "max": 36000,
         "tier": 0,
         "name": "Hated"
@@ -1648,8 +1834,8 @@
       "factionId": 470,
       "factionName": "Ratchet",
       "standing": {
-        "raw": 7032,
-        "value": 4032,
+        "raw": 8445,
+        "value": 5445,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1659,8 +1845,8 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 16258,
-        "value": 7258,
+        "raw": 17372,
+        "value": 8372,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -1670,8 +1856,8 @@
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 13295,
-        "value": 4295,
+        "raw": 14491,
+        "value": 5491,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -1681,8 +1867,8 @@
       "factionId": 21,
       "factionName": "Booty Bay",
       "standing": {
-        "raw": 6212,
-        "value": 3212,
+        "raw": 7712,
+        "value": 4712,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1692,11 +1878,11 @@
       "factionId": 2587,
       "factionName": "Durotar Supply and Logistics",
       "standing": {
-        "raw": 2125,
+        "raw": 5125,
         "value": 2125,
-        "max": 3000,
-        "tier": 3,
-        "name": "Neutral"
+        "max": 6000,
+        "tier": 4,
+        "name": "Friendly"
       }
     },
     {
@@ -1714,8 +1900,8 @@
       "factionId": 369,
       "factionName": "Gadgetzan",
       "standing": {
-        "raw": 4795,
-        "value": 1795,
+        "raw": 7235,
+        "value": 4235,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1725,11 +1911,11 @@
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 8415,
-        "value": 5415,
-        "max": 6000,
-        "tier": 4,
-        "name": "Friendly"
+        "raw": 9510,
+        "value": 510,
+        "max": 12000,
+        "tier": 5,
+        "name": "Honored"
       }
     },
     {
@@ -1747,8 +1933,8 @@
       "factionId": 2787,
       "factionName": "Earthen Ring",
       "standing": {
-        "raw": 1300,
-        "value": 1300,
+        "raw": 1600,
+        "value": 1600,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1758,8 +1944,8 @@
       "factionId": 2827,
       "factionName": "Powderfuse",
       "standing": {
-        "raw": 5472,
-        "value": 2472,
+        "raw": 7182,
+        "value": 4182,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1767,8 +1953,8 @@
     }
   ],
   "media": {
-    "avatar": "https://render.worldofwarcraft.com/forever-us/character/51/4959027-avatar.jpg",
-    "avatarSd": "https://render.worldofwarcraft.com/forever-us/character/51/4959027-avatar-sd.jpg",
-    "fullRender": "https://render.worldofwarcraft.com/forever-us/character/51/4959027-main-raw.png"
+    "avatar": "https://render.worldofwarcraft.com/forever-us/character/6921/51/4959027-avatar.jpg",
+    "avatarSd": "https://render.worldofwarcraft.com/forever-us/character/6921/51/4959027-avatar-sd.jpg",
+    "fullRender": "https://render.worldofwarcraft.com/forever-us/character/6921/51/4959027-main-raw.png"
   }
 }

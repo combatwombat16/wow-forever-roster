@@ -9,24 +9,24 @@
   "gear": [
     {
       "slot": "Head",
-      "name": "Sentry's Headdress of the Whale",
-      "ilvl": 31,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132767.jpg",
-      "itemId": 15533,
-      "quality": "UNCOMMON",
+      "name": "Horned Viking Helmet",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133127.jpg",
+      "itemId": 9394,
+      "quality": "RARE",
       "itemClass": {
         "id": 4,
         "name": "Armor"
       },
       "itemSubclass": {
-        "id": 3,
-        "name": "Mail"
+        "id": 4,
+        "name": "Plate"
       },
       "enchants": [],
       "stats": [
         {
-          "value": 8,
-          "displayString": "+8 Stamina",
+          "value": 10,
+          "displayString": "+10 Agility",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -36,13 +36,13 @@
           }
         },
         {
-          "value": 8,
-          "displayString": "+8 Spirit",
-          "isEquipBonus": true,
+          "value": 15,
+          "displayString": "+15 Stamina",
+          "isEquipBonus": false,
           "color": {
-            "r": 0,
+            "r": 255,
             "g": 255,
-            "b": 0,
+            "b": 255,
             "a": 1.0
           }
         }
@@ -50,11 +50,11 @@
     },
     {
       "slot": "Neck",
-      "name": "Roadwatcher's Confidence",
-      "ilvl": 20,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133288.jpg",
-      "itemId": 281265,
-      "quality": "UNCOMMON",
+      "name": "Dragon's Blood Necklace",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133289.jpg",
+      "itemId": 10711,
+      "quality": "RARE",
       "itemClass": {
         "id": 4,
         "name": "Armor"
@@ -66,8 +66,19 @@
       "enchants": [],
       "stats": [
         {
-          "value": 3,
-          "displayString": "+3 Spirit",
+          "value": 12,
+          "displayString": "+12 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 8,
+          "displayString": "+8 Block Value",
           "isEquipBonus": true,
           "color": {
             "r": 0,
@@ -80,24 +91,35 @@
     },
     {
       "slot": "Shoulders",
-      "name": "Superior Shoulders of Healing",
-      "ilvl": 27,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135039.jpg",
-      "itemId": 9807,
-      "quality": "UNCOMMON",
+      "name": "Krol'dok Warplate Pauldrons",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135053.jpg",
+      "itemId": 287014,
+      "quality": "RARE",
       "itemClass": {
         "id": 4,
         "name": "Armor"
       },
       "itemSubclass": {
-        "id": 2,
-        "name": "Leather"
+        "id": 4,
+        "name": "Plate"
       },
       "enchants": [],
       "stats": [
         {
-          "value": 5,
-          "displayString": "+5 Spell Damage",
+          "value": 14,
+          "displayString": "+14 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 10,
+          "displayString": "+10 Hit",
           "isEquipBonus": true,
           "color": {
             "r": 0,
@@ -107,8 +129,8 @@
           }
         },
         {
-          "value": 15,
-          "displayString": "+15 Spell Healing",
+          "value": 50,
+          "displayString": "+50 Bonus Armor",
           "isEquipBonus": true,
           "color": {
             "r": 0,
@@ -122,7 +144,7 @@
     {
       "slot": "Shirt",
       "name": "Brawler's Harness",
-      "ilvl": 1,
+      "ilvl": null,
       "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132719.jpg",
       "itemId": 6125,
       "quality": "COMMON",
@@ -139,10 +161,64 @@
     },
     {
       "slot": "Chest",
-      "name": "Mana-Warped Chain Shirt",
-      "ilvl": 32,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132626.jpg",
-      "itemId": 273035,
+      "name": "Krol'dok Warplate Chest",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132736.jpg",
+      "itemId": 275005,
+      "quality": "RARE",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 4,
+        "name": "Plate"
+      },
+      "enchants": [
+        "Enchanted: Stamina +3 and Armor +24"
+      ],
+      "stats": [
+        {
+          "value": 10,
+          "displayString": "+10 Strength",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 10,
+          "displayString": "+10 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 13,
+          "displayString": "+13 Defense",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "slot": "Waist",
+      "name": "Scarlet Belt",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132495.jpg",
+      "itemId": 10329,
       "quality": "RARE",
       "itemClass": {
         "id": 4,
@@ -166,60 +242,8 @@
           }
         },
         {
-          "value": 8,
-          "displayString": "+8 Stamina",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 3,
-          "displayString": "+3 Mana Regeneration per 5 sec",
-          "isEquipBonus": true,
-          "color": {
-            "r": 0,
-            "g": 255,
-            "b": 0,
-            "a": 1.0
-          }
-        }
-      ]
-    },
-    {
-      "slot": "Waist",
-      "name": "Rotmender's Sash",
-      "ilvl": 22,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132500.jpg",
-      "itemId": 286980,
-      "quality": "RARE",
-      "itemClass": {
-        "id": 4,
-        "name": "Armor"
-      },
-      "itemSubclass": {
-        "id": 1,
-        "name": "Cloth"
-      },
-      "enchants": [],
-      "stats": [
-        {
-          "value": 6,
-          "displayString": "+6 Intellect",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 6,
-          "displayString": "+6 Stamina",
+          "value": 10,
+          "displayString": "+10 Stamina",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -232,24 +256,26 @@
     },
     {
       "slot": "Legs",
-      "name": "Rough Bronze Leggings",
-      "ilvl": 21,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134583.jpg",
-      "itemId": 2865,
-      "quality": "UNCOMMON",
+      "name": "Krol'dok Warplate Legplates",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134584.jpg",
+      "itemId": 287013,
+      "quality": "RARE",
       "itemClass": {
         "id": 4,
         "name": "Armor"
       },
       "itemSubclass": {
-        "id": 3,
-        "name": "Mail"
+        "id": 4,
+        "name": "Plate"
       },
-      "enchants": [],
+      "enchants": [
+        "Enchanted: Stamina +3 and Armor +24"
+      ],
       "stats": [
         {
-          "value": 5,
-          "displayString": "+5 Stamina",
+          "value": 8,
+          "displayString": "+8 Strength",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -259,8 +285,19 @@
           }
         },
         {
-          "value": 4,
-          "displayString": "+4 Spirit",
+          "value": 19,
+          "displayString": "+19 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 8,
+          "displayString": "+8 Defense",
           "isEquipBonus": true,
           "color": {
             "r": 0,
@@ -274,7 +311,7 @@
     {
       "slot": "Feet",
       "name": "Raptorclaw Greaves",
-      "ilvl": 31,
+      "ilvl": null,
       "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132551.jpg",
       "itemId": 273025,
       "quality": "RARE",
@@ -286,7 +323,9 @@
         "id": 3,
         "name": "Mail"
       },
-      "enchants": [],
+      "enchants": [
+        "Enchanted: Stamina +2 and Armor +16"
+      ],
       "stats": [
         {
           "value": 6,
@@ -325,11 +364,11 @@
     },
     {
       "slot": "Wrist",
-      "name": "Steel-clasped Bracers",
-      "ilvl": 28,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132605.jpg",
-      "itemId": 4534,
-      "quality": "UNCOMMON",
+      "name": "Ironaya's Bracers of the Gorilla",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132618.jpg",
+      "itemId": 9409,
+      "quality": "RARE",
       "itemClass": {
         "id": 4,
         "name": "Armor"
@@ -341,8 +380,8 @@
       "enchants": [],
       "stats": [
         {
-          "value": 4,
-          "displayString": "+4 Stamina",
+          "value": 7,
+          "displayString": "+7 Intellect",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -352,8 +391,19 @@
           }
         },
         {
-          "value": 4,
-          "displayString": "+4 Spirit",
+          "value": 7,
+          "displayString": "+7 Strength",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 50,
+          "displayString": "+50 Bonus Armor",
           "isEquipBonus": true,
           "color": {
             "r": 0,
@@ -366,18 +416,59 @@
     },
     {
       "slot": "Hands",
-      "name": "Naga Battle Gloves",
-      "ilvl": 27,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132947.jpg",
-      "itemId": 888,
+      "name": "Gauntlets of Divinity",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132953.jpg",
+      "itemId": 7724,
       "quality": "RARE",
       "itemClass": {
         "id": 4,
         "name": "Armor"
       },
       "itemSubclass": {
-        "id": 2,
-        "name": "Leather"
+        "id": 3,
+        "name": "Mail"
+      },
+      "enchants": [],
+      "stats": [
+        {
+          "value": 7,
+          "displayString": "+7 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 32,
+          "displayString": "+32 Attack Power",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "slot": "Ring 1",
+      "name": "Hematite Link of the Champion",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133345.jpg",
+      "itemId": 11973,
+      "quality": "UNCOMMON",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 0,
+        "name": "Miscellaneous"
       },
       "enchants": [],
       "stats": [
@@ -393,8 +484,8 @@
           }
         },
         {
-          "value": 4,
-          "displayString": "+4 Stamina",
+          "value": 7,
+          "displayString": "+7 Stamina",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -404,60 +495,8 @@
           }
         },
         {
-          "value": 5,
-          "displayString": "+5 Spell Damage",
-          "isEquipBonus": true,
-          "color": {
-            "r": 0,
-            "g": 255,
-            "b": 0,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 15,
-          "displayString": "+15 Spell Healing",
-          "isEquipBonus": true,
-          "color": {
-            "r": 0,
-            "g": 255,
-            "b": 0,
-            "a": 1.0
-          }
-        }
-      ]
-    },
-    {
-      "slot": "Ring 1",
-      "name": "Snake Hoop",
-      "ilvl": 32,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133348.jpg",
-      "itemId": 6750,
-      "quality": "UNCOMMON",
-      "itemClass": {
-        "id": 4,
-        "name": "Armor"
-      },
-      "itemSubclass": {
-        "id": 0,
-        "name": "Miscellaneous"
-      },
-      "enchants": [],
-      "stats": [
-        {
-          "value": 5,
-          "displayString": "+5 Intellect",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 6,
-          "displayString": "+6 Spell Power",
+          "value": 2,
+          "displayString": "+2 Defense",
           "isEquipBonus": true,
           "color": {
             "r": 0,
@@ -470,11 +509,11 @@
     },
     {
       "slot": "Ring 2",
-      "name": "Solid Gold Band",
-      "ilvl": 36,
+      "name": "Nogg's Gold Ring",
+      "ilvl": null,
       "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133345.jpg",
-      "itemId": 279845,
-      "quality": "UNCOMMON",
+      "itemId": 9588,
+      "quality": "RARE",
       "itemClass": {
         "id": 4,
         "name": "Armor"
@@ -486,30 +525,19 @@
       "enchants": [],
       "stats": [
         {
-          "value": 4,
-          "displayString": "+4 Spell Damage",
-          "isEquipBonus": true,
+          "value": 10,
+          "displayString": "+10 Stamina",
+          "isEquipBonus": false,
           "color": {
-            "r": 0,
+            "r": 255,
             "g": 255,
-            "b": 0,
+            "b": 255,
             "a": 1.0
           }
         },
         {
-          "value": 11,
-          "displayString": "+11 Spell Healing",
-          "isEquipBonus": true,
-          "color": {
-            "r": 0,
-            "g": 255,
-            "b": 0,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 5,
-          "displayString": "+5 Spirit",
+          "value": 3,
+          "displayString": "+3 Defense",
           "isEquipBonus": true,
           "color": {
             "r": 0,
@@ -523,7 +551,7 @@
     {
       "slot": "Trinket 1",
       "name": "Worgenbane Talisman",
-      "ilvl": 26,
+      "ilvl": null,
       "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133439.jpg",
       "itemId": 273643,
       "quality": "RARE",
@@ -553,7 +581,7 @@
     {
       "slot": "Trinket 2",
       "name": "Roogug's Severed Head",
-      "ilvl": 30,
+      "ilvl": null,
       "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134172.jpg",
       "itemId": 274152,
       "quality": "RARE",
@@ -583,7 +611,7 @@
     {
       "slot": "Back",
       "name": "Drape of Shifting Energy",
-      "ilvl": 32,
+      "ilvl": null,
       "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133770.jpg",
       "itemId": 273045,
       "quality": "RARE",
@@ -623,40 +651,29 @@
     },
     {
       "slot": "Main Hand",
-      "name": "Baron's Scepter",
-      "ilvl": 26,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133477.jpg",
-      "itemId": 6323,
+      "name": "Vanquisher's Sword",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135345.jpg",
+      "itemId": 10823,
       "quality": "RARE",
       "itemClass": {
         "id": 2,
         "name": "Weapon"
       },
       "itemSubclass": {
-        "id": 4,
-        "name": "Mace"
+        "id": 7,
+        "name": "Sword"
       },
       "enchants": [],
       "stats": [
         {
-          "value": 2,
-          "displayString": "+2 Strength",
-          "isEquipBonus": false,
+          "value": 22,
+          "displayString": "+22 Attack Power",
+          "isEquipBonus": true,
           "color": {
-            "r": 255,
+            "r": 0,
             "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 3,
-          "displayString": "+3 Stamina",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
+            "b": 0,
             "a": 1.0
           }
         }
@@ -664,11 +681,11 @@
     },
     {
       "slot": "Off Hand",
-      "name": "Arctic Buckler",
-      "ilvl": 29,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134948.jpg",
-      "itemId": 7002,
-      "quality": "RARE",
+      "name": "Twilight Barrier",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134949.jpg",
+      "itemId": 275051,
+      "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
         "name": "Armor"
@@ -680,8 +697,8 @@
       "enchants": [],
       "stats": [
         {
-          "value": 8,
-          "displayString": "+8 Stamina",
+          "value": 9,
+          "displayString": "+9 Strength",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -692,23 +709,12 @@
         },
         {
           "value": 5,
-          "displayString": "+5 Frost Resistance",
+          "displayString": "+5 Stamina",
           "isEquipBonus": false,
           "color": {
-            "r": 0,
+            "r": 255,
             "g": 255,
-            "b": 0,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 3,
-          "displayString": "+3 Spirit",
-          "isEquipBonus": true,
-          "color": {
-            "r": 0,
-            "g": 255,
-            "b": 0,
+            "b": 255,
             "a": 1.0
           }
         }
@@ -717,14 +723,14 @@
   ],
   "progress": {
     "pvp": {
-      "honorableKills": 518,
+      "honorableKills": 937,
       "pvpRank": 1
     }
   },
   "achievementPoints": 0,
   "stats": {
-    "health": 1222,
-    "power": 1205,
+    "health": 3437,
+    "power": 1775,
     "powerType": {
       "id": 0,
       "name": "Mana"
@@ -735,23 +741,23 @@
       "ratingNormalized": 0
     },
     "strength": {
-      "base": 53,
-      "effective": 78
+      "base": 75,
+      "effective": 132
     },
     "agility": {
-      "base": 35,
-      "effective": 35
+      "base": 47,
+      "effective": 57
     },
     "intellect": {
-      "base": 37,
-      "effective": 54
+      "base": 50,
+      "effective": 63
     },
     "stamina": {
-      "base": 53,
-      "effective": 106
+      "base": 74,
+      "effective": 198
     },
     "meleeCrit": {
-      "value": 3.8795002,
+      "value": 4.4558,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -765,7 +771,7 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "bonusArmor": 0,
+    "bonusArmor": 164,
     "lifesteal": {
       "value": 0.0,
       "ratingBonus": 0.0,
@@ -780,45 +786,45 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "attackPower": 235,
-    "mainHandDamageMin": 68.28572,
-    "mainHandDamageMax": 92.28572,
-    "mainHandSpeed": 2.4,
-    "mainHandDps": 33.45238,
+    "attackPower": 442,
+    "mainHandDamageMin": 115.45715,
+    "mainHandDamageMax": 155.45715,
+    "mainHandSpeed": 2.2,
+    "mainHandDps": 61.57143,
     "offHandDamageMin": 0.0,
     "offHandDamageMax": 0.0,
     "offHandSpeed": 2.0,
     "offHandDps": 0.0,
-    "spellPower": 20,
+    "spellPower": 0,
     "spellPenetration": 0,
     "spellCrit": {
-      "value": 5.2604003,
+      "value": 4.9553,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "manaRegen": 90.0,
-    "manaRegenCombat": 30.0,
+    "manaRegen": 79.0,
+    "manaRegenCombat": 2.0,
     "armor": {
-      "base": 0,
-      "effective": 1659
+      "base": 280,
+      "effective": 4377
     },
     "dodge": {
-      "value": 3.7994995,
+      "value": 6.2958,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "parry": {
-      "value": 4.6800003,
+      "value": 10.639999,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "block": {
-      "value": 4.6800003,
+      "value": 6.64,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 0.87950027,
+      "value": 0.4958001,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -833,12 +839,12 @@
       "ratingNormalized": 0
     },
     "spirit": {
-      "base": 47,
-      "effective": 87
+      "base": 61,
+      "effective": 74
     },
     "defense": {
-      "base": 137,
-      "effective": 137
+      "base": 214,
+      "effective": 261
     },
     "fireResistance": {
       "base": 0,
@@ -857,43 +863,43 @@
       "effective": 0
     },
     "frostResistance": {
-      "base": 5,
-      "effective": 5
+      "base": 0,
+      "effective": 0
     },
     "movementSpeed": 100.0,
-    "rangedAttackPower": 12,
-    "rangedDamageMin": 3.0571432,
-    "rangedDamageMax": 3.0571432,
+    "rangedAttackPower": 66,
+    "rangedDamageMin": 11.371429,
+    "rangedDamageMax": 11.371429,
     "expertise": 0.0,
     "offHandExpertise": 0.0,
     "armorPenetration": 0.0,
-    "spellHealing": 47,
+    "spellHealing": 0,
     "meleeHit": {
-      "value": 0.0,
-      "ratingBonus": 0.0,
-      "ratingNormalized": 0
+      "value": 4.0,
+      "ratingBonus": 1.0,
+      "ratingNormalized": 10
     },
     "offHandHit": {
-      "value": 0.0,
-      "ratingBonus": 0.0,
-      "ratingNormalized": 0
+      "value": 4.0,
+      "ratingBonus": 1.0,
+      "ratingNormalized": 10
     },
     "rangedHit": {
-      "value": 0.0,
-      "ratingBonus": 0.0,
-      "ratingNormalized": 0
+      "value": 4.0,
+      "ratingBonus": 1.0,
+      "ratingNormalized": 10
     },
     "spellHit": {
-      "value": 0.0,
-      "ratingBonus": 0.0,
-      "ratingNormalized": 0
+      "value": 4.0,
+      "ratingBonus": 1.0,
+      "ratingNormalized": 10
     }
   },
   "talents": [
     {
       "specId": 594,
       "specName": "Holy",
-      "spentPoints": 20,
+      "spentPoints": 31,
       "talents": [
         {
           "rank": 5,
@@ -937,16 +943,16 @@
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135913.jpg",
           "spellId": 20210,
           "spellName": "Illumination",
-          "description": "After getting a critical effect from your Flash of Light, Holy Light, Light's Vigil, or Holy Shock heal spell you have a 100% chance to gain Mana equal to 50% of the base cost of the spell.",
+          "description": "After getting a critical effect from your Flash of Light, Holy Light, Light's Vigil, or Holy Shock heal spell you have a 100% chance to gain Mana equal to 70% of the base cost of the spell.",
           "castTime": "Passive"
         },
         {
-          "rank": 1,
+          "rank": 2,
           "talentId": 134819,
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135933.jpg",
           "spellId": 1310904,
           "spellName": "Divine Precision",
-          "description": "Improves your chance to hit with Holy spells by 4%, and reduces the duration of Silence effects on you by 10%.",
+          "description": "Improves your chance to hit with Holy spells by 8%, and reduces the duration of Silence effects on you by 20%.",
           "castTime": "Passive"
         },
         {
@@ -955,7 +961,7 @@
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/236254.jpg",
           "spellId": 426065,
           "spellName": "Infusion of Light",
-          "description": "Your Holy Shock and Flash of Light critical hits reduce the cast time of your next Holy Light cast within 15 sec by 1.0 sec.",
+          "description": "Your Holy Shock and Flash of Light critical hits reduce the cast time of your Holy Light by 1.0 sec for 15 sec.",
           "castTime": "Passive"
         },
         {
@@ -964,8 +970,200 @@
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135909.jpg",
           "spellId": 1328548,
           "spellName": "Oath of Light",
-          "description": "Swear an Oath to protect target ally for 5 min, increasing the healing of your Holy Light on them by up to 193, your Flash of Light by up to 55, and your Holy Shock by up to 111. Only one Oath of Light may be sworn by the Paladin at any one time.",
+          "description": "Swear an Oath to protect target ally for 1 hour, increasing the healing of your Holy Light on them by up to 440, your Flash of Light by up to 256, and your Holy Shock by up to 440. Only one Oath of Light may be sworn by the Paladin at any one time.",
           "castTime": "Instant"
+        },
+        {
+          "rank": 2,
+          "talentId": 142624,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135926.jpg",
+          "spellId": 1310905,
+          "spellName": "Consecrated Ground",
+          "description": "Gives your Holy spells 10% increased damage against the first 4 enemies that enter your Consecration.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 1,
+          "talentId": 134818,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135972.jpg",
+          "spellId": 1311606,
+          "spellName": "Holy Shock",
+          "description": "Blasts the target with Holy energy, causing 129 to 139 Holy damage to an enemy, or 264 to 284 healing to an ally.",
+          "castTime": "Instant"
+        },
+        {
+          "rank": 1,
+          "talentId": 145962,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/236261.jpg",
+          "spellId": 1328550,
+          "spellName": "Boundless Light",
+          "description": "Increases the critical strike chance of your Holy Shock spell by 15% when cast on allies not affected by your Oath of Light.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 5,
+          "talentId": 134816,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135938.jpg",
+          "spellId": 5923,
+          "spellName": "Holy Power",
+          "description": "Increases the critical strike healing bonus of your Holy spells by 50%.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 1,
+          "talentId": 134815,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/236256.jpg",
+          "spellId": 1310911,
+          "spellName": "Light's Vigil",
+          "description": "Applies Light's Vigil to a friendly target for 30 sec. The caster's next Holy Shock on the target incurs no cooldown and heals the target and their party for 319 to 338. Only one Vigil per Paladin may be active in each party.",
+          "castTime": "1.5 sec cast"
+        }
+      ]
+    },
+    {
+      "specId": 267,
+      "specName": "Protection",
+      "spentPoints": 3,
+      "talents": [
+        {
+          "rank": 3,
+          "talentId": 134827,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136090.jpg",
+          "spellId": 20257,
+          "spellName": "Divine Intellect",
+          "description": "Increases your total Intellect by 6%.",
+          "castTime": "Passive"
+        }
+      ]
+    },
+    {
+      "specId": 267,
+      "specName": "Protection",
+      "spentPoints": 31,
+      "talents": [
+        {
+          "rank": 5,
+          "talentId": 135151,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132110.jpg",
+          "spellId": 20127,
+          "spellName": "Redoubt",
+          "description": "Damaging melee attacks against you have a 10% chance to increase your chance to block by 30%.  Lasts 10 sec or 5 blocks.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 3,
+          "talentId": 135163,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132282.jpg",
+          "spellId": 20189,
+          "spellName": "Precision",
+          "description": "Improves your chance to hit by 3%.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 2,
+          "talentId": 135157,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135896.jpg",
+          "spellId": 1224697,
+          "spellName": "Sacred Duty",
+          "description": "Reduces the cooldown of your Divine Shield, Divine Protection, and Templar's Bulwark spells by 60 sec, and reduces the duration of Forbearance by 10 sec.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 1,
+          "talentId": 135150,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/236264.jpg",
+          "spellId": 1311015,
+          "spellName": "Templar's Bulwark",
+          "description": "When activated, this ability grants you an absorb shield equal to 100% of your maximum health for 8 sec. Applies Forbearance for 50 sec. Cannot be cast while Forbearance is active.",
+          "castTime": "Instant"
+        },
+        {
+          "rank": 2,
+          "talentId": 142626,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134952.jpg",
+          "spellId": 20150,
+          "spellName": "Shield Specialization",
+          "description": "Increases the amount of damage absorbed by your shield by 30%, and gives your blocks a 100% chance to restore 4% of your maximum Mana.  May only occur once every 3 sec.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 5,
+          "talentId": 135155,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135892.jpg",
+          "spellId": 20143,
+          "spellName": "Toughness",
+          "description": "Increases your armor value from items by 10%.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 1,
+          "talentId": 142630,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/236258.jpg",
+          "spellId": 1310994,
+          "spellName": "Swift Judgement",
+          "description": "Unleash the energy of a Seal spell upon an enemy. Does not consume the Seal. Refer to individual Seals for Judgement effect. Does not share a cooldown with your Judgement ability.",
+          "castTime": "Instant"
+        },
+        {
+          "rank": 3,
+          "talentId": 135159,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135962.jpg",
+          "spellId": 20468,
+          "spellName": "Improved Righteous Fury",
+          "description": "While Righteous Fury is active, all damage taken is reduced by 12%.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 4,
+          "talentId": 135161,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135994.jpg",
+          "spellId": 20096,
+          "spellName": "Anticipation",
+          "description": "Increases your Defense Skill by 16.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 1,
+          "talentId": 135153,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135880.jpg",
+          "spellId": 20925,
+          "spellName": "Holy Shield",
+          "description": "Increases chance to block by 30% for 10 sec, and deals 62 Holy damage for each attack blocked while active.  Damage caused by Holy Shield causes 20% additional threat. Each block expends a charge. 4 charges.",
+          "castTime": "Instant"
+        },
+        {
+          "rank": 3,
+          "talentId": 142631,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135925.jpg",
+          "spellId": 1311034,
+          "spellName": "Iron Creed",
+          "description": "Increases the threat generated by your Holy Strike ability by 30%. While Righteous Fury is active, Holy Strike also reduces your damage taken by 6% for 6 sec.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 1,
+          "talentId": 142627,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135911.jpg",
+          "spellId": 1328544,
+          "spellName": "Shieldsworn",
+          "description": "Reduces the cooldown of your Holy Strike ability by 4 sec. Additionally, Holy Strike now strikes with your shield, triggering your active Holy Shield and Shield Specialization talents without consuming their charges or triggering their cooldowns, and allowing you to Block spells for 6 sec.",
+          "castTime": "Passive"
+        }
+      ]
+    },
+    {
+      "specId": 184,
+      "specName": "Retribution",
+      "spentPoints": 4,
+      "talents": [
+        {
+          "rank": 4,
+          "talentId": 135237,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132269.jpg",
+          "spellId": 20060,
+          "spellName": "Deflection",
+          "description": "Increases your Parry chance by 4%.",
+          "castTime": "Passive"
         }
       ]
     }
@@ -978,42 +1176,54 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136248.jpg",
         "tiers": [
           {
-            "skillPoints": 142,
-            "maxSkillPoints": 225,
+            "skillPoints": 228,
+            "maxSkillPoints": 300,
             "tierId": 2946,
             "tierName": "Mining",
             "knownRecipes": [
               {
-                "id": 1847,
-                "name": "Smelt Iron"
-              },
-              {
-                "id": 1848,
-                "name": "Smelt Tin"
-              },
-              {
-                "id": 1570,
-                "name": "Mining"
-              },
-              {
                 "id": 1599,
                 "name": "Smelt Silver"
-              },
-              {
-                "id": 1600,
-                "name": "Smelt Bronze"
-              },
-              {
-                "id": 2036,
-                "name": "Mining"
               },
               {
                 "id": 3324,
                 "name": "Smelt Copper"
               },
               {
+                "id": 1846,
+                "name": "Smelt Gold"
+              },
+              {
+                "id": 5487,
+                "name": "Mining"
+              },
+              {
+                "id": 1847,
+                "name": "Smelt Iron"
+              },
+              {
+                "id": 1570,
+                "name": "Mining"
+              },
+              {
+                "id": 1600,
+                "name": "Smelt Bronze"
+              },
+              {
+                "id": 1848,
+                "name": "Smelt Tin"
+              },
+              {
+                "id": 2037,
+                "name": "Smelt Steel"
+              },
+              {
                 "id": 52643,
                 "name": "Lodestone"
+              },
+              {
+                "id": 5387,
+                "name": "Smelt Mithril"
               }
             ]
           }
@@ -1025,126 +1235,174 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136243.jpg",
         "tiers": [
           {
-            "skillPoints": 167,
-            "maxSkillPoints": 225,
+            "skillPoints": 227,
+            "maxSkillPoints": 300,
             "tierId": 2941,
             "tierName": "Engineering",
             "knownRecipes": [
               {
-                "id": 2438,
-                "name": "Small Bronze Bomb"
-              },
-              {
-                "id": 2439,
-                "name": "Whirring Bronze Gizmo"
-              },
-              {
-                "id": 2441,
-                "name": "Heavy Blasting Powder"
-              },
-              {
-                "id": 2442,
-                "name": "Heavy Dynamite"
-              },
-              {
-                "id": 2443,
-                "name": "Crafted Solid Shot"
-              },
-              {
-                "id": 2444,
-                "name": "Silver-plated Shotgun"
-              },
-              {
-                "id": 2445,
-                "name": "Big Bronze Bomb"
-              },
-              {
-                "id": 2447,
-                "name": "Bronze Framework"
-              },
-              {
-                "id": 2449,
-                "name": "Explosive Sheep"
-              },
-              {
-                "id": 2450,
-                "name": "Green Tinted Goggles"
-              },
-              {
-                "id": 2413,
-                "name": "Rough Blasting Powder"
-              },
-              {
-                "id": 2414,
-                "name": "Rough Dynamite"
-              },
-              {
-                "id": 2415,
-                "name": "Crafted Light Shot"
-              },
-              {
-                "id": 2417,
-                "name": "Handful of Copper Bolts"
-              },
-              {
-                "id": 2418,
-                "name": "Rough Copper Bomb"
-              },
-              {
-                "id": 2419,
-                "name": "Copper Tube"
-              },
-              {
-                "id": 2420,
-                "name": "Rough Boomstick"
-              },
-              {
-                "id": 2421,
-                "name": "Crude Scope"
+                "id": 6859,
+                "name": "Solid Dynamite"
               },
               {
                 "id": 2422,
                 "name": "Silver Contact"
               },
               {
-                "id": 2423,
-                "name": "Copper Modulator"
+                "id": 52650,
+                "name": "Reagent Bot"
               },
               {
-                "id": 2425,
-                "name": "Coarse Blasting Powder"
+                "id": 2414,
+                "name": "Rough Dynamite"
+              },
+              {
+                "id": 6866,
+                "name": "Hi-Impact Mithril Slugs"
+              },
+              {
+                "id": 2444,
+                "name": "Silver-plated Shotgun"
+              },
+              {
+                "id": 2452,
+                "name": "Iron Strut"
+              },
+              {
+                "id": 56766,
+                "name": "EZ-Thro Fireproof Fuse"
+              },
+              {
+                "id": 6858,
+                "name": "Solid Blasting Powder"
+              },
+              {
+                "id": 12420,
+                "name": "Red Firework"
               },
               {
                 "id": 2426,
                 "name": "Crafted Heavy Shot"
               },
               {
-                "id": 2427,
-                "name": "Coarse Dynamite"
+                "id": 6863,
+                "name": "Unstable Trigger"
               },
               {
-                "id": 2428,
-                "name": "Target Dummy"
+                "id": 2421,
+                "name": "Crude Scope"
               },
               {
-                "id": 2429,
-                "name": "Small Seaforium Charge"
-              },
-              {
-                "id": 2430,
-                "name": "Flying Tiger Goggles"
+                "id": 2419,
+                "name": "Copper Tube"
               },
               {
                 "id": 2431,
                 "name": "Deadly Blunderbuss"
               },
               {
-                "id": 2432,
-                "name": "Large Copper Bomb"
+                "id": 2438,
+                "name": "Small Bronze Bomb"
+              },
+              {
+                "id": 2457,
+                "name": "Compact Harvest Reaper Kit"
+              },
+              {
+                "id": 12423,
+                "name": "EZ-Thro Dynamite II"
+              },
+              {
+                "id": 2445,
+                "name": "Big Bronze Bomb"
+              },
+              {
+                "id": 2427,
+                "name": "Coarse Dynamite"
               },
               {
                 "id": 2433,
                 "name": "Bronze Tube"
+              },
+              {
+                "id": 2460,
+                "name": "Advanced Target Dummy"
+              },
+              {
+                "id": 6870,
+                "name": "Catseye Ultra Goggles"
+              },
+              {
+                "id": 2430,
+                "name": "Flying Tiger Goggles"
+              },
+              {
+                "id": 2442,
+                "name": "Heavy Dynamite"
+              },
+              {
+                "id": 54457,
+                "name": "Sandpaper"
+              },
+              {
+                "id": 2428,
+                "name": "Target Dummy"
+              },
+              {
+                "id": 8196,
+                "name": "Mechanical Repair Kit"
+              },
+              {
+                "id": 6865,
+                "name": "Mithril Blunderbuss"
+              },
+              {
+                "id": 5067,
+                "name": "Aquadynamic Fish Attractor"
+              },
+              {
+                "id": 6860,
+                "name": "Bright-Eye Goggles"
+              },
+              {
+                "id": 6861,
+                "name": "Gyromatic Micro-Adjustor"
+              },
+              {
+                "id": 2455,
+                "name": "Gyrochronatom"
+              },
+              {
+                "id": 6871,
+                "name": "Mithril Heavy-bore Rifle"
+              },
+              {
+                "id": 2423,
+                "name": "Copper Modulator"
+              },
+              {
+                "id": 2454,
+                "name": "Portable Bronze Mortar"
+              },
+              {
+                "id": 2456,
+                "name": "Iron Grenade"
+              },
+              {
+                "id": 6864,
+                "name": "Fire Goggles"
+              },
+              {
+                "id": 3945,
+                "name": "Ornate Spyglass"
+              },
+              {
+                "id": 2462,
+                "name": "Big Iron Bomb"
+              },
+              {
+                "id": 2420,
+                "name": "Rough Boomstick"
               },
               {
                 "id": 2435,
@@ -1155,28 +1413,100 @@
                 "name": "Practice Lock"
               },
               {
-                "id": 5067,
-                "name": "Aquadynamic Fish Attractor"
+                "id": 2418,
+                "name": "Rough Copper Bomb"
               },
               {
-                "id": 3945,
-                "name": "Ornate Spyglass"
+                "id": 2425,
+                "name": "Coarse Blasting Powder"
+              },
+              {
+                "id": 2413,
+                "name": "Rough Blasting Powder"
+              },
+              {
+                "id": 4607,
+                "name": "EZ-Thro Dynamite"
               },
               {
                 "id": 4294,
                 "name": "Arclight Spanner"
               },
               {
+                "id": 2415,
+                "name": "Crafted Light Shot"
+              },
+              {
+                "id": 6869,
+                "name": "Mithril Frag Bomb"
+              },
+              {
+                "id": 56759,
+                "name": "EZ-Thro Wrap"
+              },
+              {
+                "id": 2437,
+                "name": "Shadow Goggles"
+              },
+              {
+                "id": 6868,
+                "name": "Mithril Casing"
+              },
+              {
+                "id": 2447,
+                "name": "Bronze Framework"
+              },
+              {
+                "id": 2449,
+                "name": "Explosive Sheep"
+              },
+              {
+                "id": 2439,
+                "name": "Whirring Bronze Gizmo"
+              },
+              {
+                "id": 2429,
+                "name": "Small Seaforium Charge"
+              },
+              {
+                "id": 56765,
+                "name": "Shafety Sheep"
+              },
+              {
+                "id": 2424,
+                "name": "Mechanical Squirrel"
+              },
+              {
                 "id": 6857,
                 "name": "Gold Power Core"
               },
               {
-                "id": 52650,
-                "name": "Reagent Bot"
+                "id": 2417,
+                "name": "Handful of Copper Bolts"
               },
               {
-                "id": 54457,
-                "name": "Sandpaper"
+                "id": 2450,
+                "name": "Green Tinted Goggles"
+              },
+              {
+                "id": 6862,
+                "name": "Mithril Tube"
+              },
+              {
+                "id": 2441,
+                "name": "Heavy Blasting Powder"
+              },
+              {
+                "id": 6872,
+                "name": "Spellpower Goggles Xtreme"
+              },
+              {
+                "id": 2443,
+                "name": "Crafted Solid Shot"
+              },
+              {
+                "id": 2432,
+                "name": "Large Copper Bomb"
               }
             ]
           }
@@ -1190,86 +1520,146 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133971.jpg",
         "tiers": [
           {
-            "skillPoints": 130,
-            "maxSkillPoints": 150,
+            "skillPoints": 225,
+            "maxSkillPoints": 300,
             "tierId": 2939,
             "tierName": "Cooking",
             "knownRecipes": [
               {
-                "id": 8616,
-                "name": "Crispy Bat Wing"
+                "id": 58469,
+                "name": "Plain Ol' Paletusk"
               },
               {
-                "id": 1901,
-                "name": "Big Bear Steak"
+                "id": 11977,
+                "name": "Gingerbread Cookie"
               },
               {
-                "id": 1902,
-                "name": "Hot Lion Chops"
-              },
-              {
-                "id": 13344,
-                "name": "Smoked Sagefish"
-              },
-              {
-                "id": 1535,
-                "name": "Charred Wolf Meat"
-              },
-              {
-                "id": 1536,
-                "name": "Spiced Wolf Meat"
-              },
-              {
-                "id": 1537,
-                "name": "Roasted Boar Meat"
-              },
-              {
-                "id": 1538,
-                "name": "Coyote Steak"
-              },
-              {
-                "id": 1543,
-                "name": "Crab Cake"
-              },
-              {
-                "id": 1545,
-                "name": "Dry Pork Ribs"
-              },
-              {
-                "id": 4353,
-                "name": "Brilliant Smallfish"
-              },
-              {
-                "id": 4354,
-                "name": "Slitherskin Mackerel"
-              },
-              {
-                "id": 4359,
-                "name": "Bristle Whisker Catfish"
+                "id": 12236,
+                "name": "Tender Wolf Steak"
               },
               {
                 "id": 4391,
                 "name": "Rainbow Fin Albacore"
               },
               {
-                "id": 3963,
-                "name": "Goblin Deviled Clams"
+                "id": 1545,
+                "name": "Dry Pork Ribs"
               },
               {
-                "id": 3964,
-                "name": "Boiled Clams"
+                "id": 1901,
+                "name": "Big Bear Steak"
+              },
+              {
+                "id": 3927,
+                "name": "Scorpid Surprise"
+              },
+              {
+                "id": 4354,
+                "name": "Slitherskin Mackerel"
+              },
+              {
+                "id": 11997,
+                "name": "Spider Sausage"
               },
               {
                 "id": 4786,
                 "name": "Herb Baked Egg"
               },
               {
+                "id": 4392,
+                "name": "Rockscale Cod"
+              },
+              {
                 "id": 52640,
                 "name": "Basic Campfire"
               },
               {
+                "id": 2499,
+                "name": "Barbecued Buzzard Wing"
+              },
+              {
+                "id": 1536,
+                "name": "Spiced Wolf Meat"
+              },
+              {
+                "id": 8618,
+                "name": "Roast Raptor"
+              },
+              {
+                "id": 13375,
+                "name": "Sagefish Delight"
+              },
+              {
+                "id": 1875,
+                "name": "Curiously Tasty Omelet"
+              },
+              {
+                "id": 12905,
+                "name": "Heavy Crocolisk Stew"
+              },
+              {
+                "id": 4353,
+                "name": "Brilliant Smallfish"
+              },
+              {
+                "id": 3964,
+                "name": "Boiled Clams"
+              },
+              {
+                "id": 8616,
+                "name": "Crispy Bat Wing"
+              },
+              {
+                "id": 1535,
+                "name": "Charred Wolf Meat"
+              },
+              {
+                "id": 11976,
+                "name": "Egg Nog"
+              },
+              {
+                "id": 11873,
+                "name": "Mithril Headed Trout"
+              },
+              {
+                "id": 1543,
+                "name": "Crab Cake"
+              },
+              {
+                "id": 13344,
+                "name": "Smoked Sagefish"
+              },
+              {
+                "id": 1902,
+                "name": "Hot Lion Chops"
+              },
+              {
+                "id": 58468,
+                "name": "Briny Seafood Stew"
+              },
+              {
+                "id": 1538,
+                "name": "Coyote Steak"
+              },
+              {
+                "id": 4359,
+                "name": "Bristle Whisker Catfish"
+              },
+              {
+                "id": 3963,
+                "name": "Goblin Deviled Clams"
+              },
+              {
                 "id": 54502,
                 "name": "Twice-Spiced Raptor Slice"
+              },
+              {
+                "id": 8621,
+                "name": "Carrion Surprise"
+              },
+              {
+                "id": 1537,
+                "name": "Roasted Boar Meat"
               }
             ]
           }
@@ -1281,18 +1671,18 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136245.jpg",
         "tiers": [
           {
-            "skillPoints": 23,
-            "maxSkillPoints": 75,
+            "skillPoints": 50,
+            "maxSkillPoints": 150,
             "tierId": 2943,
             "tierName": "Fishing",
             "knownRecipes": [
               {
-                "id": 4344,
-                "name": "Fishing"
-              },
-              {
                 "id": 52639,
                 "name": "Fish Bowl"
+              },
+              {
+                "id": 4345,
+                "name": "Fishing"
               }
             ]
           }
@@ -1304,50 +1694,62 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135966.jpg",
         "tiers": [
           {
-            "skillPoints": 125,
-            "maxSkillPoints": 150,
+            "skillPoints": 241,
+            "maxSkillPoints": 300,
             "tierId": 2942,
             "tierName": "First Aid",
             "knownRecipes": [
               {
-                "id": 4417,
-                "name": "Anti-Venom"
-              },
-              {
-                "id": 1838,
-                "name": "Linen Bandage"
-              },
-              {
-                "id": 1839,
-                "name": "Heavy Linen Bandage"
-              },
-              {
-                "id": 1840,
-                "name": "Wool Bandage"
-              },
-              {
-                "id": 1841,
-                "name": "Heavy Wool Bandage"
-              },
-              {
-                "id": 52641,
-                "name": "First Aid Kit"
-              },
-              {
-                "id": 54191,
-                "name": "Minor Healing Potion"
+                "id": 4414,
+                "name": "Silk Bandage"
               },
               {
                 "id": 54192,
                 "name": "Lesser Healing Potion"
               },
               {
+                "id": 1841,
+                "name": "Heavy Wool Bandage"
+              },
+              {
+                "id": 1839,
+                "name": "Heavy Linen Bandage"
+              },
+              {
+                "id": 5767,
+                "name": "Mageweave Bandage"
+              },
+              {
                 "id": 54193,
                 "name": "Healing Potion"
               },
               {
+                "id": 4417,
+                "name": "Anti-Venom"
+              },
+              {
                 "id": 55743,
                 "name": "Woolen Tourniquet"
+              },
+              {
+                "id": 1840,
+                "name": "Wool Bandage"
+              },
+              {
+                "id": 52641,
+                "name": "First Aid Kit"
+              },
+              {
+                "id": 1838,
+                "name": "Linen Bandage"
+              },
+              {
+                "id": 54191,
+                "name": "Minor Healing Potion"
+              },
+              {
+                "id": 4415,
+                "name": "Heavy Silk Bandage"
               },
               {
                 "id": 55747,
@@ -1361,11 +1763,22 @@
   },
   "reputations": [
     {
+      "factionId": 909,
+      "factionName": "Darkmoon Faire",
+      "standing": {
+        "raw": 450,
+        "value": 450,
+        "max": 3000,
+        "tier": 3,
+        "name": "Neutral"
+      }
+    },
+    {
       "factionId": 577,
       "factionName": "Everlook",
       "standing": {
-        "raw": 575,
-        "value": 575,
+        "raw": 1667,
+        "value": 1667,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1375,8 +1788,8 @@
       "factionId": 510,
       "factionName": "The Defilers",
       "standing": {
-        "raw": 160,
-        "value": 160,
+        "raw": 1190,
+        "value": 1190,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1386,19 +1799,30 @@
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 3021,
-        "value": 21,
+        "raw": 5193,
+        "value": 2193,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
       }
     },
     {
+      "factionId": 92,
+      "factionName": "Gelkis Clan Centaur",
+      "standing": {
+        "raw": 1600,
+        "value": 1600,
+        "max": 3000,
+        "tier": 3,
+        "name": "Neutral"
+      }
+    },
+    {
       "factionId": 470,
       "factionName": "Ratchet",
       "standing": {
-        "raw": 650,
-        "value": 650,
+        "raw": 1830,
+        "value": 1830,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1408,8 +1832,8 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 4051,
-        "value": 1051,
+        "raw": 7320,
+        "value": 4320,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1419,8 +1843,8 @@
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 4107,
-        "value": 1107,
+        "raw": 6542,
+        "value": 3542,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1430,8 +1854,8 @@
       "factionId": 21,
       "factionName": "Booty Bay",
       "standing": {
-        "raw": 575,
-        "value": 575,
+        "raw": 1667,
+        "value": 1667,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1441,11 +1865,22 @@
       "factionId": 889,
       "factionName": "Warsong Outriders",
       "standing": {
-        "raw": 1135,
-        "value": 1135,
+        "raw": 1235,
+        "value": 1235,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
+      }
+    },
+    {
+      "factionId": 2587,
+      "factionName": "Durotar Supply and Logistics",
+      "standing": {
+        "raw": 5000,
+        "value": 2000,
+        "max": 6000,
+        "tier": 4,
+        "name": "Friendly"
       }
     },
     {
@@ -1463,8 +1898,19 @@
       "factionId": 369,
       "factionName": "Gadgetzan",
       "standing": {
-        "raw": 575,
-        "value": 575,
+        "raw": 1717,
+        "value": 1717,
+        "max": 3000,
+        "tier": 3,
+        "name": "Neutral"
+      }
+    },
+    {
+      "factionId": 93,
+      "factionName": "Magram Clan Centaur",
+      "standing": {
+        "raw": 2080,
+        "value": 2080,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1474,19 +1920,41 @@
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 15251,
-        "value": 6251,
+        "raw": 19238,
+        "value": 10238,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
       }
     },
     {
+      "factionId": 2782,
+      "factionName": "Bolder'ok Clan",
+      "standing": {
+        "raw": 1951,
+        "value": 1951,
+        "max": 3000,
+        "tier": 3,
+        "name": "Neutral"
+      }
+    },
+    {
       "factionId": 2787,
       "factionName": "Earthen Ring",
       "standing": {
-        "raw": 600,
-        "value": 600,
+        "raw": 900,
+        "value": 900,
+        "max": 3000,
+        "tier": 3,
+        "name": "Neutral"
+      }
+    },
+    {
+      "factionId": 2798,
+      "factionName": "Darkspear Raiders",
+      "standing": {
+        "raw": 410,
+        "value": 410,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1496,8 +1964,8 @@
       "factionId": 2827,
       "factionName": "Powderfuse",
       "standing": {
-        "raw": 575,
-        "value": 575,
+        "raw": 2597,
+        "value": 2597,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1505,8 +1973,8 @@
     }
   ],
   "media": {
-    "avatar": "https://render.worldofwarcraft.com/forever-us/character/240/18824944-avatar.jpg",
-    "avatarSd": "https://render.worldofwarcraft.com/forever-us/character/240/18824944-avatar-sd.jpg",
-    "fullRender": "https://render.worldofwarcraft.com/forever-us/character/240/18824944-main-raw.png"
+    "avatar": "https://render.worldofwarcraft.com/forever-us/character/6923/240/18824944-avatar.jpg",
+    "avatarSd": "https://render.worldofwarcraft.com/forever-us/character/6923/240/18824944-avatar-sd.jpg",
+    "fullRender": "https://render.worldofwarcraft.com/forever-us/character/6923/240/18824944-main-raw.png"
   }
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-11-18T15:00:19Z",
+  "updatedAt": "2026-12-21T14:00:43Z",
   "entries": {
     "1791919748959": {
       "rosterName": "shiftybeef stroganoff",
@@ -86,18 +86,6 @@
       "note": "404 on all forms — likely not opted in (task 0.4)",
       "candidates": []
     },
-    "1791928676823": {
-      "rosterName": "stabby_mcgee",
-      "status": "not_found",
-      "slug": null,
-      "href": null,
-      "bnetName": null,
-      "surname": null,
-      "matchedForm": null,
-      "mappedVia": null,
-      "note": "404 on all forms — likely not opted in (task 0.4)",
-      "candidates": []
-    },
     "1791928813281": {
       "rosterName": "Vlinder Stormveil",
       "status": "ok",
@@ -106,8 +94,8 @@
       "bnetName": "Vlinder",
       "surname": "Stormveil",
       "matchedForm": "lower_hyphen",
-      "mappedVia": "direct",
-      "note": null,
+      "mappedVia": "confirmed",
+      "note": "user-confirmed",
       "candidates": []
     },
     "1791928886528": {
@@ -130,20 +118,8 @@
       "bnetName": "Tir",
       "surname": "Rheebeard",
       "matchedForm": "lower_hyphen",
-      "mappedVia": "direct",
-      "note": null,
-      "candidates": []
-    },
-    "1791929013125": {
-      "rosterName": "boomster",
-      "status": "not_found",
-      "slug": null,
-      "href": null,
-      "bnetName": null,
-      "surname": null,
-      "matchedForm": null,
-      "mappedVia": null,
-      "note": "404 on all forms — likely not opted in (task 0.4)",
+      "mappedVia": "confirmed",
+      "note": "user-confirmed",
       "candidates": []
     },
     "1791929106142": {
@@ -168,18 +144,6 @@
       "matchedForm": "lower_hyphen",
       "mappedVia": "confirmed",
       "note": "user-confirmed",
-      "candidates": []
-    },
-    "1791929450071": {
-      "rosterName": "pewter",
-      "status": "not_found",
-      "slug": null,
-      "href": null,
-      "bnetName": null,
-      "surname": null,
-      "matchedForm": null,
-      "mappedVia": null,
-      "note": "404 on all forms — likely not opted in (task 0.4)",
       "candidates": []
     },
     "1791929660455": {
@@ -430,8 +394,8 @@
       "bnetName": "Dompy",
       "surname": "Shambam",
       "matchedForm": "lower_hyphen",
-      "mappedVia": "direct",
-      "note": null,
+      "mappedVia": "confirmed",
+      "note": "user-confirmed",
       "candidates": []
     },
     "1794839024862": {
@@ -444,6 +408,186 @@
       "matchedForm": null,
       "mappedVia": null,
       "note": "404 on all forms — likely not opted in (task 0.4)",
+      "candidates": []
+    },
+    "1797861294395": {
+      "rosterName": "Anney Boney",
+      "status": "ok",
+      "slug": "anney-boney",
+      "href": "https://us.api.blizzard.com/profile/wow/character/anney-boney?namespace=profile-forever-us",
+      "bnetName": "Anney",
+      "surname": "Boney",
+      "matchedForm": "guild_roster",
+      "mappedVia": "guild_roster",
+      "note": null,
+      "candidates": []
+    },
+    "1797861294396": {
+      "rosterName": "Beastie Bestie",
+      "status": "ok",
+      "slug": "beastie-bestie",
+      "href": "https://us.api.blizzard.com/profile/wow/character/beastie-bestie?namespace=profile-forever-us",
+      "bnetName": "Beastie",
+      "surname": "Bestie",
+      "matchedForm": "guild_roster",
+      "mappedVia": "guild_roster",
+      "note": null,
+      "candidates": []
+    },
+    "1797861294397": {
+      "rosterName": "Blonde Flurious",
+      "status": "ok",
+      "slug": "blonde-flurious",
+      "href": "https://us.api.blizzard.com/profile/wow/character/blonde-flurious?namespace=profile-forever-us",
+      "bnetName": "Blonde",
+      "surname": "Flurious",
+      "matchedForm": "guild_roster",
+      "mappedVia": "guild_roster",
+      "note": null,
+      "candidates": []
+    },
+    "1797861294398": {
+      "rosterName": "Casty Staff",
+      "status": "ok",
+      "slug": "casty-staff",
+      "href": "https://us.api.blizzard.com/profile/wow/character/casty-staff?namespace=profile-forever-us",
+      "bnetName": "Casty",
+      "surname": "Staff",
+      "matchedForm": "guild_roster",
+      "mappedVia": "guild_roster",
+      "note": null,
+      "candidates": []
+    },
+    "1797861294399": {
+      "rosterName": "Dompy Wambam",
+      "status": "ok",
+      "slug": "dompy-wambam",
+      "href": "https://us.api.blizzard.com/profile/wow/character/dompy-wambam?namespace=profile-forever-us",
+      "bnetName": "Dompy",
+      "surname": "Wambam",
+      "matchedForm": "guild_roster",
+      "mappedVia": "guild_roster",
+      "note": null,
+      "candidates": []
+    },
+    "1797861294400": {
+      "rosterName": "Dotty Trollop",
+      "status": "not_found",
+      "slug": null,
+      "href": null,
+      "bnetName": null,
+      "surname": null,
+      "matchedForm": null,
+      "mappedVia": null,
+      "note": "404 on all forms — likely not opted in (task 0.4)",
+      "candidates": []
+    },
+    "1797861294401": {
+      "rosterName": "Gnaw Braw",
+      "status": "ok",
+      "slug": "gnaw-braw",
+      "href": "https://us.api.blizzard.com/profile/wow/character/gnaw-braw?namespace=profile-forever-us",
+      "bnetName": "Gnaw",
+      "surname": "Braw",
+      "matchedForm": "guild_roster",
+      "mappedVia": "guild_roster",
+      "note": null,
+      "candidates": []
+    },
+    "1797861294402": {
+      "rosterName": "Green Girly",
+      "status": "not_found",
+      "slug": null,
+      "href": null,
+      "bnetName": null,
+      "surname": null,
+      "matchedForm": null,
+      "mappedVia": null,
+      "note": "404 on all forms — likely not opted in (task 0.4)",
+      "candidates": []
+    },
+    "1797861294403": {
+      "rosterName": "Ice Bae",
+      "status": "ok",
+      "slug": "ice-bae",
+      "href": "https://us.api.blizzard.com/profile/wow/character/ice-bae?namespace=profile-forever-us",
+      "bnetName": "Ice",
+      "surname": "Bae",
+      "matchedForm": "guild_roster",
+      "mappedVia": "guild_roster",
+      "note": null,
+      "candidates": []
+    },
+    "1797861294404": {
+      "rosterName": "Madame Mooch",
+      "status": "not_found",
+      "slug": null,
+      "href": null,
+      "bnetName": null,
+      "surname": null,
+      "matchedForm": null,
+      "mappedVia": null,
+      "note": "404 on all forms — likely not opted in (task 0.4)",
+      "candidates": []
+    },
+    "1797861294405": {
+      "rosterName": "Mætt Dæmon",
+      "status": "ok",
+      "slug": "mætt-dæmon",
+      "href": "https://us.api.blizzard.com/profile/wow/character/m%C3%A6tt-d%C3%A6mon?namespace=profile-forever-us",
+      "bnetName": "Mætt",
+      "surname": "Dæmon",
+      "matchedForm": "guild_roster",
+      "mappedVia": "guild_roster",
+      "note": null,
+      "candidates": []
+    },
+    "1797861294406": {
+      "rosterName": "Ownie Goroshi",
+      "status": "ok",
+      "slug": "ownie-goroshi",
+      "href": "https://us.api.blizzard.com/profile/wow/character/ownie-goroshi?namespace=profile-forever-us",
+      "bnetName": "Ownie",
+      "surname": "Goroshi",
+      "matchedForm": "guild_roster",
+      "mappedVia": "guild_roster",
+      "note": null,
+      "candidates": []
+    },
+    "1797861294407": {
+      "rosterName": "Pappy Aggro",
+      "status": "ok",
+      "slug": "pappy-aggro",
+      "href": "https://us.api.blizzard.com/profile/wow/character/pappy-aggro?namespace=profile-forever-us",
+      "bnetName": "Pappy",
+      "surname": "Aggro",
+      "matchedForm": "guild_roster",
+      "mappedVia": "guild_roster",
+      "note": null,
+      "candidates": []
+    },
+    "1797861294408": {
+      "rosterName": "Pokey Pleb",
+      "status": "not_found",
+      "slug": null,
+      "href": null,
+      "bnetName": null,
+      "surname": null,
+      "matchedForm": null,
+      "mappedVia": null,
+      "note": "404 on all forms — likely not opted in (task 0.4)",
+      "candidates": []
+    },
+    "1797861294409": {
+      "rosterName": "Two Hexy",
+      "status": "ok",
+      "slug": "two-hexy",
+      "href": "https://us.api.blizzard.com/profile/wow/character/two-hexy?namespace=profile-forever-us",
+      "bnetName": "Two",
+      "surname": "Hexy",
+      "matchedForm": "guild_roster",
+      "mappedVia": "guild_roster",
+      "note": null,
       "candidates": []
     }
   }

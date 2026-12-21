@@ -1,0 +1,1041 @@
+{
+  "schemaVersion": 3,
+  "id": "1797861294406",
+  "bnet": {
+    "name": "Ownie",
+    "surname": "Goroshi",
+    "href": "https://us.api.blizzard.com/profile/wow/character/ownie-goroshi?namespace=profile-forever-us"
+  },
+  "gear": [
+    {
+      "slot": "Head",
+      "name": "Green Tinted Goggles",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133149.jpg",
+      "itemId": 4385,
+      "quality": "UNCOMMON",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 1,
+        "name": "Cloth"
+      },
+      "enchants": [],
+      "stats": [
+        {
+          "value": 8,
+          "displayString": "+8 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 7,
+          "displayString": "+7 Spirit",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "slot": "Chest",
+      "name": "Brackwater Vest",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132647.jpg",
+      "itemId": 3306,
+      "quality": "UNCOMMON",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 3,
+        "name": "Mail"
+      },
+      "enchants": [
+        "Enchanted: Stamina +4"
+      ],
+      "stats": [
+        {
+          "value": 4,
+          "displayString": "+4 Strength",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 3,
+          "displayString": "+3 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "slot": "Waist",
+      "name": "War Paint Waistband",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132514.jpg",
+      "itemId": 14725,
+      "quality": "UNCOMMON",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 3,
+        "name": "Mail"
+      },
+      "enchants": [],
+      "stats": [
+        {
+          "value": 3,
+          "displayString": "+3 Strength",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "slot": "Legs",
+      "name": "Bloodspattered Loincloth of the Monkey",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134586.jpg",
+      "itemId": 15493,
+      "quality": "UNCOMMON",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 3,
+        "name": "Mail"
+      },
+      "enchants": [
+        "Enchanted: Stamina +2 and Armor +16"
+      ],
+      "stats": [
+        {
+          "value": 3,
+          "displayString": "+3 Agility",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 3,
+          "displayString": "+3 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "slot": "Feet",
+      "name": "Rough Bronze Boots",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132535.jpg",
+      "itemId": 6350,
+      "quality": "UNCOMMON",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 3,
+        "name": "Mail"
+      },
+      "enchants": [
+        "Enchanted: Agility +3"
+      ],
+      "stats": [
+        {
+          "value": 2,
+          "displayString": "+2 Strength",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 3,
+          "displayString": "+3 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "slot": "Wrist",
+      "name": "Brog's Friendship Bracelet",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132602.jpg",
+      "itemId": 281272,
+      "quality": "UNCOMMON",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 3,
+        "name": "Mail"
+      },
+      "enchants": [
+        "Enchanted: Strength +4"
+      ],
+      "stats": [
+        {
+          "value": 1,
+          "displayString": "+1 Strength",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "slot": "Hands",
+      "name": "Metalworking Gloves",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132938.jpg",
+      "itemId": 1944,
+      "quality": "UNCOMMON",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 2,
+        "name": "Leather"
+      },
+      "enchants": [],
+      "stats": [
+        {
+          "value": 3,
+          "displayString": "+3 Strength",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 1,
+          "displayString": "+1 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "slot": "Back",
+      "name": "Bandit Cloak of the Bear",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133771.jpg",
+      "itemId": 9779,
+      "quality": "UNCOMMON",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 1,
+        "name": "Cloth"
+      },
+      "enchants": [
+        "Enchanted: Armor +10"
+      ],
+      "stats": [
+        {
+          "value": 2,
+          "displayString": "+2 Strength",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 2,
+          "displayString": "+2 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "slot": "Main Hand",
+      "name": "Thick War Axe",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135419.jpg",
+      "itemId": 3489,
+      "quality": "UNCOMMON",
+      "itemClass": {
+        "id": 2,
+        "name": "Weapon"
+      },
+      "itemSubclass": {
+        "id": 0,
+        "name": "Axe"
+      },
+      "enchants": [
+        "Enchanted: Weapon Damage +2"
+      ],
+      "stats": [
+        {
+          "value": 1,
+          "displayString": "+1 Strength",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 1,
+          "displayString": "+1 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "slot": "Off Hand",
+      "name": "Bloodspattered Shield of Strength",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134960.jpg",
+      "itemId": 15494,
+      "quality": "UNCOMMON",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 6,
+        "name": "Shield"
+      },
+      "enchants": [
+        "Enchanted: Iron Spike (8-12)"
+      ],
+      "stats": [
+        {
+          "value": 3,
+          "displayString": "+3 Strength",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "slot": "Ranged",
+      "name": "Heavy Shortbow",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135500.jpg",
+      "itemId": 3036,
+      "quality": "UNCOMMON",
+      "itemClass": {
+        "id": 2,
+        "name": "Weapon"
+      },
+      "itemSubclass": {
+        "id": 2,
+        "name": "Bow"
+      },
+      "enchants": [],
+      "stats": [
+        {
+          "value": 1,
+          "displayString": "+1 Strength",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        }
+      ]
+    }
+  ],
+  "achievementPoints": 0,
+  "stats": {
+    "health": 768,
+    "power": 100,
+    "powerType": {
+      "id": 1,
+      "name": "Rage"
+    },
+    "speed": {
+      "value": 0.0,
+      "ratingBonus": 0.0,
+      "ratingNormalized": 0
+    },
+    "strength": {
+      "base": 33,
+      "effective": 57
+    },
+    "agility": {
+      "base": 32,
+      "effective": 38
+    },
+    "intellect": {
+      "base": 20,
+      "effective": 20
+    },
+    "stamina": {
+      "base": 35,
+      "effective": 62
+    },
+    "meleeCrit": {
+      "value": 6.2546,
+      "ratingBonus": 0.0,
+      "ratingNormalized": 0
+    },
+    "meleeHaste": {
+      "value": 1.9999981,
+      "ratingBonus": 0.0,
+      "ratingNormalized": 0
+    },
+    "mastery": {
+      "value": 0.0,
+      "ratingBonus": 0.0,
+      "ratingNormalized": 0
+    },
+    "bonusArmor": 26,
+    "lifesteal": {
+      "value": 0.0,
+      "ratingBonus": 0.0,
+      "ratingNormalized": 0
+    },
+    "versatility": 0.0,
+    "versatilityDamageDoneBonus": 0.0,
+    "versatilityHealingDoneBonus": 0.0,
+    "versatilityDamageTakenBonus": 0.0,
+    "avoidance": {
+      "value": 0.0,
+      "ratingBonus": 0.0,
+      "ratingNormalized": 0
+    },
+    "attackPower": 133,
+    "mainHandDamageMin": 40.75,
+    "mainHandDamageMax": 53.75,
+    "mainHandSpeed": 2.451,
+    "mainHandDps": 19.277845,
+    "offHandDamageMin": 0.0,
+    "offHandDamageMax": 0.0,
+    "offHandSpeed": 1.961,
+    "offHandDps": 0.0,
+    "spellPower": 0,
+    "spellPenetration": 0,
+    "spellCrit": {
+      "value": 0.0,
+      "ratingBonus": 0.0,
+      "ratingNormalized": 0
+    },
+    "manaRegen": 0.0,
+    "manaRegenCombat": 0.0,
+    "armor": {
+      "base": 26,
+      "effective": 1127
+    },
+    "dodge": {
+      "value": 6.2145996,
+      "ratingBonus": 0.0,
+      "ratingNormalized": 0
+    },
+    "parry": {
+      "value": 4.88,
+      "ratingBonus": 0.0,
+      "ratingNormalized": 0
+    },
+    "block": {
+      "value": 9.879999,
+      "ratingBonus": 0.0,
+      "ratingNormalized": 0
+    },
+    "rangedCrit": {
+      "value": 3.7745998,
+      "ratingBonus": 0.0,
+      "ratingNormalized": 0
+    },
+    "rangedHaste": {
+      "value": 1.9999981,
+      "ratingBonus": 0.0,
+      "ratingNormalized": 0
+    },
+    "spellHaste": {
+      "value": 1.9999981,
+      "ratingBonus": 0.0,
+      "ratingNormalized": 0
+    },
+    "spirit": {
+      "base": 27,
+      "effective": 34
+    },
+    "defense": {
+      "base": 62,
+      "effective": 62
+    },
+    "fireResistance": {
+      "base": 0,
+      "effective": 0
+    },
+    "shadowResistance": {
+      "base": 0,
+      "effective": 0
+    },
+    "natureResistance": {
+      "base": 0,
+      "effective": 0
+    },
+    "arcaneResistance": {
+      "base": 0,
+      "effective": 0
+    },
+    "frostResistance": {
+      "base": 0,
+      "effective": 0
+    },
+    "movementSpeed": 100.0,
+    "rangedAttackPower": 69,
+    "rangedDamageMin": 22.32143,
+    "rangedDamageMax": 32.32143,
+    "expertise": 0.0,
+    "offHandExpertise": 0.0,
+    "armorPenetration": 0.0,
+    "spellHealing": 0,
+    "meleeHit": {
+      "value": 0.0,
+      "ratingBonus": 0.0,
+      "ratingNormalized": 0
+    },
+    "offHandHit": {
+      "value": 0.0,
+      "ratingBonus": 0.0,
+      "ratingNormalized": 0
+    },
+    "rangedHit": {
+      "value": 0.0,
+      "ratingBonus": 0.0,
+      "ratingNormalized": 0
+    },
+    "spellHit": {
+      "value": 0.0,
+      "ratingBonus": 0.0,
+      "ratingNormalized": 0
+    }
+  },
+  "talents": [
+    {
+      "specId": 257,
+      "specName": "Protection",
+      "spentPoints": 9,
+      "talents": [
+        {
+          "rank": 1,
+          "talentId": 135505,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132277.jpg",
+          "spellId": 12301,
+          "spellName": "Improved Bloodrage",
+          "description": "Increases all the Rage generated by your Bloodrage ability by 25%.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 5,
+          "talentId": 135507,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134952.jpg",
+          "spellId": 12298,
+          "spellName": "Shield Specialization",
+          "description": "Increases your chance to Block attacks with your shield by 5% and grants you a 100% chance to generate 5 Rage when you Block.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 3,
+          "talentId": 135500,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132353.jpg",
+          "spellId": 12797,
+          "spellName": "Improved Revenge",
+          "description": "Increases damage dealt by your Revenge ability by 60%.",
+          "castTime": "Passive"
+        }
+      ]
+    }
+  ],
+  "professions": {
+    "primaries": [
+      {
+        "id": 333,
+        "name": "Enchanting",
+        "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136244.jpg",
+        "tiers": [
+          {
+            "skillPoints": 150,
+            "maxSkillPoints": 150,
+            "tierId": 2940,
+            "tierName": "Enchanting",
+            "knownRecipes": [
+              {
+                "id": 4367,
+                "name": "Enchant Weapon - Minor Striking"
+              },
+              {
+                "id": 52649,
+                "name": "Enchanted Lute"
+              },
+              {
+                "id": 4400,
+                "name": "Enchant Bracer - Lesser Spirit"
+              },
+              {
+                "id": 4365,
+                "name": "Enchant Bracer - Minor Strength"
+              },
+              {
+                "id": 7357,
+                "name": "Enchant 2H Weapon - Lesser Spirit"
+              },
+              {
+                "id": 4362,
+                "name": "Enchant Cloak - Minor Protection"
+              },
+              {
+                "id": 4401,
+                "name": "Enchant Cloak - Lesser Fire Resistance"
+              },
+              {
+                "id": 4399,
+                "name": "Enchant Chest - Stamina"
+              },
+              {
+                "id": 4290,
+                "name": "Enchant Chest - Inferior Stamina"
+              },
+              {
+                "id": 4368,
+                "name": "Enchant 2H Weapon - Minor Impact"
+              },
+              {
+                "id": 4369,
+                "name": "Enchant 2H Weapon - Lesser Intellect"
+              },
+              {
+                "id": 4370,
+                "name": "Runed Silver Rod"
+              },
+              {
+                "id": 7425,
+                "name": "Enchant Bracer - Lesser Stamina"
+              },
+              {
+                "id": 4289,
+                "name": "Enchant Bracer - Inferior Stamina"
+              },
+              {
+                "id": 4404,
+                "name": "Enchant Boots - Minor Agility"
+              },
+              {
+                "id": 7377,
+                "name": "Enchant Cloak - Lesser Protection"
+              },
+              {
+                "id": 4300,
+                "name": "Enchant Cloak - Minor Resistance"
+              },
+              {
+                "id": 54213,
+                "name": "Dust to Motes"
+              },
+              {
+                "id": 7501,
+                "name": "Enchant Chest - Minor Stats"
+              },
+              {
+                "id": 4292,
+                "name": "Enchant Chest - Minor Absorption"
+              },
+              {
+                "id": 54214,
+                "name": "Novice's Practice Wand"
+              },
+              {
+                "id": 4364,
+                "name": "Enchant Bracer - Minor Agility"
+              },
+              {
+                "id": 4291,
+                "name": "Runed Copper Rod"
+              },
+              {
+                "id": 7456,
+                "name": "Enchant Bracer - Lesser Strength"
+              },
+              {
+                "id": 7416,
+                "name": "Enchant Shield - Lesser Protection"
+              },
+              {
+                "id": 4301,
+                "name": "Enchant Bracer - Minor Stamina"
+              },
+              {
+                "id": 4402,
+                "name": "Enchant Boots - Minor Stamina"
+              },
+              {
+                "id": 4360,
+                "name": "Enchant Bracer - Minor Spirit"
+              },
+              {
+                "id": 4352,
+                "name": "Enchant Chest - Lesser Stamina"
+              },
+              {
+                "id": 4297,
+                "name": "Enchant Chest - Minor Intellect"
+              },
+              {
+                "id": 7437,
+                "name": "Enchant 2H Weapon - Lesser Impact"
+              },
+              {
+                "id": 7356,
+                "name": "Enchant Shield - Minor Stamina"
+              },
+              {
+                "id": 8000,
+                "name": "Greater Magic Wand"
+              },
+              {
+                "id": 7316,
+                "name": "Disenchant"
+              },
+              {
+                "id": 7426,
+                "name": "Enchant Weapon - Lesser Striking"
+              },
+              {
+                "id": 4293,
+                "name": "Enchant Bracer - Minor Deflect"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 202,
+        "name": "Engineering",
+        "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136243.jpg",
+        "tiers": [
+          {
+            "skillPoints": 150,
+            "maxSkillPoints": 150,
+            "tierId": 2941,
+            "tierName": "Engineering",
+            "knownRecipes": [
+              {
+                "id": 2422,
+                "name": "Silver Contact"
+              },
+              {
+                "id": 2414,
+                "name": "Rough Dynamite"
+              },
+              {
+                "id": 2419,
+                "name": "Copper Tube"
+              },
+              {
+                "id": 2430,
+                "name": "Flying Tiger Goggles"
+              },
+              {
+                "id": 2418,
+                "name": "Rough Copper Bomb"
+              },
+              {
+                "id": 2425,
+                "name": "Coarse Blasting Powder"
+              },
+              {
+                "id": 2413,
+                "name": "Rough Blasting Powder"
+              },
+              {
+                "id": 4294,
+                "name": "Arclight Spanner"
+              },
+              {
+                "id": 2415,
+                "name": "Crafted Light Shot"
+              },
+              {
+                "id": 2447,
+                "name": "Bronze Framework"
+              },
+              {
+                "id": 2417,
+                "name": "Handful of Copper Bolts"
+              },
+              {
+                "id": 2441,
+                "name": "Heavy Blasting Powder"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "secondaries": [
+      {
+        "id": 185,
+        "name": "Cooking",
+        "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133971.jpg",
+        "tiers": [
+          {
+            "skillPoints": 8,
+            "maxSkillPoints": 75,
+            "tierId": 2939,
+            "tierName": "Cooking",
+            "knownRecipes": [
+              {
+                "id": 4786,
+                "name": "Herb Baked Egg"
+              },
+              {
+                "id": 52640,
+                "name": "Basic Campfire"
+              },
+              {
+                "id": 1535,
+                "name": "Charred Wolf Meat"
+              },
+              {
+                "id": 1537,
+                "name": "Roasted Boar Meat"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 356,
+        "name": "Fishing",
+        "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136245.jpg",
+        "tiers": [
+          {
+            "skillPoints": 1,
+            "maxSkillPoints": 75,
+            "tierId": 2943,
+            "tierName": "Fishing",
+            "knownRecipes": [
+              {
+                "id": 4344,
+                "name": "Fishing"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 129,
+        "name": "First Aid",
+        "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135966.jpg",
+        "tiers": [
+          {
+            "skillPoints": 208,
+            "maxSkillPoints": 225,
+            "tierId": 2942,
+            "tierName": "First Aid",
+            "knownRecipes": [
+              {
+                "id": 4414,
+                "name": "Silk Bandage"
+              },
+              {
+                "id": 1841,
+                "name": "Heavy Wool Bandage"
+              },
+              {
+                "id": 1839,
+                "name": "Heavy Linen Bandage"
+              },
+              {
+                "id": 1840,
+                "name": "Wool Bandage"
+              },
+              {
+                "id": 52641,
+                "name": "First Aid Kit"
+              },
+              {
+                "id": 1838,
+                "name": "Linen Bandage"
+              },
+              {
+                "id": 4415,
+                "name": "Heavy Silk Bandage"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "reputations": [
+    {
+      "factionId": 81,
+      "factionName": "Thunder Bluff",
+      "standing": {
+        "raw": 3165,
+        "value": 165,
+        "max": 6000,
+        "tier": 4,
+        "name": "Friendly"
+      }
+    },
+    {
+      "factionId": 76,
+      "factionName": "Orgrimmar",
+      "standing": {
+        "raw": 2102,
+        "value": 2102,
+        "max": 3000,
+        "tier": 3,
+        "name": "Neutral"
+      }
+    },
+    {
+      "factionId": 530,
+      "factionName": "Darkspear Trolls",
+      "standing": {
+        "raw": 2065,
+        "value": 2065,
+        "max": 3000,
+        "tier": 3,
+        "name": "Neutral"
+      }
+    },
+    {
+      "factionId": 529,
+      "factionName": "Argent Dawn",
+      "standing": {
+        "raw": 650,
+        "value": 650,
+        "max": 3000,
+        "tier": 3,
+        "name": "Neutral"
+      }
+    },
+    {
+      "factionId": 68,
+      "factionName": "Undercity",
+      "standing": {
+        "raw": 797,
+        "value": 797,
+        "max": 3000,
+        "tier": 3,
+        "name": "Neutral"
+      }
+    },
+    {
+      "factionId": 2778,
+      "factionName": "Windshapers",
+      "standing": {
+        "raw": 5105,
+        "value": 2105,
+        "max": 6000,
+        "tier": 4,
+        "name": "Friendly"
+      }
+    },
+    {
+      "factionId": 2758,
+      "factionName": "Nightclaw Druids",
+      "standing": {
+        "raw": 4100,
+        "value": 1100,
+        "max": 6000,
+        "tier": 4,
+        "name": "Friendly"
+      }
+    }
+  ],
+  "media": {
+    "avatar": "https://render.worldofwarcraft.com/forever-us/character/6923/62/119290174-avatar.jpg",
+    "avatarSd": "https://render.worldofwarcraft.com/forever-us/character/6923/62/119290174-avatar-sd.jpg",
+    "fullRender": "https://render.worldofwarcraft.com/forever-us/character/6923/62/119290174-main-raw.png"
+  }
+}

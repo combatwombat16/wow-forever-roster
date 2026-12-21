@@ -10,7 +10,7 @@
     {
       "slot": "Chest",
       "name": "Handstitched Leather Vest",
-      "ilvl": 10,
+      "ilvl": null,
       "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132760.jpg",
       "itemId": 5957,
       "quality": "UNCOMMON",
@@ -42,7 +42,7 @@
     {
       "slot": "Waist",
       "name": "Furred Belt",
-      "ilvl": 8,
+      "ilvl": null,
       "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132492.jpg",
       "itemId": 281266,
       "quality": "COMMON",
@@ -60,7 +60,7 @@
     {
       "slot": "Legs",
       "name": "Handstitched Leather Pants",
-      "ilvl": 10,
+      "ilvl": null,
       "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134706.jpg",
       "itemId": 2303,
       "quality": "UNCOMMON",
@@ -92,7 +92,7 @@
     {
       "slot": "Feet",
       "name": "Handstitched Leather Boots",
-      "ilvl": 8,
+      "ilvl": null,
       "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132538.jpg",
       "itemId": 2302,
       "quality": "COMMON",
@@ -112,7 +112,7 @@
     {
       "slot": "Wrist",
       "name": "Plains Hunter Wristguards",
-      "ilvl": 10,
+      "ilvl": null,
       "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132606.jpg",
       "itemId": 4973,
       "quality": "COMMON",
@@ -130,7 +130,7 @@
     {
       "slot": "Hands",
       "name": "Double-layered Gloves",
-      "ilvl": 8,
+      "ilvl": null,
       "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132939.jpg",
       "itemId": 4962,
       "quality": "COMMON",
@@ -148,7 +148,7 @@
     {
       "slot": "Back",
       "name": "Calico Cloak",
-      "ilvl": 14,
+      "ilvl": null,
       "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133754.jpg",
       "itemId": 1497,
       "quality": "POOR",
@@ -166,7 +166,7 @@
     {
       "slot": "Main Hand",
       "name": "Sturdy Quarterstaff of the Monkey",
-      "ilvl": 13,
+      "ilvl": null,
       "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135145.jpg",
       "itemId": 4566,
       "quality": "UNCOMMON",
@@ -377,15 +377,15 @@
     {
       "specId": 574,
       "specName": "Balance",
-      "spentPoints": 1,
+      "spentPoints": 2,
       "talents": [
         {
-          "rank": 1,
+          "rank": 2,
           "talentId": 134384,
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136006.jpg",
           "spellId": 16814,
-          "spellName": "Improved Wrath",
-          "description": "Reduces the cast time of your Wrath spell by 0.1 sec and its Mana cost by 10%.",
+          "spellName": "Starlight Wrath",
+          "description": "Reduces the cast time of your Wrath and Starfire spells by 0.2 sec and the Mana cost of your Wrath spell by 20%.",
           "castTime": "Passive"
         }
       ]

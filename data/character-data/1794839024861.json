@@ -8,11 +8,63 @@
   },
   "gear": [
     {
+      "slot": "Shoulders",
+      "name": "Watchman Pauldrons",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135054.jpg",
+      "itemId": 7727,
+      "quality": "RARE",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 2,
+        "name": "Leather"
+      },
+      "enchants": [],
+      "stats": [
+        {
+          "value": 3,
+          "displayString": "+3 Strength",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 11,
+          "displayString": "+11 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 4,
+          "displayString": "+4 Spirit",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
       "slot": "Shirt",
-      "name": "Primitive Mantle",
-      "ilvl": 1,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133766.jpg",
-      "itemId": 154,
+      "name": "Common White Shirt",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135030.jpg",
+      "itemId": 16060,
       "quality": "COMMON",
       "itemClass": {
         "id": 4,
@@ -27,11 +79,11 @@
     },
     {
       "slot": "Chest",
-      "name": "Worn Leather Vest",
-      "ilvl": 9,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135009.jpg",
-      "itemId": 1425,
-      "quality": "POOR",
+      "name": "Brawnhide Armor",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132716.jpg",
+      "itemId": 15471,
+      "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
         "name": "Armor"
@@ -40,16 +92,52 @@
         "id": 2,
         "name": "Leather"
       },
-      "enchants": [],
-      "stats": []
+      "enchants": [
+        "Enchanted: Stamina +4 and Armor +32"
+      ],
+      "stats": [
+        {
+          "value": 4,
+          "displayString": "+4 Agility",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 9,
+          "displayString": "+9 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 3,
+          "displayString": "+3 Spirit",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        }
+      ]
     },
     {
       "slot": "Waist",
-      "name": "Squealer's Belt",
-      "ilvl": 7,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132493.jpg",
-      "itemId": 4951,
-      "quality": "COMMON",
+      "name": "Silver-lined Belt",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132511.jpg",
+      "itemId": 13011,
+      "quality": "RARE",
       "itemClass": {
         "id": 4,
         "name": "Armor"
@@ -59,15 +147,38 @@
         "name": "Leather"
       },
       "enchants": [],
-      "stats": []
+      "stats": [
+        {
+          "value": 9,
+          "displayString": "+9 Intellect",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 4,
+          "displayString": "+4 Spirit",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        }
+      ]
     },
     {
       "slot": "Legs",
-      "name": "Worn Leather Pants",
-      "ilvl": 7,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134586.jpg",
-      "itemId": 1423,
-      "quality": "POOR",
+      "name": "Worgpelt Leggings",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134592.jpg",
+      "itemId": 273647,
+      "quality": "RARE",
       "itemClass": {
         "id": 4,
         "name": "Armor"
@@ -76,16 +187,52 @@
         "id": 2,
         "name": "Leather"
       },
-      "enchants": [],
-      "stats": []
+      "enchants": [
+        "Enchanted: Stamina +1 and Armor +8"
+      ],
+      "stats": [
+        {
+          "value": 10,
+          "displayString": "+10 Agility",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 5,
+          "displayString": "+5 Strength",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 7,
+          "displayString": "+7 Fire Resistance",
+          "isEquipBonus": false,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        }
+      ]
     },
     {
       "slot": "Feet",
-      "name": "Worn Leather Boots",
-      "ilvl": 8,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132540.jpg",
-      "itemId": 1419,
-      "quality": "POOR",
+      "name": "Warsong Boots",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132539.jpg",
+      "itemId": 16977,
+      "quality": "RARE",
       "itemClass": {
         "id": 4,
         "name": "Armor"
@@ -94,16 +241,41 @@
         "id": 2,
         "name": "Leather"
       },
-      "enchants": [],
-      "stats": []
+      "enchants": [
+        "Enchanted: Stamina +4 and Armor +32"
+      ],
+      "stats": [
+        {
+          "value": 8,
+          "displayString": "+8 Agility",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 6,
+          "displayString": "+6 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        }
+      ]
     },
     {
       "slot": "Wrist",
-      "name": "Plains Hunter Wristguards",
-      "ilvl": 10,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132606.jpg",
-      "itemId": 4973,
-      "quality": "COMMON",
+      "name": "Ratchet Wristwraps",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/236958.jpg",
+      "itemId": 274742,
+      "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
         "name": "Armor"
@@ -113,15 +285,38 @@
         "name": "Leather"
       },
       "enchants": [],
-      "stats": []
+      "stats": [
+        {
+          "value": 4,
+          "displayString": "+4 Intellect",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 3,
+          "displayString": "+3 Agility",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        }
+      ]
     },
     {
       "slot": "Hands",
-      "name": "Nomadic Gloves",
-      "ilvl": 5,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132939.jpg",
-      "itemId": 10636,
-      "quality": "COMMON",
+      "name": "Toughened Leather Gloves",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132958.jpg",
+      "itemId": 4253,
+      "quality": "RARE",
       "itemClass": {
         "id": 4,
         "name": "Armor"
@@ -130,16 +325,134 @@
         "id": 2,
         "name": "Leather"
       },
+      "enchants": [
+        "Enchanted: Stamina +1 and Armor +8"
+      ],
+      "stats": [
+        {
+          "value": 6,
+          "displayString": "+6 Agility",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 6,
+          "displayString": "+6 Strength",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 3,
+          "displayString": "+3 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "slot": "Ring 1",
+      "name": "Seal of Sylvanas",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133357.jpg",
+      "itemId": 6414,
+      "quality": "RARE",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 0,
+        "name": "Miscellaneous"
+      },
       "enchants": [],
-      "stats": []
+      "stats": [
+        {
+          "value": 8,
+          "displayString": "+8 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 6,
+          "displayString": "+6 Attack Power",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "slot": "Ring 2",
+      "name": "Loop of Sacrifice",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133368.jpg",
+      "itemId": 281673,
+      "quality": "UNCOMMON",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 0,
+        "name": "Miscellaneous"
+      },
+      "enchants": [],
+      "stats": [
+        {
+          "value": 5,
+          "displayString": "+5 Intellect",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 3,
+          "displayString": "+3 Strength",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        }
+      ]
     },
     {
       "slot": "Back",
-      "name": "Thunderhorn Cloak",
-      "ilvl": 8,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133755.jpg",
-      "itemId": 4963,
-      "quality": "COMMON",
+      "name": "Hillman's Cloak",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133759.jpg",
+      "itemId": 3719,
+      "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
         "name": "Armor"
@@ -149,15 +462,38 @@
         "name": "Cloth"
       },
       "enchants": [],
-      "stats": []
+      "stats": [
+        {
+          "value": 4,
+          "displayString": "+4 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 5,
+          "displayString": "+5 Spell Power",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        }
+      ]
     },
     {
       "slot": "Main Hand",
-      "name": "Carpenter's Mallet",
-      "ilvl": 9,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133052.jpg",
-      "itemId": 1415,
-      "quality": "POOR",
+      "name": "Diamond Hammer",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133043.jpg",
+      "itemId": 2194,
+      "quality": "RARE",
       "itemClass": {
         "id": 2,
         "name": "Weapon"
@@ -166,18 +502,39 @@
         "id": 4,
         "name": "Mace"
       },
-      "enchants": [
-        "Rockbiter 2"
-      ],
-      "stats": []
+      "enchants": [],
+      "stats": [
+        {
+          "value": 3,
+          "displayString": "+3 Strength",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 4,
+          "displayString": "+4 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        }
+      ]
     },
     {
       "slot": "Off Hand",
-      "name": "Worn Large Shield",
-      "ilvl": 7,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134955.jpg",
-      "itemId": 2213,
-      "quality": "POOR",
+      "name": "Marbled Buckler",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134956.jpg",
+      "itemId": 6725,
+      "quality": "RARE",
       "itemClass": {
         "id": 4,
         "name": "Armor"
@@ -187,13 +544,100 @@
         "name": "Shield"
       },
       "enchants": [],
+      "stats": [
+        {
+          "value": 5,
+          "displayString": "+5 Agility",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 5,
+          "displayString": "+5 Strength",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 5,
+          "displayString": "+5 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 5,
+          "displayString": "+5 Spirit",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "slot": "Ranged",
+      "name": "Totem of Charged Flames",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134919.jpg",
+      "itemId": 263412,
+      "quality": "UNCOMMON",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 9,
+        "name": "Totem"
+      },
+      "enchants": [],
+      "stats": []
+    },
+    {
+      "slot": "Tabard",
+      "name": "Guild Tabard",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135026.jpg",
+      "itemId": 5976,
+      "quality": "COMMON",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 0,
+        "name": "Miscellaneous"
+      },
+      "enchants": [],
       "stats": []
     }
   ],
+  "progress": {
+    "pvp": {
+      "honorableKills": 193,
+      "pvpRank": 0
+    }
+  },
   "achievementPoints": 0,
   "stats": {
-    "health": 259,
-    "power": 270,
+    "health": 1906,
+    "power": 1473,
     "powerType": {
       "id": 0,
       "name": "Mana"
@@ -204,23 +648,23 @@
       "ratingNormalized": 0
     },
     "strength": {
-      "base": 34,
-      "effective": 34
+      "base": 55,
+      "effective": 80
     },
     "agility": {
-      "base": 19,
-      "effective": 19
+      "base": 29,
+      "effective": 65
     },
     "intellect": {
-      "base": 24,
-      "effective": 24
+      "base": 44,
+      "effective": 68
     },
     "stamina": {
-      "base": 32,
-      "effective": 32
+      "base": 55,
+      "effective": 115
     },
     "meleeCrit": {
-      "value": 4.2725,
+      "value": 7.119,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -234,7 +678,7 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "bonusArmor": 0,
+    "bonusArmor": 80,
     "lifesteal": {
       "value": 0.0,
       "ratingBonus": 0.0,
@@ -249,30 +693,30 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "attackPower": 138,
-    "mainHandDamageMin": 19.817858,
-    "mainHandDamageMax": 23.817858,
-    "mainHandSpeed": 1.7,
-    "mainHandDps": 12.834034,
+    "attackPower": 210,
+    "mainHandDamageMin": 65.5,
+    "mainHandDamageMax": 90.5,
+    "mainHandSpeed": 2.5,
+    "mainHandDps": 31.2,
     "offHandDamageMin": 0.0,
     "offHandDamageMax": 0.0,
     "offHandSpeed": 2.0,
     "offHandDps": 0.0,
-    "spellPower": 0,
+    "spellPower": 5,
     "spellPenetration": 0,
     "spellCrit": {
-      "value": 4.46,
+      "value": 4.5644,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "manaRegen": 41.0,
+    "manaRegen": 77.0,
     "manaRegenCombat": 0.0,
     "armor": {
-      "base": 0,
-      "effective": 300
+      "base": 80,
+      "effective": 1483
     },
     "dodge": {
-      "value": 4.1924996,
+      "value": 7.079,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -287,7 +731,7 @@
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 2.1525002,
+      "value": 3.599,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -302,16 +746,16 @@
       "ratingNormalized": 0
     },
     "spirit": {
-      "base": 33,
-      "effective": 33
+      "base": 58,
+      "effective": 74
     },
     "defense": {
-      "base": 52,
-      "effective": 52
+      "base": 157,
+      "effective": 157
     },
     "fireResistance": {
-      "base": 0,
-      "effective": 0
+      "base": 7,
+      "effective": 7
     },
     "shadowResistance": {
       "base": 0,
@@ -330,30 +774,30 @@
       "effective": 0
     },
     "movementSpeed": 100.0,
-    "rangedAttackPower": 0,
-    "rangedDamageMin": 1.0,
-    "rangedDamageMax": 1.0,
+    "rangedAttackPower": 6,
+    "rangedDamageMin": 2.0714288,
+    "rangedDamageMax": 2.0714288,
     "expertise": 0.0,
     "offHandExpertise": 0.0,
     "armorPenetration": 0.0,
-    "spellHealing": 0,
+    "spellHealing": 5,
     "meleeHit": {
-      "value": 0.0,
+      "value": 1.0,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "offHandHit": {
-      "value": 0.0,
+      "value": 1.0,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "rangedHit": {
-      "value": 0.0,
+      "value": 1.0,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "spellHit": {
-      "value": 0.0,
+      "value": 1.0,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     }
@@ -362,15 +806,83 @@
     {
       "specId": 375,
       "specName": "Elemental Combat",
-      "spentPoints": 2,
+      "spentPoints": 17,
       "talents": [
         {
-          "rank": 2,
+          "rank": 5,
+          "talentId": 134234,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136116.jpg",
+          "spellId": 16039,
+          "spellName": "Convection",
+          "description": "Reduces the mana cost of your Shock, Lightning Bolt, and Chain Lightning spells by 10%.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 5,
           "talentId": 134233,
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136026.jpg",
           "spellId": 16035,
           "spellName": "Concussion",
-          "description": "Increases the damage done by your Lightning Bolt, Chain Lightning, and Earth Shock spells by 2%.",
+          "description": "Increases the damage done by your Lightning Bolt, Chain Lightning, and Earth Shock spells by 5%.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 5,
+          "talentId": 134228,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135850.jpg",
+          "spellId": 16040,
+          "spellName": "Reverberation",
+          "description": "Reduces the cooldown of your Shock spells by 1.0 sec.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 1,
+          "talentId": 134229,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136170.jpg",
+          "spellId": 16164,
+          "spellName": "Elemental Focus",
+          "description": "Gives you a 10% chance to enter a Clearcasting state after casting any Fire, Frost, or Nature damage spell.  The Clearcasting state reduces the mana cost of your next damage spell by 100%.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 1,
+          "talentId": 134223,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136100.jpg",
+          "spellId": 1222988,
+          "spellName": "Earthbound",
+          "description": "Your Earthbind Totem Immobilizes nearby targets for 5 sec when cast.",
+          "castTime": "Passive"
+        }
+      ]
+    },
+    {
+      "specId": 373,
+      "specName": "Enhancement",
+      "spentPoints": 5,
+      "talents": [
+        {
+          "rank": 5,
+          "talentId": 134217,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136162.jpg",
+          "spellId": 17485,
+          "spellName": "Ancestral Knowledge",
+          "description": "Increases your Intellect by 10%.",
+          "castTime": "Passive"
+        }
+      ]
+    },
+    {
+      "specId": 374,
+      "specName": "Restoration",
+      "spentPoints": 1,
+      "talents": [
+        {
+          "rank": 1,
+          "talentId": 134190,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135859.jpg",
+          "spellId": 16179,
+          "spellName": "Tidal Focus",
+          "description": "Reduces the Mana cost of your healing spells by 2% and improves your chance to hit by 1%.",
           "castTime": "Passive"
         }
       ]
@@ -379,46 +891,254 @@
   "professions": {
     "primaries": [
       {
-        "id": 186,
-        "name": "Mining",
-        "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136248.jpg",
+        "id": 165,
+        "name": "Leatherworking",
+        "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136247.jpg",
         "tiers": [
           {
-            "skillPoints": 17,
-            "maxSkillPoints": 75,
-            "tierId": 2946,
-            "tierName": "Mining",
+            "skillPoints": 150,
+            "maxSkillPoints": 150,
+            "tierId": 2945,
+            "tierName": "Leatherworking",
             "knownRecipes": [
               {
-                "id": 1569,
-                "name": "Mining"
+                "id": 5048,
+                "name": "Heavy Leather Ammo Pouch"
               },
               {
-                "id": 3324,
-                "name": "Smelt Copper"
+                "id": 55138,
+                "name": "Skirmisher's Leather Belt"
+              },
+              {
+                "id": 55137,
+                "name": "Skycaller's Leather Belt"
+              },
+              {
+                "id": 55140,
+                "name": "Stalker's Leather Belt"
+              },
+              {
+                "id": 55142,
+                "name": "Prowler's Leather Belt"
+              },
+              {
+                "id": 4987,
+                "name": "Handstitched Leather Cloak"
+              },
+              {
+                "id": 4996,
+                "name": "Nimble Leather Gloves"
+              },
+              {
+                "id": 5047,
+                "name": "Heavy Quiver"
+              },
+              {
+                "id": 55207,
+                "name": "Black Whelp Slippers"
+              },
+              {
+                "id": 55205,
+                "name": "Murloc Scale Shoes"
+              },
+              {
+                "id": 1708,
+                "name": "Light Leather"
+              },
+              {
+                "id": 1368,
+                "name": "Toughened Leather Armor"
+              },
+              {
+                "id": 4989,
+                "name": "Light Leather Quiver"
+              },
+              {
+                "id": 1370,
+                "name": "Dark Leather Cloak"
+              },
+              {
+                "id": 11756,
+                "name": "Medium Leather"
+              },
+              {
+                "id": 55141,
+                "name": "Skulker's Leather Belt"
+              },
+              {
+                "id": 5026,
+                "name": "Fletcher's Gloves"
+              },
+              {
+                "id": 52647,
+                "name": "Camp Tent"
+              },
+              {
+                "id": 55136,
+                "name": "Mender's Leather Belt"
+              },
+              {
+                "id": 2164,
+                "name": "Embossed Leather Gloves"
+              },
+              {
+                "id": 2167,
+                "name": "Embossed Leather Pants"
+              },
+              {
+                "id": 4156,
+                "name": "Handstitched Leather Vest"
+              },
+              {
+                "id": 2168,
+                "name": "Hillman's Cloak"
+              },
+              {
+                "id": 1356,
+                "name": "Light Armor Kit"
+              },
+              {
+                "id": 55206,
+                "name": "Dark Leather Boots"
+              },
+              {
+                "id": 2170,
+                "name": "Fine Leather Tunic"
+              },
+              {
+                "id": 2162,
+                "name": "Handstitched Leather Belt"
+              },
+              {
+                "id": 2173,
+                "name": "Hillman's Leather Gloves"
+              },
+              {
+                "id": 1362,
+                "name": "Embossed Leather Vest"
+              },
+              {
+                "id": 2196,
+                "name": "Cured Medium Hide"
+              },
+              {
+                "id": 2179,
+                "name": "Toughened Leather Gloves"
+              },
+              {
+                "id": 11757,
+                "name": "Heavy Leather"
+              },
+              {
+                "id": 4993,
+                "name": "Light Leather Pants"
+              },
+              {
+                "id": 2177,
+                "name": "Hillman's Shoulders"
+              },
+              {
+                "id": 2175,
+                "name": "Dark Leather Belt"
+              },
+              {
+                "id": 1369,
+                "name": "Gray Leather Boots"
+              },
+              {
+                "id": 1363,
+                "name": "Embossed Leather Boots"
+              },
+              {
+                "id": 4988,
+                "name": "Handstitched Leather Bracers"
+              },
+              {
+                "id": 2195,
+                "name": "Cured Light Hide"
+              },
+              {
+                "id": 55139,
+                "name": "Warden's Leather Belt"
+              },
+              {
+                "id": 55204,
+                "name": "Moonglow Boots"
+              },
+              {
+                "id": 2172,
+                "name": "Fine Leather Belt"
+              },
+              {
+                "id": 1367,
+                "name": "Medium Armor Kit"
+              },
+              {
+                "id": 55172,
+                "name": "Stormrider's Leather Pants"
+              },
+              {
+                "id": 1360,
+                "name": "Fine Leather Cloak"
+              },
+              {
+                "id": 2199,
+                "name": "Heavy Armor Kit"
+              },
+              {
+                "id": 2197,
+                "name": "Cured Heavy Hide"
+              },
+              {
+                "id": 2180,
+                "name": "Barbaric Gloves"
+              },
+              {
+                "id": 4990,
+                "name": "Small Leather Ammo Pouch"
+              },
+              {
+                "id": 1355,
+                "name": "Handstitched Leather Pants"
+              },
+              {
+                "id": 1353,
+                "name": "Handstitched Leather Boots"
+              },
+              {
+                "id": 4992,
+                "name": "Light Leather Bracers"
+              },
+              {
+                "id": 1364,
+                "name": "Embossed Leather Cloak"
+              },
+              {
+                "id": 4159,
+                "name": "Dark Leather Pants"
               }
             ]
           }
         ]
       },
       {
-        "id": 182,
-        "name": "Herbalism",
-        "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136246.jpg",
+        "id": 393,
+        "name": "Skinning",
+        "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134366.jpg",
         "tiers": [
           {
-            "skillPoints": 22,
-            "maxSkillPoints": 75,
-            "tierId": 2944,
-            "tierName": "Herbalism",
+            "skillPoints": 240,
+            "maxSkillPoints": 300,
+            "tierId": 2947,
+            "tierName": "Skinning",
             "knownRecipes": [
               {
-                "id": 54114,
-                "name": "Herbalism"
+                "id": 52644,
+                "name": "Camp Chair"
               },
               {
-                "id": 56960,
-                "name": "Herbalism"
+                "id": 5746,
+                "name": "Skinning"
               }
             ]
           }
@@ -432,19 +1152,11 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133971.jpg",
         "tiers": [
           {
-            "skillPoints": 12,
+            "skillPoints": 20,
             "maxSkillPoints": 75,
             "tierId": 2939,
             "tierName": "Cooking",
             "knownRecipes": [
-              {
-                "id": 1535,
-                "name": "Charred Wolf Meat"
-              },
-              {
-                "id": 1537,
-                "name": "Roasted Boar Meat"
-              },
               {
                 "id": 4786,
                 "name": "Herb Baked Egg"
@@ -452,6 +1164,37 @@
               {
                 "id": 52640,
                 "name": "Basic Campfire"
+              },
+              {
+                "id": 4353,
+                "name": "Brilliant Smallfish"
+              },
+              {
+                "id": 1535,
+                "name": "Charred Wolf Meat"
+              },
+              {
+                "id": 1537,
+                "name": "Roasted Boar Meat"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 356,
+        "name": "Fishing",
+        "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136245.jpg",
+        "tiers": [
+          {
+            "skillPoints": 7,
+            "maxSkillPoints": 75,
+            "tierId": 2943,
+            "tierName": "Fishing",
+            "knownRecipes": [
+              {
+                "id": 4344,
+                "name": "Fishing"
               }
             ]
           }
@@ -463,11 +1206,23 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135966.jpg",
         "tiers": [
           {
-            "skillPoints": 22,
-            "maxSkillPoints": 75,
+            "skillPoints": 69,
+            "maxSkillPoints": 150,
             "tierId": 2942,
             "tierName": "First Aid",
             "knownRecipes": [
+              {
+                "id": 54192,
+                "name": "Lesser Healing Potion"
+              },
+              {
+                "id": 1839,
+                "name": "Heavy Linen Bandage"
+              },
+              {
+                "id": 52641,
+                "name": "First Aid Kit"
+              },
               {
                 "id": 1838,
                 "name": "Linen Bandage"
@@ -484,11 +1239,66 @@
   },
   "reputations": [
     {
+      "factionId": 909,
+      "factionName": "Darkmoon Faire",
+      "standing": {
+        "raw": 350,
+        "value": 350,
+        "max": 3000,
+        "tier": 3,
+        "name": "Neutral"
+      }
+    },
+    {
+      "factionId": 577,
+      "factionName": "Everlook",
+      "standing": {
+        "raw": 2341,
+        "value": 2341,
+        "max": 3000,
+        "tier": 3,
+        "name": "Neutral"
+      }
+    },
+    {
+      "factionId": 510,
+      "factionName": "The Defilers",
+      "standing": {
+        "raw": 380,
+        "value": 380,
+        "max": 3000,
+        "tier": 3,
+        "name": "Neutral"
+      }
+    },
+    {
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 7080,
-        "value": 4080,
+        "raw": 12800,
+        "value": 3800,
+        "max": 12000,
+        "tier": 5,
+        "name": "Honored"
+      }
+    },
+    {
+      "factionId": 87,
+      "factionName": "Bloodsail Buccaneers",
+      "standing": {
+        "raw": -6625,
+        "value": 35375,
+        "max": 36000,
+        "tier": 0,
+        "name": "Hated"
+      }
+    },
+    {
+      "factionId": 470,
+      "factionName": "Ratchet",
+      "standing": {
+        "raw": 4168,
+        "value": 1168,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -498,8 +1308,8 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 3137,
-        "value": 137,
+        "raw": 8213,
+        "value": 5213,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -509,19 +1319,74 @@
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 3137,
-        "value": 137,
+        "raw": 6031,
+        "value": 3031,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
       }
     },
     {
+      "factionId": 21,
+      "factionName": "Booty Bay",
+      "standing": {
+        "raw": 2356,
+        "value": 2356,
+        "max": 3000,
+        "tier": 3,
+        "name": "Neutral"
+      }
+    },
+    {
+      "factionId": 889,
+      "factionName": "Warsong Outriders",
+      "standing": {
+        "raw": 285,
+        "value": 285,
+        "max": 3000,
+        "tier": 3,
+        "name": "Neutral"
+      }
+    },
+    {
+      "factionId": 369,
+      "factionName": "Gadgetzan",
+      "standing": {
+        "raw": 2341,
+        "value": 2341,
+        "max": 3000,
+        "tier": 3,
+        "name": "Neutral"
+      }
+    },
+    {
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 537,
-        "value": 537,
+        "raw": 3787,
+        "value": 787,
+        "max": 6000,
+        "tier": 4,
+        "name": "Friendly"
+      }
+    },
+    {
+      "factionId": 2787,
+      "factionName": "Earthen Ring",
+      "standing": {
+        "raw": 100,
+        "value": 100,
+        "max": 3000,
+        "tier": 3,
+        "name": "Neutral"
+      }
+    },
+    {
+      "factionId": 2827,
+      "factionName": "Powderfuse",
+      "standing": {
+        "raw": 2341,
+        "value": 2341,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -529,8 +1394,8 @@
     }
   ],
   "media": {
-    "avatar": "https://render.worldofwarcraft.com/forever-us/character/116/60350836-avatar.jpg",
-    "avatarSd": "https://render.worldofwarcraft.com/forever-us/character/116/60350836-avatar-sd.jpg",
-    "fullRender": "https://render.worldofwarcraft.com/forever-us/character/116/60350836-main-raw.png"
+    "avatar": "https://render.worldofwarcraft.com/forever-us/character/6796/116/60350836-avatar.jpg",
+    "avatarSd": "https://render.worldofwarcraft.com/forever-us/character/6796/116/60350836-avatar-sd.jpg",
+    "fullRender": "https://render.worldofwarcraft.com/forever-us/character/6796/116/60350836-main-raw.png"
   }
 }

@@ -1,0 +1,893 @@
+{
+  "schemaVersion": 3,
+  "id": "1797861294399",
+  "bnet": {
+    "name": "Dompy",
+    "surname": "Wambam",
+    "href": "https://us.api.blizzard.com/profile/wow/character/dompy-wambam?namespace=profile-forever-us"
+  },
+  "gear": [
+    {
+      "slot": "Shirt",
+      "name": "Brawler's Harness",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132719.jpg",
+      "itemId": 6125,
+      "quality": "COMMON",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 0,
+        "name": "Miscellaneous"
+      },
+      "enchants": [],
+      "stats": []
+    },
+    {
+      "slot": "Chest",
+      "name": "Rough Copper Vest",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132624.jpg",
+      "itemId": 10421,
+      "quality": "UNCOMMON",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 3,
+        "name": "Mail"
+      },
+      "enchants": [],
+      "stats": [
+        {
+          "value": 1,
+          "displayString": "+1 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "slot": "Waist",
+      "name": "Runed Copper Belt",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132492.jpg",
+      "itemId": 2857,
+      "quality": "UNCOMMON",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 3,
+        "name": "Mail"
+      },
+      "enchants": [],
+      "stats": [
+        {
+          "value": 3,
+          "displayString": "+3 Strength",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 2,
+          "displayString": "+2 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "slot": "Legs",
+      "name": "Rough Bronze Leggings",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134583.jpg",
+      "itemId": 2865,
+      "quality": "UNCOMMON",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 3,
+        "name": "Mail"
+      },
+      "enchants": [],
+      "stats": [
+        {
+          "value": 5,
+          "displayString": "+5 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 4,
+          "displayString": "+4 Spirit",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "slot": "Feet",
+      "name": "Gemmed Copper Boots",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132554.jpg",
+      "itemId": 250620,
+      "quality": "RARE",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 3,
+        "name": "Mail"
+      },
+      "enchants": [],
+      "stats": [
+        {
+          "value": 4,
+          "displayString": "+4 Strength",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 4,
+          "displayString": "+4 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "slot": "Wrist",
+      "name": "Runed Copper Bracers",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132602.jpg",
+      "itemId": 2854,
+      "quality": "UNCOMMON",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 3,
+        "name": "Mail"
+      },
+      "enchants": [],
+      "stats": [
+        {
+          "value": 2,
+          "displayString": "+2 Strength",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 2,
+          "displayString": "+2 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "slot": "Hands",
+      "name": "Runed Copper Gauntlets",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132938.jpg",
+      "itemId": 3472,
+      "quality": "UNCOMMON",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 3,
+        "name": "Mail"
+      },
+      "enchants": [],
+      "stats": [
+        {
+          "value": 1,
+          "displayString": "+1 Strength",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 1,
+          "displayString": "+1 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "slot": "Back",
+      "name": "Hunting Cloak",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133764.jpg",
+      "itemId": 4689,
+      "quality": "COMMON",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 1,
+        "name": "Cloth"
+      },
+      "enchants": [],
+      "stats": []
+    },
+    {
+      "slot": "Main Hand",
+      "name": "Twin-bladed Axe of the Whale",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132400.jpg",
+      "itemId": 15268,
+      "quality": "UNCOMMON",
+      "itemClass": {
+        "id": 2,
+        "name": "Weapon"
+      },
+      "itemSubclass": {
+        "id": 1,
+        "name": "Axe"
+      },
+      "enchants": [],
+      "stats": [
+        {
+          "value": 3,
+          "displayString": "+3 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 3,
+          "displayString": "+3 Spirit",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "slot": "Ranged",
+      "name": "Light Hunting Bow",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135490.jpg",
+      "itemId": 2780,
+      "quality": "POOR",
+      "itemClass": {
+        "id": 2,
+        "name": "Weapon"
+      },
+      "itemSubclass": {
+        "id": 2,
+        "name": "Bow"
+      },
+      "enchants": [],
+      "stats": []
+    }
+  ],
+  "achievementPoints": 0,
+  "stats": {
+    "health": 726,
+    "power": 100,
+    "powerType": {
+      "id": 1,
+      "name": "Rage"
+    },
+    "speed": {
+      "value": 0.0,
+      "ratingBonus": 0.0,
+      "ratingNormalized": 0
+    },
+    "strength": {
+      "base": 40,
+      "effective": 50
+    },
+    "agility": {
+      "base": 29,
+      "effective": 29
+    },
+    "intellect": {
+      "base": 20,
+      "effective": 20
+    },
+    "stamina": {
+      "base": 39,
+      "effective": 57
+    },
+    "meleeCrit": {
+      "value": 4.1535,
+      "ratingBonus": 0.0,
+      "ratingNormalized": 0
+    },
+    "meleeHaste": {
+      "value": 0.0,
+      "ratingBonus": 0.0,
+      "ratingNormalized": 0
+    },
+    "mastery": {
+      "value": 0.0,
+      "ratingBonus": 0.0,
+      "ratingNormalized": 0
+    },
+    "bonusArmor": 0,
+    "lifesteal": {
+      "value": 0.0,
+      "ratingBonus": 0.0,
+      "ratingNormalized": 0
+    },
+    "versatility": 0.0,
+    "versatilityDamageDoneBonus": 0.0,
+    "versatilityHealingDoneBonus": 0.0,
+    "versatilityDamageTakenBonus": 0.0,
+    "avoidance": {
+      "value": 0.0,
+      "ratingBonus": 0.0,
+      "ratingNormalized": 0
+    },
+    "attackPower": 128,
+    "mainHandDamageMin": 47.685715,
+    "mainHandDamageMax": 59.685715,
+    "mainHandSpeed": 2.7,
+    "mainHandDps": 19.883598,
+    "offHandDamageMin": 9.642858,
+    "offHandDamageMax": 9.642858,
+    "offHandSpeed": 2.0,
+    "offHandDps": 4.821429,
+    "spellPower": 0,
+    "spellPenetration": 0,
+    "spellCrit": {
+      "value": 0.0,
+      "ratingBonus": 0.0,
+      "ratingNormalized": 0
+    },
+    "manaRegen": 0.0,
+    "manaRegenCombat": 0.0,
+    "armor": {
+      "base": 0,
+      "effective": 676
+    },
+    "dodge": {
+      "value": 4.1535006,
+      "ratingBonus": 0.0,
+      "ratingNormalized": 0
+    },
+    "parry": {
+      "value": 4.76,
+      "ratingBonus": 0.0,
+      "ratingNormalized": 0
+    },
+    "block": {
+      "value": 4.76,
+      "ratingBonus": 0.0,
+      "ratingNormalized": 0
+    },
+    "rangedCrit": {
+      "value": 1.2335001,
+      "ratingBonus": 0.0,
+      "ratingNormalized": 0
+    },
+    "rangedHaste": {
+      "value": 0.0,
+      "ratingBonus": 0.0,
+      "ratingNormalized": 0
+    },
+    "spellHaste": {
+      "value": 0.0,
+      "ratingBonus": 0.0,
+      "ratingNormalized": 0
+    },
+    "spirit": {
+      "base": 30,
+      "effective": 37
+    },
+    "defense": {
+      "base": 74,
+      "effective": 74
+    },
+    "fireResistance": {
+      "base": 0,
+      "effective": 0
+    },
+    "shadowResistance": {
+      "base": 0,
+      "effective": 0
+    },
+    "natureResistance": {
+      "base": 0,
+      "effective": 0
+    },
+    "arcaneResistance": {
+      "base": 0,
+      "effective": 0
+    },
+    "frostResistance": {
+      "base": 0,
+      "effective": 0
+    },
+    "movementSpeed": 100.0,
+    "rangedAttackPower": 54,
+    "rangedDamageMin": 11.557144,
+    "rangedDamageMax": 16.557144,
+    "expertise": 0.0,
+    "offHandExpertise": 0.0,
+    "armorPenetration": 0.0,
+    "spellHealing": 0,
+    "meleeHit": {
+      "value": 0.0,
+      "ratingBonus": 0.0,
+      "ratingNormalized": 0
+    },
+    "offHandHit": {
+      "value": 0.0,
+      "ratingBonus": 0.0,
+      "ratingNormalized": 0
+    },
+    "rangedHit": {
+      "value": 0.0,
+      "ratingBonus": 0.0,
+      "ratingNormalized": 0
+    },
+    "spellHit": {
+      "value": 0.0,
+      "ratingBonus": 0.0,
+      "ratingNormalized": 0
+    }
+  },
+  "talents": [
+    {
+      "specId": 26,
+      "specName": "Arms",
+      "spentPoints": 7,
+      "talents": [
+        {
+          "rank": 3,
+          "talentId": 135489,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132282.jpg",
+          "spellId": 12282,
+          "spellName": "Improved Heroic Strike",
+          "description": "Reduces the cost of your Heroic Strike ability by 3 Rage.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 2,
+          "talentId": 135487,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132155.jpg",
+          "spellId": 12286,
+          "spellName": "Improved Rend",
+          "description": "Increases the Bleed damage done by your Rend ability by 23%.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 2,
+          "talentId": 135486,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132337.jpg",
+          "spellId": 12285,
+          "spellName": "Improved Charge",
+          "description": "Increases the Rage generated by your Charge ability by 6.",
+          "castTime": "Passive"
+        }
+      ]
+    }
+  ],
+  "professions": {
+    "primaries": [
+      {
+        "id": 186,
+        "name": "Mining",
+        "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136248.jpg",
+        "tiers": [
+          {
+            "skillPoints": 90,
+            "maxSkillPoints": 150,
+            "tierId": 2946,
+            "tierName": "Mining",
+            "knownRecipes": [
+              {
+                "id": 1599,
+                "name": "Smelt Silver"
+              },
+              {
+                "id": 3324,
+                "name": "Smelt Copper"
+              },
+              {
+                "id": 1570,
+                "name": "Mining"
+              },
+              {
+                "id": 1600,
+                "name": "Smelt Bronze"
+              },
+              {
+                "id": 1848,
+                "name": "Smelt Tin"
+              },
+              {
+                "id": 52643,
+                "name": "Lodestone"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 164,
+        "name": "Blacksmithing",
+        "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136241.jpg",
+        "tiers": [
+          {
+            "skillPoints": 92,
+            "maxSkillPoints": 150,
+            "tierId": 2938,
+            "tierName": "Blacksmithing",
+            "knownRecipes": [
+              {
+                "id": 54212,
+                "name": "Copper Rod"
+              },
+              {
+                "id": 5338,
+                "name": "Copper Claymore"
+              },
+              {
+                "id": 4285,
+                "name": "Heavy Copper Maul"
+              },
+              {
+                "id": 1984,
+                "name": "Big Bronze Knife"
+              },
+              {
+                "id": 4390,
+                "name": "Silver Rod"
+              },
+              {
+                "id": 1855,
+                "name": "Copper Chain Boots"
+              },
+              {
+                "id": 11183,
+                "name": "Silver Skeleton Key"
+              },
+              {
+                "id": 4389,
+                "name": "Rough Bronze Boots"
+              },
+              {
+                "id": 54694,
+                "name": "Glowing Copper Boots"
+              },
+              {
+                "id": 54693,
+                "name": "Strange Copper Boots"
+              },
+              {
+                "id": 1798,
+                "name": "Rough Weightstone"
+              },
+              {
+                "id": 1635,
+                "name": "Runed Copper Bracers"
+              },
+              {
+                "id": 1652,
+                "name": "Copper Shortsword"
+              },
+              {
+                "id": 1851,
+                "name": "Thick War Axe"
+              },
+              {
+                "id": 1640,
+                "name": "Rough Bronze Cuirass"
+              },
+              {
+                "id": 1651,
+                "name": "Copper Axe"
+              },
+              {
+                "id": 1636,
+                "name": "Coarse Sharpening Stone"
+              },
+              {
+                "id": 1862,
+                "name": "Rough Bronze Shoulders"
+              },
+              {
+                "id": 1637,
+                "name": "Runed Copper Belt"
+              },
+              {
+                "id": 6636,
+                "name": "Rough Copper Vest"
+              },
+              {
+                "id": 1634,
+                "name": "Copper Bracers"
+              },
+              {
+                "id": 3972,
+                "name": "Pearl-handled Dagger"
+              },
+              {
+                "id": 1650,
+                "name": "Bronze Axe"
+              },
+              {
+                "id": 1800,
+                "name": "Coarse Weightstone"
+              },
+              {
+                "id": 1856,
+                "name": "Rough Grinding Stone"
+              },
+              {
+                "id": 1639,
+                "name": "Rough Bronze Leggings"
+              },
+              {
+                "id": 1858,
+                "name": "Runed Copper Gauntlets"
+              },
+              {
+                "id": 52645,
+                "name": "Sharpening Wheel"
+              },
+              {
+                "id": 1632,
+                "name": "Copper Chain Belt"
+              },
+              {
+                "id": 1646,
+                "name": "Copper Mace"
+              },
+              {
+                "id": 1631,
+                "name": "Rough Sharpening Stone"
+              },
+              {
+                "id": 1849,
+                "name": "Heavy Copper Broadsword"
+              },
+              {
+                "id": 1861,
+                "name": "Coarse Grinding Stone"
+              },
+              {
+                "id": 1649,
+                "name": "Bronze Mace"
+              },
+              {
+                "id": 1859,
+                "name": "Runed Copper Pants"
+              },
+              {
+                "id": 4910,
+                "name": "Copper Dagger"
+              },
+              {
+                "id": 54692,
+                "name": "Gemmed Copper Boots"
+              },
+              {
+                "id": 1850,
+                "name": "Copper Battle Axe"
+              },
+              {
+                "id": 1633,
+                "name": "Copper Chain Pants"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "secondaries": [
+      {
+        "id": 185,
+        "name": "Cooking",
+        "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133971.jpg",
+        "tiers": [
+          {
+            "skillPoints": 40,
+            "maxSkillPoints": 75,
+            "tierId": 2939,
+            "tierName": "Cooking",
+            "knownRecipes": [
+              {
+                "id": 4786,
+                "name": "Herb Baked Egg"
+              },
+              {
+                "id": 52640,
+                "name": "Basic Campfire"
+              },
+              {
+                "id": 1536,
+                "name": "Spiced Wolf Meat"
+              },
+              {
+                "id": 1535,
+                "name": "Charred Wolf Meat"
+              },
+              {
+                "id": 1537,
+                "name": "Roasted Boar Meat"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 129,
+        "name": "First Aid",
+        "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135966.jpg",
+        "tiers": [
+          {
+            "skillPoints": 72,
+            "maxSkillPoints": 150,
+            "tierId": 2942,
+            "tierName": "First Aid",
+            "knownRecipes": [
+              {
+                "id": 54192,
+                "name": "Lesser Healing Potion"
+              },
+              {
+                "id": 1839,
+                "name": "Heavy Linen Bandage"
+              },
+              {
+                "id": 52641,
+                "name": "First Aid Kit"
+              },
+              {
+                "id": 1838,
+                "name": "Linen Bandage"
+              },
+              {
+                "id": 54191,
+                "name": "Minor Healing Potion"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "reputations": [
+    {
+      "factionId": 81,
+      "factionName": "Thunder Bluff",
+      "standing": {
+        "raw": 892,
+        "value": 892,
+        "max": 3000,
+        "tier": 3,
+        "name": "Neutral"
+      }
+    },
+    {
+      "factionId": 76,
+      "factionName": "Orgrimmar",
+      "standing": {
+        "raw": 2392,
+        "value": 2392,
+        "max": 3000,
+        "tier": 3,
+        "name": "Neutral"
+      }
+    },
+    {
+      "factionId": 530,
+      "factionName": "Darkspear Trolls",
+      "standing": {
+        "raw": 2392,
+        "value": 2392,
+        "max": 3000,
+        "tier": 3,
+        "name": "Neutral"
+      }
+    },
+    {
+      "factionId": 529,
+      "factionName": "Argent Dawn",
+      "standing": {
+        "raw": 1050,
+        "value": 1050,
+        "max": 3000,
+        "tier": 3,
+        "name": "Neutral"
+      }
+    },
+    {
+      "factionId": 68,
+      "factionName": "Undercity",
+      "standing": {
+        "raw": 10230,
+        "value": 1230,
+        "max": 12000,
+        "tier": 5,
+        "name": "Honored"
+      }
+    }
+  ],
+  "media": {
+    "avatar": "https://render.worldofwarcraft.com/forever-us/character/6796/16/109585680-avatar.jpg",
+    "avatarSd": "https://render.worldofwarcraft.com/forever-us/character/6796/16/109585680-avatar-sd.jpg",
+    "fullRender": "https://render.worldofwarcraft.com/forever-us/character/6796/16/109585680-main-raw.png"
+  }
+}

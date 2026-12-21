@@ -45,11 +45,11 @@
     },
     {
       "slot": "Legs",
-      "name": "Ripped Pants",
-      "ilvl": 5,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134587.jpg",
-      "itemId": 6713,
-      "quality": "COMMON",
+      "name": "Calico Pants",
+      "ilvl": 11,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134591.jpg",
+      "itemId": 1499,
+      "quality": "POOR",
       "itemClass": {
         "id": 4,
         "name": "Armor"
@@ -204,12 +204,42 @@
       },
       "enchants": [],
       "stats": []
+    },
+    {
+      "slot": "Ranged",
+      "name": "Fire Wand",
+      "ilvl": 12,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135139.jpg",
+      "itemId": 5069,
+      "quality": "UNCOMMON",
+      "itemClass": {
+        "id": 2,
+        "name": "Weapon"
+      },
+      "itemSubclass": {
+        "id": 19,
+        "name": "Wand"
+      },
+      "enchants": [],
+      "stats": [
+        {
+          "value": 1,
+          "displayString": "+1 Fire Damage",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        }
+      ]
     }
   ],
   "achievementPoints": 0,
   "stats": {
-    "health": 238,
-    "power": 418,
+    "health": 253,
+    "power": 452,
     "powerType": {
       "id": 0,
       "name": "Mana"
@@ -220,16 +250,16 @@
       "ratingNormalized": 0
     },
     "strength": {
-      "base": 26,
-      "effective": 26
+      "base": 27,
+      "effective": 27
     },
     "agility": {
       "base": 21,
       "effective": 21
     },
     "intellect": {
-      "base": 31,
-      "effective": 32
+      "base": 32,
+      "effective": 33
     },
     "stamina": {
       "base": 29,
@@ -265,30 +295,30 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "attackPower": 16,
-    "mainHandDamageMin": 9.742857,
-    "mainHandDamageMax": 16.742857,
+    "attackPower": 17,
+    "mainHandDamageMin": 9.914286,
+    "mainHandDamageMax": 16.914286,
     "mainHandSpeed": 2.4,
-    "mainHandDps": 5.517857,
-    "offHandDamageMin": 1.6428572,
-    "offHandDamageMax": 1.6428572,
+    "mainHandDps": 5.5892854,
+    "offHandDamageMin": 1.7142859,
+    "offHandDamageMax": 1.7142859,
     "offHandSpeed": 2.0,
-    "offHandDps": 0.8214286,
+    "offHandDps": 0.8571429,
     "spellPower": 0,
     "spellPenetration": 0,
     "spellCrit": {
-      "value": 4.5544,
+      "value": 4.4225,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "manaRegen": 47.0,
+    "manaRegen": 50.0,
     "manaRegenCombat": 0.0,
     "armor": {
       "base": 1,
-      "effective": 112
+      "effective": 120
     },
     "dodge": {
-      "value": 4.505,
+      "value": 4.545,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -303,7 +333,7 @@
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 2.265,
+      "value": 4.625,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -318,12 +348,12 @@
       "ratingNormalized": 0
     },
     "spirit": {
-      "base": 37,
-      "effective": 38
+      "base": 39,
+      "effective": 40
     },
     "defense": {
-      "base": 57,
-      "effective": 57
+      "base": 63,
+      "effective": 63
     },
     "fireResistance": {
       "base": 0,
@@ -347,8 +377,8 @@
     },
     "movementSpeed": 100.0,
     "rangedAttackPower": 0,
-    "rangedDamageMin": 1.0,
-    "rangedDamageMax": 1.0,
+    "rangedDamageMin": 9.0,
+    "rangedDamageMax": 17.0,
     "expertise": 0.0,
     "offHandExpertise": 0.0,
     "armorPenetration": 0.0,
@@ -378,15 +408,15 @@
     {
       "specId": 355,
       "specName": "Affliction",
-      "spentPoints": 3,
+      "spentPoints": 4,
       "talents": [
         {
-          "rank": 3,
+          "rank": 4,
           "talentId": 135455,
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136118.jpg",
           "spellId": 17810,
           "spellName": "Improved Corruption",
-          "description": "Reduces the casting time of your Corruption spell by 1.2 sec and increases the damage it deals by 6%.",
+          "description": "Reduces the casting time of your Corruption spell by 1.6 sec and increases the damage it deals by 8%.",
           "castTime": "Passive"
         }
       ]
@@ -400,7 +430,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136248.jpg",
         "tiers": [
           {
-            "skillPoints": 75,
+            "skillPoints": 89,
             "maxSkillPoints": 150,
             "tierId": 2946,
             "tierName": "Mining",
@@ -412,6 +442,10 @@
               {
                 "id": 1570,
                 "name": "Mining"
+              },
+              {
+                "id": 1599,
+                "name": "Smelt Silver"
               },
               {
                 "id": 1600,
@@ -435,7 +469,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136243.jpg",
         "tiers": [
           {
-            "skillPoints": 74,
+            "skillPoints": 75,
             "maxSkillPoints": 75,
             "tierId": 2941,
             "tierName": "Engineering",
@@ -475,6 +509,18 @@
               {
                 "id": 2423,
                 "name": "Copper Modulator"
+              },
+              {
+                "id": 2425,
+                "name": "Coarse Blasting Powder"
+              },
+              {
+                "id": 2426,
+                "name": "Crafted Heavy Shot"
+              },
+              {
+                "id": 2427,
+                "name": "Coarse Dynamite"
               },
               {
                 "id": 4294,
@@ -547,7 +593,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136245.jpg",
         "tiers": [
           {
-            "skillPoints": 41,
+            "skillPoints": 42,
             "maxSkillPoints": 75,
             "tierId": 2943,
             "tierName": "Fishing",
@@ -570,7 +616,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135966.jpg",
         "tiers": [
           {
-            "skillPoints": 38,
+            "skillPoints": 52,
             "maxSkillPoints": 75,
             "tierId": 2942,
             "tierName": "First Aid",
@@ -598,8 +644,8 @@
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 3162,
-        "value": 162,
+        "raw": 3331,
+        "value": 331,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -609,8 +655,8 @@
       "factionId": 470,
       "factionName": "Ratchet",
       "standing": {
-        "raw": 600,
-        "value": 600,
+        "raw": 800,
+        "value": 800,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -620,8 +666,8 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 7620,
-        "value": 4620,
+        "raw": 8532,
+        "value": 5532,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -631,19 +677,30 @@
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 6332,
-        "value": 3332,
+        "raw": 7095,
+        "value": 4095,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
       }
     },
     {
+      "factionId": 2587,
+      "factionName": "Durotar Supply and Logistics",
+      "standing": {
+        "raw": 0,
+        "value": 0,
+        "max": 3000,
+        "tier": 3,
+        "name": "Neutral"
+      }
+    },
+    {
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 562,
-        "value": 562,
+        "raw": 806,
+        "value": 806,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"

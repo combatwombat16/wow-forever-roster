@@ -9,10 +9,10 @@
   "gear": [
     {
       "slot": "Head",
-      "name": "Taurajo Headband",
-      "ilvl": 23,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133693.jpg",
-      "itemId": 279391,
+      "name": "Hooded Cowl",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133136.jpg",
+      "itemId": 3732,
       "quality": "COMMON",
       "itemClass": {
         "id": 4,
@@ -27,24 +27,24 @@
     },
     {
       "slot": "Shoulders",
-      "name": "Talbar Mantle",
-      "ilvl": 26,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135040.jpg",
-      "itemId": 10657,
+      "name": "Tanned Shoulderpads",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135058.jpg",
+      "itemId": 270023,
       "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
         "name": "Armor"
       },
       "itemSubclass": {
-        "id": 1,
-        "name": "Cloth"
+        "id": 2,
+        "name": "Leather"
       },
       "enchants": [],
       "stats": [
         {
-          "value": 4,
-          "displayString": "+4 Intellect",
+          "value": 6,
+          "displayString": "+6 Intellect",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -54,24 +54,13 @@
           }
         },
         {
-          "value": 2,
-          "displayString": "+2 Stamina",
+          "value": 3,
+          "displayString": "+3 Strength",
           "isEquipBonus": false,
           "color": {
             "r": 255,
             "g": 255,
             "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 1,
-          "displayString": "+1 Mana Regeneration per 5 sec",
-          "isEquipBonus": true,
-          "color": {
-            "r": 0,
-            "g": 255,
-            "b": 0,
             "a": 1.0
           }
         }
@@ -80,7 +69,7 @@
     {
       "slot": "Shirt",
       "name": "Primitive Mantle",
-      "ilvl": 1,
+      "ilvl": null,
       "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133765.jpg",
       "itemId": 6134,
       "quality": "COMMON",
@@ -98,7 +87,7 @@
     {
       "slot": "Chest",
       "name": "Bandit Jerkin of Intellect",
-      "ilvl": 23,
+      "ilvl": null,
       "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135015.jpg",
       "itemId": 9782,
       "quality": "UNCOMMON",
@@ -127,10 +116,10 @@
     },
     {
       "slot": "Waist",
-      "name": "Scouting Belt of the Gorilla",
-      "ilvl": 21,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132505.jpg",
-      "itemId": 6581,
+      "name": "Beastmaster's Girdle",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132493.jpg",
+      "itemId": 5355,
       "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
@@ -143,8 +132,8 @@
       "enchants": [],
       "stats": [
         {
-          "value": 3,
-          "displayString": "+3 Intellect",
+          "value": 5,
+          "displayString": "+5 Agility",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -154,8 +143,8 @@
           }
         },
         {
-          "value": 3,
-          "displayString": "+3 Strength",
+          "value": 5,
+          "displayString": "+5 Stamina",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -168,11 +157,11 @@
     },
     {
       "slot": "Legs",
-      "name": "Superior Leggings of the Gorilla",
-      "ilvl": 28,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134582.jpg",
-      "itemId": 9808,
-      "quality": "UNCOMMON",
+      "name": "Worgpelt Leggings",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134592.jpg",
+      "itemId": 273647,
+      "quality": "RARE",
       "itemClass": {
         "id": 4,
         "name": "Armor"
@@ -184,8 +173,19 @@
       "enchants": [],
       "stats": [
         {
-          "value": 7,
-          "displayString": "+7 Intellect",
+          "value": 10,
+          "displayString": "+10 Agility",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 5,
+          "displayString": "+5 Strength",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -196,12 +196,12 @@
         },
         {
           "value": 7,
-          "displayString": "+7 Strength",
+          "displayString": "+7 Fire Resistance",
           "isEquipBonus": false,
           "color": {
-            "r": 255,
+            "r": 0,
             "g": 255,
-            "b": 255,
+            "b": 0,
             "a": 1.0
           }
         }
@@ -210,7 +210,7 @@
     {
       "slot": "Feet",
       "name": "Dervish Boots of the Falcon",
-      "ilvl": 28,
+      "ilvl": null,
       "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132537.jpg",
       "itemId": 6601,
       "quality": "UNCOMMON",
@@ -251,7 +251,7 @@
     {
       "slot": "Wrist",
       "name": "Owl Bracers",
-      "ilvl": 25,
+      "ilvl": null,
       "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132603.jpg",
       "itemId": 4796,
       "quality": "UNCOMMON",
@@ -281,7 +281,7 @@
     {
       "slot": "Hands",
       "name": "Nimble Leather Gloves",
-      "ilvl": 24,
+      "ilvl": null,
       "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132939.jpg",
       "itemId": 7285,
       "quality": "UNCOMMON",
@@ -321,10 +321,10 @@
     },
     {
       "slot": "Ring 1",
-      "name": "Deep Fathom Ring",
-      "ilvl": 24,
+      "name": "Seal of Sylvanas",
+      "ilvl": null,
       "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133357.jpg",
-      "itemId": 6463,
+      "itemId": 6414,
       "quality": "RARE",
       "itemClass": {
         "id": 4,
@@ -337,8 +337,8 @@
       "enchants": [],
       "stats": [
         {
-          "value": 3,
-          "displayString": "+3 Stamina",
+          "value": 8,
+          "displayString": "+8 Stamina",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -348,8 +348,8 @@
           }
         },
         {
-          "value": 2,
-          "displayString": "+2 Spell Piercing",
+          "value": 6,
+          "displayString": "+6 Attack Power",
           "isEquipBonus": true,
           "color": {
             "r": 0,
@@ -362,10 +362,10 @@
     },
     {
       "slot": "Ring 2",
-      "name": "Bounty Hunter's Ring",
-      "ilvl": 20,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133343.jpg",
-      "itemId": 5351,
+      "name": "Skull Ring",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132501.jpg",
+      "itemId": 3739,
       "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
@@ -379,7 +379,7 @@
       "stats": [
         {
           "value": 3,
-          "displayString": "+3 Agility",
+          "displayString": "+3 Intellect",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -389,8 +389,8 @@
           }
         },
         {
-          "value": 1,
-          "displayString": "+1 Stamina",
+          "value": 3,
+          "displayString": "+3 Stamina",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -402,9 +402,39 @@
       ]
     },
     {
+      "slot": "Trinket 1",
+      "name": "Worgenbane Talisman",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133439.jpg",
+      "itemId": 273643,
+      "quality": "RARE",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 0,
+        "name": "Miscellaneous"
+      },
+      "enchants": [],
+      "stats": [
+        {
+          "value": 2,
+          "displayString": "+2 Mana Regeneration per 5 sec",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
       "slot": "Back",
       "name": "Wrangler's Cloak of the Gorilla",
-      "ilvl": 22,
+      "ilvl": null,
       "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133753.jpg",
       "itemId": 15333,
       "quality": "UNCOMMON",
@@ -445,7 +475,7 @@
     {
       "slot": "Main Hand",
       "name": "Hammerbone",
-      "ilvl": 24,
+      "ilvl": null,
       "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133052.jpg",
       "itemId": 270018,
       "quality": "RARE",
@@ -457,9 +487,7 @@
         "id": 5,
         "name": "Mace"
       },
-      "enchants": [
-        "Flametongue 2"
-      ],
+      "enchants": [],
       "stats": [
         {
           "value": 7,
@@ -488,7 +516,7 @@
     {
       "slot": "Ranged",
       "name": "Totem of Charged Flames",
-      "ilvl": 10,
+      "ilvl": null,
       "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134919.jpg",
       "itemId": 263412,
       "quality": "UNCOMMON",
@@ -512,8 +540,8 @@
   },
   "achievementPoints": 0,
   "stats": {
-    "health": 620,
-    "power": 1380,
+    "health": 775,
+    "power": 1396,
     "powerType": {
       "id": 0,
       "name": "Mana"
@@ -524,23 +552,23 @@
       "ratingNormalized": 0
     },
     "strength": {
-      "base": 43,
+      "base": 45,
       "effective": 63
     },
     "agility": {
-      "base": 32,
-      "effective": 44
+      "base": 33,
+      "effective": 57
     },
     "intellect": {
-      "base": 38,
-      "effective": 77
+      "base": 40,
+      "effective": 74
     },
     "stamina": {
-      "base": 46,
-      "effective": 56
+      "base": 48,
+      "effective": 68
     },
     "meleeCrit": {
-      "value": 10.7724,
+      "value": 11.8351,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -569,30 +597,30 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "attackPower": 233,
-    "mainHandDamageMin": 111.585724,
-    "mainHandDamageMax": 140.58572,
+    "attackPower": 240,
+    "mainHandDamageMin": 113.28572,
+    "mainHandDamageMax": 142.28572,
     "mainHandSpeed": 3.4,
-    "mainHandDps": 37.084034,
-    "offHandDamageMin": 17.142859,
-    "offHandDamageMax": 17.142859,
+    "mainHandDps": 37.584034,
+    "offHandDamageMin": 17.642859,
+    "offHandDamageMax": 17.642859,
     "offHandSpeed": 2.0,
-    "offHandDps": 8.571429,
+    "offHandDps": 8.821429,
     "spellPower": 0,
-    "spellPenetration": 2,
+    "spellPenetration": 0,
     "spellCrit": {
-      "value": 10.549399,
+      "value": 10.2378,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "manaRegen": 68.0,
-    "manaRegenCombat": 1.0,
+    "manaRegen": 70.0,
+    "manaRegenCombat": 2.0,
     "armor": {
       "base": 0,
-      "effective": 521
+      "effective": 600
     },
     "dodge": {
-      "value": 5.7324004,
+      "value": 6.7150993,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -602,12 +630,12 @@
       "ratingNormalized": 0
     },
     "block": {
-      "value": 4.76,
+      "value": 4.64,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 8.0124,
+      "value": 9.435101,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -622,16 +650,16 @@
       "ratingNormalized": 0
     },
     "spirit": {
-      "base": 48,
-      "effective": 58
+      "base": 50,
+      "effective": 60
     },
     "defense": {
-      "base": 119,
-      "effective": 119
+      "base": 126,
+      "effective": 126
     },
     "fireResistance": {
-      "base": 0,
-      "effective": 0
+      "base": 7,
+      "effective": 7
     },
     "shadowResistance": {
       "base": 0,
@@ -650,9 +678,9 @@
       "effective": 0
     },
     "movementSpeed": 100.0,
-    "rangedAttackPower": 0,
-    "rangedDamageMin": 1.0,
-    "rangedDamageMax": 1.0,
+    "rangedAttackPower": 6,
+    "rangedDamageMin": 2.457143,
+    "rangedDamageMax": 2.457143,
     "expertise": 0.0,
     "offHandExpertise": 0.0,
     "armorPenetration": 0.0,
@@ -682,7 +710,7 @@
     {
       "specId": 373,
       "specName": "Enhancement",
-      "spentPoints": 16,
+      "spentPoints": 18,
       "talents": [
         {
           "rank": 5,
@@ -737,6 +765,15 @@
           "spellName": "Stormstrike",
           "description": "Instantly strike for 100% weapon damage and increase the damage you deal to the target with your next Lightning Bolt, Chain Lightning, or Earth Shock spell by 20% for 12 sec.",
           "castTime": "Instant"
+        },
+        {
+          "rank": 2,
+          "talentId": 134213,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136095.jpg",
+          "spellId": 16262,
+          "spellName": "Improved Ghost Wolf",
+          "description": "Reduces the cast time of your Ghost Wolf spell by 3.0 sec, and Ghost Wolf may be used indoors.",
+          "castTime": "Passive"
         }
       ]
     }
@@ -749,7 +786,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136240.jpg",
         "tiers": [
           {
-            "skillPoints": 151,
+            "skillPoints": 225,
             "maxSkillPoints": 225,
             "tierId": 2937,
             "tierName": "Alchemy",
@@ -779,6 +816,18 @@
                 "name": "Elixir of Minor Agility"
               },
               {
+                "id": 1931,
+                "name": "Lesser Invisibility Potion"
+              },
+              {
+                "id": 1933,
+                "name": "Elixir of Lesser Fortitude"
+              },
+              {
+                "id": 1935,
+                "name": "Mana Potion"
+              },
+              {
                 "id": 1378,
                 "name": "Elixir of Minor Strength"
               },
@@ -795,6 +844,10 @@
                 "name": "Elixir of Minor Fortitude"
               },
               {
+                "id": 5997,
+                "name": "Elixir of Agility"
+              },
+              {
                 "id": 4393,
                 "name": "Blackmouth Oil"
               },
@@ -809,6 +862,10 @@
               {
                 "id": 4396,
                 "name": "Elixir of Fire Power"
+              },
+              {
+                "id": 4004,
+                "name": "Free Action Potion"
               },
               {
                 "id": 4176,
@@ -835,6 +892,10 @@
                 "name": "Sulfuric Acid"
               },
               {
+                "id": 54547,
+                "name": "Lesser Mageblood Elixir"
+              },
+              {
                 "id": 54210,
                 "name": "Minor Arcane Elixir"
               },
@@ -852,8 +913,8 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136246.jpg",
         "tiers": [
           {
-            "skillPoints": 142,
-            "maxSkillPoints": 150,
+            "skillPoints": 160,
+            "maxSkillPoints": 225,
             "tierId": 2944,
             "tierName": "Herbalism",
             "knownRecipes": [
@@ -862,7 +923,11 @@
                 "name": "Herbalism"
               },
               {
-                "id": 54115,
+                "id": 2041,
+                "name": "Herbalism"
+              },
+              {
+                "id": 54116,
                 "name": "Herbalism"
               },
               {
@@ -939,14 +1004,46 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135966.jpg",
         "tiers": [
           {
-            "skillPoints": 1,
-            "maxSkillPoints": 75,
+            "skillPoints": 112,
+            "maxSkillPoints": 150,
             "tierId": 2942,
             "tierName": "First Aid",
             "knownRecipes": [
               {
+                "id": 4417,
+                "name": "Anti-Venom"
+              },
+              {
                 "id": 1838,
                 "name": "Linen Bandage"
+              },
+              {
+                "id": 1839,
+                "name": "Heavy Linen Bandage"
+              },
+              {
+                "id": 1840,
+                "name": "Wool Bandage"
+              },
+              {
+                "id": 52641,
+                "name": "First Aid Kit"
+              },
+              {
+                "id": 54191,
+                "name": "Minor Healing Potion"
+              },
+              {
+                "id": 54192,
+                "name": "Lesser Healing Potion"
+              },
+              {
+                "id": 54193,
+                "name": "Healing Potion"
+              },
+              {
+                "id": 55747,
+                "name": "Simple Poultice"
               }
             ]
           }
@@ -967,11 +1064,22 @@
       }
     },
     {
+      "factionId": 510,
+      "factionName": "The Defilers",
+      "standing": {
+        "raw": 0,
+        "value": 0,
+        "max": 3000,
+        "tier": 3,
+        "name": "Neutral"
+      }
+    },
+    {
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 6105,
-        "value": 3105,
+        "raw": 6642,
+        "value": 3642,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -992,8 +1100,8 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 10223,
-        "value": 1223,
+        "raw": 10536,
+        "value": 1536,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -1003,11 +1111,11 @@
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 8867,
-        "value": 5867,
-        "max": 6000,
-        "tier": 4,
-        "name": "Friendly"
+        "raw": 9180,
+        "value": 180,
+        "max": 12000,
+        "tier": 5,
+        "name": "Honored"
       }
     },
     {
@@ -1016,6 +1124,17 @@
       "standing": {
         "raw": 1459,
         "value": 1459,
+        "max": 3000,
+        "tier": 3,
+        "name": "Neutral"
+      }
+    },
+    {
+      "factionId": 2587,
+      "factionName": "Durotar Supply and Logistics",
+      "standing": {
+        "raw": 2000,
+        "value": 2000,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1036,11 +1155,11 @@
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 2901,
-        "value": 2901,
-        "max": 3000,
-        "tier": 3,
-        "name": "Neutral"
+        "raw": 3926,
+        "value": 926,
+        "max": 6000,
+        "tier": 4,
+        "name": "Friendly"
       }
     },
     {

@@ -9,11 +9,11 @@
   "gear": [
     {
       "slot": "Head",
-      "name": "Azure Silk Hood",
-      "ilvl": 29,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133131.jpg",
-      "itemId": 7048,
-      "quality": "UNCOMMON",
+      "name": "Magister Cowl",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133111.jpg",
+      "itemId": 270099,
+      "quality": "RARE",
       "itemClass": {
         "id": 4,
         "name": "Armor"
@@ -26,18 +26,18 @@
       "stats": [
         {
           "value": 8,
-          "displayString": "+8 Stamina",
-          "isEquipBonus": false,
+          "displayString": "+8 Mana Regeneration per 5 sec",
+          "isEquipBonus": true,
           "color": {
-            "r": 255,
+            "r": 0,
             "g": 255,
-            "b": 255,
+            "b": 0,
             "a": 1.0
           }
         },
         {
-          "value": 10,
-          "displayString": "+10 Frost Damage",
+          "value": 18,
+          "displayString": "+18 Spell Power",
           "isEquipBonus": true,
           "color": {
             "r": 0,
@@ -50,10 +50,10 @@
     },
     {
       "slot": "Neck",
-      "name": "Snake Eye Kaleidoscope",
-      "ilvl": 22,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133884.jpg",
-      "itemId": 273088,
+      "name": "Triune Amulet",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133276.jpg",
+      "itemId": 7722,
       "quality": "RARE",
       "itemClass": {
         "id": 4,
@@ -66,8 +66,8 @@
       "enchants": [],
       "stats": [
         {
-          "value": 1,
-          "displayString": "+1 Intellect",
+          "value": 7,
+          "displayString": "+7 Stamina",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -77,42 +77,9 @@
           }
         },
         {
-          "value": 1,
-          "displayString": "+1 Agility",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 1,
-          "displayString": "+1 Strength",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 1,
-          "displayString": "+1 Stamina",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": null,
-          "displayString": "+1 to All Resistances",
-          "isEquipBonus": false,
+          "value": 8,
+          "displayString": "+8 Spell Power",
+          "isEquipBonus": true,
           "color": {
             "r": 0,
             "g": 255,
@@ -121,63 +88,8 @@
           }
         },
         {
-          "value": 1,
-          "displayString": "+1 Fire Resistance",
-          "isEquipBonus": false,
-          "color": {
-            "r": 0,
-            "g": 255,
-            "b": 0,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 1,
-          "displayString": "+1 Frost Resistance",
-          "isEquipBonus": false,
-          "color": {
-            "r": 0,
-            "g": 255,
-            "b": 0,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 1,
-          "displayString": "+1 Shadow Resistance",
-          "isEquipBonus": false,
-          "color": {
-            "r": 0,
-            "g": 255,
-            "b": 0,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 1,
-          "displayString": "+1 Nature Resistance",
-          "isEquipBonus": false,
-          "color": {
-            "r": 0,
-            "g": 255,
-            "b": 0,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 1,
-          "displayString": "+1 Arcane Resistance",
-          "isEquipBonus": false,
-          "color": {
-            "r": 0,
-            "g": 255,
-            "b": 0,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 1,
-          "displayString": "+1 Spirit",
+          "value": 7,
+          "displayString": "+7 Spirit",
           "isEquipBonus": true,
           "color": {
             "r": 0,
@@ -190,10 +102,10 @@
     },
     {
       "slot": "Shoulders",
-      "name": "Berylline Pads",
-      "ilvl": 36,
+      "name": "Bloodmage Mantle",
+      "ilvl": null,
       "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135036.jpg",
-      "itemId": 4197,
+      "itemId": 7684,
       "quality": "RARE",
       "itemClass": {
         "id": 4,
@@ -206,8 +118,8 @@
       "enchants": [],
       "stats": [
         {
-          "value": 10,
-          "displayString": "+10 Intellect",
+          "value": 9,
+          "displayString": "+9 Intellect",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -217,19 +129,19 @@
           }
         },
         {
-          "value": 5,
-          "displayString": "+5 Stamina",
-          "isEquipBonus": false,
+          "value": 9,
+          "displayString": "+9 Spell Power",
+          "isEquipBonus": true,
           "color": {
-            "r": 255,
+            "r": 0,
             "g": 255,
-            "b": 255,
+            "b": 0,
             "a": 1.0
           }
         },
         {
-          "value": 7,
-          "displayString": "+7 Spell Power",
+          "value": 9,
+          "displayString": "+9 Health Per 5 Sec.",
           "isEquipBonus": true,
           "color": {
             "r": 0,
@@ -243,7 +155,7 @@
     {
       "slot": "Shirt",
       "name": "Neophyte's Shirt",
-      "ilvl": 1,
+      "ilvl": null,
       "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135005.jpg",
       "itemId": 53,
       "quality": "COMMON",
@@ -260,10 +172,75 @@
     },
     {
       "slot": "Chest",
-      "name": "Robe of the Moccasin",
-      "ilvl": 22,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132677.jpg",
-      "itemId": 6465,
+      "name": "Civinad Robes",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132659.jpg",
+      "itemId": 9623,
+      "quality": "RARE",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 1,
+        "name": "Cloth"
+      },
+      "enchants": [
+        "Enchanted: Intellect +8"
+      ],
+      "stats": [
+        {
+          "value": 7,
+          "displayString": "+7 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 9,
+          "displayString": "+9 Spell Damage",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 26,
+          "displayString": "+26 Spell Healing",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 12,
+          "displayString": "+12 Spirit",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "slot": "Waist",
+      "name": "Deeproar Cord",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132513.jpg",
+      "itemId": 280011,
       "quality": "RARE",
       "itemClass": {
         "id": 4,
@@ -276,8 +253,616 @@
       "enchants": [],
       "stats": [
         {
-          "value": 3,
-          "displayString": "+3 Strength",
+          "value": 12,
+          "displayString": "+12 Intellect",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 14,
+          "displayString": "+14 Critical Strike",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 14,
+          "displayString": "+14 Spirit",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "slot": "Legs",
+      "name": "Senior Designer's Pantaloons",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134589.jpg",
+      "itemId": 11841,
+      "quality": "RARE",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 1,
+        "name": "Cloth"
+      },
+      "enchants": [],
+      "stats": [
+        {
+          "value": 7,
+          "displayString": "+7 Intellect",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 8,
+          "displayString": "+8 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 12,
+          "displayString": "+12 Spell Damage",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 37,
+          "displayString": "+37 Spell Healing",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 18,
+          "displayString": "+18 Spirit",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "slot": "Feet",
+      "name": "Omnicast Boots",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132539.jpg",
+      "itemId": 11822,
+      "quality": "RARE",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 1,
+        "name": "Cloth"
+      },
+      "enchants": [],
+      "stats": [
+        {
+          "value": 12,
+          "displayString": "+12 Intellect",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 8,
+          "displayString": "+8 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 20,
+          "displayString": "+20 Spell Power",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "slot": "Wrist",
+      "name": "Runecloth Cuffs",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132612.jpg",
+      "itemId": 254123,
+      "quality": "UNCOMMON",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 1,
+        "name": "Cloth"
+      },
+      "enchants": [
+        "Enchanted: Intellect +5"
+      ],
+      "stats": [
+        {
+          "value": 10,
+          "displayString": "+10 Intellect",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 11,
+          "displayString": "+11 Spell Power",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "slot": "Hands",
+      "name": "Earth Warder's Gloves",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132958.jpg",
+      "itemId": 21318,
+      "quality": "UNCOMMON",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 1,
+        "name": "Cloth"
+      },
+      "enchants": [
+        "Enchanted: Haste +1%"
+      ],
+      "stats": [
+        {
+          "value": 22,
+          "displayString": "+22 Spell Power",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "slot": "Ring 1",
+      "name": "Ring of Nature's Cycles",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133353.jpg",
+      "itemId": 275740,
+      "quality": "RARE",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 0,
+        "name": "Miscellaneous"
+      },
+      "enchants": [],
+      "stats": [
+        {
+          "value": 7,
+          "displayString": "+7 Spell Damage",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 20,
+          "displayString": "+20 Spell Healing",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 9,
+          "displayString": "+9 Health Per 5 Sec.",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 14,
+          "displayString": "+14 Spirit",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "slot": "Ring 2",
+      "name": "Jereman's Bauble",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133358.jpg",
+      "itemId": 275738,
+      "quality": "RARE",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 0,
+        "name": "Miscellaneous"
+      },
+      "enchants": [],
+      "stats": [
+        {
+          "value": 11,
+          "displayString": "+11 Intellect",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 15,
+          "displayString": "+15 Spell Power",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 7,
+          "displayString": "+7 Spirit",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "slot": "Trinket 1",
+      "name": "Blessed Prayer Beads",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133298.jpg",
+      "itemId": 19990,
+      "quality": "RARE",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 0,
+        "name": "Miscellaneous"
+      },
+      "enchants": [],
+      "stats": [
+        {
+          "value": 4,
+          "displayString": "+4 Spell Damage",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 11,
+          "displayString": "+11 Spell Healing",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 7,
+          "displayString": "+7 Shadow Resistance",
+          "isEquipBonus": false,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "slot": "Trinket 2",
+      "name": "Theka's Last Breath",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134457.jpg",
+      "itemId": 274641,
+      "quality": "RARE",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 0,
+        "name": "Miscellaneous"
+      },
+      "enchants": [],
+      "stats": [
+        {
+          "value": 6,
+          "displayString": "+6 Mana Regeneration per 5 sec",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "slot": "Back",
+      "name": "Deep Woodlands Cloak",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133769.jpg",
+      "itemId": 19121,
+      "quality": "RARE",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 1,
+        "name": "Cloth"
+      },
+      "enchants": [
+        "Enchanted: +3 All Resistances"
+      ],
+      "stats": [
+        {
+          "value": 9,
+          "displayString": "+9 Intellect",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 6,
+          "displayString": "+6 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 12,
+          "displayString": "+12 Spell Power",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "slot": "Main Hand",
+      "name": "Elderwild Construction Hammer",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133045.jpg",
+      "itemId": 281586,
+      "quality": "RARE",
+      "itemClass": {
+        "id": 2,
+        "name": "Weapon"
+      },
+      "itemSubclass": {
+        "id": 4,
+        "name": "Mace"
+      },
+      "enchants": [],
+      "stats": [
+        {
+          "value": 10,
+          "displayString": "+10 Intellect",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 8,
+          "displayString": "+8 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 4,
+          "displayString": "+4 Spirit",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "slot": "Off Hand",
+      "name": "Faintly Glowing Orb",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134333.jpg",
+      "itemId": 279912,
+      "quality": "RARE",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 0,
+        "name": "Miscellaneous"
+      },
+      "enchants": [],
+      "stats": [
+        {
+          "value": 13,
+          "displayString": "+13 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 11,
+          "displayString": "+11 Spell Power",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 8,
+          "displayString": "+8 Spirit",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "slot": "Ranged",
+      "name": "Wand of Eternal Light",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135464.jpg",
+      "itemId": 22254,
+      "quality": "RARE",
+      "itemClass": {
+        "id": 2,
+        "name": "Weapon"
+      },
+      "itemSubclass": {
+        "id": 19,
+        "name": "Wand"
+      },
+      "enchants": [],
+      "stats": [
+        {
+          "value": 6,
+          "displayString": "+6 Intellect",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -309,458 +894,8 @@
           }
         },
         {
-          "value": 10,
-          "displayString": "+10 Spirit",
-          "isEquipBonus": true,
-          "color": {
-            "r": 0,
-            "g": 255,
-            "b": 0,
-            "a": 1.0
-          }
-        }
-      ]
-    },
-    {
-      "slot": "Waist",
-      "name": "Warsong Sash",
-      "ilvl": 27,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132491.jpg",
-      "itemId": 16975,
-      "quality": "RARE",
-      "itemClass": {
-        "id": 4,
-        "name": "Armor"
-      },
-      "itemSubclass": {
-        "id": 1,
-        "name": "Cloth"
-      },
-      "enchants": [],
-      "stats": [
-        {
-          "value": 4,
-          "displayString": "+4 Stamina",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 11,
-          "displayString": "+11 Spell Power",
-          "isEquipBonus": true,
-          "color": {
-            "r": 0,
-            "g": 255,
-            "b": 0,
-            "a": 1.0
-          }
-        }
-      ]
-    },
-    {
-      "slot": "Legs",
-      "name": "Durable Pants of the Channeler",
-      "ilvl": 33,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134589.jpg",
-      "itemId": 9825,
-      "quality": "UNCOMMON",
-      "itemClass": {
-        "id": 4,
-        "name": "Armor"
-      },
-      "itemSubclass": {
-        "id": 1,
-        "name": "Cloth"
-      },
-      "enchants": [],
-      "stats": [
-        {
-          "value": 9,
-          "displayString": "+9 Stamina",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 5,
-          "displayString": "+5 Spell Power",
-          "isEquipBonus": true,
-          "color": {
-            "r": 0,
-            "g": 255,
-            "b": 0,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 5,
-          "displayString": "+5 Spirit",
-          "isEquipBonus": true,
-          "color": {
-            "r": 0,
-            "g": 255,
-            "b": 0,
-            "a": 1.0
-          }
-        }
-      ]
-    },
-    {
-      "slot": "Feet",
-      "name": "Thistlefur Sandals of the Channeler",
-      "ilvl": 32,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132538.jpg",
-      "itemId": 14196,
-      "quality": "UNCOMMON",
-      "itemClass": {
-        "id": 4,
-        "name": "Armor"
-      },
-      "itemSubclass": {
-        "id": 1,
-        "name": "Cloth"
-      },
-      "enchants": [],
-      "stats": [
-        {
-          "value": 7,
-          "displayString": "+7 Stamina",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 3,
-          "displayString": "+3 Spell Power",
-          "isEquipBonus": true,
-          "color": {
-            "r": 0,
-            "g": 255,
-            "b": 0,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 4,
-          "displayString": "+4 Spirit",
-          "isEquipBonus": true,
-          "color": {
-            "r": 0,
-            "g": 255,
-            "b": 0,
-            "a": 1.0
-          }
-        }
-      ]
-    },
-    {
-      "slot": "Wrist",
-      "name": "Knife-Polishing Rag",
-      "ilvl": 33,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132609.jpg",
-      "itemId": 271740,
-      "quality": "UNCOMMON",
-      "itemClass": {
-        "id": 4,
-        "name": "Armor"
-      },
-      "itemSubclass": {
-        "id": 1,
-        "name": "Cloth"
-      },
-      "enchants": [],
-      "stats": [
-        {
-          "value": 6,
-          "displayString": "+6 Spell Power",
-          "isEquipBonus": true,
-          "color": {
-            "r": 0,
-            "g": 255,
-            "b": 0,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 4,
-          "displayString": "+4 Spirit",
-          "isEquipBonus": true,
-          "color": {
-            "r": 0,
-            "g": 255,
-            "b": 0,
-            "a": 1.0
-          }
-        }
-      ]
-    },
-    {
-      "slot": "Hands",
-      "name": "Thistlefur Gloves of the Elder",
-      "ilvl": 33,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132940.jpg",
-      "itemId": 14199,
-      "quality": "UNCOMMON",
-      "itemClass": {
-        "id": 4,
-        "name": "Armor"
-      },
-      "itemSubclass": {
-        "id": 1,
-        "name": "Cloth"
-      },
-      "enchants": [],
-      "stats": [
-        {
-          "value": 7,
-          "displayString": "+7 Intellect",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 3,
-          "displayString": "+3 Spell Power",
-          "isEquipBonus": true,
-          "color": {
-            "r": 0,
-            "g": 255,
-            "b": 0,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 4,
-          "displayString": "+4 Spirit",
-          "isEquipBonus": true,
-          "color": {
-            "r": 0,
-            "g": 255,
-            "b": 0,
-            "a": 1.0
-          }
-        }
-      ]
-    },
-    {
-      "slot": "Ring 1",
-      "name": "Totemic Clan Ring",
-      "ilvl": 25,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134413.jpg",
-      "itemId": 5313,
-      "quality": "UNCOMMON",
-      "itemClass": {
-        "id": 4,
-        "name": "Armor"
-      },
-      "itemSubclass": {
-        "id": 0,
-        "name": "Miscellaneous"
-      },
-      "enchants": [],
-      "stats": [
-        {
-          "value": 3,
-          "displayString": "+3 Intellect",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 3,
-          "displayString": "+3 Spirit",
-          "isEquipBonus": true,
-          "color": {
-            "r": 0,
-            "g": 255,
-            "b": 0,
-            "a": 1.0
-          }
-        }
-      ]
-    },
-    {
-      "slot": "Ring 2",
-      "name": "Snake Hoop",
-      "ilvl": 32,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133348.jpg",
-      "itemId": 6750,
-      "quality": "UNCOMMON",
-      "itemClass": {
-        "id": 4,
-        "name": "Armor"
-      },
-      "itemSubclass": {
-        "id": 0,
-        "name": "Miscellaneous"
-      },
-      "enchants": [],
-      "stats": [
-        {
-          "value": 5,
-          "displayString": "+5 Intellect",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 6,
-          "displayString": "+6 Spell Power",
-          "isEquipBonus": true,
-          "color": {
-            "r": 0,
-            "g": 255,
-            "b": 0,
-            "a": 1.0
-          }
-        }
-      ]
-    },
-    {
-      "slot": "Trinket 1",
-      "name": "Satchel of Potions",
-      "ilvl": 33,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133633.jpg",
-      "itemId": 280766,
-      "quality": "UNCOMMON",
-      "itemClass": {
-        "id": 4,
-        "name": "Armor"
-      },
-      "itemSubclass": {
-        "id": 0,
-        "name": "Miscellaneous"
-      },
-      "enchants": [],
-      "stats": []
-    },
-    {
-      "slot": "Back",
-      "name": "Thornweaver Drape",
-      "ilvl": 30,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133763.jpg",
-      "itemId": 274149,
-      "quality": "RARE",
-      "itemClass": {
-        "id": 4,
-        "name": "Armor"
-      },
-      "itemSubclass": {
-        "id": 1,
-        "name": "Cloth"
-      },
-      "enchants": [],
-      "stats": [
-        {
-          "value": 7,
-          "displayString": "+7 Spell Power",
-          "isEquipBonus": true,
-          "color": {
-            "r": 0,
-            "g": 255,
-            "b": 0,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 6,
-          "displayString": "+6 Spirit",
-          "isEquipBonus": true,
-          "color": {
-            "r": 0,
-            "g": 255,
-            "b": 0,
-            "a": 1.0
-          }
-        }
-      ]
-    },
-    {
-      "slot": "Main Hand",
-      "name": "Death Prophet Spine",
-      "ilvl": 31,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135154.jpg",
-      "itemId": 274158,
-      "quality": "RARE",
-      "itemClass": {
-        "id": 2,
-        "name": "Weapon"
-      },
-      "itemSubclass": {
-        "id": 10,
-        "name": "Staff"
-      },
-      "enchants": [],
-      "stats": [
-        {
-          "value": 11,
-          "displayString": "+11 Stamina",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 5,
-          "displayString": "+5 Mana Regeneration per 5 sec",
-          "isEquipBonus": true,
-          "color": {
-            "r": 0,
-            "g": 255,
-            "b": 0,
-            "a": 1.0
-          }
-        }
-      ]
-    },
-    {
-      "slot": "Ranged",
-      "name": "Thunderwood",
-      "ilvl": 27,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135139.jpg",
-      "itemId": 13062,
-      "quality": "RARE",
-      "itemClass": {
-        "id": 2,
-        "name": "Weapon"
-      },
-      "itemSubclass": {
-        "id": 19,
-        "name": "Wand"
-      },
-      "enchants": [],
-      "stats": [
-        {
-          "value": 6,
-          "displayString": "+6 Spell Power",
+          "value": 2,
+          "displayString": "+2 Mana Regeneration per 5 sec",
           "isEquipBonus": true,
           "color": {
             "r": 0,
@@ -780,8 +915,8 @@
   },
   "achievementPoints": 0,
   "stats": {
-    "health": 1127,
-    "power": 2026,
+    "health": 2737,
+    "power": 4666,
     "powerType": {
       "id": 0,
       "name": "Mana"
@@ -792,28 +927,28 @@
       "ratingNormalized": 0
     },
     "strength": {
-      "base": 26,
-      "effective": 30
+      "base": 34,
+      "effective": 34
     },
     "agility": {
-      "base": 28,
-      "effective": 29
+      "base": 38,
+      "effective": 38
     },
     "intellect": {
-      "base": 67,
-      "effective": 102
+      "base": 118,
+      "effective": 238
     },
     "stamina": {
-      "base": 35,
-      "effective": 80
+      "base": 51,
+      "effective": 108
     },
     "meleeCrit": {
-      "value": 1.2543002,
-      "ratingBonus": 0.0,
-      "ratingNormalized": 0
+      "value": 1.0,
+      "ratingBonus": 1.0,
+      "ratingNormalized": 14
     },
     "meleeHaste": {
-      "value": 0.0,
+      "value": 0.99999905,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -837,30 +972,30 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "attackPower": 20,
-    "mainHandDamageMin": 46.0,
-    "mainHandDamageMax": 68.0,
-    "mainHandSpeed": 2.8,
-    "mainHandDps": 20.357143,
-    "offHandDamageMin": 1.9285716,
-    "offHandDamageMax": 1.9285716,
-    "offHandSpeed": 2.0,
-    "offHandDps": 0.9642858,
-    "spellPower": 91,
+    "attackPower": 24,
+    "mainHandDamageMin": 48.11429,
+    "mainHandDamageMax": 86.11429,
+    "mainHandSpeed": 2.376,
+    "mainHandDps": 28.246756,
+    "offHandDamageMin": 0.0,
+    "offHandDamageMax": 0.0,
+    "offHandSpeed": 1.98,
+    "offHandDps": 0.0,
+    "spellPower": 246,
     "spellPenetration": 0,
     "spellCrit": {
-      "value": 3.9926,
-      "ratingBonus": 0.0,
-      "ratingNormalized": 0
+      "value": 5.7984004,
+      "ratingBonus": 1.0,
+      "ratingNormalized": 14
     },
-    "manaRegen": 107.0,
-    "manaRegenCombat": 5.0,
+    "manaRegen": 181.0,
+    "manaRegenCombat": 98.0,
     "armor": {
       "base": 0,
-      "effective": 338
+      "effective": 518
     },
     "dodge": {
-      "value": 4.7742996,
+      "value": 4.74,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -875,56 +1010,56 @@
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 4.8943,
-      "ratingBonus": 0.0,
-      "ratingNormalized": 0
+      "value": 5.7,
+      "ratingBonus": 1.0,
+      "ratingNormalized": 14
     },
     "rangedHaste": {
-      "value": 0.0,
+      "value": 0.99999905,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "spellHaste": {
-      "value": 0.0,
+      "value": 0.99999905,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "spirit": {
-      "base": 77,
-      "effective": 114
+      "base": 130,
+      "effective": 214
     },
     "defense": {
-      "base": 171,
-      "effective": 171
+      "base": 296,
+      "effective": 296
     },
     "fireResistance": {
-      "base": 1,
-      "effective": 1
+      "base": 3,
+      "effective": 3
     },
     "shadowResistance": {
-      "base": 1,
-      "effective": 1
+      "base": 10,
+      "effective": 10
     },
     "natureResistance": {
-      "base": 1,
-      "effective": 1
+      "base": 3,
+      "effective": 3
     },
     "arcaneResistance": {
-      "base": 1,
-      "effective": 1
+      "base": 3,
+      "effective": 3
     },
     "frostResistance": {
-      "base": 1,
-      "effective": 1
+      "base": 3,
+      "effective": 3
     },
     "movementSpeed": 100.0,
     "rangedAttackPower": 0,
-    "rangedDamageMin": 45.0,
-    "rangedDamageMax": 83.75,
+    "rangedDamageMin": 58.0,
+    "rangedDamageMax": 109.0,
     "expertise": 0.0,
     "offHandExpertise": 0.0,
     "armorPenetration": 0.0,
-    "spellHealing": 97,
+    "spellHealing": 350,
     "meleeHit": {
       "value": 0.0,
       "ratingBonus": 0.0,
@@ -950,17 +1085,8 @@
     {
       "specId": 613,
       "specName": "Discipline",
-      "spentPoints": 13,
+      "spentPoints": 14,
       "talents": [
-        {
-          "rank": 2,
-          "talentId": 135380,
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135463.jpg",
-          "spellId": 14524,
-          "spellName": "Wand Specialization",
-          "description": "Increases your damage with Wands by 25%.",
-          "castTime": "Passive"
-        },
         {
           "rank": 5,
           "talentId": 135379,
@@ -987,30 +1113,55 @@
           "spellName": "Inner Focus",
           "description": "When activated, reduces the Mana cost of your next spell by 100% and increases its critical effect chance by 25% if it is a non-periodic spell and capable of a critical effect.",
           "castTime": "Instant"
+        },
+        {
+          "rank": 3,
+          "talentId": 135373,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136090.jpg",
+          "spellId": 14521,
+          "spellName": "Meditation",
+          "description": "Allows 50% of your Mana regeneration to continue while casting.",
+          "castTime": "Passive"
+        }
+      ]
+    },
+    {
+      "specId": 56,
+      "specName": "Holy",
+      "spentPoints": 3,
+      "talents": [
+        {
+          "rank": 3,
+          "talentId": 135397,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135918.jpg",
+          "spellId": 14913,
+          "spellName": "Twilight Focus",
+          "description": "Gives your spells a 70% chance to not lose casting time when you take damage.",
+          "castTime": "Passive"
         }
       ]
     },
     {
       "specId": 78,
       "specName": "Shadow Magic",
-      "spentPoints": 13,
+      "spentPoints": 34,
       "talents": [
         {
           "rank": 5,
-          "talentId": 135363,
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136188.jpg",
-          "spellId": 15270,
-          "spellName": "Spirit Tap",
-          "description": "Gives you a 100% chance to increase your Spirit by 100% for 15 sec after killing a non-trivial target or when an enemy afflicted by your Vampiric Embrace dies. For the duration, 50% of your Mana regeneration will continue while casting.",
+          "talentId": 142597,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136126.jpg",
+          "spellId": 15260,
+          "spellName": "Shadow Focus",
+          "description": "Improves your chance to hit with Shadow spells by 5%.",
           "castTime": "Passive"
         },
         {
-          "rank": 3,
+          "rank": 4,
           "talentId": 135361,
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136224.jpg",
           "spellId": 15273,
           "spellName": "Improved Mind Blast",
-          "description": "Reduces the cooldown of your Mind Blast spell by 1.5 sec.",
+          "description": "Reduces the cooldown of your Mind Blast spell by 2 sec.",
           "castTime": "Passive"
         },
         {
@@ -1023,12 +1174,21 @@
           "castTime": "Passive"
         },
         {
+          "rank": 2,
+          "talentId": 135359,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136130.jpg",
+          "spellId": 17322,
+          "spellName": "Shadow Reach",
+          "description": "Increases the range of your offensive Shadow spells by 20%.",
+          "castTime": "Passive"
+        },
+        {
           "rank": 1,
           "talentId": 135356,
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136208.jpg",
           "spellId": 15407,
           "spellName": "Mind Flay",
-          "description": "Assault the target's mind with Shadow energy, causing 114 Shadow damage over 3 sec  and slowing their movement speed by 50%.",
+          "description": "Assault the target's mind with Shadow energy, causing 195 Shadow damage over 3 sec  and slowing their movement speed by 50%.",
           "castTime": "Channeled"
         },
         {
@@ -1037,8 +1197,238 @@
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136213.jpg",
           "spellId": 1225139,
           "spellName": "Improved Mind Flay",
-          "description": "Each instance of damage of Mind Flay deals 20% more damage than its previous instance of damage.",
+          "description": "Each instance of damage of Mind Flay deals 35% more damage than its previous instance of damage.",
           "castTime": "Passive"
+        },
+        {
+          "rank": 5,
+          "talentId": 135353,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/463284.jpg",
+          "spellId": 1326159,
+          "spellName": "Dark Inspiration",
+          "description": "Your Mind Blast and fully channeled Mind Flay causes Dark Inspiration, increasing yours and your party's Spirit by 15% for 10 sec.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 1,
+          "talentId": 135350,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136230.jpg",
+          "spellId": 15286,
+          "spellName": "Vampiric Embrace",
+          "description": "Afflicts your target with Shadow energy that causes all party members to be healed for 10% of any Shadow spell damage you deal for 30 sec. You receive 100% increased healing on yourself from this effect.",
+          "castTime": "Instant"
+        },
+        {
+          "rank": 3,
+          "talentId": 135351,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136123.jpg",
+          "spellId": 15257,
+          "spellName": "Shadow Weaving",
+          "description": "Your Shadow damage spells have a 100% chance to increase the Shadow damage the target takes from you by 3% for 15 sec, stacking up to 5 times.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 1,
+          "talentId": 135354,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136164.jpg",
+          "spellId": 15487,
+          "spellName": "Silence",
+          "description": "Silences the target, preventing them from casting spells for 5 sec and interrupting their spellcasts for 3 sec.",
+          "castTime": "Instant"
+        },
+        {
+          "rank": 2,
+          "talentId": 135349,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/252996.jpg",
+          "spellId": 1309950,
+          "spellName": "Devouring Contagion",
+          "description": "Reduces the mana cost of your Devouring Plague by 50%.\r\n\r\nTargets that die while Devouring Plague is active spreads it, jumping to 2 nearby enemies within 10 yds for the remaining duration.\r\n",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 5,
+          "talentId": 135348,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136223.jpg",
+          "spellId": 15259,
+          "spellName": "Darkness",
+          "description": "Increases your Shadow damage done by 10%.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 1,
+          "talentId": 135347,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136200.jpg",
+          "spellId": 15473,
+          "spellName": "Shadowform",
+          "description": "Assume Shadowform, increasing your Shadow damage by 10%, reducing the Mana cost of all Shadow spells by 50%, increasing the critical strike damage bonus of your Shadow spells by 100%, and reducing Physical damage taken by you by 15%. However, you may not cast healing spells while in this form.",
+          "castTime": "Instant"
+        }
+      ]
+    },
+    {
+      "specId": 613,
+      "specName": "Discipline",
+      "spentPoints": 19,
+      "talents": [
+        {
+          "rank": 5,
+          "talentId": 135379,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135969.jpg",
+          "spellId": 1225132,
+          "spellName": "Twin Disciplines",
+          "description": "Increases the damage and healing of your instant cast spells by 5%.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 5,
+          "talentId": 135367,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136031.jpg",
+          "spellId": 18551,
+          "spellName": "Mental Strength",
+          "description": "Increases your total Intellect by 10%.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 3,
+          "talentId": 135372,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132156.jpg",
+          "spellId": 14520,
+          "spellName": "Mental Agility",
+          "description": "Reduces the mana cost of your Smite, Holy Fire, and instant cast spells by 10%.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 1,
+          "talentId": 135374,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135863.jpg",
+          "spellId": 14751,
+          "spellName": "Inner Focus",
+          "description": "When activated, reduces the Mana cost of your next spell by 100% and increases its critical effect chance by 25% if it is a non-periodic spell and capable of a critical effect.",
+          "castTime": "Instant"
+        },
+        {
+          "rank": 2,
+          "talentId": 135376,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135940.jpg",
+          "spellId": 14748,
+          "spellName": "Improved Power Word: Shield",
+          "description": "Increases the damage absorbed by your Power Word: Shield by 14%.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 3,
+          "talentId": 135373,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136090.jpg",
+          "spellId": 14521,
+          "spellName": "Meditation",
+          "description": "Allows 50% of your Mana regeneration to continue while casting.",
+          "castTime": "Passive"
+        }
+      ]
+    },
+    {
+      "specId": 56,
+      "specName": "Holy",
+      "spentPoints": 32,
+      "talents": [
+        {
+          "rank": 3,
+          "talentId": 135396,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135953.jpg",
+          "spellId": 14908,
+          "spellName": "Improved Renew",
+          "description": "Increases the amount healed by your Renew spell by 15%.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 5,
+          "talentId": 142601,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135967.jpg",
+          "spellId": 14889,
+          "spellName": "Holy Specialization",
+          "description": "Increases the critical effect chance of your Holy spells by 5%.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 5,
+          "talentId": 135393,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135971.jpg",
+          "spellId": 18530,
+          "spellName": "Divine Fury",
+          "description": "Reduces the casting time of your Smite, Holy Fire, Heal, and Greater Heal spells by 0.5 sec.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 3,
+          "talentId": 135390,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135928.jpg",
+          "spellId": 14892,
+          "spellName": "Inspiration",
+          "description": "Your non-periodic critical heals increase your target's Armor by 25% for 15 sec.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 3,
+          "talentId": 135388,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135916.jpg",
+          "spellId": 14912,
+          "spellName": "Improved Healing",
+          "description": "Reduces the Mana cost of your Lesser Heal, Heal, Greater Heal, Penance, and Prayer of Mending spells by 15%.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 1,
+          "talentId": 135386,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135883.jpg",
+          "spellId": 1328569,
+          "spellName": "Holy Binding",
+          "description": "Each time you heal a target other than yourself with Flash Heal, you are healed for 50% as much. This healing generates no threat.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 2,
+          "talentId": 135385,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134943.jpg",
+          "spellId": 1317006,
+          "spellName": "Litany of Light",
+          "description": "When you cast a healing spell, gain Mana equal to 10% of the base cost of the spell if your previous heal was a different spell.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 1,
+          "talentId": 135384,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132864.jpg",
+          "spellId": 20711,
+          "spellName": "Spirit of Redemption",
+          "description": "Upon death, the priest becomes the Spirit of Redemption for 15 sec.  The Spirit of Redemption cannot move, attack, be attacked or targeted by any spells or effects.  While in this form the priest can cast any healing spell free of cost.  When the effect ends, the priest dies.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 5,
+          "talentId": 135383,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135977.jpg",
+          "spellId": 14901,
+          "spellName": "Spiritual Guidance",
+          "description": "Increases your spell healing by up to 25% of your total Spirit and your spell damage by up to 8% of your total Spirit.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 3,
+          "talentId": 135382,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136057.jpg",
+          "spellId": 14898,
+          "spellName": "Spiritual Healing",
+          "description": "Increases the amount healed by your spells by 10%.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 1,
+          "talentId": 135381,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135944.jpg",
+          "spellId": 401859,
+          "spellName": "Prayer of Mending",
+          "description": "Places a spell on the target that heals them for 372 the next time they take damage or receive non-periodic healing. When the heal occurs, Prayer of Mending jumps to a party or raid member within 20 yards. Jumps up to 5 times and lasts 30 sec after each jump. This spell can only be placed on one target at a time per caster.",
+          "castTime": "Instant"
         }
       ]
     }
@@ -1051,110 +1441,214 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136249.jpg",
         "tiers": [
           {
-            "skillPoints": 146,
-            "maxSkillPoints": 150,
+            "skillPoints": 282,
+            "maxSkillPoints": 300,
             "tierId": 2948,
             "tierName": "Tailoring",
             "knownRecipes": [
               {
-                "id": 4409,
-                "name": "Stylish Green Shirt"
+                "id": 10397,
+                "name": "Runecloth Belt"
               },
               {
-                "id": 55423,
-                "name": "Novice Arcanist's Sash"
-              },
-              {
-                "id": 6576,
-                "name": "Simple Linen Pants"
-              },
-              {
-                "id": 2408,
-                "name": "Brown Linen Pants"
-              },
-              {
-                "id": 2409,
-                "name": "Brown Linen Shirt"
-              },
-              {
-                "id": 6579,
-                "name": "Colorful Kilt"
-              },
-              {
-                "id": 4848,
-                "name": "Linen Belt"
-              },
-              {
-                "id": 4850,
-                "name": "Azure Silk Hood"
-              },
-              {
-                "id": 2359,
-                "name": "Bolt of Linen Cloth"
-              },
-              {
-                "id": 2360,
-                "name": "Linen Cloak"
+                "id": 4873,
+                "name": "Crimson Silk Shoulders"
               },
               {
                 "id": 2367,
                 "name": "Reinforced Linen Cape"
               },
               {
-                "id": 2370,
-                "name": "Bolt of Woolen Cloth"
-              },
-              {
-                "id": 2371,
-                "name": "Woolen Cape"
-              },
-              {
                 "id": 2376,
                 "name": "Bolt of Silk Cloth"
               },
               {
-                "id": 2378,
-                "name": "Heavy Linen Gloves"
-              },
-              {
-                "id": 2385,
-                "name": "Double-stitched Woolen Shoulders"
-              },
-              {
-                "id": 4001,
-                "name": "Linen Bag"
-              },
-              {
-                "id": 4002,
-                "name": "Woolen Bag"
-              },
-              {
-                "id": 4003,
-                "name": "Small Silk Pack"
+                "id": 6615,
+                "name": "Red Mageweave Headband"
               },
               {
                 "id": 4023,
                 "name": "Green Silk Pack"
               },
               {
-                "id": 4305,
-                "name": "Red Linen Vest"
+                "id": 55452,
+                "name": "Filigreed Shadow Leggings"
               },
               {
                 "id": 52648,
                 "name": "Faction Banner"
               },
               {
+                "id": 4848,
+                "name": "Linen Belt"
+              },
+              {
+                "id": 2374,
+                "name": "Gray Woolen Robe"
+              },
+              {
+                "id": 6576,
+                "name": "Simple Linen Pants"
+              },
+              {
+                "id": 6579,
+                "name": "Colorful Kilt"
+              },
+              {
                 "id": 55436,
                 "name": "Filigreed Shining Gown"
               },
               {
-                "id": 55366,
-                "name": "Linen Reagent Bag"
+                "id": 4001,
+                "name": "Linen Bag"
+              },
+              {
+                "id": 2408,
+                "name": "Brown Linen Pants"
+              },
+              {
+                "id": 4000,
+                "name": "Green Woolen Bag"
+              },
+              {
+                "id": 2377,
+                "name": "Bolt of Mageweave"
+              },
+              {
+                "id": 10396,
+                "name": "Bolt of Runecloth"
+              },
+              {
+                "id": 2378,
+                "name": "Heavy Linen Gloves"
+              },
+              {
+                "id": 2395,
+                "name": "Azure Silk Vest"
+              },
+              {
+                "id": 4003,
+                "name": "Small Silk Pack"
+              },
+              {
+                "id": 4408,
+                "name": "Stylish Blue Shirt"
+              },
+              {
+                "id": 55423,
+                "name": "Novice Arcanist's Sash"
+              },
+              {
+                "id": 6609,
+                "name": "Red Mageweave Shoulders"
               },
               {
                 "id": 55367,
                 "name": "Woolen Reagent Bag"
+              },
+              {
+                "id": 2371,
+                "name": "Woolen Cape"
+              },
+              {
+                "id": 2360,
+                "name": "Linen Cloak"
+              },
+              {
+                "id": 4002,
+                "name": "Woolen Bag"
+              },
+              {
+                "id": 55528,
+                "name": "Gilded Gloves"
+              },
+              {
+                "id": 4305,
+                "name": "Red Linen Vest"
+              },
+              {
+                "id": 4872,
+                "name": "Crimson Silk Vest"
+              },
+              {
+                "id": 2409,
+                "name": "Brown Linen Shirt"
+              },
+              {
+                "id": 6580,
+                "name": "Black Mageweave Vest"
+              },
+              {
+                "id": 10435,
+                "name": "Runecloth Shoulders"
+              },
+              {
+                "id": 6581,
+                "name": "Black Mageweave Leggings"
+              },
+              {
+                "id": 6584,
+                "name": "Black Mageweave Gloves"
+              },
+              {
+                "id": 55449,
+                "name": "Filigreed Pristine Leggings"
+              },
+              {
+                "id": 4876,
+                "name": "Crimson Silk Pantaloons"
+              },
+              {
+                "id": 4409,
+                "name": "Stylish Green Shirt"
+              },
+              {
+                "id": 4850,
+                "name": "Azure Silk Hood"
+              },
+              {
+                "id": 2370,
+                "name": "Bolt of Woolen Cloth"
+              },
+              {
+                "id": 55484,
+                "name": "Black Slippers"
+              },
+              {
+                "id": 2385,
+                "name": "Double-stitched Woolen Shoulders"
+              },
+              {
+                "id": 2359,
+                "name": "Bolt of Linen Cloth"
+              },
+              {
+                "id": 10406,
+                "name": "Frostweave Gloves"
+              },
+              {
+                "id": 55432,
+                "name": "Filigreed Silky Gown"
+              },
+              {
+                "id": 10412,
+                "name": "Runecloth Gloves"
+              },
+              {
+                "id": 55542,
+                "name": "Runecloth Cuffs"
+              },
+              {
+                "id": 6610,
+                "name": "Red Mageweave Bag"
+              },
+              {
+                "id": 10487,
+                "name": "Mooncloth"
+              },
+              {
+                "id": 55366,
+                "name": "Linen Reagent Bag"
               }
             ]
           }
@@ -1166,50 +1660,326 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136244.jpg",
         "tiers": [
           {
-            "skillPoints": 64,
-            "maxSkillPoints": 150,
+            "skillPoints": 269,
+            "maxSkillPoints": 300,
             "tierId": 2940,
             "tierName": "Enchanting",
             "knownRecipes": [
               {
-                "id": 7999,
-                "name": "Lesser Magic Wand"
+                "id": 7660,
+                "name": "Enchant Shield - Stamina"
               },
               {
-                "id": 7316,
-                "name": "Disenchant"
+                "id": 7680,
+                "name": "Enchant Bracer - Greater Strength"
               },
               {
-                "id": 4289,
-                "name": "Enchant Bracer - Inferior Stamina"
+                "id": 7500,
+                "name": "Enchant Bracer - Lesser Intellect"
               },
               {
-                "id": 4290,
-                "name": "Enchant Chest - Inferior Stamina"
+                "id": 7661,
+                "name": "Enchant Bracer - Intellect"
               },
               {
-                "id": 4291,
-                "name": "Runed Copper Rod"
+                "id": 7662,
+                "name": "Enchant Boots - Stamina"
               },
               {
-                "id": 4292,
-                "name": "Enchant Chest - Minor Absorption"
+                "id": 7533,
+                "name": "Runed Truesilver Rod"
               },
               {
-                "id": 4293,
-                "name": "Enchant Bracer - Minor Deflect"
+                "id": 4367,
+                "name": "Enchant Weapon - Minor Striking"
               },
               {
                 "id": 52649,
                 "name": "Enchanted Lute"
               },
               {
+                "id": 7523,
+                "name": "Enchant Chest - Greater Intellect"
+              },
+              {
+                "id": 7669,
+                "name": "Enchant Boots - Minor Speed"
+              },
+              {
+                "id": 7505,
+                "name": "Enchant Boots - Lesser Agility"
+              },
+              {
+                "id": 7422,
+                "name": "Enchant Shield - Lesser Spirit"
+              },
+              {
+                "id": 7670,
+                "name": "Enchant Weapon - Fiery Weapon"
+              },
+              {
+                "id": 4365,
+                "name": "Enchant Bracer - Minor Strength"
+              },
+              {
+                "id": 7999,
+                "name": "Lesser Magic Wand"
+              },
+              {
+                "id": 7513,
+                "name": "Enchant Cloak - Fire Resistance"
+              },
+              {
+                "id": 7357,
+                "name": "Enchant 2H Weapon - Lesser Spirit"
+              },
+              {
+                "id": 7672,
+                "name": "Enchant Weapon - Demonslaying"
+              },
+              {
+                "id": 7668,
+                "name": "Enchant Gloves - Strength"
+              },
+              {
+                "id": 4362,
+                "name": "Enchant Cloak - Minor Protection"
+              },
+              {
+                "id": 9598,
+                "name": "Enchanted Thorium"
+              },
+              {
+                "id": 7659,
+                "name": "Enchant Gloves - Agility"
+              },
+              {
+                "id": 7503,
+                "name": "Enchant Shield - Lesser Stamina"
+              },
+              {
+                "id": 7532,
+                "name": "Enchant Chest - Lesser Stats"
+              },
+              {
+                "id": 7673,
+                "name": "Enchant Chest - Superior Intellect"
+              },
+              {
+                "id": 7510,
+                "name": "Enchant Bracer - Stamina"
+              },
+              {
+                "id": 4401,
+                "name": "Enchant Cloak - Lesser Fire Resistance"
+              },
+              {
+                "id": 4399,
+                "name": "Enchant Chest - Stamina"
+              },
+              {
+                "id": 4290,
+                "name": "Enchant Chest - Inferior Stamina"
+              },
+              {
+                "id": 7681,
+                "name": "Enchant Chest - Stats"
+              },
+              {
+                "id": 4368,
+                "name": "Enchant 2H Weapon - Minor Impact"
+              },
+              {
+                "id": 8002,
+                "name": "Greater Mystic Wand"
+              },
+              {
+                "id": 7496,
+                "name": "Enchant Chest - Intellect"
+              },
+              {
+                "id": 7507,
+                "name": "Enchant Bracer - Spirit"
+              },
+              {
+                "id": 4370,
+                "name": "Runed Silver Rod"
+              },
+              {
+                "id": 11375,
+                "name": "Enchant Cloak - Greater Resistance"
+              },
+              {
+                "id": 13139,
+                "name": "Lesser Wizard Oil"
+              },
+              {
+                "id": 7425,
+                "name": "Enchant Bracer - Lesser Stamina"
+              },
+              {
+                "id": 7682,
+                "name": "Enchant Weapon - Greater Striking"
+              },
+              {
+                "id": 4289,
+                "name": "Enchant Bracer - Inferior Stamina"
+              },
+              {
+                "id": 7508,
+                "name": "Enchant Boots - Lesser Stamina"
+              },
+              {
+                "id": 7678,
+                "name": "Enchant Boots - Agility"
+              },
+              {
+                "id": 7377,
+                "name": "Enchant Cloak - Lesser Protection"
+              },
+              {
+                "id": 7457,
+                "name": "Enchant Chest - Lesser Absorption"
+              },
+              {
+                "id": 4300,
+                "name": "Enchant Cloak - Minor Resistance"
+              },
+              {
                 "id": 54213,
                 "name": "Dust to Motes"
               },
               {
+                "id": 7501,
+                "name": "Enchant Chest - Minor Stats"
+              },
+              {
+                "id": 7683,
+                "name": "Enchant Bracer - Greater Stamina"
+              },
+              {
+                "id": 4292,
+                "name": "Enchant Chest - Minor Absorption"
+              },
+              {
                 "id": 54214,
                 "name": "Novice's Practice Wand"
+              },
+              {
+                "id": 4364,
+                "name": "Enchant Bracer - Minor Agility"
+              },
+              {
+                "id": 7658,
+                "name": "Enchant Cloak - Resistance"
+              },
+              {
+                "id": 7529,
+                "name": "Enchant Weapon - Striking"
+              },
+              {
+                "id": 4291,
+                "name": "Runed Copper Rod"
+              },
+              {
+                "id": 7685,
+                "name": "Enchant Gloves - Minor Haste"
+              },
+              {
+                "id": 7671,
+                "name": "Enchant Shield - Greater Spirit"
+              },
+              {
+                "id": 7521,
+                "name": "Enchant Shield - Spirit"
+              },
+              {
+                "id": 4301,
+                "name": "Enchant Bracer - Minor Stamina"
+              },
+              {
+                "id": 4402,
+                "name": "Enchant Boots - Minor Stamina"
+              },
+              {
+                "id": 7665,
+                "name": "Enchant Chest - Superior Stamina"
+              },
+              {
+                "id": 7679,
+                "name": "Enchant 2H Weapon - Greater Impact"
+              },
+              {
+                "id": 7657,
+                "name": "Enchant Cloak - Greater Defense"
+              },
+              {
+                "id": 4352,
+                "name": "Enchant Chest - Lesser Stamina"
+              },
+              {
+                "id": 7437,
+                "name": "Enchant 2H Weapon - Lesser Impact"
+              },
+              {
+                "id": 7376,
+                "name": "Enchant Cloak - Minor Agility"
+              },
+              {
+                "id": 7356,
+                "name": "Enchant Shield - Minor Stamina"
+              },
+              {
+                "id": 8000,
+                "name": "Greater Magic Wand"
+              },
+              {
+                "id": 7504,
+                "name": "Enchant Cloak - Defense"
+              },
+              {
+                "id": 7502,
+                "name": "Runed Golden Rod"
+              },
+              {
+                "id": 7522,
+                "name": "Enchant Bracer - Strength"
+              },
+              {
+                "id": 7436,
+                "name": "Enchant Cloak - Lesser Shadow Resistance"
+              },
+              {
+                "id": 8001,
+                "name": "Lesser Mystic Wand"
+              },
+              {
+                "id": 7316,
+                "name": "Disenchant"
+              },
+              {
+                "id": 9597,
+                "name": "Enchanted Leather"
+              },
+              {
+                "id": 7506,
+                "name": "Enchant Chest - Greater Stamina"
+              },
+              {
+                "id": 8440,
+                "name": "Smoking Heart of the Mountain"
+              },
+              {
+                "id": 7426,
+                "name": "Enchant Weapon - Lesser Striking"
+              },
+              {
+                "id": 4293,
+                "name": "Enchant Bracer - Minor Deflect"
+              },
+              {
+                "id": 7530,
+                "name": "Enchant 2H Weapon - Impact"
               }
             ]
           }
@@ -1223,22 +1993,26 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133971.jpg",
         "tiers": [
           {
-            "skillPoints": 15,
-            "maxSkillPoints": 75,
+            "skillPoints": 225,
+            "maxSkillPoints": 225,
             "tierId": 2939,
             "tierName": "Cooking",
             "knownRecipes": [
               {
-                "id": 1535,
-                "name": "Charred Wolf Meat"
+                "id": 58469,
+                "name": "Plain Ol' Paletusk"
               },
               {
-                "id": 1536,
-                "name": "Spiced Wolf Meat"
+                "id": 57200,
+                "name": "Journeyman Campfire"
               },
               {
-                "id": 1537,
-                "name": "Roasted Boar Meat"
+                "id": 1901,
+                "name": "Big Bear Steak"
+              },
+              {
+                "id": 1904,
+                "name": "Soothing Turtle Bisque"
               },
               {
                 "id": 4786,
@@ -1247,6 +2021,62 @@
               {
                 "id": 52640,
                 "name": "Basic Campfire"
+              },
+              {
+                "id": 1536,
+                "name": "Spiced Wolf Meat"
+              },
+              {
+                "id": 13375,
+                "name": "Sagefish Delight"
+              },
+              {
+                "id": 54476,
+                "name": "Triage Tea"
+              },
+              {
+                "id": 4353,
+                "name": "Brilliant Smallfish"
+              },
+              {
+                "id": 1535,
+                "name": "Charred Wolf Meat"
+              },
+              {
+                "id": 13344,
+                "name": "Smoked Sagefish"
+              },
+              {
+                "id": 1902,
+                "name": "Hot Lion Chops"
+              },
+              {
+                "id": 54475,
+                "name": "Root Tea"
+              },
+              {
+                "id": 58468,
+                "name": "Briny Seafood Stew"
+              },
+              {
+                "id": 4359,
+                "name": "Bristle Whisker Catfish"
+              },
+              {
+                "id": 54502,
+                "name": "Twice-Spiced Raptor Slice"
+              },
+              {
+                "id": 4355,
+                "name": "Longjaw Mud Snapper"
+              },
+              {
+                "id": 54504,
+                "name": "Tasty Raptor Bites"
+              },
+              {
+                "id": 1537,
+                "name": "Roasted Boar Meat"
               }
             ]
           }
@@ -1258,13 +2088,17 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136245.jpg",
         "tiers": [
           {
-            "skillPoints": 1,
-            "maxSkillPoints": 75,
+            "skillPoints": 225,
+            "maxSkillPoints": 225,
             "tierId": 2943,
             "tierName": "Fishing",
             "knownRecipes": [
               {
-                "id": 4344,
+                "id": 52639,
+                "name": "Fish Bowl"
+              },
+              {
+                "id": 4346,
                 "name": "Fishing"
               }
             ]
@@ -1283,8 +2117,8 @@
             "tierName": "First Aid",
             "knownRecipes": [
               {
-                "id": 1838,
-                "name": "Linen Bandage"
+                "id": 54192,
+                "name": "Lesser Healing Potion"
               },
               {
                 "id": 1839,
@@ -1295,12 +2129,12 @@
                 "name": "First Aid Kit"
               },
               {
-                "id": 54191,
-                "name": "Minor Healing Potion"
+                "id": 1838,
+                "name": "Linen Bandage"
               },
               {
-                "id": 54192,
-                "name": "Lesser Healing Potion"
+                "id": 54191,
+                "name": "Minor Healing Potion"
               }
             ]
           }
@@ -1310,14 +2144,25 @@
   },
   "reputations": [
     {
-      "factionId": 577,
-      "factionName": "Everlook",
+      "factionId": 909,
+      "factionName": "Darkmoon Faire",
       "standing": {
-        "raw": 2312,
-        "value": 2312,
+        "raw": 50,
+        "value": 50,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
+      }
+    },
+    {
+      "factionId": 577,
+      "factionName": "Everlook",
+      "standing": {
+        "raw": 8582,
+        "value": 5582,
+        "max": 6000,
+        "tier": 4,
+        "name": "Friendly"
       }
     },
     {
@@ -1335,41 +2180,52 @@
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 8242,
-        "value": 5242,
-        "max": 6000,
-        "tier": 4,
-        "name": "Friendly"
+        "raw": 13616,
+        "value": 4616,
+        "max": 12000,
+        "tier": 5,
+        "name": "Honored"
       }
     },
     {
       "factionId": 87,
       "factionName": "Bloodsail Buccaneers",
       "standing": {
-        "raw": -6625,
-        "value": 35375,
+        "raw": -26350,
+        "value": 15650,
         "max": 36000,
         "tier": 0,
         "name": "Hated"
       }
     },
     {
+      "factionId": 609,
+      "factionName": "Cenarion Circle",
+      "standing": {
+        "raw": 450,
+        "value": 450,
+        "max": 3000,
+        "tier": 3,
+        "name": "Neutral"
+      }
+    },
+    {
       "factionId": 470,
       "factionName": "Ratchet",
       "standing": {
-        "raw": 4111,
-        "value": 1111,
-        "max": 6000,
-        "tier": 4,
-        "name": "Friendly"
+        "raw": 10081,
+        "value": 1081,
+        "max": 12000,
+        "tier": 5,
+        "name": "Honored"
       }
     },
     {
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 9596,
-        "value": 596,
+        "raw": 16211,
+        "value": 7211,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -1379,19 +2235,30 @@
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 6876,
-        "value": 3876,
-        "max": 6000,
-        "tier": 4,
-        "name": "Friendly"
+        "raw": 12597,
+        "value": 3597,
+        "max": 12000,
+        "tier": 5,
+        "name": "Honored"
       }
     },
     {
       "factionId": 21,
       "factionName": "Booty Bay",
       "standing": {
-        "raw": 2324,
-        "value": 2324,
+        "raw": 10352,
+        "value": 1352,
+        "max": 12000,
+        "tier": 5,
+        "name": "Honored"
+      }
+    },
+    {
+      "factionId": 59,
+      "factionName": "Thorium Brotherhood",
+      "standing": {
+        "raw": 0,
+        "value": 0,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1401,8 +2268,8 @@
       "factionId": 529,
       "factionName": "Argent Dawn",
       "standing": {
-        "raw": 1050,
-        "value": 1050,
+        "raw": 2955,
+        "value": 2955,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1412,8 +2279,19 @@
       "factionId": 369,
       "factionName": "Gadgetzan",
       "standing": {
-        "raw": 2312,
-        "value": 2312,
+        "raw": 9837,
+        "value": 837,
+        "max": 12000,
+        "tier": 5,
+        "name": "Honored"
+      }
+    },
+    {
+      "factionId": 576,
+      "factionName": "Timbermaw Hold",
+      "standing": {
+        "raw": 1044,
+        "value": 1044,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1423,39 +2301,72 @@
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 15972,
-        "value": 6972,
-        "max": 12000,
-        "tier": 5,
-        "name": "Honored"
+        "raw": 21630,
+        "value": 630,
+        "max": 21000,
+        "tier": 6,
+        "name": "Revered"
+      }
+    },
+    {
+      "factionId": 2782,
+      "factionName": "Bolder'ok Clan",
+      "standing": {
+        "raw": 3861,
+        "value": 861,
+        "max": 6000,
+        "tier": 4,
+        "name": "Friendly"
       }
     },
     {
       "factionId": 2787,
       "factionName": "Earthen Ring",
       "standing": {
-        "raw": 550,
-        "value": 550,
+        "raw": 2150,
+        "value": 2150,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
       }
     },
     {
-      "factionId": 2827,
-      "factionName": "Powderfuse",
+      "factionId": 2765,
+      "factionName": "Guardians of Hyjal",
       "standing": {
-        "raw": 2312,
-        "value": 2312,
+        "raw": 650,
+        "value": 650,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
       }
+    },
+    {
+      "factionId": 2747,
+      "factionName": "Barkskin Burrow",
+      "standing": {
+        "raw": -1135,
+        "value": 1865,
+        "max": 3000,
+        "tier": 2,
+        "name": "Unfriendly"
+      }
+    },
+    {
+      "factionId": 2827,
+      "factionName": "Powderfuse",
+      "standing": {
+        "raw": 9264,
+        "value": 264,
+        "max": 12000,
+        "tier": 5,
+        "name": "Honored"
+      }
     }
   ],
   "media": {
-    "avatar": "https://render.worldofwarcraft.com/forever-us/character/1/10740225-avatar.jpg",
-    "avatarSd": "https://render.worldofwarcraft.com/forever-us/character/1/10740225-avatar-sd.jpg",
-    "fullRender": "https://render.worldofwarcraft.com/forever-us/character/1/10740225-main-raw.png"
+    "avatar": "https://render.worldofwarcraft.com/forever-us/character/6925/1/10740225-avatar.jpg",
+    "avatarSd": "https://render.worldofwarcraft.com/forever-us/character/6925/1/10740225-avatar-sd.jpg",
+    "fullRender": "https://render.worldofwarcraft.com/forever-us/character/6925/1/10740225-main-raw.png"
   }
 }

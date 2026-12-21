@@ -9,24 +9,24 @@
   "gear": [
     {
       "slot": "Head",
-      "name": "Archer's Cap of the Bandit",
-      "ilvl": 36,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133117.jpg",
-      "itemId": 9859,
+      "name": "Tough Scorpid Helm",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133122.jpg",
+      "itemId": 8208,
       "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
         "name": "Armor"
       },
       "itemSubclass": {
-        "id": 2,
-        "name": "Leather"
+        "id": 3,
+        "name": "Mail"
       },
       "enchants": [],
       "stats": [
         {
-          "value": 4,
-          "displayString": "+4 Agility",
+          "value": 14,
+          "displayString": "+14 Intellect",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -36,24 +36,13 @@
           }
         },
         {
-          "value": 10,
-          "displayString": "+10 Stamina",
+          "value": 14,
+          "displayString": "+14 Agility",
           "isEquipBonus": false,
           "color": {
             "r": 255,
             "g": 255,
             "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 11,
-          "displayString": "+11 Attack Power",
-          "isEquipBonus": true,
-          "color": {
-            "r": 0,
-            "g": 255,
-            "b": 0,
             "a": 1.0
           }
         }
@@ -61,10 +50,10 @@
     },
     {
       "slot": "Neck",
-      "name": "Greenstone Talisman of Eluding",
-      "ilvl": 35,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133288.jpg",
-      "itemId": 12029,
+      "name": "Onyx Choker of Agility",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133293.jpg",
+      "itemId": 12032,
       "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
@@ -77,8 +66,8 @@
       "enchants": [],
       "stats": [
         {
-          "value": 3,
-          "displayString": "+3 Agility",
+          "value": 11,
+          "displayString": "+11 Agility",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -91,10 +80,10 @@
     },
     {
       "slot": "Shoulders",
-      "name": "Infiltrator Shoulders of the Bandit",
-      "ilvl": 33,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135039.jpg",
-      "itemId": 7408,
+      "name": "Righteous Spaulders of the Falcon",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135044.jpg",
+      "itemId": 10075,
       "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
@@ -107,157 +96,8 @@
       "enchants": [],
       "stats": [
         {
-          "value": 3,
-          "displayString": "+3 Agility",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 7,
-          "displayString": "+7 Stamina",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 7,
-          "displayString": "+7 Attack Power",
-          "isEquipBonus": true,
-          "color": {
-            "r": 0,
-            "g": 255,
-            "b": 0,
-            "a": 1.0
-          }
-        }
-      ]
-    },
-    {
-      "slot": "Chest",
-      "name": "Scaled Leather Tunic of Power",
-      "ilvl": 33,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132725.jpg",
-      "itemId": 9835,
-      "quality": "UNCOMMON",
-      "itemClass": {
-        "id": 4,
-        "name": "Armor"
-      },
-      "itemSubclass": {
-        "id": 2,
-        "name": "Leather"
-      },
-      "enchants": [
-        "Enchanted: Attack Power +6 and Armor +24"
-      ],
-      "stats": [
-        {
-          "value": 26,
-          "displayString": "+26 Attack Power",
-          "isEquipBonus": true,
-          "color": {
-            "r": 0,
-            "g": 255,
-            "b": 0,
-            "a": 1.0
-          }
-        }
-      ]
-    },
-    {
-      "slot": "Waist",
-      "name": "Pathfinder Belt of the Bandit",
-      "ilvl": 28,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132514.jpg",
-      "itemId": 15347,
-      "quality": "UNCOMMON",
-      "itemClass": {
-        "id": 4,
-        "name": "Armor"
-      },
-      "itemSubclass": {
-        "id": 2,
-        "name": "Leather"
-      },
-      "enchants": [],
-      "stats": [
-        {
-          "value": 3,
-          "displayString": "+3 Agility",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 6,
-          "displayString": "+6 Stamina",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 7,
-          "displayString": "+7 Attack Power",
-          "isEquipBonus": true,
-          "color": {
-            "r": 0,
-            "g": 255,
-            "b": 0,
-            "a": 1.0
-          }
-        }
-      ]
-    },
-    {
-      "slot": "Legs",
-      "name": "Scaled Leather Leggings of the Bandit",
-      "ilvl": 33,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134582.jpg",
-      "itemId": 9833,
-      "quality": "UNCOMMON",
-      "itemClass": {
-        "id": 4,
-        "name": "Armor"
-      },
-      "itemSubclass": {
-        "id": 2,
-        "name": "Leather"
-      },
-      "enchants": [
-        "Enchanted: Attack Power +6 and Armor +24"
-      ],
-      "stats": [
-        {
-          "value": 4,
-          "displayString": "+4 Agility",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 9,
-          "displayString": "+9 Stamina",
+          "value": 11,
+          "displayString": "+11 Intellect",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -268,23 +108,23 @@
         },
         {
           "value": 11,
-          "displayString": "+11 Attack Power",
-          "isEquipBonus": true,
+          "displayString": "+11 Agility",
+          "isEquipBonus": false,
           "color": {
-            "r": 0,
+            "r": 255,
             "g": 255,
-            "b": 0,
+            "b": 255,
             "a": 1.0
           }
         }
       ]
     },
     {
-      "slot": "Feet",
-      "name": "Sentinel Boots of Power",
-      "ilvl": 37,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132592.jpg",
-      "itemId": 7444,
+      "slot": "Chest",
+      "name": "Rageclaw Chestguard of the Falcon",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132720.jpg",
+      "itemId": 15381,
       "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
@@ -295,12 +135,139 @@
         "name": "Leather"
       },
       "enchants": [
-        "Enchanted: Attack Power +6 and Armor +24"
+        "Enchanted: All Stats +2"
+      ],
+      "stats": [
+        {
+          "value": 15,
+          "displayString": "+15 Intellect",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 15,
+          "displayString": "+15 Agility",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "slot": "Waist",
+      "name": "Formidable Belt of Agility",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132524.jpg",
+      "itemId": 15636,
+      "quality": "UNCOMMON",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 3,
+        "name": "Mail"
+      },
+      "enchants": [],
+      "stats": [
+        {
+          "value": 15,
+          "displayString": "+15 Agility",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "slot": "Legs",
+      "name": "Lord's Legguards of Agility",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134584.jpg",
+      "itemId": 10084,
+      "quality": "UNCOMMON",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 3,
+        "name": "Mail"
+      },
+      "enchants": [
+        "Enchanted: Attack Power +8 and Armor +32"
       ],
       "stats": [
         {
           "value": 22,
-          "displayString": "+22 Attack Power",
+          "displayString": "+22 Agility",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "slot": "Feet",
+      "name": "Elven Chain Boots",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132535.jpg",
+      "itemId": 13125,
+      "quality": "RARE",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 3,
+        "name": "Mail"
+      },
+      "enchants": [
+        "Enchanted: Agility +5"
+      ],
+      "stats": [
+        {
+          "value": 18,
+          "displayString": "+18 Agility",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 3,
+          "displayString": "+3 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 7,
+          "displayString": "+7 Spirit",
           "isEquipBonus": true,
           "color": {
             "r": 0,
@@ -313,11 +280,11 @@
     },
     {
       "slot": "Wrist",
-      "name": "Archer's Bracers of the Bandit",
-      "ilvl": 34,
+      "name": "Oathbound Bracers",
+      "ilvl": null,
       "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132611.jpg",
-      "itemId": 9857,
-      "quality": "UNCOMMON",
+      "itemId": 274599,
+      "quality": "RARE",
       "itemClass": {
         "id": 4,
         "name": "Armor"
@@ -326,33 +293,24 @@
         "id": 2,
         "name": "Leather"
       },
-      "enchants": [],
+      "enchants": [
+        "Enchanted: Agility +4"
+      ],
       "stats": [
         {
-          "value": 2,
-          "displayString": "+2 Agility",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 5,
-          "displayString": "+5 Stamina",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
           "value": 6,
-          "displayString": "+6 Attack Power",
+          "displayString": "+6 Agility",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 9,
+          "displayString": "+9 Hit",
           "isEquipBonus": true,
           "color": {
             "r": 0,
@@ -365,26 +323,26 @@
     },
     {
       "slot": "Hands",
-      "name": "Cutthroat's Mitts of the Bandit",
-      "ilvl": 33,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132956.jpg",
-      "itemId": 15137,
-      "quality": "UNCOMMON",
+      "name": "Dragonscale Gauntlets",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132944.jpg",
+      "itemId": 8347,
+      "quality": "RARE",
       "itemClass": {
         "id": 4,
         "name": "Armor"
       },
       "itemSubclass": {
-        "id": 2,
-        "name": "Leather"
+        "id": 3,
+        "name": "Mail"
       },
       "enchants": [
-        "Enchanted: Attack Power +6 and Armor +24"
+        "Enchanted: Agility +7"
       ],
       "stats": [
         {
-          "value": 3,
-          "displayString": "+3 Agility",
+          "value": 6,
+          "displayString": "+6 Agility",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -405,8 +363,8 @@
           }
         },
         {
-          "value": 7,
-          "displayString": "+7 Attack Power",
+          "value": 14,
+          "displayString": "+14 Critical Strike",
           "isEquipBonus": true,
           "color": {
             "r": 0,
@@ -419,51 +377,10 @@
     },
     {
       "slot": "Ring 1",
-      "name": "Seal of Sylvanas",
-      "ilvl": 29,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133357.jpg",
-      "itemId": 6414,
-      "quality": "RARE",
-      "itemClass": {
-        "id": 4,
-        "name": "Armor"
-      },
-      "itemSubclass": {
-        "id": 0,
-        "name": "Miscellaneous"
-      },
-      "enchants": [],
-      "stats": [
-        {
-          "value": 8,
-          "displayString": "+8 Stamina",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 6,
-          "displayString": "+6 Attack Power",
-          "isEquipBonus": true,
-          "color": {
-            "r": 0,
-            "g": 255,
-            "b": 0,
-            "a": 1.0
-          }
-        }
-      ]
-    },
-    {
-      "slot": "Ring 2",
-      "name": "Greenstone Circle of Power",
-      "ilvl": 38,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133350.jpg",
-      "itemId": 11997,
+      "name": "Topaz Ring of Agility",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133349.jpg",
+      "itemId": 11975,
       "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
@@ -476,13 +393,43 @@
       "enchants": [],
       "stats": [
         {
-          "value": 16,
-          "displayString": "+16 Attack Power",
-          "isEquipBonus": true,
+          "value": 12,
+          "displayString": "+12 Agility",
+          "isEquipBonus": false,
           "color": {
-            "r": 0,
+            "r": 255,
             "g": 255,
-            "b": 0,
+            "b": 255,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "slot": "Ring 2",
+      "name": "Desert Ring of Agility",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133356.jpg",
+      "itemId": 12013,
+      "quality": "UNCOMMON",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 0,
+        "name": "Miscellaneous"
+      },
+      "enchants": [],
+      "stats": [
+        {
+          "value": 12,
+          "displayString": "+12 Agility",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
             "a": 1.0
           }
         }
@@ -491,7 +438,7 @@
     {
       "slot": "Trinket 1",
       "name": "Satchel of Potions",
-      "ilvl": 33,
+      "ilvl": null,
       "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133633.jpg",
       "itemId": 280766,
       "quality": "UNCOMMON",
@@ -509,7 +456,7 @@
     {
       "slot": "Trinket 2",
       "name": "Transformative Cocoon",
-      "ilvl": 30,
+      "ilvl": null,
       "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/237431.jpg",
       "itemId": 276895,
       "quality": "UNCOMMON",
@@ -526,10 +473,10 @@
     },
     {
       "slot": "Back",
-      "name": "Huntsman's Cape of the Bandit",
-      "ilvl": 38,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133761.jpg",
-      "itemId": 9890,
+      "name": "Wild Leather Cloak of Agility",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133755.jpg",
+      "itemId": 8215,
       "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
@@ -539,38 +486,18 @@
         "id": 1,
         "name": "Cloth"
       },
-      "enchants": [],
+      "enchants": [
+        "Enchanted: Agility +3"
+      ],
       "stats": [
         {
-          "value": 3,
-          "displayString": "+3 Agility",
+          "value": 12,
+          "displayString": "+12 Agility",
           "isEquipBonus": false,
           "color": {
             "r": 255,
             "g": 255,
             "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 6,
-          "displayString": "+6 Stamina",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 7,
-          "displayString": "+7 Attack Power",
-          "isEquipBonus": true,
-          "color": {
-            "r": 0,
-            "g": 255,
-            "b": 0,
             "a": 1.0
           }
         }
@@ -578,24 +505,26 @@
     },
     {
       "slot": "Main Hand",
-      "name": "Syndicate Executioner's Slicer",
-      "ilvl": 38,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135325.jpg",
-      "itemId": 283255,
-      "quality": "UNCOMMON",
+      "name": "Axe of Rin'ji",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132415.jpg",
+      "itemId": 13014,
+      "quality": "RARE",
       "itemClass": {
         "id": 2,
         "name": "Weapon"
       },
       "itemSubclass": {
-        "id": 7,
-        "name": "Sword"
+        "id": 0,
+        "name": "Axe"
       },
-      "enchants": [],
+      "enchants": [
+        "Enchanted: Fiery Weapon"
+      ],
       "stats": [
         {
-          "value": 4,
-          "displayString": "+4 Agility",
+          "value": 5,
+          "displayString": "+5 Agility",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -605,8 +534,8 @@
           }
         },
         {
-          "value": 4,
-          "displayString": "+4 Strength",
+          "value": 11,
+          "displayString": "+11 Stamina",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -619,40 +548,42 @@
     },
     {
       "slot": "Off Hand",
-      "name": "Tigerbane",
-      "ilvl": 38,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135651.jpg",
-      "itemId": 1465,
-      "quality": "UNCOMMON",
+      "name": "Axe of Rin'ji",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132415.jpg",
+      "itemId": 13014,
+      "quality": "RARE",
       "itemClass": {
         "id": 2,
         "name": "Weapon"
       },
       "itemSubclass": {
-        "id": 15,
-        "name": "Dagger"
+        "id": 0,
+        "name": "Axe"
       },
-      "enchants": [],
+      "enchants": [
+        "Enchanted: Fiery Weapon"
+      ],
       "stats": [
         {
-          "value": 10,
-          "displayString": "+10 Attack Power",
-          "isEquipBonus": true,
+          "value": 5,
+          "displayString": "+5 Agility",
+          "isEquipBonus": false,
           "color": {
-            "r": 0,
+            "r": 255,
             "g": 255,
-            "b": 0,
+            "b": 255,
             "a": 1.0
           }
         },
         {
-          "value": 9,
-          "displayString": "+9 Attack Power Vs Beasts",
-          "isEquipBonus": true,
+          "value": 11,
+          "displayString": "+11 Stamina",
+          "isEquipBonus": false,
           "color": {
-            "r": 0,
+            "r": 255,
             "g": 255,
-            "b": 0,
+            "b": 255,
             "a": 1.0
           }
         }
@@ -660,10 +591,10 @@
     },
     {
       "slot": "Ranged",
-      "name": "Quilboar Blaster",
-      "ilvl": 36,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135614.jpg",
-      "itemId": 274084,
+      "name": "Guttbuster",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135617.jpg",
+      "itemId": 13139,
       "quality": "RARE",
       "itemClass": {
         "id": 2,
@@ -674,12 +605,12 @@
         "name": "Gun"
       },
       "enchants": [
-        "Enchanted: Scope (+5 Damage)"
+        "Enchanted: Scope (+7 Damage)"
       ],
       "stats": [
         {
-          "value": 4,
-          "displayString": "+4 Agility",
+          "value": 8,
+          "displayString": "+8 Agility",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -689,13 +620,13 @@
           }
         },
         {
-          "value": 4,
-          "displayString": "+4 Spirit",
-          "isEquipBonus": true,
+          "value": 3,
+          "displayString": "+3 Strength",
+          "isEquipBonus": false,
           "color": {
-            "r": 0,
+            "r": 255,
             "g": 255,
-            "b": 0,
+            "b": 255,
             "a": 1.0
           }
         }
@@ -703,10 +634,10 @@
     },
     {
       "slot": "Ammo",
-      "name": "Solid Shot",
-      "ilvl": 30,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132384.jpg",
-      "itemId": 3033,
+      "name": "Accurate Slugs",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132383.jpg",
+      "itemId": 11284,
       "quality": "COMMON",
       "itemClass": {
         "id": 6,
@@ -722,14 +653,14 @@
   ],
   "progress": {
     "pvp": {
-      "honorableKills": 82,
+      "honorableKills": 439,
       "pvpRank": 0
     }
   },
   "achievementPoints": 0,
   "stats": {
-    "health": 1400,
-    "power": 1170,
+    "health": 2280,
+    "power": 2460,
     "powerType": {
       "id": 0,
       "name": "Mana"
@@ -740,25 +671,25 @@
       "ratingNormalized": 0
     },
     "strength": {
-      "base": 32,
-      "effective": 36
+      "base": 42,
+      "effective": 47
     },
     "agility": {
-      "base": 70,
-      "effective": 103
+      "base": 98,
+      "effective": 334
     },
     "intellect": {
-      "base": 38,
-      "effective": 38
+      "base": 50,
+      "effective": 92
     },
     "stamina": {
-      "base": 53,
-      "effective": 111
+      "base": 73,
+      "effective": 107
     },
     "meleeCrit": {
-      "value": 8.7128,
-      "ratingBonus": 0.0,
-      "ratingNormalized": 0
+      "value": 14.183,
+      "ratingBonus": 1.0,
+      "ratingNormalized": 14
     },
     "meleeHaste": {
       "value": 1.9999981,
@@ -770,7 +701,7 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "bonusArmor": 96,
+    "bonusArmor": 32,
     "lifesteal": {
       "value": 0.0,
       "ratingBonus": 0.0,
@@ -785,35 +716,35 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "attackPower": 383,
-    "mainHandDamageMin": 129.75429,
-    "mainHandDamageMax": 169.35428,
-    "mainHandSpeed": 2.549,
-    "mainHandDps": 58.67175,
-    "offHandDamageMin": 47.387142,
-    "offHandDamageMax": 61.787144,
+    "attackPower": 557,
+    "mainHandDamageMin": 139.83179,
+    "mainHandDamageMax": 186.9818,
+    "mainHandSpeed": 1.863,
+    "mainHandDps": 87.71165,
+    "offHandDamageMin": 104.87384,
+    "offHandDamageMax": 140.23634,
     "offHandSpeed": 1.863,
-    "offHandDps": 29.300667,
+    "offHandDps": 65.78373,
     "spellPower": 0,
     "spellPenetration": 0,
     "spellCrit": {
-      "value": 9.686799,
-      "ratingBonus": 0.0,
-      "ratingNormalized": 0
+      "value": 11.4952,
+      "ratingBonus": 1.0,
+      "ratingNormalized": 14
     },
-    "manaRegen": 62.0,
+    "manaRegen": 74.0,
     "manaRegenCombat": 0.0,
     "armor": {
-      "base": 96,
-      "effective": 897
+      "base": 32,
+      "effective": 2019
     },
     "dodge": {
-      "value": 8.505599,
+      "value": 16.366001,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "parry": {
-      "value": 9.76,
+      "value": 5.0,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -823,12 +754,12 @@
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 8.7928,
-      "ratingBonus": 0.0,
-      "ratingNormalized": 0
+      "value": 14.103,
+      "ratingBonus": 1.0,
+      "ratingNormalized": 14
     },
     "rangedHaste": {
-      "value": 12.0,
+      "value": 14.999998,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -838,12 +769,12 @@
       "ratingNormalized": 0
     },
     "spirit": {
-      "base": 46,
-      "effective": 50
+      "base": 60,
+      "effective": 69
     },
     "defense": {
-      "base": 159,
-      "effective": 159
+      "base": 240,
+      "effective": 240
     },
     "fireResistance": {
       "base": 0,
@@ -866,32 +797,32 @@
       "effective": 0
     },
     "movementSpeed": 100.0,
-    "rangedAttackPower": 450,
-    "rangedDamageMin": 178.2,
-    "rangedDamageMax": 216.59999,
+    "rangedAttackPower": 844,
+    "rangedDamageMin": 286.58716,
+    "rangedDamageMax": 336.03717,
     "expertise": 0.0,
     "offHandExpertise": 0.0,
     "armorPenetration": 0.0,
     "spellHealing": 0,
     "meleeHit": {
-      "value": 2.0,
-      "ratingBonus": 0.0,
-      "ratingNormalized": 0
+      "value": 3.9,
+      "ratingBonus": 0.9,
+      "ratingNormalized": 9
     },
     "offHandHit": {
-      "value": 2.0,
-      "ratingBonus": 0.0,
-      "ratingNormalized": 0
+      "value": 3.9,
+      "ratingBonus": 0.9,
+      "ratingNormalized": 9
     },
     "rangedHit": {
-      "value": 2.0,
-      "ratingBonus": 0.0,
-      "ratingNormalized": 0
+      "value": 3.9,
+      "ratingBonus": 0.9,
+      "ratingNormalized": 9
     },
     "spellHit": {
-      "value": 2.0,
-      "ratingBonus": 0.0,
-      "ratingNormalized": 0
+      "value": 3.9,
+      "ratingBonus": 0.9,
+      "ratingNormalized": 9
     }
   },
   "talents": [
@@ -924,7 +855,7 @@
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132266.jpg",
           "spellId": 415370,
           "spellName": "Lone Wolf",
-          "description": "You deal 20% increased damage with all attacks while you do not have an active pet.",
+          "description": "You deal 15% increased damage with all attacks while you do not have an active pet.",
           "castTime": "Passive"
         }
       ]
@@ -932,15 +863,15 @@
     {
       "specId": 51,
       "specName": "Survival",
-      "spentPoints": 13,
+      "spentPoints": 33,
       "talents": [
         {
           "rank": 5,
-          "talentId": 134460,
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132269.jpg",
-          "spellId": 19295,
-          "spellName": "Deflection",
-          "description": "Increases your Parry chance by 5%.",
+          "talentId": 134461,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134154.jpg",
+          "spellId": 24293,
+          "spellName": "Improved Tracking",
+          "description": "While tracking Beasts, Demons, Dragonkin, Elementals, Giants, Humanoids, or Undead, all damage you deal to the tracked creature type is increased by 5%.",
           "castTime": "Passive"
         },
         {
@@ -963,11 +894,20 @@
         },
         {
           "rank": 2,
+          "talentId": 134456,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136106.jpg",
+          "spellId": 19239,
+          "spellName": "Clever Traps",
+          "description": "Increases the duration of Freezing and Frost trap effects by 30% and the damage of Immolation and Explosive trap effects by 30%.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 3,
           "talentId": 134452,
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132219.jpg",
           "spellId": 19290,
           "spellName": "Surefooted",
-          "description": "Increases your hit chance by 2% and reduces the duration of movement impairing effects on you by 20%.",
+          "description": "Increases your hit chance by 3% and reduces the duration of movement impairing effects on you by 30%.",
           "castTime": "Passive"
         },
         {
@@ -978,6 +918,69 @@
           "spellName": "Deterrence",
           "description": "When activated, increases your Dodge and Parry chance by 25% for 10 sec.",
           "castTime": "Instant"
+        },
+        {
+          "rank": 5,
+          "talentId": 142607,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132147.jpg",
+          "spellId": 1310627,
+          "spellName": "Predator's Edge",
+          "description": "Increases your melee ability critical strike damage by 30% and your Off Hand weapon damage by 50%.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 1,
+          "talentId": 134448,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132207.jpg",
+          "spellId": 440529,
+          "spellName": "Resourcefulness",
+          "description": "Reduces the Mana cost of your Trap and melee abilities by 30%, and grants your melee and ranged ability Critical Strikes a 50% chance to allow 50% of your Mana Regeneration to continue while casting for 30 sec.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 2,
+          "talentId": 134450,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132215.jpg",
+          "spellId": 1310532,
+          "spellName": "Expose Prey",
+          "description": "Grants your melee and ranged attacks against enemies afflicted by Hunter's Mark a 10% chance to allow an activation of Mongoose Bite. Lasts 10 sec.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 2,
+          "talentId": 142606,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132178.jpg",
+          "spellId": 1310496,
+          "spellName": "Survivalist's Discipline",
+          "description": "Reduces the cooldown of your Trap and Deterrence abilities by 40%.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 1,
+          "talentId": 134446,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132198.jpg",
+          "spellId": 1317257,
+          "spellName": "Strider Kick",
+          "description": "A powerful kick that deals 100% melee weapon damage and increases movement speed by 30% for 3 sec. Strider Kick shares its cooldown with Aimed Shot and Multi-Shot.\r\n",
+          "castTime": "Instant"
+        },
+        {
+          "rank": 5,
+          "talentId": 142605,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136047.jpg",
+          "spellId": 19168,
+          "spellName": "Lightning Reflexes",
+          "description": "Increases your Agility by 15%.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 1,
+          "talentId": 134449,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132155.jpg",
+          "spellId": 1310533,
+          "spellName": "Lacerating Strikes",
+          "description": "Your Mongoose Bite also causes the target to Bleed for damage equal to 40% of the damage done by Mongoose Bite over 21 sec",
+          "castTime": "Passive"
         }
       ]
     }
@@ -985,78 +988,274 @@
   "professions": {
     "primaries": [
       {
-        "id": 393,
-        "name": "Skinning",
-        "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134366.jpg",
-        "tiers": [
-          {
-            "skillPoints": 224,
-            "maxSkillPoints": 300,
-            "tierId": 2947,
-            "tierName": "Skinning",
-            "knownRecipes": [
-              {
-                "id": 5746,
-                "name": "Skinning"
-              },
-              {
-                "id": 52644,
-                "name": "Camp Chair"
-              }
-            ]
-          }
-        ]
-      },
-      {
         "id": 186,
         "name": "Mining",
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136248.jpg",
         "tiers": [
           {
-            "skillPoints": 185,
-            "maxSkillPoints": 225,
+            "skillPoints": 294,
+            "maxSkillPoints": 300,
             "tierId": 2946,
             "tierName": "Mining",
             "knownRecipes": [
               {
-                "id": 1846,
-                "name": "Smelt Gold"
-              },
-              {
-                "id": 1847,
-                "name": "Smelt Iron"
-              },
-              {
-                "id": 1848,
-                "name": "Smelt Tin"
-              },
-              {
-                "id": 1570,
-                "name": "Mining"
-              },
-              {
                 "id": 1599,
                 "name": "Smelt Silver"
-              },
-              {
-                "id": 1600,
-                "name": "Smelt Bronze"
-              },
-              {
-                "id": 2036,
-                "name": "Mining"
-              },
-              {
-                "id": 2037,
-                "name": "Smelt Steel"
               },
               {
                 "id": 3324,
                 "name": "Smelt Copper"
               },
               {
+                "id": 1846,
+                "name": "Smelt Gold"
+              },
+              {
+                "id": 5487,
+                "name": "Mining"
+              },
+              {
+                "id": 1847,
+                "name": "Smelt Iron"
+              },
+              {
+                "id": 1570,
+                "name": "Mining"
+              },
+              {
+                "id": 1600,
+                "name": "Smelt Bronze"
+              },
+              {
+                "id": 1848,
+                "name": "Smelt Tin"
+              },
+              {
+                "id": 2037,
+                "name": "Smelt Steel"
+              },
+              {
                 "id": 52643,
                 "name": "Lodestone"
+              },
+              {
+                "id": 5387,
+                "name": "Smelt Mithril"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 171,
+        "name": "Alchemy",
+        "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136240.jpg",
+        "tiers": [
+          {
+            "skillPoints": 300,
+            "maxSkillPoints": 300,
+            "tierId": 2937,
+            "tierName": "Alchemy",
+            "knownRecipes": [
+              {
+                "id": 1814,
+                "name": "Elixir of Wisdom"
+              },
+              {
+                "id": 54547,
+                "name": "Lesser Mageblood Elixir"
+              },
+              {
+                "id": 9951,
+                "name": "Greater Stoneshield Potion"
+              },
+              {
+                "id": 13417,
+                "name": "Elixir of Holy Power"
+              },
+              {
+                "id": 6006,
+                "name": "Wildvine Potion"
+              },
+              {
+                "id": 52646,
+                "name": "Mana Well"
+              },
+              {
+                "id": 4176,
+                "name": "Draught of Water Breathing"
+              },
+              {
+                "id": 1380,
+                "name": "Minor Rejuvenation Potion"
+              },
+              {
+                "id": 54454,
+                "name": "Magenta Dye"
+              },
+              {
+                "id": 6021,
+                "name": "Transmute: Mithril to Truesilver"
+              },
+              {
+                "id": 54548,
+                "name": "Greater Mageblood Elixir"
+              },
+              {
+                "id": 54210,
+                "name": "Minor Arcane Elixir"
+              },
+              {
+                "id": 2909,
+                "name": "Lesser Stoneshield Potion"
+              },
+              {
+                "id": 6020,
+                "name": "Transmute: Iron to Gold"
+              },
+              {
+                "id": 4570,
+                "name": "Elixir of Giant Growth"
+              },
+              {
+                "id": 11316,
+                "name": "Limited Invulnerability Potion"
+              },
+              {
+                "id": 4004,
+                "name": "Free Action Potion"
+              },
+              {
+                "id": 6010,
+                "name": "Invisibility Potion"
+              },
+              {
+                "id": 4178,
+                "name": "Elixir of Minor Defense"
+              },
+              {
+                "id": 54198,
+                "name": "Discolored Healing Potion"
+              },
+              {
+                "id": 1820,
+                "name": "Elixir of Lesser Defense"
+              },
+              {
+                "id": 2907,
+                "name": "Minor Discolored Healing Potion"
+              },
+              {
+                "id": 6015,
+                "name": "Elixir of Greater Strength"
+              },
+              {
+                "id": 9936,
+                "name": "Stonescale Oil"
+              },
+              {
+                "id": 1378,
+                "name": "Elixir of Minor Strength"
+              },
+              {
+                "id": 9840,
+                "name": "Transmute: Arcanite"
+              },
+              {
+                "id": 4395,
+                "name": "Swim Speed Potion"
+              },
+              {
+                "id": 1815,
+                "name": "Minor Magic Resistance Potion"
+              },
+              {
+                "id": 1936,
+                "name": "Draught of Detect Lesser Invisibility"
+              },
+              {
+                "id": 54211,
+                "name": "Elixir of Minor Force"
+              },
+              {
+                "id": 1379,
+                "name": "Minor Mana Potion"
+              },
+              {
+                "id": 4007,
+                "name": "Rage Potion"
+              },
+              {
+                "id": 1932,
+                "name": "Shadow Oil"
+              },
+              {
+                "id": 1816,
+                "name": "Lesser Mana Potion"
+              },
+              {
+                "id": 54453,
+                "name": "Cerulean Dye"
+              },
+              {
+                "id": 6011,
+                "name": "Elixir of Greater Intellect"
+              },
+              {
+                "id": 6007,
+                "name": "Philosopher's Stone"
+              },
+              {
+                "id": 4393,
+                "name": "Blackmouth Oil"
+              },
+              {
+                "id": 5997,
+                "name": "Elixir of Agility"
+              },
+              {
+                "id": 54544,
+                "name": "Elixir of the Owl"
+              },
+              {
+                "id": 1935,
+                "name": "Mana Potion"
+              },
+              {
+                "id": 1819,
+                "name": "Lesser Troll's Blood Elixir"
+              },
+              {
+                "id": 4396,
+                "name": "Elixir of Fire Power"
+              },
+              {
+                "id": 1832,
+                "name": "Minor Troll's Blood Elixir"
+              },
+              {
+                "id": 4394,
+                "name": "Fire Oil"
+              },
+              {
+                "id": 1382,
+                "name": "Elixir of Minor Fortitude"
+              },
+              {
+                "id": 4006,
+                "name": "Great Rage Potion"
+              },
+              {
+                "id": 6013,
+                "name": "Elixir of Greater Agility"
+              },
+              {
+                "id": 54456,
+                "name": "Sulfuric Acid"
+              },
+              {
+                "id": 9939,
+                "name": "Elixir of Greater Defense"
               }
             ]
           }
@@ -1076,26 +1275,6 @@
             "tierName": "Cooking",
             "knownRecipes": [
               {
-                "id": 1535,
-                "name": "Charred Wolf Meat"
-              },
-              {
-                "id": 1536,
-                "name": "Spiced Wolf Meat"
-              },
-              {
-                "id": 1537,
-                "name": "Roasted Boar Meat"
-              },
-              {
-                "id": 1538,
-                "name": "Coyote Steak"
-              },
-              {
-                "id": 3964,
-                "name": "Boiled Clams"
-              },
-              {
                 "id": 4786,
                 "name": "Herb Baked Egg"
               },
@@ -1104,8 +1283,28 @@
                 "name": "Basic Campfire"
               },
               {
+                "id": 1536,
+                "name": "Spiced Wolf Meat"
+              },
+              {
                 "id": 56881,
                 "name": "Skywall Souffle"
+              },
+              {
+                "id": 3964,
+                "name": "Boiled Clams"
+              },
+              {
+                "id": 1535,
+                "name": "Charred Wolf Meat"
+              },
+              {
+                "id": 1538,
+                "name": "Coyote Steak"
+              },
+              {
+                "id": 1537,
+                "name": "Roasted Boar Meat"
               }
             ]
           }
@@ -1142,10 +1341,6 @@
             "tierName": "First Aid",
             "knownRecipes": [
               {
-                "id": 1838,
-                "name": "Linen Bandage"
-              },
-              {
                 "id": 1839,
                 "name": "Heavy Linen Bandage"
               },
@@ -1156,6 +1351,10 @@
               {
                 "id": 52641,
                 "name": "First Aid Kit"
+              },
+              {
+                "id": 1838,
+                "name": "Linen Bandage"
               }
             ]
           }
@@ -1168,19 +1367,19 @@
       "factionId": 577,
       "factionName": "Everlook",
       "standing": {
-        "raw": 2019,
-        "value": 2019,
-        "max": 3000,
-        "tier": 3,
-        "name": "Neutral"
+        "raw": 6087,
+        "value": 3087,
+        "max": 6000,
+        "tier": 4,
+        "name": "Friendly"
       }
     },
     {
       "factionId": 510,
       "factionName": "The Defilers",
       "standing": {
-        "raw": 250,
-        "value": 250,
+        "raw": 960,
+        "value": 960,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1190,19 +1389,30 @@
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 9136,
-        "value": 136,
+        "raw": 11233,
+        "value": 2233,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
       }
     },
     {
+      "factionId": 87,
+      "factionName": "Bloodsail Buccaneers",
+      "standing": {
+        "raw": -17450,
+        "value": 24550,
+        "max": 36000,
+        "tier": 0,
+        "name": "Hated"
+      }
+    },
+    {
       "factionId": 470,
       "factionName": "Ratchet",
       "standing": {
-        "raw": 3539,
-        "value": 539,
+        "raw": 7707,
+        "value": 4707,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1212,19 +1422,19 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 7513,
-        "value": 4513,
-        "max": 6000,
-        "tier": 4,
-        "name": "Friendly"
+        "raw": 10720,
+        "value": 1720,
+        "max": 12000,
+        "tier": 5,
+        "name": "Honored"
       }
     },
     {
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 5368,
-        "value": 2368,
+        "raw": 8291,
+        "value": 5291,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1234,8 +1444,30 @@
       "factionId": 21,
       "factionName": "Booty Bay",
       "standing": {
-        "raw": 2019,
-        "value": 2019,
+        "raw": 7460,
+        "value": 4460,
+        "max": 6000,
+        "tier": 4,
+        "name": "Friendly"
+      }
+    },
+    {
+      "factionId": 2587,
+      "factionName": "Durotar Supply and Logistics",
+      "standing": {
+        "raw": 9700,
+        "value": 700,
+        "max": 12000,
+        "tier": 5,
+        "name": "Honored"
+      }
+    },
+    {
+      "factionId": 529,
+      "factionName": "Argent Dawn",
+      "standing": {
+        "raw": 300,
+        "value": 300,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1245,30 +1477,41 @@
       "factionId": 369,
       "factionName": "Gadgetzan",
       "standing": {
-        "raw": 2019,
-        "value": 2019,
-        "max": 3000,
-        "tier": 3,
-        "name": "Neutral"
-      }
-    },
-    {
-      "factionId": 68,
-      "factionName": "Undercity",
-      "standing": {
-        "raw": 5781,
-        "value": 2781,
+        "raw": 7430,
+        "value": 4430,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
       }
     },
     {
+      "factionId": 68,
+      "factionName": "Undercity",
+      "standing": {
+        "raw": 8462,
+        "value": 5462,
+        "max": 6000,
+        "tier": 4,
+        "name": "Friendly"
+      }
+    },
+    {
+      "factionId": 2782,
+      "factionName": "Bolder'ok Clan",
+      "standing": {
+        "raw": 501,
+        "value": 501,
+        "max": 3000,
+        "tier": 3,
+        "name": "Neutral"
+      }
+    },
+    {
       "factionId": 2787,
       "factionName": "Earthen Ring",
       "standing": {
-        "raw": 950,
-        "value": 950,
+        "raw": 1850,
+        "value": 1850,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1278,8 +1521,8 @@
       "factionId": 2778,
       "factionName": "Windshapers",
       "standing": {
-        "raw": 5105,
-        "value": 2105,
+        "raw": 5130,
+        "value": 2130,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1289,11 +1532,11 @@
       "factionId": 2827,
       "factionName": "Powderfuse",
       "standing": {
-        "raw": 2019,
-        "value": 2019,
-        "max": 3000,
-        "tier": 3,
-        "name": "Neutral"
+        "raw": 7190,
+        "value": 4190,
+        "max": 6000,
+        "tier": 4,
+        "name": "Friendly"
       }
     },
     {
@@ -1309,8 +1552,8 @@
     }
   ],
   "media": {
-    "avatar": "https://render.worldofwarcraft.com/forever-us/character/200/14830792-avatar.jpg",
-    "avatarSd": "https://render.worldofwarcraft.com/forever-us/character/200/14830792-avatar-sd.jpg",
-    "fullRender": "https://render.worldofwarcraft.com/forever-us/character/200/14830792-main-raw.png"
+    "avatar": "https://render.worldofwarcraft.com/forever-us/character/6923/200/14830792-avatar.jpg",
+    "avatarSd": "https://render.worldofwarcraft.com/forever-us/character/6923/200/14830792-avatar-sd.jpg",
+    "fullRender": "https://render.worldofwarcraft.com/forever-us/character/6923/200/14830792-main-raw.png"
   }
 }
