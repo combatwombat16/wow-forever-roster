@@ -61,6 +61,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))          # tools/
 
 from bnet import artifacts, autoadd, config, fetch, http, resolve, roster, sync  # noqa: E402
 from tests import redirect_artifacts, restore_artifacts  # noqa: E402
+from tests.gate_fixture import (  # noqa: E402
+    DIRECT_OK_ID, NOT_FOUND_ID, VALIDATED_OK_ID, install_gate_fixture,
+)
 
 API = config.API_BASE
 GUILD_SLUG = "flowmasters"
@@ -682,7 +685,9 @@ class VerifyGateRosterRowRules(unittest.TestCase):
     ``data/`` documents, and the gate is then run exactly as ``pages.yml`` / ``sync-bnet.yml`` run
     it. The copy carries no ``.git``, which is the gate's own documented skip path for the
     additive-vs-HEAD guard (it prints a WARN and is never counted as a pass), so a fixture that
-    appends a row does not trip a rule these tests are not about.
+    appends a row does not trip a rule these tests are not about. Character artifacts start as
+    deterministic synthetic rows, never as the live guild roster, so tracker edits cannot change
+    what these tests expect.
 
     THE INVARIANT THIS CLASS MAINTAINS: a fixture's gate run fails on that fixture's own mutation
     and on nothing else. Three of its tests hold that honest in both directions — each stales a
@@ -707,13 +712,10 @@ class VerifyGateRosterRowRules(unittest.TestCase):
     writer grows is repaired here for free: anything ``map_entry`` / ``ok_entry`` computes from the
     roster row follows the writer automatically.
 
-    WHAT THIS CANNOT FIX, so do not count on it: a verdict only a live request can produce
-    (``status``, ``bnetName``, ``surname``, ``candidates`` are carried, never invented), the
-    slug-collision pre-pass (``sync.run_sync`` decides across a whole run's work list, not per row),
-    and map COVERAGE — an id in the roster with no entry at all. Those still red this class and
-    still starve the run that would heal them, because the rule being violated needs information a
-    fixture cannot have. The structural answer lives in ``sync-bnet.yml``, not here: a pre-sync step
-    must not enforce rules whose subject is the cross-artifact state the sync has not produced yet.
+    The synthetic baseline supplies consistent coverage without inventing a live Battle.net
+    verdict. Tests that need a missing id, a stale mirror, or a validation change create that
+    mutation explicitly. This keeps a pre-sync unit-test step independent of the artifact state
+    the upcoming sync has not produced yet.
     """
 
     REPO = Path(__file__).resolve().parents[2]
@@ -728,6 +730,7 @@ class VerifyGateRosterRowRules(unittest.TestCase):
         self.tmp = Path(tempfile.mkdtemp())
         self.tree = self.tmp / "repo"
         shutil.copytree(self.REPO, self.tree, ignore=self.IGNORE)
+        install_gate_fixture(self.tree)
         self.bring_tree_into_sync_consistency(self.tree)
         self.gate = self.tree / ".pi" / "scripts" / "verify_sync_artifacts.py"
 
@@ -814,10 +817,10 @@ class VerifyGateRosterRowRules(unittest.TestCase):
     def test_a_row_with_guild_and_no_validation_block_clears_the_gate(self):
         """The shape that aborted the whole script: ``guild`` present, ``validation`` absent.
 
-        ``1791928548067`` is committed with no validation block at all, so this is the everyday
-        curation edit a maintainer makes when they file a row under a guild — and the CI step used
-        to die on it with ``AttributeError: 'NoneType' object has no attribute 'get'``."""
-        target = "1791928548067"
+        The synthetic unresolved row has no validation block, so this is the everyday curation
+        edit a maintainer makes when they file a row under a guild — and the CI step used to die
+        on it with ``AttributeError: 'NoneType' object has no attribute 'get'``."""
+        target = NOT_FOUND_ID
 
         def add_guild(doc):
             rec = next(r for r in doc["characters"] if r["id"] == target)
@@ -959,7 +962,7 @@ class VerifyGateRosterRowRules(unittest.TestCase):
         ``mappedVia: "confirmed"`` / ``note: "user-confirmed"``, so this asserts against it, not
         against a hand-copied pair of literals.
         """
-        target = "1794319268038"        # an ok row the nightly mapped through the guild lever
+        target = DIRECT_OK_ID           # synthetic ok row initially mapped through direct resolution
         committed = json.loads((self.tree / "data" / "battle-net-map.json")
                                .read_text(encoding="utf-8"))["entries"]
         entry, row_before = committed[target], doc_row(
@@ -1026,7 +1029,7 @@ class VerifyGateRosterRowRules(unittest.TestCase):
     def test_the_240_character_note_ceiling_still_applies_to_a_guild_less_row(self):
         """The other rule that went dead: ``validation.note`` is capped for EVERY row, not just
         the ones the nightly happens to have appended with a guild name."""
-        target = "1791928493125"        # a committed, guild-less, validated row
+        target = VALIDATED_OK_ID        # synthetic, guild-less, validated row
         ceiling = load_verify_gate("verify_sync_artifacts_note_ceiling").REPORT_NOTE_MAX
 
         def overlong_note(doc):

@@ -45,6 +45,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))          # tools
 
 from bnet import artifacts, config                                       # noqa: E402
 from tests import redirect_artifacts, restore_artifacts                   # noqa: E402
+from tests.gate_fixture import install_gate_fixture                       # noqa: E402
 
 REPO = Path(__file__).resolve().parents[2]
 FETCHED_AT = "2026-11-15T00:00:00Z"
@@ -637,7 +638,9 @@ class VerifyGateSidecarRules(unittest.TestCase):
     Same fixture as ``test_sidecar_phase_c.VerifyGateRosterRowRules`` for the same reason: the gate
     resolves ROOT from its own location, so the only faithful way to run it is a copy of the tree
     with the mutation applied to that copy, executed as a subprocess. Each case asserts the gate
-    fails on ITS rule, so a relaxation cannot pass by making the whole section vacuous."""
+    fails on ITS rule, so a relaxation cannot pass by making the whole section vacuous. The copy
+    receives deterministic synthetic character artifacts first, keeping live roster churn out of
+    these tests."""
 
     IGNORE = staticmethod(shutil.ignore_patterns(
         ".git", ".env", ".zvec-grep", ".pytest_cache", ".mypy_cache", "__pycache__", "*.pyc",
@@ -647,6 +650,7 @@ class VerifyGateSidecarRules(unittest.TestCase):
         self.tmp = Path(tempfile.mkdtemp())
         self.tree = self.tmp / "repo"
         shutil.copytree(REPO, self.tree, ignore=self.IGNORE)
+        install_gate_fixture(self.tree)
         self.gate = self.tree / ".pi" / "scripts" / "verify_sync_artifacts.py"
         self.manifest = self.tree / "data" / "character-data.json"
         self.details = self.tree / "data" / "character-data"
