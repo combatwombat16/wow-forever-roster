@@ -1037,7 +1037,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136249.jpg",
         "tiers": [
           {
-            "skillPoints": 232,
+            "skillPoints": 233,
             "maxSkillPoints": 300,
             "tierId": 2948,
             "tierName": "Tailoring",

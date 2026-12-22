@@ -49,6 +49,58 @@
       ]
     },
     {
+      "slot": "Neck",
+      "name": "Crystal Starfire Medallion",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133289.jpg",
+      "itemId": 5003,
+      "quality": "UNCOMMON",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 0,
+        "name": "Miscellaneous"
+      },
+      "enchants": [],
+      "stats": [
+        {
+          "value": 4,
+          "displayString": "+4 Intellect",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 4,
+          "displayString": "+4 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 3,
+          "displayString": "+3 Spirit",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
       "slot": "Shoulders",
       "name": "Berylline Pads",
       "ilvl": null,
@@ -537,10 +589,10 @@
     },
     {
       "slot": "Main Hand",
-      "name": "Death Prophet Spine",
+      "name": "Spine of the Devourer",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135154.jpg",
-      "itemId": 274158,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135144.jpg",
+      "itemId": 273040,
       "quality": "RARE",
       "itemClass": {
         "id": 2,
@@ -553,8 +605,8 @@
       "enchants": [],
       "stats": [
         {
-          "value": 11,
-          "displayString": "+11 Stamina",
+          "value": 14,
+          "displayString": "+14 Stamina",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -564,8 +616,8 @@
           }
         },
         {
-          "value": 5,
-          "displayString": "+5 Mana Regeneration per 5 sec",
+          "value": 3,
+          "displayString": "+3 Spell Piercing",
           "isEquipBonus": true,
           "color": {
             "r": 0,
@@ -597,8 +649,8 @@
   ],
   "achievementPoints": 0,
   "stats": {
-    "health": 1849,
-    "power": 1991,
+    "health": 2000,
+    "power": 2100,
     "powerType": {
       "id": 0,
       "name": "Mana"
@@ -609,23 +661,23 @@
       "ratingNormalized": 0
     },
     "strength": {
-      "base": 48,
-      "effective": 48
+      "base": 49,
+      "effective": 49
     },
     "agility": {
       "base": 38,
       "effective": 52
     },
     "intellect": {
-      "base": 51,
-      "effective": 99
+      "base": 52,
+      "effective": 104
     },
     "stamina": {
-      "base": 55,
-      "effective": 114
+      "base": 57,
+      "effective": 123
     },
     "meleeCrit": {
-      "value": 5.75,
+      "value": 5.5472,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -654,30 +706,30 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "attackPower": 150,
-    "mainHandDamageMin": 72.0,
-    "mainHandDamageMax": 94.0,
-    "mainHandSpeed": 2.745,
-    "mainHandDps": 30.236795,
-    "offHandDamageMin": 11.214287,
-    "offHandDamageMax": 11.214287,
+    "attackPower": 154,
+    "mainHandDamageMin": 98.600006,
+    "mainHandDamageMax": 129.6,
+    "mainHandSpeed": 3.529,
+    "mainHandDps": 32.332108,
+    "offHandDamageMin": 11.500001,
+    "offHandDamageMax": 11.500001,
     "offHandSpeed": 1.961,
-    "offHandDps": 5.7186575,
-    "spellPower": 80,
-    "spellPenetration": 0,
+    "offHandDps": 5.8643556,
+    "spellPower": 82,
+    "spellPenetration": 3,
     "spellCrit": {
-      "value": 5.4086,
+      "value": 5.4512,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "manaRegen": 77.0,
-    "manaRegenCombat": 5.0,
+    "manaRegen": 75.0,
+    "manaRegenCombat": 0.0,
     "armor": {
       "base": 96,
       "effective": 754
     },
     "dodge": {
-      "value": 5.55,
+      "value": 5.3072,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -687,7 +739,7 @@
       "ratingNormalized": 0
     },
     "block": {
-      "value": 4.56,
+      "value": 4.52,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -707,12 +759,12 @@
       "ratingNormalized": 0
     },
     "spirit": {
-      "base": 61,
-      "effective": 66
+      "base": 63,
+      "effective": 71
     },
     "defense": {
-      "base": 159,
-      "effective": 159
+      "base": 163,
+      "effective": 163
     },
     "fireResistance": {
       "base": 0,
@@ -736,12 +788,12 @@
     },
     "movementSpeed": 100.0,
     "rangedAttackPower": 6,
-    "rangedDamageMin": 2.2000003,
-    "rangedDamageMax": 2.2000003,
+    "rangedDamageMin": 2.5428572,
+    "rangedDamageMax": 2.5428572,
     "expertise": 0.0,
     "offHandExpertise": 0.0,
     "armorPenetration": 0.0,
-    "spellHealing": 102,
+    "spellHealing": 104,
     "meleeHit": {
       "value": 0.0,
       "ratingBonus": 0.0,
@@ -767,7 +819,7 @@
     {
       "specId": 375,
       "specName": "Elemental Combat",
-      "spentPoints": 25,
+      "spentPoints": 26,
       "talents": [
         {
           "rank": 5,
@@ -834,6 +886,15 @@
         },
         {
           "rank": 1,
+          "talentId": 134224,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136032.jpg",
+          "spellId": 29062,
+          "spellName": "Eye of the Storm",
+          "description": "Gives your Lightning Bolt and Chain Lightning spells a 23% chance to not lose casting time when you take damage.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 1,
           "talentId": 134221,
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136014.jpg",
           "spellId": 16120,
@@ -852,11 +913,15 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136240.jpg",
         "tiers": [
           {
-            "skillPoints": 213,
+            "skillPoints": 225,
             "maxSkillPoints": 225,
             "tierId": 2937,
             "tierName": "Alchemy",
             "knownRecipes": [
+              {
+                "id": 5998,
+                "name": "Elixir of Defense"
+              },
               {
                 "id": 1931,
                 "name": "Lesser Invisibility Potion"
@@ -906,6 +971,10 @@
                 "name": "Elixir of Lesser Defense"
               },
               {
+                "id": 6000,
+                "name": "Greater Mana Potion"
+              },
+              {
                 "id": 1378,
                 "name": "Elixir of Minor Strength"
               },
@@ -916,6 +985,10 @@
               {
                 "id": 4211,
                 "name": "Holy Protection Potion"
+              },
+              {
+                "id": 5999,
+                "name": "Oil of Immolation"
               },
               {
                 "id": 54211,
@@ -946,6 +1019,10 @@
                 "name": "Blackmouth Oil"
               },
               {
+                "id": 5997,
+                "name": "Elixir of Agility"
+              },
+              {
                 "id": 1935,
                 "name": "Mana Potion"
               },
@@ -960,6 +1037,10 @@
               {
                 "id": 1832,
                 "name": "Minor Troll's Blood Elixir"
+              },
+              {
+                "id": 6848,
+                "name": "Catseye Draught"
               },
               {
                 "id": 4394,
@@ -983,7 +1064,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136246.jpg",
         "tiers": [
           {
-            "skillPoints": 233,
+            "skillPoints": 249,
             "maxSkillPoints": 300,
             "tierId": 2944,
             "tierName": "Herbalism",
@@ -1016,7 +1097,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133971.jpg",
         "tiers": [
           {
-            "skillPoints": 213,
+            "skillPoints": 225,
             "maxSkillPoints": 225,
             "tierId": 2939,
             "tierName": "Cooking",
@@ -1056,6 +1137,10 @@
               {
                 "id": 52640,
                 "name": "Basic Campfire"
+              },
+              {
+                "id": 8620,
+                "name": "Jungle Stew"
               },
               {
                 "id": 8619,
@@ -1170,7 +1255,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135966.jpg",
         "tiers": [
           {
-            "skillPoints": 215,
+            "skillPoints": 225,
             "maxSkillPoints": 225,
             "tierId": 2942,
             "tierName": "First Aid",
@@ -1253,8 +1338,8 @@
       "factionId": 577,
       "factionName": "Everlook",
       "standing": {
-        "raw": 1960,
-        "value": 1960,
+        "raw": 2035,
+        "value": 2035,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1264,8 +1349,8 @@
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 8086,
-        "value": 5086,
+        "raw": 8417,
+        "value": 5417,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1275,8 +1360,8 @@
       "factionId": 87,
       "factionName": "Bloodsail Buccaneers",
       "standing": {
-        "raw": -7250,
-        "value": 34750,
+        "raw": -7750,
+        "value": 34250,
         "max": 36000,
         "tier": 0,
         "name": "Hated"
@@ -1286,8 +1371,8 @@
       "factionId": 470,
       "factionName": "Ratchet",
       "standing": {
-        "raw": 3302,
-        "value": 302,
+        "raw": 3377,
+        "value": 377,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1297,8 +1382,8 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 7582,
-        "value": 4582,
+        "raw": 7895,
+        "value": 4895,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1308,8 +1393,8 @@
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 5051,
-        "value": 2051,
+        "raw": 5307,
+        "value": 2307,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1319,8 +1404,8 @@
       "factionId": 21,
       "factionName": "Booty Bay",
       "standing": {
-        "raw": 2077,
-        "value": 2077,
+        "raw": 2227,
+        "value": 2227,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1341,8 +1426,8 @@
       "factionId": 369,
       "factionName": "Gadgetzan",
       "standing": {
-        "raw": 1960,
-        "value": 1960,
+        "raw": 2035,
+        "value": 2035,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1352,8 +1437,8 @@
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 4188,
-        "value": 1188,
+        "raw": 4857,
+        "value": 1857,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1385,8 +1470,8 @@
       "factionId": 2827,
       "factionName": "Powderfuse",
       "standing": {
-        "raw": 1960,
-        "value": 1960,
+        "raw": 2035,
+        "value": 2035,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"

@@ -825,8 +825,8 @@
   },
   "achievementPoints": 0,
   "stats": {
-    "health": 3905,
-    "power": 2329,
+    "health": 4041,
+    "power": 2434,
     "powerType": {
       "id": 0,
       "name": "Mana"
@@ -837,23 +837,23 @@
       "ratingNormalized": 0
     },
     "strength": {
-      "base": 66,
-      "effective": 165
+      "base": 68,
+      "effective": 167
     },
     "agility": {
-      "base": 51,
-      "effective": 121
+      "base": 53,
+      "effective": 123
     },
     "intellect": {
-      "base": 88,
-      "effective": 96
+      "base": 91,
+      "effective": 100
     },
     "stamina": {
-      "base": 67,
-      "effective": 180
+      "base": 70,
+      "effective": 183
     },
     "meleeCrit": {
-      "value": 6.3387,
+      "value": 5.983599,
       "ratingBonus": 0.5,
       "ratingNormalized": 7
     },
@@ -882,30 +882,30 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "attackPower": 394,
-    "mainHandDamageMin": 217.3183,
-    "mainHandDamageMax": 280.5583,
+    "attackPower": 398,
+    "mainHandDamageMin": 226.80971,
+    "mainHandDamageMax": 292.5297,
     "mainHandSpeed": 3.2,
-    "mainHandDps": 77.79321,
-    "offHandDamageMin": 29.215717,
-    "offHandDamageMax": 29.215717,
+    "mainHandDps": 81.14678,
+    "offHandDamageMin": 30.664286,
+    "offHandDamageMax": 30.664286,
     "offHandSpeed": 2.0,
-    "offHandDps": 14.607859,
+    "offHandDps": 15.332143,
     "spellPower": 0,
     "spellPenetration": 0,
     "spellCrit": {
-      "value": 8.047199,
+      "value": 8.059999,
       "ratingBonus": 0.5,
       "ratingNormalized": 7
     },
-    "manaRegen": 106.0,
+    "manaRegen": 109.0,
     "manaRegenCombat": 0.0,
     "armor": {
       "base": 210,
-      "effective": 1362
+      "effective": 1366
     },
     "dodge": {
-      "value": 12.752834,
+      "value": 12.597733,
       "ratingBonus": 1.5,
       "ratingNormalized": 18
     },
@@ -935,12 +935,12 @@
       "ratingNormalized": 0
     },
     "spirit": {
-      "base": 104,
-      "effective": 121
+      "base": 108,
+      "effective": 125
     },
     "defense": {
-      "base": 268,
-      "effective": 275
+      "base": 276,
+      "effective": 283
     },
     "fireResistance": {
       "base": 12,
@@ -964,12 +964,12 @@
     },
     "movementSpeed": 100.0,
     "rangedAttackPower": 84,
-    "rangedDamageMin": 20.604,
-    "rangedDamageMax": 20.604,
+    "rangedDamageMin": 21.411999,
+    "rangedDamageMax": 21.411999,
     "expertise": 0.0,
     "offHandExpertise": 0.0,
     "armorPenetration": 0.0,
-    "spellHealing": 24,
+    "spellHealing": 25,
     "meleeHit": {
       "value": 8.1,
       "ratingBonus": 4.1,
@@ -1145,7 +1145,7 @@
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132278.jpg",
           "spellId": 407995,
           "spellName": "Primal Bite",
-          "description": "Bite the target, dealing 100% normal damage plus 42 and generating a high amount of threat.",
+          "description": "Bite the target, dealing 100% normal damage plus 44 and generating a high amount of threat.",
           "castTime": "Instant"
         },
         {
@@ -1154,7 +1154,7 @@
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/538514.jpg",
           "spellId": 1322605,
           "spellName": "Shifting Power",
-          "description": "Instantly convert 603 Mana into 40 Energy. Shifting Power's cost is reduced by effects that reduce the cost of Shapeshifting.",
+          "description": "Instantly convert 628 Mana into 40 Energy. Shifting Power's cost is reduced by effects that reduce the cost of Shapeshifting.",
           "castTime": "Instant"
         }
       ]
@@ -1162,7 +1162,7 @@
     {
       "specId": 573,
       "specName": "Restoration",
-      "spentPoints": 6,
+      "spentPoints": 8,
       "talents": [
         {
           "rank": 5,
@@ -1174,12 +1174,12 @@
           "castTime": "Passive"
         },
         {
-          "rank": 1,
+          "rank": 3,
           "talentId": 134383,
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136041.jpg",
           "spellId": 17069,
           "spellName": "Naturalist",
-          "description": "Reduces the cast time of your Healing Touch and Wild Growth spells by 0.1 sec and increases all damage you deal by 2%.",
+          "description": "Reduces the cast time of your Healing Touch and Wild Growth spells by 0.3 sec and increases all damage you deal by 6%.",
           "castTime": "Passive"
         }
       ]
@@ -1230,15 +1230,15 @@
     {
       "specId": 573,
       "specName": "Restoration",
-      "spentPoints": 36,
+      "spentPoints": 38,
       "talents": [
         {
-          "rank": 3,
+          "rank": 5,
           "talentId": 134418,
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136042.jpg",
           "spellId": 17063,
           "spellName": "Nature's Focus",
-          "description": "Gives your Arcane and Nature spells a 42% chance to not lose casting time when you take damage.",
+          "description": "Gives your Arcane and Nature spells a 70% chance to not lose casting time when you take damage.",
           "castTime": "Passive"
         },
         {
@@ -1337,7 +1337,7 @@
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/236153.jpg",
           "spellId": 408120,
           "spellName": "Wild Growth",
-          "description": "Heals the target and their party for 381 over 7 sec. Party members must be within 43 yards of target. The amount healed is applied quickly at first, and slows down as Wild Growth reaches its full duration.",
+          "description": "Heals the target and their party for 382 over 7 sec. Party members must be within 43 yards of target. The amount healed is applied quickly at first, and slows down as Wild Growth reaches its full duration.",
           "castTime": "3 sec cast"
         }
       ]
@@ -2072,8 +2072,8 @@
       "factionId": 577,
       "factionName": "Everlook",
       "standing": {
-        "raw": 7849,
-        "value": 4849,
+        "raw": 8074,
+        "value": 5074,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -2116,8 +2116,8 @@
       "factionId": 609,
       "factionName": "Cenarion Circle",
       "standing": {
-        "raw": 3345,
-        "value": 345,
+        "raw": 4599,
+        "value": 1599,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -2127,8 +2127,8 @@
       "factionId": 470,
       "factionName": "Ratchet",
       "standing": {
-        "raw": 9777,
-        "value": 777,
+        "raw": 10002,
+        "value": 1002,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -2160,22 +2160,11 @@
       "factionId": 21,
       "factionName": "Booty Bay",
       "standing": {
-        "raw": 9739,
-        "value": 739,
+        "raw": 9964,
+        "value": 964,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
-      }
-    },
-    {
-      "factionId": 59,
-      "factionName": "Thorium Brotherhood",
-      "standing": {
-        "raw": 0,
-        "value": 0,
-        "max": 3000,
-        "tier": 3,
-        "name": "Neutral"
       }
     },
     {
@@ -2204,8 +2193,8 @@
       "factionId": 369,
       "factionName": "Gadgetzan",
       "standing": {
-        "raw": 9656,
-        "value": 656,
+        "raw": 9881,
+        "value": 881,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -2256,14 +2245,14 @@
       }
     },
     {
-      "factionId": 2778,
-      "factionName": "Windshapers",
+      "factionId": 2747,
+      "factionName": "Barkskin Burrow",
       "standing": {
-        "raw": 0,
-        "value": 0,
+        "raw": -3200,
+        "value": 2800,
         "max": 3000,
-        "tier": 3,
-        "name": "Neutral"
+        "tier": 1,
+        "name": "Hostile"
       }
     },
     {
@@ -2281,8 +2270,8 @@
       "factionId": 2827,
       "factionName": "Powderfuse",
       "standing": {
-        "raw": 9021,
-        "value": 21,
+        "raw": 9246,
+        "value": 246,
         "max": 12000,
         "tier": 5,
         "name": "Honored"

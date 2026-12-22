@@ -1069,7 +1069,7 @@
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135735.jpg",
           "spellId": 400574,
           "spellName": "Arcane Blast",
-          "description": "Blasts the target with energy, dealing 107 to 112 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application.",
+          "description": "Blasts the target with energy, dealing 108 to 119 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application.",
           "castTime": "1.5 sec cast"
         },
         {
@@ -1087,7 +1087,7 @@
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/236222.jpg",
           "spellId": 1326079,
           "spellName": "Arcane Wrath",
-          "description": "Launches a projectile of pure Arcane energy at the enemy target, causing 320 to 315 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana.",
+          "description": "Launches a projectile of pure Arcane energy at the enemy target, causing 290 to 311 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana.",
           "castTime": "3.5 sec cast"
         },
         {
@@ -1500,8 +1500,8 @@
       "factionId": 577,
       "factionName": "Everlook",
       "standing": {
-        "raw": 4627,
-        "value": 1627,
+        "raw": 4752,
+        "value": 1752,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1511,8 +1511,8 @@
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 10533,
-        "value": 1533,
+        "raw": 10868,
+        "value": 1868,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -1533,8 +1533,8 @@
       "factionId": 87,
       "factionName": "Bloodsail Buccaneers",
       "standing": {
-        "raw": -18000,
-        "value": 24000,
+        "raw": -19250,
+        "value": 22750,
         "max": 36000,
         "tier": 0,
         "name": "Hated"
@@ -1544,8 +1544,8 @@
       "factionId": 470,
       "factionName": "Ratchet",
       "standing": {
-        "raw": 6580,
-        "value": 3580,
+        "raw": 6705,
+        "value": 3705,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1555,8 +1555,8 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 16511,
-        "value": 7511,
+        "raw": 16763,
+        "value": 7763,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -1566,8 +1566,8 @@
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 14972,
-        "value": 5972,
+        "raw": 15225,
+        "value": 6225,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -1577,8 +1577,8 @@
       "factionId": 21,
       "factionName": "Booty Bay",
       "standing": {
-        "raw": 5972,
-        "value": 2972,
+        "raw": 6222,
+        "value": 3222,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1590,6 +1590,17 @@
       "standing": {
         "raw": 600,
         "value": 600,
+        "max": 3000,
+        "tier": 3,
+        "name": "Neutral"
+      }
+    },
+    {
+      "factionId": 2587,
+      "factionName": "Durotar Supply and Logistics",
+      "standing": {
+        "raw": 225,
+        "value": 225,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1610,8 +1621,8 @@
       "factionId": 369,
       "factionName": "Gadgetzan",
       "standing": {
-        "raw": 4925,
-        "value": 1925,
+        "raw": 5050,
+        "value": 2050,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1632,8 +1643,8 @@
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 9737,
-        "value": 737,
+        "raw": 10140,
+        "value": 1140,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -1665,8 +1676,8 @@
       "factionId": 2827,
       "factionName": "Powderfuse",
       "standing": {
-        "raw": 5410,
-        "value": 2410,
+        "raw": 5535,
+        "value": 2535,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"

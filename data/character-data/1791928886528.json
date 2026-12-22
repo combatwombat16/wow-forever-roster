@@ -457,58 +457,6 @@
     },
     {
       "slot": "Ring 1",
-      "name": "Hematite Link of the Champion",
-      "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133345.jpg",
-      "itemId": 11973,
-      "quality": "UNCOMMON",
-      "itemClass": {
-        "id": 4,
-        "name": "Armor"
-      },
-      "itemSubclass": {
-        "id": 0,
-        "name": "Miscellaneous"
-      },
-      "enchants": [],
-      "stats": [
-        {
-          "value": 4,
-          "displayString": "+4 Strength",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 7,
-          "displayString": "+7 Stamina",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 2,
-          "displayString": "+2 Defense",
-          "isEquipBonus": true,
-          "color": {
-            "r": 0,
-            "g": 255,
-            "b": 0,
-            "a": 1.0
-          }
-        }
-      ]
-    },
-    {
-      "slot": "Ring 2",
       "name": "Nogg's Gold Ring",
       "ilvl": null,
       "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133345.jpg",
@@ -524,6 +472,69 @@
       },
       "enchants": [],
       "stats": [
+        {
+          "value": 10,
+          "displayString": "+10 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 3,
+          "displayString": "+3 Defense",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "slot": "Ring 2",
+      "name": "Ogre Horn Ring",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133722.jpg",
+      "itemId": 275045,
+      "quality": "RARE",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 0,
+        "name": "Miscellaneous"
+      },
+      "enchants": [],
+      "stats": [
+        {
+          "value": 3,
+          "displayString": "+3 Agility",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 4,
+          "displayString": "+4 Strength",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
         {
           "value": 10,
           "displayString": "+10 Stamina",
@@ -729,7 +740,7 @@
   },
   "achievementPoints": 0,
   "stats": {
-    "health": 3437,
+    "health": 3482,
     "power": 1775,
     "powerType": {
       "id": 0,
@@ -746,7 +757,7 @@
     },
     "agility": {
       "base": 47,
-      "effective": 57
+      "effective": 60
     },
     "intellect": {
       "base": 50,
@@ -754,10 +765,10 @@
     },
     "stamina": {
       "base": 74,
-      "effective": 198
+      "effective": 201
     },
     "meleeCrit": {
-      "value": 4.4558,
+      "value": 4.7439995,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -806,25 +817,25 @@
     "manaRegenCombat": 2.0,
     "armor": {
       "base": 280,
-      "effective": 4377
+      "effective": 4383
     },
     "dodge": {
-      "value": 6.2958,
+      "value": 6.5439997,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "parry": {
-      "value": 10.639999,
+      "value": 10.679999,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "block": {
-      "value": 6.64,
+      "value": 6.68,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 0.4958001,
+      "value": 0.7039999,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -844,7 +855,7 @@
     },
     "defense": {
       "base": 214,
-      "effective": 261
+      "effective": 262
     },
     "fireResistance": {
       "base": 0,
@@ -1931,11 +1942,11 @@
       "factionId": 2782,
       "factionName": "Bolder'ok Clan",
       "standing": {
-        "raw": 1951,
-        "value": 1951,
-        "max": 3000,
-        "tier": 3,
-        "name": "Neutral"
+        "raw": 3961,
+        "value": 961,
+        "max": 6000,
+        "tier": 4,
+        "name": "Friendly"
       }
     },
     {

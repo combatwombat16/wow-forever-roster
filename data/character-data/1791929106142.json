@@ -605,6 +605,36 @@
     },
     {
       "slot": "Trinket 1",
+      "name": "Theka's Last Breath",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134457.jpg",
+      "itemId": 274641,
+      "quality": "RARE",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 0,
+        "name": "Miscellaneous"
+      },
+      "enchants": [],
+      "stats": [
+        {
+          "value": 6,
+          "displayString": "+6 Mana Regeneration per 5 sec",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "slot": "Trinket 2",
       "name": "Blessed Prayer Beads",
       "ilvl": null,
       "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133298.jpg",
@@ -656,41 +686,11 @@
       ]
     },
     {
-      "slot": "Trinket 2",
-      "name": "Theka's Last Breath",
-      "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134457.jpg",
-      "itemId": 274641,
-      "quality": "RARE",
-      "itemClass": {
-        "id": 4,
-        "name": "Armor"
-      },
-      "itemSubclass": {
-        "id": 0,
-        "name": "Miscellaneous"
-      },
-      "enchants": [],
-      "stats": [
-        {
-          "value": 6,
-          "displayString": "+6 Mana Regeneration per 5 sec",
-          "isEquipBonus": true,
-          "color": {
-            "r": 0,
-            "g": 255,
-            "b": 0,
-            "a": 1.0
-          }
-        }
-      ]
-    },
-    {
       "slot": "Back",
-      "name": "Deep Woodlands Cloak",
+      "name": "Soulwoven Drape",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133769.jpg",
-      "itemId": 19121,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133772.jpg",
+      "itemId": 276072,
       "quality": "RARE",
       "itemClass": {
         "id": 4,
@@ -700,13 +700,11 @@
         "id": 1,
         "name": "Cloth"
       },
-      "enchants": [
-        "Enchanted: +3 All Resistances"
-      ],
+      "enchants": [],
       "stats": [
         {
-          "value": 9,
-          "displayString": "+9 Intellect",
+          "value": 8,
+          "displayString": "+8 Stamina",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -716,19 +714,30 @@
           }
         },
         {
-          "value": 6,
-          "displayString": "+6 Stamina",
-          "isEquipBonus": false,
+          "value": 7,
+          "displayString": "+7 Spell Damage",
+          "isEquipBonus": true,
           "color": {
-            "r": 255,
+            "r": 0,
             "g": 255,
-            "b": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 20,
+          "displayString": "+20 Spell Healing",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
             "a": 1.0
           }
         },
         {
           "value": 12,
-          "displayString": "+12 Spell Power",
+          "displayString": "+12 Spirit",
           "isEquipBonus": true,
           "color": {
             "r": 0,
@@ -915,8 +924,8 @@
   },
   "achievementPoints": 0,
   "stats": {
-    "health": 2737,
-    "power": 4666,
+    "health": 2767,
+    "power": 4516,
     "powerType": {
       "id": 0,
       "name": "Mana"
@@ -936,11 +945,11 @@
     },
     "intellect": {
       "base": 118,
-      "effective": 238
+      "effective": 228
     },
     "stamina": {
       "base": 51,
-      "effective": 108
+      "effective": 110
     },
     "meleeCrit": {
       "value": 1.0,
@@ -981,21 +990,21 @@
     "offHandDamageMax": 0.0,
     "offHandSpeed": 1.98,
     "offHandDps": 0.0,
-    "spellPower": 246,
+    "spellPower": 242,
     "spellPenetration": 0,
     "spellCrit": {
-      "value": 5.7984004,
+      "value": 5.6304,
       "ratingBonus": 1.0,
       "ratingNormalized": 14
     },
-    "manaRegen": 181.0,
-    "manaRegenCombat": 98.0,
+    "manaRegen": 188.0,
+    "manaRegenCombat": 102.0,
     "armor": {
       "base": 0,
-      "effective": 518
+      "effective": 524
     },
     "dodge": {
-      "value": 4.74,
+      "value": 4.7799997,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -1010,7 +1019,7 @@
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 5.7,
+      "value": 5.74,
       "ratingBonus": 1.0,
       "ratingNormalized": 14
     },
@@ -1026,31 +1035,31 @@
     },
     "spirit": {
       "base": 130,
-      "effective": 214
+      "effective": 226
     },
     "defense": {
-      "base": 296,
-      "effective": 296
+      "base": 297,
+      "effective": 297
     },
     "fireResistance": {
-      "base": 3,
-      "effective": 3
+      "base": 0,
+      "effective": 0
     },
     "shadowResistance": {
-      "base": 10,
-      "effective": 10
+      "base": 7,
+      "effective": 7
     },
     "natureResistance": {
-      "base": 3,
-      "effective": 3
+      "base": 0,
+      "effective": 0
     },
     "arcaneResistance": {
-      "base": 3,
-      "effective": 3
+      "base": 0,
+      "effective": 0
     },
     "frostResistance": {
-      "base": 3,
-      "effective": 3
+      "base": 0,
+      "effective": 0
     },
     "movementSpeed": 100.0,
     "rangedAttackPower": 0,
@@ -1059,7 +1068,7 @@
     "expertise": 0.0,
     "offHandExpertise": 0.0,
     "armorPenetration": 0.0,
-    "spellHealing": 350,
+    "spellHealing": 361,
     "meleeHit": {
       "value": 0.0,
       "ratingBonus": 0.0,
@@ -1188,7 +1197,7 @@
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136208.jpg",
           "spellId": 15407,
           "spellName": "Mind Flay",
-          "description": "Assault the target's mind with Shadow energy, causing 195 Shadow damage over 3 sec  and slowing their movement speed by 50%.",
+          "description": "Assault the target's mind with Shadow energy, causing 193 Shadow damage over 3 sec  and slowing their movement speed by 50%.",
           "castTime": "Channeled"
         },
         {
@@ -1427,7 +1436,7 @@
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135944.jpg",
           "spellId": 401859,
           "spellName": "Prayer of Mending",
-          "description": "Places a spell on the target that heals them for 372 the next time they take damage or receive non-periodic healing. When the heal occurs, Prayer of Mending jumps to a party or raid member within 20 yards. Jumps up to 5 times and lasts 30 sec after each jump. This spell can only be placed on one target at a time per caster.",
+          "description": "Places a spell on the target that heals them for 378 the next time they take damage or receive non-periodic healing. When the heal occurs, Prayer of Mending jumps to a party or raid member within 20 yards. Jumps up to 5 times and lasts 30 sec after each jump. This spell can only be placed on one target at a time per caster.",
           "castTime": "Instant"
         }
       ]
@@ -1505,6 +1514,10 @@
               {
                 "id": 2408,
                 "name": "Brown Linen Pants"
+              },
+              {
+                "id": 10434,
+                "name": "Mooncloth Shoulders"
               },
               {
                 "id": 4000,
@@ -2180,8 +2193,8 @@
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 13616,
-        "value": 4616,
+        "raw": 13891,
+        "value": 4891,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -2224,8 +2237,8 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 16211,
-        "value": 7211,
+        "raw": 16448,
+        "value": 7448,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -2235,8 +2248,8 @@
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 12597,
-        "value": 3597,
+        "raw": 12760,
+        "value": 3760,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -2254,25 +2267,14 @@
       }
     },
     {
-      "factionId": 59,
-      "factionName": "Thorium Brotherhood",
-      "standing": {
-        "raw": 0,
-        "value": 0,
-        "max": 3000,
-        "tier": 3,
-        "name": "Neutral"
-      }
-    },
-    {
       "factionId": 529,
       "factionName": "Argent Dawn",
       "standing": {
-        "raw": 2955,
-        "value": 2955,
-        "max": 3000,
-        "tier": 3,
-        "name": "Neutral"
+        "raw": 4575,
+        "value": 1575,
+        "max": 6000,
+        "tier": 4,
+        "name": "Friendly"
       }
     },
     {
@@ -2301,8 +2303,8 @@
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 21630,
-        "value": 630,
+        "raw": 22092,
+        "value": 1092,
         "max": 21000,
         "tier": 6,
         "name": "Revered"

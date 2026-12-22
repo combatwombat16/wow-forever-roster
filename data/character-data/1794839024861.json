@@ -8,6 +8,99 @@
   },
   "gear": [
     {
+      "slot": "Head",
+      "name": "Sentinel Cap of the Knight",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133117.jpg",
+      "itemId": 7441,
+      "quality": "UNCOMMON",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 2,
+        "name": "Leather"
+      },
+      "enchants": [],
+      "stats": [
+        {
+          "value": 6,
+          "displayString": "+6 Strength",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 11,
+          "displayString": "+11 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 6,
+          "displayString": "+6 Spell Power",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "slot": "Neck",
+      "name": "Archmagister's Faceted Pendant",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/466975.jpg",
+      "itemId": 273049,
+      "quality": "RARE",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 0,
+        "name": "Miscellaneous"
+      },
+      "enchants": [],
+      "stats": [
+        {
+          "value": 6,
+          "displayString": "+6 Intellect",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 12,
+          "displayString": "+12 Attack Power",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
       "slot": "Shoulders",
       "name": "Watchman Pauldrons",
       "ilvl": null,
@@ -407,11 +500,11 @@
     },
     {
       "slot": "Ring 2",
-      "name": "Loop of Sacrifice",
+      "name": "Bonebinder's Signet",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133368.jpg",
-      "itemId": 281673,
-      "quality": "UNCOMMON",
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133370.jpg",
+      "itemId": 273032,
+      "quality": "RARE",
       "itemClass": {
         "id": 4,
         "name": "Armor"
@@ -424,7 +517,7 @@
       "stats": [
         {
           "value": 5,
-          "displayString": "+5 Intellect",
+          "displayString": "+5 Strength",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -434,13 +527,24 @@
           }
         },
         {
-          "value": 3,
-          "displayString": "+3 Strength",
-          "isEquipBonus": false,
+          "value": 40,
+          "displayString": "+40 Bonus Armor",
+          "isEquipBonus": true,
           "color": {
-            "r": 255,
+            "r": 0,
             "g": 255,
-            "b": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 6,
+          "displayString": "+6 Spirit",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
             "a": 1.0
           }
         }
@@ -489,11 +593,11 @@
     },
     {
       "slot": "Main Hand",
-      "name": "Diamond Hammer",
+      "name": "Skullbreaker",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133043.jpg",
-      "itemId": 2194,
-      "quality": "RARE",
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133728.jpg",
+      "itemId": 17039,
+      "quality": "UNCOMMON",
       "itemClass": {
         "id": 2,
         "name": "Weapon"
@@ -502,11 +606,13 @@
         "id": 4,
         "name": "Mace"
       },
-      "enchants": [],
+      "enchants": [
+        "Frostbrand 2"
+      ],
       "stats": [
         {
-          "value": 3,
-          "displayString": "+3 Strength",
+          "value": 5,
+          "displayString": "+5 Intellect",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -516,8 +622,8 @@
           }
         },
         {
-          "value": 4,
-          "displayString": "+4 Stamina",
+          "value": 3,
+          "displayString": "+3 Stamina",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -636,8 +742,8 @@
   },
   "achievementPoints": 0,
   "stats": {
-    "health": 1906,
-    "power": 1473,
+    "health": 2146,
+    "power": 1676,
     "powerType": {
       "id": 0,
       "name": "Mana"
@@ -648,23 +754,23 @@
       "ratingNormalized": 0
     },
     "strength": {
-      "base": 55,
-      "effective": 80
+      "base": 57,
+      "effective": 87
     },
     "agility": {
-      "base": 29,
-      "effective": 65
+      "base": 30,
+      "effective": 66
     },
     "intellect": {
-      "base": 44,
-      "effective": 68
+      "base": 47,
+      "effective": 78
     },
     "stamina": {
-      "base": 55,
-      "effective": 115
+      "base": 57,
+      "effective": 127
     },
     "meleeCrit": {
-      "value": 7.119,
+      "value": 6.865,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -678,7 +784,7 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "bonusArmor": 80,
+    "bonusArmor": 120,
     "lifesteal": {
       "value": 0.0,
       "ratingBonus": 0.0,
@@ -693,30 +799,30 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "attackPower": 210,
-    "mainHandDamageMin": 65.5,
-    "mainHandDamageMax": 90.5,
-    "mainHandSpeed": 2.5,
-    "mainHandDps": 31.2,
+    "attackPower": 240,
+    "mainHandDamageMin": 64.14286,
+    "mainHandDamageMax": 84.14286,
+    "mainHandSpeed": 2.4,
+    "mainHandDps": 30.892857,
     "offHandDamageMin": 0.0,
     "offHandDamageMax": 0.0,
     "offHandSpeed": 2.0,
     "offHandDps": 0.0,
-    "spellPower": 5,
+    "spellPower": 41,
     "spellPenetration": 0,
     "spellCrit": {
-      "value": 4.5644,
+      "value": 4.7492003,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "manaRegen": 77.0,
+    "manaRegen": 82.0,
     "manaRegenCombat": 0.0,
     "armor": {
-      "base": 80,
-      "effective": 1483
+      "base": 120,
+      "effective": 1611
     },
     "dodge": {
-      "value": 7.079,
+      "value": 6.6650004,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -726,12 +832,12 @@
       "ratingNormalized": 0
     },
     "block": {
-      "value": 4.88,
+      "value": 4.52,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 3.599,
+      "value": 3.1450005,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -746,12 +852,12 @@
       "ratingNormalized": 0
     },
     "spirit": {
-      "base": 58,
-      "effective": 74
+      "base": 60,
+      "effective": 82
     },
     "defense": {
-      "base": 157,
-      "effective": 157
+      "base": 158,
+      "effective": 158
     },
     "fireResistance": {
       "base": 7,
@@ -774,13 +880,13 @@
       "effective": 0
     },
     "movementSpeed": 100.0,
-    "rangedAttackPower": 6,
-    "rangedDamageMin": 2.0714288,
-    "rangedDamageMax": 2.0714288,
+    "rangedAttackPower": 18,
+    "rangedDamageMin": 4.0857143,
+    "rangedDamageMax": 4.0857143,
     "expertise": 0.0,
     "offHandExpertise": 0.0,
     "armorPenetration": 0.0,
-    "spellHealing": 5,
+    "spellHealing": 41,
     "meleeHit": {
       "value": 1.0,
       "ratingBonus": 0.0,
@@ -806,7 +912,7 @@
     {
       "specId": 375,
       "specName": "Elemental Combat",
-      "spentPoints": 17,
+      "spentPoints": 18,
       "talents": [
         {
           "rank": 5,
@@ -833,6 +939,15 @@
           "spellId": 16040,
           "spellName": "Reverberation",
           "description": "Reduces the cooldown of your Shock spells by 1.0 sec.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 1,
+          "talentId": 134231,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135817.jpg",
+          "spellId": 16038,
+          "spellName": "Call of Flame",
+          "description": "Increases the damage done by your Fire Totems and by your Flame Shock and Fire Nova spells by 5%, as well as increases the duration of your Flame Shock spell by 3 sec.",
           "castTime": "Passive"
         },
         {
@@ -944,6 +1059,10 @@
               {
                 "id": 1708,
                 "name": "Light Leather"
+              },
+              {
+                "id": 1371,
+                "name": "Dark Leather Tunic"
               },
               {
                 "id": 1368,
@@ -1275,8 +1394,8 @@
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 12800,
-        "value": 3800,
+        "raw": 12887,
+        "value": 3887,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -1308,8 +1427,8 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 8213,
-        "value": 5213,
+        "raw": 8338,
+        "value": 5338,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1319,8 +1438,8 @@
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 6031,
-        "value": 3031,
+        "raw": 6118,
+        "value": 3118,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1363,8 +1482,8 @@
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 3787,
-        "value": 787,
+        "raw": 4100,
+        "value": 1100,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"

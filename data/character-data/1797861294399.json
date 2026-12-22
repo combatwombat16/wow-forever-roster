@@ -368,7 +368,7 @@
       "effective": 57
     },
     "meleeCrit": {
-      "value": 4.1535,
+      "value": 4.3135004,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -420,17 +420,17 @@
       "effective": 676
     },
     "dodge": {
-      "value": 4.1535006,
+      "value": 4.2335005,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "parry": {
-      "value": 4.76,
+      "value": 4.84,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "block": {
-      "value": 4.76,
+      "value": 4.84,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -454,8 +454,8 @@
       "effective": 37
     },
     "defense": {
-      "base": 74,
-      "effective": 74
+      "base": 76,
+      "effective": 76
     },
     "fireResistance": {
       "base": 0,
@@ -550,7 +550,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136248.jpg",
         "tiers": [
           {
-            "skillPoints": 90,
+            "skillPoints": 95,
             "maxSkillPoints": 150,
             "tierId": 2946,
             "tierName": "Mining",
@@ -833,8 +833,8 @@
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 892,
-        "value": 892,
+        "raw": 985,
+        "value": 985,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -844,8 +844,8 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 2392,
-        "value": 2392,
+        "raw": 2485,
+        "value": 2485,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -855,8 +855,8 @@
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 2392,
-        "value": 2392,
+        "raw": 2485,
+        "value": 2485,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -877,8 +877,8 @@
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 10230,
-        "value": 1230,
+        "raw": 10600,
+        "value": 1600,
         "max": 12000,
         "tier": 5,
         "name": "Honored"

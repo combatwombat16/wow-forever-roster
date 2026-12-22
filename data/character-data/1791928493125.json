@@ -612,10 +612,10 @@
     },
     {
       "slot": "Trinket 1",
-      "name": "Mark of the Chosen",
+      "name": "Carrot on a Stick",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133441.jpg",
-      "itemId": 17774,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134010.jpg",
+      "itemId": 11122,
       "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
@@ -2089,8 +2089,8 @@
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 18952,
-        "value": 9952,
+        "raw": 18990,
+        "value": 9990,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -2133,8 +2133,8 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 14827,
-        "value": 5827,
+        "raw": 14977,
+        "value": 5977,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -2144,8 +2144,8 @@
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 10386,
-        "value": 1386,
+        "raw": 10423,
+        "value": 1423,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -2232,8 +2232,8 @@
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 9638,
-        "value": 638,
+        "raw": 9676,
+        "value": 676,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
