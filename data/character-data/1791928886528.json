@@ -1193,48 +1193,48 @@
             "tierName": "Mining",
             "knownRecipes": [
               {
-                "id": 1599,
-                "name": "Smelt Silver"
-              },
-              {
-                "id": 3324,
-                "name": "Smelt Copper"
-              },
-              {
                 "id": 1846,
                 "name": "Smelt Gold"
-              },
-              {
-                "id": 5487,
-                "name": "Mining"
               },
               {
                 "id": 1847,
                 "name": "Smelt Iron"
               },
               {
+                "id": 1848,
+                "name": "Smelt Tin"
+              },
+              {
                 "id": 1570,
                 "name": "Mining"
+              },
+              {
+                "id": 5487,
+                "name": "Mining"
+              },
+              {
+                "id": 1599,
+                "name": "Smelt Silver"
               },
               {
                 "id": 1600,
                 "name": "Smelt Bronze"
               },
               {
-                "id": 1848,
-                "name": "Smelt Tin"
-              },
-              {
                 "id": 2037,
                 "name": "Smelt Steel"
               },
               {
-                "id": 52643,
-                "name": "Lodestone"
+                "id": 3324,
+                "name": "Smelt Copper"
               },
               {
                 "id": 5387,
                 "name": "Smelt Mithril"
+              },
+              {
+                "id": 52643,
+                "name": "Lodestone"
               }
             ]
           }
@@ -1252,216 +1252,36 @@
             "tierName": "Engineering",
             "knownRecipes": [
               {
-                "id": 6859,
-                "name": "Solid Dynamite"
-              },
-              {
-                "id": 2422,
-                "name": "Silver Contact"
-              },
-              {
-                "id": 52650,
-                "name": "Reagent Bot"
-              },
-              {
-                "id": 2414,
-                "name": "Rough Dynamite"
-              },
-              {
-                "id": 6866,
-                "name": "Hi-Impact Mithril Slugs"
-              },
-              {
-                "id": 2444,
-                "name": "Silver-plated Shotgun"
-              },
-              {
-                "id": 2452,
-                "name": "Iron Strut"
-              },
-              {
-                "id": 56766,
-                "name": "EZ-Thro Fireproof Fuse"
-              },
-              {
-                "id": 6858,
-                "name": "Solid Blasting Powder"
-              },
-              {
-                "id": 12420,
-                "name": "Red Firework"
-              },
-              {
-                "id": 2426,
-                "name": "Crafted Heavy Shot"
-              },
-              {
-                "id": 6863,
-                "name": "Unstable Trigger"
-              },
-              {
-                "id": 2421,
-                "name": "Crude Scope"
-              },
-              {
-                "id": 2419,
-                "name": "Copper Tube"
-              },
-              {
-                "id": 2431,
-                "name": "Deadly Blunderbuss"
+                "id": 2437,
+                "name": "Shadow Goggles"
               },
               {
                 "id": 2438,
                 "name": "Small Bronze Bomb"
               },
               {
-                "id": 2457,
-                "name": "Compact Harvest Reaper Kit"
+                "id": 2439,
+                "name": "Whirring Bronze Gizmo"
               },
               {
-                "id": 12423,
-                "name": "EZ-Thro Dynamite II"
-              },
-              {
-                "id": 2445,
-                "name": "Big Bronze Bomb"
-              },
-              {
-                "id": 2427,
-                "name": "Coarse Dynamite"
-              },
-              {
-                "id": 2433,
-                "name": "Bronze Tube"
-              },
-              {
-                "id": 2460,
-                "name": "Advanced Target Dummy"
-              },
-              {
-                "id": 6870,
-                "name": "Catseye Ultra Goggles"
-              },
-              {
-                "id": 2430,
-                "name": "Flying Tiger Goggles"
+                "id": 2441,
+                "name": "Heavy Blasting Powder"
               },
               {
                 "id": 2442,
                 "name": "Heavy Dynamite"
               },
               {
-                "id": 54457,
-                "name": "Sandpaper"
+                "id": 2443,
+                "name": "Crafted Solid Shot"
               },
               {
-                "id": 2428,
-                "name": "Target Dummy"
+                "id": 2444,
+                "name": "Silver-plated Shotgun"
               },
               {
-                "id": 8196,
-                "name": "Mechanical Repair Kit"
-              },
-              {
-                "id": 6865,
-                "name": "Mithril Blunderbuss"
-              },
-              {
-                "id": 5067,
-                "name": "Aquadynamic Fish Attractor"
-              },
-              {
-                "id": 6860,
-                "name": "Bright-Eye Goggles"
-              },
-              {
-                "id": 6861,
-                "name": "Gyromatic Micro-Adjustor"
-              },
-              {
-                "id": 2455,
-                "name": "Gyrochronatom"
-              },
-              {
-                "id": 6871,
-                "name": "Mithril Heavy-bore Rifle"
-              },
-              {
-                "id": 2423,
-                "name": "Copper Modulator"
-              },
-              {
-                "id": 2454,
-                "name": "Portable Bronze Mortar"
-              },
-              {
-                "id": 2456,
-                "name": "Iron Grenade"
-              },
-              {
-                "id": 6864,
-                "name": "Fire Goggles"
-              },
-              {
-                "id": 3945,
-                "name": "Ornate Spyglass"
-              },
-              {
-                "id": 2462,
-                "name": "Big Iron Bomb"
-              },
-              {
-                "id": 2420,
-                "name": "Rough Boomstick"
-              },
-              {
-                "id": 2435,
-                "name": "Standard Scope"
-              },
-              {
-                "id": 4606,
-                "name": "Practice Lock"
-              },
-              {
-                "id": 2418,
-                "name": "Rough Copper Bomb"
-              },
-              {
-                "id": 2425,
-                "name": "Coarse Blasting Powder"
-              },
-              {
-                "id": 2413,
-                "name": "Rough Blasting Powder"
-              },
-              {
-                "id": 4607,
-                "name": "EZ-Thro Dynamite"
-              },
-              {
-                "id": 4294,
-                "name": "Arclight Spanner"
-              },
-              {
-                "id": 2415,
-                "name": "Crafted Light Shot"
-              },
-              {
-                "id": 6869,
-                "name": "Mithril Frag Bomb"
-              },
-              {
-                "id": 56759,
-                "name": "EZ-Thro Wrap"
-              },
-              {
-                "id": 2437,
-                "name": "Shadow Goggles"
-              },
-              {
-                "id": 6868,
-                "name": "Mithril Casing"
+                "id": 2445,
+                "name": "Big Bronze Bomb"
               },
               {
                 "id": 2447,
@@ -1472,52 +1292,236 @@
                 "name": "Explosive Sheep"
               },
               {
-                "id": 2439,
-                "name": "Whirring Bronze Gizmo"
+                "id": 2450,
+                "name": "Green Tinted Goggles"
               },
               {
-                "id": 2429,
-                "name": "Small Seaforium Charge"
+                "id": 2452,
+                "name": "Iron Strut"
               },
               {
-                "id": 56765,
-                "name": "Shafety Sheep"
+                "id": 2454,
+                "name": "Portable Bronze Mortar"
               },
               {
-                "id": 2424,
-                "name": "Mechanical Squirrel"
+                "id": 2455,
+                "name": "Gyrochronatom"
               },
               {
-                "id": 6857,
-                "name": "Gold Power Core"
+                "id": 2456,
+                "name": "Iron Grenade"
+              },
+              {
+                "id": 2457,
+                "name": "Compact Harvest Reaper Kit"
+              },
+              {
+                "id": 2460,
+                "name": "Advanced Target Dummy"
+              },
+              {
+                "id": 2462,
+                "name": "Big Iron Bomb"
+              },
+              {
+                "id": 12420,
+                "name": "Red Firework"
+              },
+              {
+                "id": 8196,
+                "name": "Mechanical Repair Kit"
+              },
+              {
+                "id": 12423,
+                "name": "EZ-Thro Dynamite II"
+              },
+              {
+                "id": 2413,
+                "name": "Rough Blasting Powder"
+              },
+              {
+                "id": 2414,
+                "name": "Rough Dynamite"
+              },
+              {
+                "id": 2415,
+                "name": "Crafted Light Shot"
               },
               {
                 "id": 2417,
                 "name": "Handful of Copper Bolts"
               },
               {
-                "id": 2450,
-                "name": "Green Tinted Goggles"
+                "id": 2418,
+                "name": "Rough Copper Bomb"
               },
               {
-                "id": 6862,
-                "name": "Mithril Tube"
+                "id": 2419,
+                "name": "Copper Tube"
               },
               {
-                "id": 2441,
-                "name": "Heavy Blasting Powder"
+                "id": 2420,
+                "name": "Rough Boomstick"
+              },
+              {
+                "id": 2421,
+                "name": "Crude Scope"
+              },
+              {
+                "id": 2422,
+                "name": "Silver Contact"
+              },
+              {
+                "id": 2423,
+                "name": "Copper Modulator"
+              },
+              {
+                "id": 2424,
+                "name": "Mechanical Squirrel"
+              },
+              {
+                "id": 2425,
+                "name": "Coarse Blasting Powder"
+              },
+              {
+                "id": 2426,
+                "name": "Crafted Heavy Shot"
+              },
+              {
+                "id": 2427,
+                "name": "Coarse Dynamite"
+              },
+              {
+                "id": 2428,
+                "name": "Target Dummy"
+              },
+              {
+                "id": 2429,
+                "name": "Small Seaforium Charge"
+              },
+              {
+                "id": 2430,
+                "name": "Flying Tiger Goggles"
+              },
+              {
+                "id": 2431,
+                "name": "Deadly Blunderbuss"
+              },
+              {
+                "id": 2432,
+                "name": "Large Copper Bomb"
+              },
+              {
+                "id": 2433,
+                "name": "Bronze Tube"
+              },
+              {
+                "id": 2435,
+                "name": "Standard Scope"
+              },
+              {
+                "id": 4606,
+                "name": "Practice Lock"
+              },
+              {
+                "id": 4607,
+                "name": "EZ-Thro Dynamite"
+              },
+              {
+                "id": 6860,
+                "name": "Bright-Eye Goggles"
+              },
+              {
+                "id": 6858,
+                "name": "Solid Blasting Powder"
+              },
+              {
+                "id": 6861,
+                "name": "Gyromatic Micro-Adjustor"
+              },
+              {
+                "id": 6863,
+                "name": "Unstable Trigger"
+              },
+              {
+                "id": 6864,
+                "name": "Fire Goggles"
+              },
+              {
+                "id": 6866,
+                "name": "Hi-Impact Mithril Slugs"
+              },
+              {
+                "id": 6870,
+                "name": "Catseye Ultra Goggles"
+              },
+              {
+                "id": 6871,
+                "name": "Mithril Heavy-bore Rifle"
               },
               {
                 "id": 6872,
                 "name": "Spellpower Goggles Xtreme"
               },
               {
-                "id": 2443,
-                "name": "Crafted Solid Shot"
+                "id": 6868,
+                "name": "Mithril Casing"
               },
               {
-                "id": 2432,
-                "name": "Large Copper Bomb"
+                "id": 6869,
+                "name": "Mithril Frag Bomb"
+              },
+              {
+                "id": 5067,
+                "name": "Aquadynamic Fish Attractor"
+              },
+              {
+                "id": 6865,
+                "name": "Mithril Blunderbuss"
+              },
+              {
+                "id": 3945,
+                "name": "Ornate Spyglass"
+              },
+              {
+                "id": 4294,
+                "name": "Arclight Spanner"
+              },
+              {
+                "id": 6857,
+                "name": "Gold Power Core"
+              },
+              {
+                "id": 6859,
+                "name": "Solid Dynamite"
+              },
+              {
+                "id": 6862,
+                "name": "Mithril Tube"
+              },
+              {
+                "id": 52650,
+                "name": "Reagent Bot"
+              },
+              {
+                "id": 54457,
+                "name": "Sandpaper"
+              },
+              {
+                "id": 56759,
+                "name": "EZ-Thro Wrap"
+              },
+              {
+                "id": 56765,
+                "name": "Shafety Sheep"
+              },
+              {
+                "id": 56766,
+                "name": "EZ-Thro Fireproof Fuse"
+              },
+              {
+                "id": 56770,
+                "name": "SAF-T Bomb"
               }
             ]
           }
@@ -1537,140 +1541,140 @@
             "tierName": "Cooking",
             "knownRecipes": [
               {
-                "id": 58469,
-                "name": "Plain Ol' Paletusk"
-              },
-              {
-                "id": 11977,
-                "name": "Gingerbread Cookie"
-              },
-              {
-                "id": 12236,
-                "name": "Tender Wolf Steak"
-              },
-              {
-                "id": 4391,
-                "name": "Rainbow Fin Albacore"
-              },
-              {
-                "id": 1545,
-                "name": "Dry Pork Ribs"
-              },
-              {
-                "id": 1901,
-                "name": "Big Bear Steak"
-              },
-              {
-                "id": 3927,
-                "name": "Scorpid Surprise"
-              },
-              {
-                "id": 4354,
-                "name": "Slitherskin Mackerel"
-              },
-              {
-                "id": 11997,
-                "name": "Spider Sausage"
-              },
-              {
-                "id": 4786,
-                "name": "Herb Baked Egg"
-              },
-              {
-                "id": 4392,
-                "name": "Rockscale Cod"
-              },
-              {
-                "id": 52640,
-                "name": "Basic Campfire"
-              },
-              {
                 "id": 2499,
                 "name": "Barbecued Buzzard Wing"
-              },
-              {
-                "id": 1536,
-                "name": "Spiced Wolf Meat"
-              },
-              {
-                "id": 8618,
-                "name": "Roast Raptor"
-              },
-              {
-                "id": 13375,
-                "name": "Sagefish Delight"
-              },
-              {
-                "id": 1875,
-                "name": "Curiously Tasty Omelet"
-              },
-              {
-                "id": 12905,
-                "name": "Heavy Crocolisk Stew"
-              },
-              {
-                "id": 4353,
-                "name": "Brilliant Smallfish"
-              },
-              {
-                "id": 3964,
-                "name": "Boiled Clams"
               },
               {
                 "id": 8616,
                 "name": "Crispy Bat Wing"
               },
               {
-                "id": 1535,
-                "name": "Charred Wolf Meat"
+                "id": 8618,
+                "name": "Roast Raptor"
               },
               {
-                "id": 11976,
-                "name": "Egg Nog"
+                "id": 12236,
+                "name": "Tender Wolf Steak"
               },
               {
-                "id": 11873,
-                "name": "Mithril Headed Trout"
+                "id": 1875,
+                "name": "Curiously Tasty Omelet"
               },
               {
-                "id": 1543,
-                "name": "Crab Cake"
-              },
-              {
-                "id": 13344,
-                "name": "Smoked Sagefish"
+                "id": 1901,
+                "name": "Big Bear Steak"
               },
               {
                 "id": 1902,
                 "name": "Hot Lion Chops"
               },
               {
-                "id": 58468,
-                "name": "Briny Seafood Stew"
+                "id": 11873,
+                "name": "Mithril Headed Trout"
+              },
+              {
+                "id": 12905,
+                "name": "Heavy Crocolisk Stew"
+              },
+              {
+                "id": 13344,
+                "name": "Smoked Sagefish"
+              },
+              {
+                "id": 1535,
+                "name": "Charred Wolf Meat"
+              },
+              {
+                "id": 1536,
+                "name": "Spiced Wolf Meat"
+              },
+              {
+                "id": 1537,
+                "name": "Roasted Boar Meat"
               },
               {
                 "id": 1538,
                 "name": "Coyote Steak"
               },
               {
-                "id": 4359,
-                "name": "Bristle Whisker Catfish"
+                "id": 1543,
+                "name": "Crab Cake"
               },
               {
-                "id": 3963,
-                "name": "Goblin Deviled Clams"
-              },
-              {
-                "id": 54502,
-                "name": "Twice-Spiced Raptor Slice"
+                "id": 1545,
+                "name": "Dry Pork Ribs"
               },
               {
                 "id": 8621,
                 "name": "Carrion Surprise"
               },
               {
-                "id": 1537,
-                "name": "Roasted Boar Meat"
+                "id": 3927,
+                "name": "Scorpid Surprise"
+              },
+              {
+                "id": 11976,
+                "name": "Egg Nog"
+              },
+              {
+                "id": 11977,
+                "name": "Gingerbread Cookie"
+              },
+              {
+                "id": 11997,
+                "name": "Spider Sausage"
+              },
+              {
+                "id": 13375,
+                "name": "Sagefish Delight"
+              },
+              {
+                "id": 4353,
+                "name": "Brilliant Smallfish"
+              },
+              {
+                "id": 4354,
+                "name": "Slitherskin Mackerel"
+              },
+              {
+                "id": 4359,
+                "name": "Bristle Whisker Catfish"
+              },
+              {
+                "id": 4391,
+                "name": "Rainbow Fin Albacore"
+              },
+              {
+                "id": 4392,
+                "name": "Rockscale Cod"
+              },
+              {
+                "id": 3963,
+                "name": "Goblin Deviled Clams"
+              },
+              {
+                "id": 3964,
+                "name": "Boiled Clams"
+              },
+              {
+                "id": 4786,
+                "name": "Herb Baked Egg"
+              },
+              {
+                "id": 52640,
+                "name": "Basic Campfire"
+              },
+              {
+                "id": 54502,
+                "name": "Twice-Spiced Raptor Slice"
+              },
+              {
+                "id": 58468,
+                "name": "Briny Seafood Stew"
+              },
+              {
+                "id": 58469,
+                "name": "Plain Ol' Paletusk"
               }
             ]
           }
@@ -1688,12 +1692,12 @@
             "tierName": "Fishing",
             "knownRecipes": [
               {
-                "id": 52639,
-                "name": "Fish Bowl"
-              },
-              {
                 "id": 4345,
                 "name": "Fishing"
+              },
+              {
+                "id": 52639,
+                "name": "Fish Bowl"
               }
             ]
           }
@@ -1715,52 +1719,52 @@
                 "name": "Silk Bandage"
               },
               {
-                "id": 54192,
-                "name": "Lesser Healing Potion"
-              },
-              {
-                "id": 1841,
-                "name": "Heavy Wool Bandage"
-              },
-              {
-                "id": 1839,
-                "name": "Heavy Linen Bandage"
-              },
-              {
-                "id": 5767,
-                "name": "Mageweave Bandage"
-              },
-              {
-                "id": 54193,
-                "name": "Healing Potion"
+                "id": 4415,
+                "name": "Heavy Silk Bandage"
               },
               {
                 "id": 4417,
                 "name": "Anti-Venom"
               },
               {
-                "id": 55743,
-                "name": "Woolen Tourniquet"
+                "id": 1838,
+                "name": "Linen Bandage"
+              },
+              {
+                "id": 1839,
+                "name": "Heavy Linen Bandage"
               },
               {
                 "id": 1840,
                 "name": "Wool Bandage"
               },
               {
-                "id": 52641,
-                "name": "First Aid Kit"
+                "id": 1841,
+                "name": "Heavy Wool Bandage"
               },
               {
-                "id": 1838,
-                "name": "Linen Bandage"
+                "id": 5767,
+                "name": "Mageweave Bandage"
+              },
+              {
+                "id": 52641,
+                "name": "First Aid Kit"
               },
               {
                 "id": 54191,
                 "name": "Minor Healing Potion"
               },
               {
-                "id": 4415,
-                "name": "Heavy Silk Bandage"
+                "id": 54192,
+                "name": "Lesser Healing Potion"
+              },
+              {
+                "id": 54193,
+                "name": "Healing Potion"
+              },
+              {
+                "id": 55743,
+                "name": "Woolen Tourniquet"
               },
               {
                 "id": 55747,

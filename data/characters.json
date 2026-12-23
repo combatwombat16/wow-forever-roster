@@ -713,6 +713,34 @@
       "validation": {
         "state": "pending"
       }
+    },
+    {
+      "id": "1798030615394",
+      "player": "Apostate",
+      "name": "Apostate Rathpith",
+      "track": "alts",
+      "role": "None",
+      "roleSec": "None",
+      "prof1": "None",
+      "prof2": "None",
+      "guild": "Flowmasters",
+      "validation": {
+        "state": "pending"
+      }
+    },
+    {
+      "id": "1798030615395",
+      "player": "Dorag",
+      "name": "Dorag Doomcrusher",
+      "track": "alts",
+      "role": "None",
+      "roleSec": "None",
+      "prof1": "None",
+      "prof2": "None",
+      "guild": "Flowmasters",
+      "validation": {
+        "state": "pending"
+      }
     }
   ]
 }

@@ -1043,260 +1043,68 @@
             "tierName": "Tailoring",
             "knownRecipes": [
               {
-                "id": 6596,
-                "name": "Mageweave Bag"
-              },
-              {
-                "id": 2366,
-                "name": "Blue Linen Shirt"
-              },
-              {
-                "id": 10397,
-                "name": "Runecloth Belt"
-              },
-              {
-                "id": 2401,
-                "name": "Stylish Red Shirt"
-              },
-              {
-                "id": 6600,
-                "name": "Cindercloth Robe"
-              },
-              {
-                "id": 55483,
-                "name": "Fiery Slippers"
-              },
-              {
-                "id": 4853,
-                "name": "Azure Silk Belt"
-              },
-              {
-                "id": 4851,
-                "name": "Silk Headband"
-              },
-              {
-                "id": 4715,
-                "name": "White Swashbuckler's Shirt"
-              },
-              {
-                "id": 4852,
-                "name": "Earthen Vest"
-              },
-              {
-                "id": 2373,
-                "name": "Woolen Boots"
-              },
-              {
-                "id": 6619,
-                "name": "Cindercloth Boots"
-              },
-              {
-                "id": 6608,
-                "name": "Simple Black Dress"
-              },
-              {
-                "id": 2367,
-                "name": "Reinforced Linen Cape"
-              },
-              {
-                "id": 2376,
-                "name": "Bolt of Silk Cloth"
-              },
-              {
-                "id": 55482,
-                "name": "Frothing Slippers"
-              },
-              {
-                "id": 4856,
-                "name": "Green Silken Shoulders"
-              },
-              {
-                "id": 6604,
-                "name": "Black Mageweave Boots"
-              },
-              {
-                "id": 4714,
-                "name": "Red Swashbuckler's Shirt"
-              },
-              {
-                "id": 3973,
-                "name": "Pearl-clasped Cloak"
-              },
-              {
-                "id": 55485,
-                "name": "Golden Slippers"
-              },
-              {
-                "id": 52648,
-                "name": "Faction Banner"
-              },
-              {
-                "id": 4848,
-                "name": "Linen Belt"
-              },
-              {
-                "id": 2383,
-                "name": "Soft-soled Linen Boots"
-              },
-              {
-                "id": 4849,
-                "name": "Azure Silk Pants"
-              },
-              {
-                "id": 6601,
-                "name": "Dreamweave Vest"
-              },
-              {
-                "id": 6603,
-                "name": "Black Mageweave Headband"
-              },
-              {
-                "id": 6576,
-                "name": "Simple Linen Pants"
-              },
-              {
-                "id": 2391,
-                "name": "Spidersilk Boots"
-              },
-              {
-                "id": 2380,
-                "name": "Handstitched Linen Britches"
-              },
-              {
-                "id": 2365,
-                "name": "White Linen Shirt"
-              },
-              {
-                "id": 2387,
-                "name": "Heavy Woolen Pants"
-              },
-              {
-                "id": 55424,
-                "name": "Novice Ardent's Sash"
-              },
-              {
-                "id": 2400,
-                "name": "Star Belt"
-              },
-              {
-                "id": 4001,
-                "name": "Linen Bag"
-              },
-              {
-                "id": 55481,
-                "name": "Gilded Slippers"
-              },
-              {
-                "id": 2369,
-                "name": "Green Linen Shirt"
-              },
-              {
-                "id": 4303,
-                "name": "White Linen Robe"
-              },
-              {
-                "id": 2408,
-                "name": "Brown Linen Pants"
-              },
-              {
-                "id": 6598,
-                "name": "Dreamweave Gloves"
-              },
-              {
-                "id": 2381,
-                "name": "Heavy Woolen Gloves"
-              },
-              {
-                "id": 2364,
-                "name": "Red Linen Shirt"
+                "id": 4409,
+                "name": "Stylish Green Shirt"
               },
               {
                 "id": 6577,
                 "name": "Simple Linen Boots"
               },
               {
-                "id": 2379,
-                "name": "Green Linen Bracers"
+                "id": 6578,
+                "name": "Simple Kilt"
               },
               {
-                "id": 4020,
-                "name": "Red Woolen Bag"
+                "id": 4872,
+                "name": "Crimson Silk Vest"
               },
               {
-                "id": 2377,
-                "name": "Bolt of Mageweave"
+                "id": 4876,
+                "name": "Crimson Silk Pantaloons"
               },
               {
-                "id": 10396,
-                "name": "Bolt of Runecloth"
+                "id": 6603,
+                "name": "Black Mageweave Headband"
               },
               {
-                "id": 2378,
-                "name": "Heavy Linen Gloves"
+                "id": 6605,
+                "name": "Black Mageweave Shoulders"
               },
               {
-                "id": 2397,
-                "name": "Long Silken Cloak"
-              },
-              {
-                "id": 2395,
-                "name": "Azure Silk Vest"
-              },
-              {
-                "id": 4708,
-                "name": "Simple Dress"
-              },
-              {
-                "id": 4003,
-                "name": "Small Silk Pack"
+                "id": 6608,
+                "name": "Simple Black Dress"
               },
               {
                 "id": 55423,
                 "name": "Novice Arcanist's Sash"
               },
               {
-                "id": 2368,
-                "name": "Barbaric Linen Vest"
+                "id": 6576,
+                "name": "Simple Linen Pants"
               },
               {
-                "id": 4302,
-                "name": "Brown Linen Robe"
+                "id": 6619,
+                "name": "Cindercloth Boots"
               },
               {
-                "id": 55367,
-                "name": "Woolen Reagent Bag"
+                "id": 2397,
+                "name": "Long Silken Cloak"
               },
               {
-                "id": 55453,
-                "name": "Filigreed Pearly Leggings"
+                "id": 2400,
+                "name": "Star Belt"
               },
               {
-                "id": 2371,
-                "name": "Woolen Cape"
+                "id": 2401,
+                "name": "Stylish Red Shirt"
               },
               {
-                "id": 2360,
-                "name": "Linen Cloak"
+                "id": 2405,
+                "name": "Formal White Shirt"
               },
               {
-                "id": 4854,
-                "name": "Robe of Power"
-              },
-              {
-                "id": 2389,
-                "name": "Gloves of Meditation"
-              },
-              {
-                "id": 4002,
-                "name": "Woolen Bag"
-              },
-              {
-                "id": 6589,
-                "name": "Orange Mageweave Shirt"
-              },
-              {
-                "id": 4872,
-                "name": "Crimson Silk Vest"
+                "id": 2408,
+                "name": "Brown Linen Pants"
               },
               {
                 "id": 2409,
@@ -1307,112 +1115,304 @@
                 "name": "Black Mageweave Vest"
               },
               {
-                "id": 4021,
-                "name": "Lesser Wizard's Robe"
-              },
-              {
-                "id": 4709,
-                "name": "White Woolen Dress"
-              },
-              {
-                "id": 4878,
-                "name": "Crimson Silk Gloves"
-              },
-              {
-                "id": 6578,
-                "name": "Simple Kilt"
-              },
-              {
                 "id": 6581,
                 "name": "Black Mageweave Leggings"
-              },
-              {
-                "id": 2372,
-                "name": "Green Woolen Vest"
-              },
-              {
-                "id": 6584,
-                "name": "Black Mageweave Gloves"
-              },
-              {
-                "id": 2363,
-                "name": "Linen Boots"
-              },
-              {
-                "id": 4876,
-                "name": "Crimson Silk Pantaloons"
-              },
-              {
-                "id": 4409,
-                "name": "Stylish Green Shirt"
-              },
-              {
-                "id": 4850,
-                "name": "Azure Silk Hood"
-              },
-              {
-                "id": 2370,
-                "name": "Bolt of Woolen Cloth"
-              },
-              {
-                "id": 6605,
-                "name": "Black Mageweave Shoulders"
-              },
-              {
-                "id": 4855,
-                "name": "Crimson Silk Belt"
-              },
-              {
-                "id": 55484,
-                "name": "Black Slippers"
-              },
-              {
-                "id": 2385,
-                "name": "Double-stitched Woolen Shoulders"
-              },
-              {
-                "id": 2359,
-                "name": "Bolt of Linen Cloth"
-              },
-              {
-                "id": 2361,
-                "name": "Brown Linen Vest"
-              },
-              {
-                "id": 55486,
-                "name": "Radiant Slippers"
-              },
-              {
-                "id": 55432,
-                "name": "Filigreed Silky Gown"
-              },
-              {
-                "id": 2405,
-                "name": "Formal White Shirt"
-              },
-              {
-                "id": 10412,
-                "name": "Runecloth Gloves"
-              },
-              {
-                "id": 6610,
-                "name": "Red Mageweave Bag"
               },
               {
                 "id": 6582,
                 "name": "Black Mageweave Robe"
               },
               {
-                "id": 10487,
-                "name": "Mooncloth"
+                "id": 6584,
+                "name": "Black Mageweave Gloves"
+              },
+              {
+                "id": 6589,
+                "name": "Orange Mageweave Shirt"
+              },
+              {
+                "id": 6600,
+                "name": "Cindercloth Robe"
+              },
+              {
+                "id": 6601,
+                "name": "Dreamweave Vest"
+              },
+              {
+                "id": 6604,
+                "name": "Black Mageweave Boots"
+              },
+              {
+                "id": 4848,
+                "name": "Linen Belt"
+              },
+              {
+                "id": 4849,
+                "name": "Azure Silk Pants"
+              },
+              {
+                "id": 4850,
+                "name": "Azure Silk Hood"
+              },
+              {
+                "id": 4851,
+                "name": "Silk Headband"
+              },
+              {
+                "id": 4852,
+                "name": "Earthen Vest"
+              },
+              {
+                "id": 4853,
+                "name": "Azure Silk Belt"
+              },
+              {
+                "id": 4854,
+                "name": "Robe of Power"
+              },
+              {
+                "id": 4855,
+                "name": "Crimson Silk Belt"
+              },
+              {
+                "id": 4856,
+                "name": "Green Silken Shoulders"
+              },
+              {
+                "id": 2359,
+                "name": "Bolt of Linen Cloth"
+              },
+              {
+                "id": 2360,
+                "name": "Linen Cloak"
+              },
+              {
+                "id": 2361,
+                "name": "Brown Linen Vest"
+              },
+              {
+                "id": 2363,
+                "name": "Linen Boots"
+              },
+              {
+                "id": 2364,
+                "name": "Red Linen Shirt"
+              },
+              {
+                "id": 2365,
+                "name": "White Linen Shirt"
+              },
+              {
+                "id": 2366,
+                "name": "Blue Linen Shirt"
+              },
+              {
+                "id": 2367,
+                "name": "Reinforced Linen Cape"
+              },
+              {
+                "id": 2368,
+                "name": "Barbaric Linen Vest"
+              },
+              {
+                "id": 2369,
+                "name": "Green Linen Shirt"
+              },
+              {
+                "id": 2370,
+                "name": "Bolt of Woolen Cloth"
+              },
+              {
+                "id": 2371,
+                "name": "Woolen Cape"
+              },
+              {
+                "id": 2372,
+                "name": "Green Woolen Vest"
+              },
+              {
+                "id": 2373,
+                "name": "Woolen Boots"
               },
               {
                 "id": 2375,
                 "name": "Gray Woolen Shirt"
               },
               {
+                "id": 2376,
+                "name": "Bolt of Silk Cloth"
+              },
+              {
+                "id": 2377,
+                "name": "Bolt of Mageweave"
+              },
+              {
+                "id": 2378,
+                "name": "Heavy Linen Gloves"
+              },
+              {
+                "id": 2379,
+                "name": "Green Linen Bracers"
+              },
+              {
+                "id": 2380,
+                "name": "Handstitched Linen Britches"
+              },
+              {
+                "id": 2381,
+                "name": "Heavy Woolen Gloves"
+              },
+              {
+                "id": 2383,
+                "name": "Soft-soled Linen Boots"
+              },
+              {
+                "id": 2385,
+                "name": "Double-stitched Woolen Shoulders"
+              },
+              {
+                "id": 2387,
+                "name": "Heavy Woolen Pants"
+              },
+              {
+                "id": 2389,
+                "name": "Gloves of Meditation"
+              },
+              {
+                "id": 2391,
+                "name": "Spidersilk Boots"
+              },
+              {
+                "id": 2395,
+                "name": "Azure Silk Vest"
+              },
+              {
+                "id": 10396,
+                "name": "Bolt of Runecloth"
+              },
+              {
+                "id": 10397,
+                "name": "Runecloth Belt"
+              },
+              {
+                "id": 10412,
+                "name": "Runecloth Gloves"
+              },
+              {
+                "id": 10487,
+                "name": "Mooncloth"
+              },
+              {
+                "id": 3973,
+                "name": "Pearl-clasped Cloak"
+              },
+              {
+                "id": 4001,
+                "name": "Linen Bag"
+              },
+              {
+                "id": 4002,
+                "name": "Woolen Bag"
+              },
+              {
+                "id": 4003,
+                "name": "Small Silk Pack"
+              },
+              {
+                "id": 4020,
+                "name": "Red Woolen Bag"
+              },
+              {
+                "id": 4021,
+                "name": "Lesser Wizard's Robe"
+              },
+              {
+                "id": 6610,
+                "name": "Red Mageweave Bag"
+              },
+              {
+                "id": 4714,
+                "name": "Red Swashbuckler's Shirt"
+              },
+              {
+                "id": 4715,
+                "name": "White Swashbuckler's Shirt"
+              },
+              {
+                "id": 4878,
+                "name": "Crimson Silk Gloves"
+              },
+              {
+                "id": 4708,
+                "name": "Simple Dress"
+              },
+              {
+                "id": 4709,
+                "name": "White Woolen Dress"
+              },
+              {
+                "id": 6596,
+                "name": "Mageweave Bag"
+              },
+              {
+                "id": 6598,
+                "name": "Dreamweave Gloves"
+              },
+              {
+                "id": 4302,
+                "name": "Brown Linen Robe"
+              },
+              {
+                "id": 4303,
+                "name": "White Linen Robe"
+              },
+              {
+                "id": 52648,
+                "name": "Faction Banner"
+              },
+              {
+                "id": 55424,
+                "name": "Novice Ardent's Sash"
+              },
+              {
+                "id": 55432,
+                "name": "Filigreed Silky Gown"
+              },
+              {
+                "id": 55453,
+                "name": "Filigreed Pearly Leggings"
+              },
+              {
+                "id": 55481,
+                "name": "Gilded Slippers"
+              },
+              {
+                "id": 55482,
+                "name": "Frothing Slippers"
+              },
+              {
+                "id": 55483,
+                "name": "Fiery Slippers"
+              },
+              {
+                "id": 55484,
+                "name": "Black Slippers"
+              },
+              {
+                "id": 55485,
+                "name": "Golden Slippers"
+              },
+              {
+                "id": 55486,
+                "name": "Radiant Slippers"
+              },
+              {
                 "id": 55366,
                 "name": "Linen Reagent Bag"
+              },
+              {
+                "id": 55367,
+                "name": "Woolen Reagent Bag"
               }
             ]
           }
@@ -1434,60 +1434,60 @@
                 "name": "Elixir of Wisdom"
               },
               {
-                "id": 6019,
-                "name": "Draught of Detect Demon"
-              },
-              {
-                "id": 54210,
-                "name": "Minor Arcane Elixir"
-              },
-              {
-                "id": 4178,
-                "name": "Elixir of Minor Defense"
-              },
-              {
-                "id": 6000,
-                "name": "Greater Mana Potion"
-              },
-              {
-                "id": 9840,
-                "name": "Transmute: Arcanite"
-              },
-              {
-                "id": 6008,
-                "name": "Draught of Detect Undead"
-              },
-              {
-                "id": 54211,
-                "name": "Elixir of Minor Force"
-              },
-              {
-                "id": 1379,
-                "name": "Minor Mana Potion"
-              },
-              {
                 "id": 1816,
                 "name": "Lesser Mana Potion"
-              },
-              {
-                "id": 6007,
-                "name": "Philosopher's Stone"
-              },
-              {
-                "id": 5997,
-                "name": "Elixir of Agility"
               },
               {
                 "id": 1935,
                 "name": "Mana Potion"
               },
               {
+                "id": 1379,
+                "name": "Minor Mana Potion"
+              },
+              {
                 "id": 1382,
                 "name": "Elixir of Minor Fortitude"
               },
               {
+                "id": 5997,
+                "name": "Elixir of Agility"
+              },
+              {
+                "id": 6000,
+                "name": "Greater Mana Potion"
+              },
+              {
+                "id": 6007,
+                "name": "Philosopher's Stone"
+              },
+              {
+                "id": 6008,
+                "name": "Draught of Detect Undead"
+              },
+              {
+                "id": 6019,
+                "name": "Draught of Detect Demon"
+              },
+              {
                 "id": 9939,
                 "name": "Elixir of Greater Defense"
+              },
+              {
+                "id": 9840,
+                "name": "Transmute: Arcanite"
+              },
+              {
+                "id": 4178,
+                "name": "Elixir of Minor Defense"
+              },
+              {
+                "id": 54210,
+                "name": "Minor Arcane Elixir"
+              },
+              {
+                "id": 54211,
+                "name": "Elixir of Minor Force"
               }
             ]
           }
@@ -1507,14 +1507,6 @@
             "tierName": "Cooking",
             "knownRecipes": [
               {
-                "id": 4786,
-                "name": "Herb Baked Egg"
-              },
-              {
-                "id": 52640,
-                "name": "Basic Campfire"
-              },
-              {
                 "id": 8616,
                 "name": "Crispy Bat Wing"
               },
@@ -1525,6 +1517,14 @@
               {
                 "id": 1537,
                 "name": "Roasted Boar Meat"
+              },
+              {
+                "id": 4786,
+                "name": "Herb Baked Egg"
+              },
+              {
+                "id": 52640,
+                "name": "Basic Campfire"
               }
             ]
           }
@@ -1561,12 +1561,12 @@
             "tierName": "First Aid",
             "knownRecipes": [
               {
-                "id": 52641,
-                "name": "First Aid Kit"
-              },
-              {
                 "id": 1838,
                 "name": "Linen Bandage"
+              },
+              {
+                "id": 52641,
+                "name": "First Aid Kit"
               }
             ]
           }

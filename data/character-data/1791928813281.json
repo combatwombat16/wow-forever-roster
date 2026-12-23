@@ -649,8 +649,8 @@
   ],
   "achievementPoints": 0,
   "stats": {
-    "health": 2000,
-    "power": 2100,
+    "health": 2042,
+    "power": 2149,
     "powerType": {
       "id": 0,
       "name": "Mana"
@@ -661,23 +661,23 @@
       "ratingNormalized": 0
     },
     "strength": {
-      "base": 49,
-      "effective": 49
+      "base": 51,
+      "effective": 51
     },
     "agility": {
-      "base": 38,
-      "effective": 52
+      "base": 39,
+      "effective": 53
     },
     "intellect": {
-      "base": 52,
-      "effective": 104
+      "base": 53,
+      "effective": 105
     },
     "stamina": {
-      "base": 57,
-      "effective": 123
+      "base": 58,
+      "effective": 124
     },
     "meleeCrit": {
-      "value": 5.5472,
+      "value": 5.4451003,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -706,30 +706,30 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "attackPower": 154,
-    "mainHandDamageMin": 98.600006,
-    "mainHandDamageMax": 129.6,
+    "attackPower": 160,
+    "mainHandDamageMin": 100.14286,
+    "mainHandDamageMax": 131.14285,
     "mainHandSpeed": 3.529,
-    "mainHandDps": 32.332108,
-    "offHandDamageMin": 11.500001,
-    "offHandDamageMax": 11.500001,
+    "mainHandDps": 32.7693,
+    "offHandDamageMin": 11.928573,
+    "offHandDamageMax": 11.928573,
     "offHandSpeed": 1.961,
-    "offHandDps": 5.8643556,
+    "offHandDps": 6.082903,
     "spellPower": 82,
     "spellPenetration": 3,
     "spellCrit": {
-      "value": 5.4512,
+      "value": 5.3765,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "manaRegen": 75.0,
+    "manaRegen": 76.0,
     "manaRegenCombat": 0.0,
     "armor": {
       "base": 96,
-      "effective": 754
+      "effective": 756
     },
     "dodge": {
-      "value": 5.3072,
+      "value": 5.2451005,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -739,7 +739,7 @@
       "ratingNormalized": 0
     },
     "block": {
-      "value": 4.52,
+      "value": 4.48,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -759,12 +759,12 @@
       "ratingNormalized": 0
     },
     "spirit": {
-      "base": 63,
-      "effective": 71
+      "base": 64,
+      "effective": 72
     },
     "defense": {
-      "base": 163,
-      "effective": 163
+      "base": 167,
+      "effective": 167
     },
     "fireResistance": {
       "base": 0,
@@ -819,7 +819,7 @@
     {
       "specId": 375,
       "specName": "Elemental Combat",
-      "spentPoints": 26,
+      "spentPoints": 27,
       "talents": [
         {
           "rank": 5,
@@ -885,12 +885,12 @@
           "castTime": "Passive"
         },
         {
-          "rank": 1,
+          "rank": 2,
           "talentId": 134224,
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136032.jpg",
           "spellId": 29062,
           "spellName": "Eye of the Storm",
-          "description": "Gives your Lightning Bolt and Chain Lightning spells a 23% chance to not lose casting time when you take damage.",
+          "description": "Gives your Lightning Bolt and Chain Lightning spells a 47% chance to not lose casting time when you take damage.",
           "castTime": "Passive"
         },
         {
@@ -919,140 +919,140 @@
             "tierName": "Alchemy",
             "knownRecipes": [
               {
-                "id": 5998,
-                "name": "Elixir of Defense"
-              },
-              {
-                "id": 1931,
-                "name": "Lesser Invisibility Potion"
+                "id": 4570,
+                "name": "Elixir of Giant Growth"
               },
               {
                 "id": 1814,
                 "name": "Elixir of Wisdom"
               },
               {
-                "id": 54547,
-                "name": "Lesser Mageblood Elixir"
-              },
-              {
-                "id": 52646,
-                "name": "Mana Well"
-              },
-              {
-                "id": 4176,
-                "name": "Draught of Water Breathing"
-              },
-              {
-                "id": 1380,
-                "name": "Minor Rejuvenation Potion"
-              },
-              {
-                "id": 54454,
-                "name": "Magenta Dye"
-              },
-              {
-                "id": 54210,
-                "name": "Minor Arcane Elixir"
-              },
-              {
-                "id": 4570,
-                "name": "Elixir of Giant Growth"
-              },
-              {
-                "id": 1933,
-                "name": "Elixir of Lesser Fortitude"
-              },
-              {
-                "id": 4178,
-                "name": "Elixir of Minor Defense"
-              },
-              {
-                "id": 1820,
-                "name": "Elixir of Lesser Defense"
-              },
-              {
-                "id": 6000,
-                "name": "Greater Mana Potion"
-              },
-              {
-                "id": 1378,
-                "name": "Elixir of Minor Strength"
-              },
-              {
-                "id": 4395,
-                "name": "Swim Speed Potion"
-              },
-              {
-                "id": 4211,
-                "name": "Holy Protection Potion"
-              },
-              {
-                "id": 5999,
-                "name": "Oil of Immolation"
-              },
-              {
-                "id": 54211,
-                "name": "Elixir of Minor Force"
-              },
-              {
-                "id": 1379,
-                "name": "Minor Mana Potion"
-              },
-              {
-                "id": 4007,
-                "name": "Rage Potion"
-              },
-              {
                 "id": 1816,
                 "name": "Lesser Mana Potion"
-              },
-              {
-                "id": 54453,
-                "name": "Cerulean Dye"
-              },
-              {
-                "id": 54668,
-                "name": "Lesser Mender's Potion"
-              },
-              {
-                "id": 4393,
-                "name": "Blackmouth Oil"
-              },
-              {
-                "id": 5997,
-                "name": "Elixir of Agility"
-              },
-              {
-                "id": 1935,
-                "name": "Mana Potion"
               },
               {
                 "id": 1819,
                 "name": "Lesser Troll's Blood Elixir"
               },
               {
-                "id": 4396,
-                "name": "Elixir of Fire Power"
+                "id": 1820,
+                "name": "Elixir of Lesser Defense"
               },
               {
                 "id": 1832,
                 "name": "Minor Troll's Blood Elixir"
               },
               {
-                "id": 6848,
-                "name": "Catseye Draught"
+                "id": 1931,
+                "name": "Lesser Invisibility Potion"
               },
               {
-                "id": 4394,
-                "name": "Fire Oil"
+                "id": 1933,
+                "name": "Elixir of Lesser Fortitude"
+              },
+              {
+                "id": 1935,
+                "name": "Mana Potion"
+              },
+              {
+                "id": 1378,
+                "name": "Elixir of Minor Strength"
+              },
+              {
+                "id": 1379,
+                "name": "Minor Mana Potion"
+              },
+              {
+                "id": 1380,
+                "name": "Minor Rejuvenation Potion"
               },
               {
                 "id": 1382,
                 "name": "Elixir of Minor Fortitude"
               },
               {
+                "id": 5997,
+                "name": "Elixir of Agility"
+              },
+              {
+                "id": 5998,
+                "name": "Elixir of Defense"
+              },
+              {
+                "id": 5999,
+                "name": "Oil of Immolation"
+              },
+              {
+                "id": 6000,
+                "name": "Greater Mana Potion"
+              },
+              {
+                "id": 6848,
+                "name": "Catseye Draught"
+              },
+              {
+                "id": 4393,
+                "name": "Blackmouth Oil"
+              },
+              {
+                "id": 4394,
+                "name": "Fire Oil"
+              },
+              {
+                "id": 4395,
+                "name": "Swim Speed Potion"
+              },
+              {
+                "id": 4396,
+                "name": "Elixir of Fire Power"
+              },
+              {
+                "id": 4007,
+                "name": "Rage Potion"
+              },
+              {
+                "id": 4176,
+                "name": "Draught of Water Breathing"
+              },
+              {
+                "id": 4178,
+                "name": "Elixir of Minor Defense"
+              },
+              {
+                "id": 4211,
+                "name": "Holy Protection Potion"
+              },
+              {
+                "id": 52646,
+                "name": "Mana Well"
+              },
+              {
+                "id": 54453,
+                "name": "Cerulean Dye"
+              },
+              {
+                "id": 54454,
+                "name": "Magenta Dye"
+              },
+              {
                 "id": 54456,
                 "name": "Sulfuric Acid"
+              },
+              {
+                "id": 54547,
+                "name": "Lesser Mageblood Elixir"
+              },
+              {
+                "id": 54668,
+                "name": "Lesser Mender's Potion"
+              },
+              {
+                "id": 54210,
+                "name": "Minor Arcane Elixir"
+              },
+              {
+                "id": 54211,
+                "name": "Elixir of Minor Force"
               }
             ]
           }
@@ -1064,15 +1064,11 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136246.jpg",
         "tiers": [
           {
-            "skillPoints": 249,
+            "skillPoints": 256,
             "maxSkillPoints": 300,
             "tierId": 2944,
             "tierName": "Herbalism",
             "knownRecipes": [
-              {
-                "id": 52642,
-                "name": "Incense Candle"
-              },
               {
                 "id": 6216,
                 "name": "Herbalism"
@@ -1084,6 +1080,10 @@
               {
                 "id": 54117,
                 "name": "Herbalism"
+              },
+              {
+                "id": 52642,
+                "name": "Incense Candle"
               }
             ]
           }
@@ -1103,124 +1103,124 @@
             "tierName": "Cooking",
             "knownRecipes": [
               {
-                "id": 4787,
-                "name": "Smoked Bear Meat"
-              },
-              {
-                "id": 4391,
-                "name": "Rainbow Fin Albacore"
-              },
-              {
-                "id": 1545,
-                "name": "Dry Pork Ribs"
-              },
-              {
-                "id": 56882,
-                "name": "Pincer Bites"
-              },
-              {
-                "id": 3927,
-                "name": "Scorpid Surprise"
-              },
-              {
-                "id": 4786,
-                "name": "Herb Baked Egg"
-              },
-              {
-                "id": 4392,
-                "name": "Rockscale Cod"
-              },
-              {
-                "id": 3931,
-                "name": "Dig Rat Stew"
-              },
-              {
-                "id": 52640,
-                "name": "Basic Campfire"
-              },
-              {
-                "id": 8620,
-                "name": "Jungle Stew"
+                "id": 8618,
+                "name": "Roast Raptor"
               },
               {
                 "id": 8619,
                 "name": "Hot Wolf Ribs"
               },
               {
-                "id": 1536,
-                "name": "Spiced Wolf Meat"
-              },
-              {
-                "id": 56881,
-                "name": "Skywall Souffle"
-              },
-              {
-                "id": 8618,
-                "name": "Roast Raptor"
-              },
-              {
-                "id": 13375,
-                "name": "Sagefish Delight"
-              },
-              {
                 "id": 1875,
                 "name": "Curiously Tasty Omelet"
-              },
-              {
-                "id": 12905,
-                "name": "Heavy Crocolisk Stew"
-              },
-              {
-                "id": 4353,
-                "name": "Brilliant Smallfish"
-              },
-              {
-                "id": 3964,
-                "name": "Boiled Clams"
-              },
-              {
-                "id": 1535,
-                "name": "Charred Wolf Meat"
               },
               {
                 "id": 11873,
                 "name": "Mithril Headed Trout"
               },
               {
-                "id": 1543,
-                "name": "Crab Cake"
+                "id": 12905,
+                "name": "Heavy Crocolisk Stew"
               },
               {
                 "id": 13344,
                 "name": "Smoked Sagefish"
               },
               {
+                "id": 1535,
+                "name": "Charred Wolf Meat"
+              },
+              {
+                "id": 1536,
+                "name": "Spiced Wolf Meat"
+              },
+              {
+                "id": 1537,
+                "name": "Roasted Boar Meat"
+              },
+              {
                 "id": 1538,
                 "name": "Coyote Steak"
               },
               {
-                "id": 4359,
-                "name": "Bristle Whisker Catfish"
+                "id": 1543,
+                "name": "Crab Cake"
               },
               {
-                "id": 3963,
-                "name": "Goblin Deviled Clams"
-              },
-              {
-                "id": 4355,
-                "name": "Longjaw Mud Snapper"
-              },
-              {
-                "id": 3930,
-                "name": "Strider Stew"
+                "id": 1545,
+                "name": "Dry Pork Ribs"
               },
               {
                 "id": 8621,
                 "name": "Carrion Surprise"
               },
               {
-                "id": 1537,
-                "name": "Roasted Boar Meat"
+                "id": 3927,
+                "name": "Scorpid Surprise"
+              },
+              {
+                "id": 8620,
+                "name": "Jungle Stew"
+              },
+              {
+                "id": 13375,
+                "name": "Sagefish Delight"
+              },
+              {
+                "id": 3930,
+                "name": "Strider Stew"
+              },
+              {
+                "id": 3931,
+                "name": "Dig Rat Stew"
+              },
+              {
+                "id": 4353,
+                "name": "Brilliant Smallfish"
+              },
+              {
+                "id": 4355,
+                "name": "Longjaw Mud Snapper"
+              },
+              {
+                "id": 4359,
+                "name": "Bristle Whisker Catfish"
+              },
+              {
+                "id": 4391,
+                "name": "Rainbow Fin Albacore"
+              },
+              {
+                "id": 4392,
+                "name": "Rockscale Cod"
+              },
+              {
+                "id": 3963,
+                "name": "Goblin Deviled Clams"
+              },
+              {
+                "id": 3964,
+                "name": "Boiled Clams"
+              },
+              {
+                "id": 4786,
+                "name": "Herb Baked Egg"
+              },
+              {
+                "id": 4787,
+                "name": "Smoked Bear Meat"
+              },
+              {
+                "id": 52640,
+                "name": "Basic Campfire"
+              },
+              {
+                "id": 56881,
+                "name": "Skywall Souffle"
+              },
+              {
+                "id": 56882,
+                "name": "Pincer Bites"
               }
             ]
           }
@@ -1232,18 +1232,18 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136245.jpg",
         "tiers": [
           {
-            "skillPoints": 114,
+            "skillPoints": 118,
             "maxSkillPoints": 150,
             "tierId": 2943,
             "tierName": "Fishing",
             "knownRecipes": [
               {
-                "id": 52639,
-                "name": "Fish Bowl"
-              },
-              {
                 "id": 4345,
                 "name": "Fishing"
+              },
+              {
+                "id": 52639,
+                "name": "Fish Bowl"
               }
             ]
           }
@@ -1265,52 +1265,52 @@
                 "name": "Silk Bandage"
               },
               {
-                "id": 54192,
-                "name": "Lesser Healing Potion"
-              },
-              {
-                "id": 1841,
-                "name": "Heavy Wool Bandage"
-              },
-              {
-                "id": 1839,
-                "name": "Heavy Linen Bandage"
-              },
-              {
-                "id": 5767,
-                "name": "Mageweave Bandage"
-              },
-              {
-                "id": 54193,
-                "name": "Healing Potion"
+                "id": 4415,
+                "name": "Heavy Silk Bandage"
               },
               {
                 "id": 4417,
                 "name": "Anti-Venom"
               },
               {
-                "id": 55743,
-                "name": "Woolen Tourniquet"
+                "id": 1838,
+                "name": "Linen Bandage"
+              },
+              {
+                "id": 1839,
+                "name": "Heavy Linen Bandage"
               },
               {
                 "id": 1840,
                 "name": "Wool Bandage"
               },
               {
-                "id": 52641,
-                "name": "First Aid Kit"
+                "id": 1841,
+                "name": "Heavy Wool Bandage"
               },
               {
-                "id": 1838,
-                "name": "Linen Bandage"
+                "id": 5767,
+                "name": "Mageweave Bandage"
+              },
+              {
+                "id": 52641,
+                "name": "First Aid Kit"
               },
               {
                 "id": 54191,
                 "name": "Minor Healing Potion"
               },
               {
-                "id": 4415,
-                "name": "Heavy Silk Bandage"
+                "id": 54192,
+                "name": "Lesser Healing Potion"
+              },
+              {
+                "id": 54193,
+                "name": "Healing Potion"
+              },
+              {
+                "id": 55743,
+                "name": "Woolen Tourniquet"
               },
               {
                 "id": 55747,
@@ -1338,8 +1338,8 @@
       "factionId": 577,
       "factionName": "Everlook",
       "standing": {
-        "raw": 2035,
-        "value": 2035,
+        "raw": 2227,
+        "value": 2227,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1349,8 +1349,8 @@
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 8417,
-        "value": 5417,
+        "raw": 8442,
+        "value": 5442,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1360,8 +1360,8 @@
       "factionId": 87,
       "factionName": "Bloodsail Buccaneers",
       "standing": {
-        "raw": -7750,
-        "value": 34250,
+        "raw": -8750,
+        "value": 33250,
         "max": 36000,
         "tier": 0,
         "name": "Hated"
@@ -1371,8 +1371,8 @@
       "factionId": 470,
       "factionName": "Ratchet",
       "standing": {
-        "raw": 3377,
-        "value": 377,
+        "raw": 3570,
+        "value": 570,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1382,8 +1382,8 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 7895,
-        "value": 4895,
+        "raw": 7995,
+        "value": 4995,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1393,8 +1393,8 @@
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 5307,
-        "value": 2307,
+        "raw": 5332,
+        "value": 2332,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1404,8 +1404,8 @@
       "factionId": 21,
       "factionName": "Booty Bay",
       "standing": {
-        "raw": 2227,
-        "value": 2227,
+        "raw": 2612,
+        "value": 2612,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1426,8 +1426,8 @@
       "factionId": 369,
       "factionName": "Gadgetzan",
       "standing": {
-        "raw": 2035,
-        "value": 2035,
+        "raw": 2227,
+        "value": 2227,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1437,8 +1437,8 @@
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 4857,
-        "value": 1857,
+        "raw": 4882,
+        "value": 1882,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1470,8 +1470,8 @@
       "factionId": 2827,
       "factionName": "Powderfuse",
       "standing": {
-        "raw": 2035,
-        "value": 2035,
+        "raw": 2227,
+        "value": 2227,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"

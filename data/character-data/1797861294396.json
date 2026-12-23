@@ -476,20 +476,16 @@
             "tierName": "Leatherworking",
             "knownRecipes": [
               {
-                "id": 5048,
-                "name": "Heavy Leather Ammo Pouch"
+                "id": 1353,
+                "name": "Handstitched Leather Boots"
               },
               {
-                "id": 4987,
-                "name": "Handstitched Leather Cloak"
+                "id": 1356,
+                "name": "Light Armor Kit"
               },
               {
                 "id": 1708,
                 "name": "Light Leather"
-              },
-              {
-                "id": 52647,
-                "name": "Camp Tent"
               },
               {
                 "id": 2164,
@@ -500,48 +496,52 @@
                 "name": "Embossed Leather Pants"
               },
               {
-                "id": 4156,
-                "name": "Handstitched Leather Vest"
-              },
-              {
-                "id": 1356,
-                "name": "Light Armor Kit"
-              },
-              {
-                "id": 2173,
-                "name": "Hillman's Leather Gloves"
-              },
-              {
-                "id": 2196,
-                "name": "Cured Medium Hide"
-              },
-              {
-                "id": 11757,
-                "name": "Heavy Leather"
-              },
-              {
-                "id": 2175,
-                "name": "Dark Leather Belt"
+                "id": 4987,
+                "name": "Handstitched Leather Cloak"
               },
               {
                 "id": 4988,
                 "name": "Handstitched Leather Bracers"
               },
               {
-                "id": 2195,
-                "name": "Cured Light Hide"
+                "id": 5048,
+                "name": "Heavy Leather Ammo Pouch"
               },
               {
                 "id": 2172,
                 "name": "Fine Leather Belt"
               },
               {
+                "id": 2173,
+                "name": "Hillman's Leather Gloves"
+              },
+              {
+                "id": 2175,
+                "name": "Dark Leather Belt"
+              },
+              {
+                "id": 2195,
+                "name": "Cured Light Hide"
+              },
+              {
+                "id": 2196,
+                "name": "Cured Medium Hide"
+              },
+              {
                 "id": 2197,
                 "name": "Cured Heavy Hide"
               },
               {
-                "id": 1353,
-                "name": "Handstitched Leather Boots"
+                "id": 11757,
+                "name": "Heavy Leather"
+              },
+              {
+                "id": 4156,
+                "name": "Handstitched Leather Vest"
+              },
+              {
+                "id": 52647,
+                "name": "Camp Tent"
               }
             ]
           }
@@ -563,32 +563,32 @@
                 "name": "Elixir of Wisdom"
               },
               {
-                "id": 54210,
-                "name": "Minor Arcane Elixir"
-              },
-              {
-                "id": 4178,
-                "name": "Elixir of Minor Defense"
-              },
-              {
-                "id": 54211,
-                "name": "Elixir of Minor Force"
-              },
-              {
                 "id": 1816,
                 "name": "Lesser Mana Potion"
               },
               {
-                "id": 54453,
-                "name": "Cerulean Dye"
+                "id": 1382,
+                "name": "Elixir of Minor Fortitude"
               },
               {
                 "id": 4394,
                 "name": "Fire Oil"
               },
               {
-                "id": 1382,
-                "name": "Elixir of Minor Fortitude"
+                "id": 4178,
+                "name": "Elixir of Minor Defense"
+              },
+              {
+                "id": 54453,
+                "name": "Cerulean Dye"
+              },
+              {
+                "id": 54210,
+                "name": "Minor Arcane Elixir"
+              },
+              {
+                "id": 54211,
+                "name": "Elixir of Minor Force"
               }
             ]
           }
@@ -608,20 +608,20 @@
             "tierName": "Cooking",
             "knownRecipes": [
               {
-                "id": 4786,
-                "name": "Herb Baked Egg"
-              },
-              {
-                "id": 52640,
-                "name": "Basic Campfire"
-              },
-              {
                 "id": 1535,
                 "name": "Charred Wolf Meat"
               },
               {
                 "id": 1537,
                 "name": "Roasted Boar Meat"
+              },
+              {
+                "id": 4786,
+                "name": "Herb Baked Egg"
+              },
+              {
+                "id": 52640,
+                "name": "Basic Campfire"
               }
             ]
           }

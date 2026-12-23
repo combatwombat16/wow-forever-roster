@@ -591,12 +591,20 @@
             "tierName": "Tailoring",
             "knownRecipes": [
               {
-                "id": 2376,
-                "name": "Bolt of Silk Cloth"
+                "id": 6578,
+                "name": "Simple Kilt"
               },
               {
-                "id": 52648,
-                "name": "Faction Banner"
+                "id": 55423,
+                "name": "Novice Arcanist's Sash"
+              },
+              {
+                "id": 6576,
+                "name": "Simple Linen Pants"
+              },
+              {
+                "id": 2409,
+                "name": "Brown Linen Shirt"
               },
               {
                 "id": 4848,
@@ -607,64 +615,72 @@
                 "name": "Azure Silk Pants"
               },
               {
-                "id": 6576,
-                "name": "Simple Linen Pants"
+                "id": 4850,
+                "name": "Azure Silk Hood"
               },
               {
-                "id": 2391,
-                "name": "Spidersilk Boots"
-              },
-              {
-                "id": 2380,
-                "name": "Handstitched Linen Britches"
-              },
-              {
-                "id": 2387,
-                "name": "Heavy Woolen Pants"
-              },
-              {
-                "id": 4001,
-                "name": "Linen Bag"
-              },
-              {
-                "id": 2381,
-                "name": "Heavy Woolen Gloves"
-              },
-              {
-                "id": 2395,
-                "name": "Azure Silk Vest"
-              },
-              {
-                "id": 4003,
-                "name": "Small Silk Pack"
-              },
-              {
-                "id": 55423,
-                "name": "Novice Arcanist's Sash"
-              },
-              {
-                "id": 55367,
-                "name": "Woolen Reagent Bag"
-              },
-              {
-                "id": 2371,
-                "name": "Woolen Cape"
+                "id": 2359,
+                "name": "Bolt of Linen Cloth"
               },
               {
                 "id": 2360,
                 "name": "Linen Cloak"
               },
               {
+                "id": 2363,
+                "name": "Linen Boots"
+              },
+              {
+                "id": 2370,
+                "name": "Bolt of Woolen Cloth"
+              },
+              {
+                "id": 2371,
+                "name": "Woolen Cape"
+              },
+              {
+                "id": 2376,
+                "name": "Bolt of Silk Cloth"
+              },
+              {
+                "id": 2380,
+                "name": "Handstitched Linen Britches"
+              },
+              {
+                "id": 2381,
+                "name": "Heavy Woolen Gloves"
+              },
+              {
+                "id": 2385,
+                "name": "Double-stitched Woolen Shoulders"
+              },
+              {
+                "id": 2387,
+                "name": "Heavy Woolen Pants"
+              },
+              {
                 "id": 2389,
                 "name": "Gloves of Meditation"
+              },
+              {
+                "id": 2391,
+                "name": "Spidersilk Boots"
+              },
+              {
+                "id": 2395,
+                "name": "Azure Silk Vest"
+              },
+              {
+                "id": 4001,
+                "name": "Linen Bag"
               },
               {
                 "id": 4002,
                 "name": "Woolen Bag"
               },
               {
-                "id": 2409,
-                "name": "Brown Linen Shirt"
+                "id": 4003,
+                "name": "Small Silk Pack"
               },
               {
                 "id": 4021,
@@ -675,32 +691,16 @@
                 "name": "White Woolen Dress"
               },
               {
-                "id": 6578,
-                "name": "Simple Kilt"
-              },
-              {
-                "id": 2363,
-                "name": "Linen Boots"
-              },
-              {
-                "id": 4850,
-                "name": "Azure Silk Hood"
-              },
-              {
-                "id": 2370,
-                "name": "Bolt of Woolen Cloth"
-              },
-              {
-                "id": 2385,
-                "name": "Double-stitched Woolen Shoulders"
-              },
-              {
-                "id": 2359,
-                "name": "Bolt of Linen Cloth"
+                "id": 52648,
+                "name": "Faction Banner"
               },
               {
                 "id": 55366,
                 "name": "Linen Reagent Bag"
+              },
+              {
+                "id": 55367,
+                "name": "Woolen Reagent Bag"
               }
             ]
           }
@@ -718,20 +718,32 @@
             "tierName": "Enchanting",
             "knownRecipes": [
               {
-                "id": 52649,
-                "name": "Enchanted Lute"
-              },
-              {
                 "id": 7999,
                 "name": "Lesser Magic Wand"
+              },
+              {
+                "id": 7316,
+                "name": "Disenchant"
+              },
+              {
+                "id": 4289,
+                "name": "Enchant Bracer - Inferior Stamina"
               },
               {
                 "id": 4290,
                 "name": "Enchant Chest - Inferior Stamina"
               },
               {
-                "id": 4289,
-                "name": "Enchant Bracer - Inferior Stamina"
+                "id": 4291,
+                "name": "Runed Copper Rod"
+              },
+              {
+                "id": 4293,
+                "name": "Enchant Bracer - Minor Deflect"
+              },
+              {
+                "id": 52649,
+                "name": "Enchanted Lute"
               },
               {
                 "id": 54213,
@@ -740,18 +752,6 @@
               {
                 "id": 54214,
                 "name": "Novice's Practice Wand"
-              },
-              {
-                "id": 4291,
-                "name": "Runed Copper Rod"
-              },
-              {
-                "id": 7316,
-                "name": "Disenchant"
-              },
-              {
-                "id": 4293,
-                "name": "Enchant Bracer - Minor Deflect"
               }
             ]
           }
@@ -771,20 +771,20 @@
             "tierName": "Cooking",
             "knownRecipes": [
               {
-                "id": 4786,
-                "name": "Herb Baked Egg"
-              },
-              {
-                "id": 52640,
-                "name": "Basic Campfire"
-              },
-              {
                 "id": 1535,
                 "name": "Charred Wolf Meat"
               },
               {
                 "id": 1537,
                 "name": "Roasted Boar Meat"
+              },
+              {
+                "id": 4786,
+                "name": "Herb Baked Egg"
+              },
+              {
+                "id": 52640,
+                "name": "Basic Campfire"
               }
             ]
           }

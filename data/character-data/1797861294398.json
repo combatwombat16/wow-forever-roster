@@ -313,7 +313,7 @@
       "effective": 138
     },
     "dodge": {
-      "value": 4.6749997,
+      "value": 4.7149997,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -328,7 +328,7 @@
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 4.6749997,
+      "value": 4.835,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -347,8 +347,8 @@
       "effective": 41
     },
     "defense": {
-      "base": 60,
-      "effective": 60
+      "base": 61,
+      "effective": 61
     },
     "fireResistance": {
       "base": 0,
@@ -441,42 +441,42 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136247.jpg",
         "tiers": [
           {
-            "skillPoints": 24,
+            "skillPoints": 26,
             "maxSkillPoints": 75,
             "tierId": 2945,
             "tierName": "Leatherworking",
             "knownRecipes": [
               {
-                "id": 4987,
-                "name": "Handstitched Leather Cloak"
-              },
-              {
-                "id": 1708,
-                "name": "Light Leather"
-              },
-              {
-                "id": 52647,
-                "name": "Camp Tent"
-              },
-              {
-                "id": 4156,
-                "name": "Handstitched Leather Vest"
-              },
-              {
-                "id": 1356,
-                "name": "Light Armor Kit"
-              },
-              {
-                "id": 4988,
-                "name": "Handstitched Leather Bracers"
+                "id": 1353,
+                "name": "Handstitched Leather Boots"
               },
               {
                 "id": 1355,
                 "name": "Handstitched Leather Pants"
               },
               {
-                "id": 1353,
-                "name": "Handstitched Leather Boots"
+                "id": 1356,
+                "name": "Light Armor Kit"
+              },
+              {
+                "id": 1708,
+                "name": "Light Leather"
+              },
+              {
+                "id": 4987,
+                "name": "Handstitched Leather Cloak"
+              },
+              {
+                "id": 4988,
+                "name": "Handstitched Leather Bracers"
+              },
+              {
+                "id": 4156,
+                "name": "Handstitched Leather Vest"
+              },
+              {
+                "id": 52647,
+                "name": "Camp Tent"
               }
             ]
           }
@@ -488,7 +488,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134366.jpg",
         "tiers": [
           {
-            "skillPoints": 52,
+            "skillPoints": 56,
             "maxSkillPoints": 150,
             "tierId": 2947,
             "tierName": "Skinning",
@@ -519,6 +519,14 @@
             "tierName": "Cooking",
             "knownRecipes": [
               {
+                "id": 1535,
+                "name": "Charred Wolf Meat"
+              },
+              {
+                "id": 1537,
+                "name": "Roasted Boar Meat"
+              },
+              {
                 "id": 11977,
                 "name": "Gingerbread Cookie"
               },
@@ -529,14 +537,6 @@
               {
                 "id": 52640,
                 "name": "Basic Campfire"
-              },
-              {
-                "id": 1535,
-                "name": "Charred Wolf Meat"
-              },
-              {
-                "id": 1537,
-                "name": "Roasted Boar Meat"
               }
             ]
           }
@@ -557,22 +557,11 @@
       }
     },
     {
-      "factionId": 510,
-      "factionName": "The Defilers",
-      "standing": {
-        "raw": 0,
-        "value": 0,
-        "max": 3000,
-        "tier": 3,
-        "name": "Neutral"
-      }
-    },
-    {
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 562,
-        "value": 562,
+        "raw": 762,
+        "value": 762,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -593,8 +582,8 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 2062,
-        "value": 2062,
+        "raw": 2112,
+        "value": 2112,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -604,8 +593,8 @@
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 2062,
-        "value": 2062,
+        "raw": 2112,
+        "value": 2112,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -648,8 +637,8 @@
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 7560,
-        "value": 4560,
+        "raw": 7985,
+        "value": 4985,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"

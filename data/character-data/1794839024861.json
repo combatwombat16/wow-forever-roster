@@ -226,10 +226,10 @@
     },
     {
       "slot": "Waist",
-      "name": "Silver-lined Belt",
+      "name": "Skirmisher's Leather Belt",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132511.jpg",
-      "itemId": 13011,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/236895.jpg",
+      "itemId": 252461,
       "quality": "RARE",
       "itemClass": {
         "id": 4,
@@ -242,8 +242,8 @@
       "enchants": [],
       "stats": [
         {
-          "value": 9,
-          "displayString": "+9 Intellect",
+          "value": 4,
+          "displayString": "+4 Intellect",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -253,8 +253,30 @@
           }
         },
         {
-          "value": 4,
-          "displayString": "+4 Spirit",
+          "value": 9,
+          "displayString": "+9 Strength",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 6,
+          "displayString": "+6 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 7,
+          "displayString": "+7 Spell Power",
           "isEquipBonus": true,
           "color": {
             "r": 0,
@@ -321,11 +343,11 @@
     },
     {
       "slot": "Feet",
-      "name": "Warsong Boots",
+      "name": "Gravewalker Boots",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132539.jpg",
-      "itemId": 16977,
-      "quality": "RARE",
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132542.jpg",
+      "itemId": 251963,
+      "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
         "name": "Armor"
@@ -334,13 +356,11 @@
         "id": 2,
         "name": "Leather"
       },
-      "enchants": [
-        "Enchanted: Stamina +4 and Armor +32"
-      ],
+      "enchants": [],
       "stats": [
         {
-          "value": 8,
-          "displayString": "+8 Agility",
+          "value": 5,
+          "displayString": "+5 Agility",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -350,13 +370,24 @@
           }
         },
         {
-          "value": 6,
-          "displayString": "+6 Stamina",
+          "value": 7,
+          "displayString": "+7 Stamina",
           "isEquipBonus": false,
           "color": {
             "r": 255,
             "g": 255,
             "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 5,
+          "displayString": "+5 Spirit",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
             "a": 1.0
           }
         }
@@ -607,7 +638,7 @@
         "name": "Mace"
       },
       "enchants": [
-        "Frostbrand 2"
+        "Windfury 1"
       ],
       "stats": [
         {
@@ -742,8 +773,8 @@
   },
   "achievementPoints": 0,
   "stats": {
-    "health": 2146,
-    "power": 1676,
+    "health": 2242,
+    "power": 1635,
     "powerType": {
       "id": 0,
       "name": "Mana"
@@ -754,23 +785,23 @@
       "ratingNormalized": 0
     },
     "strength": {
-      "base": 57,
-      "effective": 87
+      "base": 58,
+      "effective": 97
     },
     "agility": {
       "base": 30,
-      "effective": 66
+      "effective": 63
     },
     "intellect": {
-      "base": 47,
-      "effective": 78
+      "base": 48,
+      "effective": 73
     },
     "stamina": {
-      "base": 57,
-      "effective": 127
+      "base": 59,
+      "effective": 132
     },
     "meleeCrit": {
-      "value": 6.865,
+      "value": 6.4518003,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -784,7 +815,7 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "bonusArmor": 120,
+    "bonusArmor": 88,
     "lifesteal": {
       "value": 0.0,
       "ratingBonus": 0.0,
@@ -799,30 +830,30 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "attackPower": 240,
-    "mainHandDamageMin": 64.14286,
-    "mainHandDamageMax": 84.14286,
+    "attackPower": 262,
+    "mainHandDamageMin": 67.91429,
+    "mainHandDamageMax": 87.91429,
     "mainHandSpeed": 2.4,
-    "mainHandDps": 30.892857,
+    "mainHandDps": 32.464287,
     "offHandDamageMin": 0.0,
     "offHandDamageMax": 0.0,
     "offHandSpeed": 2.0,
     "offHandDps": 0.0,
-    "spellPower": 41,
+    "spellPower": 48,
     "spellPenetration": 0,
     "spellCrit": {
-      "value": 4.7492003,
+      "value": 4.5119004,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "manaRegen": 82.0,
+    "manaRegen": 84.0,
     "manaRegenCombat": 0.0,
     "armor": {
-      "base": 120,
-      "effective": 1611
+      "base": 88,
+      "effective": 1585
     },
     "dodge": {
-      "value": 6.6650004,
+      "value": 6.2918,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -832,12 +863,12 @@
       "ratingNormalized": 0
     },
     "block": {
-      "value": 4.52,
+      "value": 4.64,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 3.1450005,
+      "value": 2.5718002,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -852,12 +883,12 @@
       "ratingNormalized": 0
     },
     "spirit": {
-      "base": 60,
-      "effective": 82
+      "base": 62,
+      "effective": 85
     },
     "defense": {
-      "base": 158,
-      "effective": 158
+      "base": 166,
+      "effective": 166
     },
     "fireResistance": {
       "base": 7,
@@ -886,7 +917,7 @@
     "expertise": 0.0,
     "offHandExpertise": 0.0,
     "armorPenetration": 0.0,
-    "spellHealing": 41,
+    "spellHealing": 48,
     "meleeHit": {
       "value": 1.0,
       "ratingBonus": 0.0,
@@ -912,7 +943,7 @@
     {
       "specId": 375,
       "specName": "Elemental Combat",
-      "spentPoints": 18,
+      "spentPoints": 19,
       "talents": [
         {
           "rank": 5,
@@ -957,6 +988,15 @@
           "spellId": 16164,
           "spellName": "Elemental Focus",
           "description": "Gives you a 10% chance to enter a Clearcasting state after casting any Fire, Frost, or Nature damage spell.  The Clearcasting state reduces the mana cost of your next damage spell by 100%.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 1,
+          "talentId": 134225,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135824.jpg",
+          "spellId": 16086,
+          "spellName": "Trial by Fire",
+          "description": "Increases the damage done by your Fire Nova spell by 10% and reduces its cooldown by 2 sec, and increases the duration of your Magma Totem by 10 sec.",
           "castTime": "Passive"
         },
         {
@@ -1011,90 +1051,66 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136247.jpg",
         "tiers": [
           {
-            "skillPoints": 150,
-            "maxSkillPoints": 150,
+            "skillPoints": 157,
+            "maxSkillPoints": 225,
             "tierId": 2945,
             "tierName": "Leatherworking",
             "knownRecipes": [
               {
-                "id": 5048,
-                "name": "Heavy Leather Ammo Pouch"
+                "id": 1353,
+                "name": "Handstitched Leather Boots"
               },
               {
-                "id": 55138,
-                "name": "Skirmisher's Leather Belt"
+                "id": 1355,
+                "name": "Handstitched Leather Pants"
               },
               {
-                "id": 55137,
-                "name": "Skycaller's Leather Belt"
+                "id": 1356,
+                "name": "Light Armor Kit"
               },
               {
-                "id": 55140,
-                "name": "Stalker's Leather Belt"
+                "id": 1360,
+                "name": "Fine Leather Cloak"
               },
               {
-                "id": 55142,
-                "name": "Prowler's Leather Belt"
+                "id": 1362,
+                "name": "Embossed Leather Vest"
               },
               {
-                "id": 4987,
-                "name": "Handstitched Leather Cloak"
+                "id": 1363,
+                "name": "Embossed Leather Boots"
               },
               {
-                "id": 4996,
-                "name": "Nimble Leather Gloves"
+                "id": 1364,
+                "name": "Embossed Leather Cloak"
               },
               {
-                "id": 5047,
-                "name": "Heavy Quiver"
-              },
-              {
-                "id": 55207,
-                "name": "Black Whelp Slippers"
-              },
-              {
-                "id": 55205,
-                "name": "Murloc Scale Shoes"
-              },
-              {
-                "id": 1708,
-                "name": "Light Leather"
-              },
-              {
-                "id": 1371,
-                "name": "Dark Leather Tunic"
+                "id": 1367,
+                "name": "Medium Armor Kit"
               },
               {
                 "id": 1368,
                 "name": "Toughened Leather Armor"
               },
               {
-                "id": 4989,
-                "name": "Light Leather Quiver"
+                "id": 1369,
+                "name": "Gray Leather Boots"
               },
               {
                 "id": 1370,
                 "name": "Dark Leather Cloak"
               },
               {
-                "id": 11756,
-                "name": "Medium Leather"
+                "id": 1371,
+                "name": "Dark Leather Tunic"
               },
               {
-                "id": 55141,
-                "name": "Skulker's Leather Belt"
+                "id": 1708,
+                "name": "Light Leather"
               },
               {
-                "id": 5026,
-                "name": "Fletcher's Gloves"
-              },
-              {
-                "id": 52647,
-                "name": "Camp Tent"
-              },
-              {
-                "id": 55136,
-                "name": "Mender's Leather Belt"
+                "id": 2162,
+                "name": "Handstitched Leather Belt"
               },
               {
                 "id": 2164,
@@ -1105,136 +1121,180 @@
                 "name": "Embossed Leather Pants"
               },
               {
-                "id": 4156,
-                "name": "Handstitched Leather Vest"
-              },
-              {
                 "id": 2168,
                 "name": "Hillman's Cloak"
-              },
-              {
-                "id": 1356,
-                "name": "Light Armor Kit"
-              },
-              {
-                "id": 55206,
-                "name": "Dark Leather Boots"
               },
               {
                 "id": 2170,
                 "name": "Fine Leather Tunic"
               },
               {
-                "id": 2162,
-                "name": "Handstitched Leather Belt"
-              },
-              {
-                "id": 2173,
-                "name": "Hillman's Leather Gloves"
-              },
-              {
-                "id": 1362,
-                "name": "Embossed Leather Vest"
-              },
-              {
-                "id": 2196,
-                "name": "Cured Medium Hide"
-              },
-              {
-                "id": 2179,
-                "name": "Toughened Leather Gloves"
-              },
-              {
-                "id": 11757,
-                "name": "Heavy Leather"
-              },
-              {
-                "id": 4993,
-                "name": "Light Leather Pants"
-              },
-              {
-                "id": 2177,
-                "name": "Hillman's Shoulders"
-              },
-              {
-                "id": 2175,
-                "name": "Dark Leather Belt"
-              },
-              {
-                "id": 1369,
-                "name": "Gray Leather Boots"
-              },
-              {
-                "id": 1363,
-                "name": "Embossed Leather Boots"
+                "id": 4987,
+                "name": "Handstitched Leather Cloak"
               },
               {
                 "id": 4988,
                 "name": "Handstitched Leather Bracers"
               },
               {
-                "id": 2195,
-                "name": "Cured Light Hide"
-              },
-              {
-                "id": 55139,
-                "name": "Warden's Leather Belt"
-              },
-              {
-                "id": 55204,
-                "name": "Moonglow Boots"
-              },
-              {
-                "id": 2172,
-                "name": "Fine Leather Belt"
-              },
-              {
-                "id": 1367,
-                "name": "Medium Armor Kit"
-              },
-              {
-                "id": 55172,
-                "name": "Stormrider's Leather Pants"
-              },
-              {
-                "id": 1360,
-                "name": "Fine Leather Cloak"
-              },
-              {
-                "id": 2199,
-                "name": "Heavy Armor Kit"
-              },
-              {
-                "id": 2197,
-                "name": "Cured Heavy Hide"
-              },
-              {
-                "id": 2180,
-                "name": "Barbaric Gloves"
+                "id": 4989,
+                "name": "Light Leather Quiver"
               },
               {
                 "id": 4990,
                 "name": "Small Leather Ammo Pouch"
               },
               {
-                "id": 1355,
-                "name": "Handstitched Leather Pants"
-              },
-              {
-                "id": 1353,
-                "name": "Handstitched Leather Boots"
-              },
-              {
                 "id": 4992,
                 "name": "Light Leather Bracers"
               },
               {
-                "id": 1364,
-                "name": "Embossed Leather Cloak"
+                "id": 4993,
+                "name": "Light Leather Pants"
+              },
+              {
+                "id": 4996,
+                "name": "Nimble Leather Gloves"
+              },
+              {
+                "id": 5026,
+                "name": "Fletcher's Gloves"
+              },
+              {
+                "id": 5047,
+                "name": "Heavy Quiver"
+              },
+              {
+                "id": 5048,
+                "name": "Heavy Leather Ammo Pouch"
+              },
+              {
+                "id": 2172,
+                "name": "Fine Leather Belt"
+              },
+              {
+                "id": 2173,
+                "name": "Hillman's Leather Gloves"
+              },
+              {
+                "id": 2175,
+                "name": "Dark Leather Belt"
+              },
+              {
+                "id": 2177,
+                "name": "Hillman's Shoulders"
+              },
+              {
+                "id": 2179,
+                "name": "Toughened Leather Gloves"
+              },
+              {
+                "id": 2180,
+                "name": "Barbaric Gloves"
+              },
+              {
+                "id": 2183,
+                "name": "Green Leather Belt"
+              },
+              {
+                "id": 2195,
+                "name": "Cured Light Hide"
+              },
+              {
+                "id": 2196,
+                "name": "Cured Medium Hide"
+              },
+              {
+                "id": 2197,
+                "name": "Cured Heavy Hide"
+              },
+              {
+                "id": 2199,
+                "name": "Heavy Armor Kit"
+              },
+              {
+                "id": 11756,
+                "name": "Medium Leather"
+              },
+              {
+                "id": 11757,
+                "name": "Heavy Leather"
+              },
+              {
+                "id": 5050,
+                "name": "Dusky Leather Armor"
+              },
+              {
+                "id": 4156,
+                "name": "Handstitched Leather Vest"
               },
               {
                 "id": 4159,
                 "name": "Dark Leather Pants"
+              },
+              {
+                "id": 4160,
+                "name": "Guardian Pants"
+              },
+              {
+                "id": 4163,
+                "name": "Barbaric Shoulders"
+              },
+              {
+                "id": 52647,
+                "name": "Camp Tent"
+              },
+              {
+                "id": 55136,
+                "name": "Mender's Leather Belt"
+              },
+              {
+                "id": 55137,
+                "name": "Skycaller's Leather Belt"
+              },
+              {
+                "id": 55138,
+                "name": "Skirmisher's Leather Belt"
+              },
+              {
+                "id": 55139,
+                "name": "Warden's Leather Belt"
+              },
+              {
+                "id": 55140,
+                "name": "Stalker's Leather Belt"
+              },
+              {
+                "id": 55141,
+                "name": "Skulker's Leather Belt"
+              },
+              {
+                "id": 55142,
+                "name": "Prowler's Leather Belt"
+              },
+              {
+                "id": 55172,
+                "name": "Stormrider's Leather Pants"
+              },
+              {
+                "id": 55193,
+                "name": "Stormrider's Leather Armor"
+              },
+              {
+                "id": 55204,
+                "name": "Moonglow Boots"
+              },
+              {
+                "id": 55205,
+                "name": "Murloc Scale Shoes"
+              },
+              {
+                "id": 55206,
+                "name": "Dark Leather Boots"
+              },
+              {
+                "id": 55207,
+                "name": "Black Whelp Slippers"
               }
             ]
           }
@@ -1246,18 +1306,18 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134366.jpg",
         "tiers": [
           {
-            "skillPoints": 240,
+            "skillPoints": 244,
             "maxSkillPoints": 300,
             "tierId": 2947,
             "tierName": "Skinning",
             "knownRecipes": [
               {
-                "id": 52644,
-                "name": "Camp Chair"
-              },
-              {
                 "id": 5746,
                 "name": "Skinning"
+              },
+              {
+                "id": 52644,
+                "name": "Camp Chair"
               }
             ]
           }
@@ -1277,24 +1337,28 @@
             "tierName": "Cooking",
             "knownRecipes": [
               {
-                "id": 4786,
-                "name": "Herb Baked Egg"
+                "id": 1535,
+                "name": "Charred Wolf Meat"
               },
               {
-                "id": 52640,
-                "name": "Basic Campfire"
+                "id": 1536,
+                "name": "Spiced Wolf Meat"
+              },
+              {
+                "id": 1537,
+                "name": "Roasted Boar Meat"
               },
               {
                 "id": 4353,
                 "name": "Brilliant Smallfish"
               },
               {
-                "id": 1535,
-                "name": "Charred Wolf Meat"
+                "id": 4786,
+                "name": "Herb Baked Egg"
               },
               {
-                "id": 1537,
-                "name": "Roasted Boar Meat"
+                "id": 52640,
+                "name": "Basic Campfire"
               }
             ]
           }
@@ -1331,8 +1395,8 @@
             "tierName": "First Aid",
             "knownRecipes": [
               {
-                "id": 54192,
-                "name": "Lesser Healing Potion"
+                "id": 1838,
+                "name": "Linen Bandage"
               },
               {
                 "id": 1839,
@@ -1343,12 +1407,12 @@
                 "name": "First Aid Kit"
               },
               {
-                "id": 1838,
-                "name": "Linen Bandage"
-              },
-              {
                 "id": 54191,
                 "name": "Minor Healing Potion"
+              },
+              {
+                "id": 54192,
+                "name": "Lesser Healing Potion"
               }
             ]
           }
@@ -1383,8 +1447,8 @@
       "factionId": 510,
       "factionName": "The Defilers",
       "standing": {
-        "raw": 380,
-        "value": 380,
+        "raw": 480,
+        "value": 480,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1394,8 +1458,8 @@
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 12887,
-        "value": 3887,
+        "raw": 13012,
+        "value": 4012,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -1427,8 +1491,8 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 8338,
-        "value": 5338,
+        "raw": 8738,
+        "value": 5738,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1438,8 +1502,8 @@
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 6118,
-        "value": 3118,
+        "raw": 6318,
+        "value": 3318,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1482,8 +1546,8 @@
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 4100,
-        "value": 1100,
+        "raw": 4300,
+        "value": 1300,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
