@@ -1,0 +1,912 @@
+{
+  "schemaVersion": 3,
+  "id": "1798117239292",
+  "bnet": {
+    "name": "Pandamancer",
+    "surname": "Newhere",
+    "href": "https://us.api.blizzard.com/profile/wow/character/pandamancer-newhere?namespace=profile-forever-us"
+  },
+  "gear": [
+    {
+      "slot": "Shirt",
+      "name": "Stylish Red Shirt",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135029.jpg",
+      "itemId": 4330,
+      "quality": "COMMON",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 0,
+        "name": "Miscellaneous"
+      },
+      "enchants": [],
+      "stats": []
+    },
+    {
+      "slot": "Chest",
+      "name": "Frayed Robe",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132662.jpg",
+      "itemId": 1380,
+      "quality": "POOR",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 1,
+        "name": "Cloth"
+      },
+      "enchants": [],
+      "stats": []
+    },
+    {
+      "slot": "Waist",
+      "name": "Novice Arcanist's Sash",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/236919.jpg",
+      "itemId": 253885,
+      "quality": "RARE",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 1,
+        "name": "Cloth"
+      },
+      "enchants": [],
+      "stats": [
+        {
+          "value": 3,
+          "displayString": "+3 Intellect",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 3,
+          "displayString": "+3 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 4,
+          "displayString": "+4 Spell Power",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "slot": "Legs",
+      "name": "Simple Kilt",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134591.jpg",
+      "itemId": 10047,
+      "quality": "UNCOMMON",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 1,
+        "name": "Cloth"
+      },
+      "enchants": [],
+      "stats": [
+        {
+          "value": 3,
+          "displayString": "+3 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 2,
+          "displayString": "+2 Spell Power",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "slot": "Feet",
+      "name": "Linen Boots",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132543.jpg",
+      "itemId": 2569,
+      "quality": "UNCOMMON",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 1,
+        "name": "Cloth"
+      },
+      "enchants": [],
+      "stats": [
+        {
+          "value": 2,
+          "displayString": "+2 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "slot": "Wrist",
+      "name": "Flax Bracers",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132609.jpg",
+      "itemId": 6060,
+      "quality": "COMMON",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 1,
+        "name": "Cloth"
+      },
+      "enchants": [],
+      "stats": []
+    },
+    {
+      "slot": "Hands",
+      "name": "Netted Gloves",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132939.jpg",
+      "itemId": 12299,
+      "quality": "COMMON",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 1,
+        "name": "Cloth"
+      },
+      "enchants": [],
+      "stats": []
+    },
+    {
+      "slot": "Back",
+      "name": "Reinforced Linen Cape",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133759.jpg",
+      "itemId": 2580,
+      "quality": "UNCOMMON",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 1,
+        "name": "Cloth"
+      },
+      "enchants": [],
+      "stats": [
+        {
+          "value": 1,
+          "displayString": "+1 Spell Power",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "slot": "Main Hand",
+      "name": "Worn Dagger",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135641.jpg",
+      "itemId": 2092,
+      "quality": "COMMON",
+      "itemClass": {
+        "id": 2,
+        "name": "Weapon"
+      },
+      "itemSubclass": {
+        "id": 15,
+        "name": "Dagger"
+      },
+      "enchants": [],
+      "stats": []
+    }
+  ],
+  "achievementPoints": 0,
+  "stats": {
+    "health": 368,
+    "power": 430,
+    "powerType": {
+      "id": 0,
+      "name": "Mana"
+    },
+    "speed": {
+      "value": 0.0,
+      "ratingBonus": 0.0,
+      "ratingNormalized": 0
+    },
+    "strength": {
+      "base": 22,
+      "effective": 22
+    },
+    "agility": {
+      "base": 22,
+      "effective": 22
+    },
+    "intellect": {
+      "base": 31,
+      "effective": 34
+    },
+    "stamina": {
+      "base": 27,
+      "effective": 35
+    },
+    "meleeCrit": {
+      "value": 4.03,
+      "ratingBonus": 0.0,
+      "ratingNormalized": 0
+    },
+    "meleeHaste": {
+      "value": 0.0,
+      "ratingBonus": 0.0,
+      "ratingNormalized": 0
+    },
+    "mastery": {
+      "value": 0.0,
+      "ratingBonus": 0.0,
+      "ratingNormalized": 0
+    },
+    "bonusArmor": 0,
+    "lifesteal": {
+      "value": 0.0,
+      "ratingBonus": 0.0,
+      "ratingNormalized": 0
+    },
+    "versatility": 0.0,
+    "versatilityDamageDoneBonus": 0.0,
+    "versatilityHealingDoneBonus": 0.0,
+    "versatilityDamageTakenBonus": 0.0,
+    "avoidance": {
+      "value": 0.0,
+      "ratingBonus": 0.0,
+      "ratingNormalized": 0
+    },
+    "attackPower": 12,
+    "mainHandDamageMin": 2.3714287,
+    "mainHandDamageMax": 3.3714287,
+    "mainHandSpeed": 1.6,
+    "mainHandDps": 1.7946429,
+    "offHandDamageMin": 1.3571429,
+    "offHandDamageMax": 1.3571429,
+    "offHandSpeed": 2.0,
+    "offHandDps": 0.67857146,
+    "spellPower": 7,
+    "spellPenetration": 0,
+    "spellCrit": {
+      "value": 5.0014,
+      "ratingBonus": 0.0,
+      "ratingNormalized": 0
+    },
+    "manaRegen": 47.0,
+    "manaRegenCombat": 0.0,
+    "armor": {
+      "base": 0,
+      "effective": 134
+    },
+    "dodge": {
+      "value": 4.23,
+      "ratingBonus": 0.0,
+      "ratingNormalized": 0
+    },
+    "parry": {
+      "value": 0.0,
+      "ratingBonus": 0.0,
+      "ratingNormalized": 0
+    },
+    "block": {
+      "value": 0.0,
+      "ratingBonus": 0.0,
+      "ratingNormalized": 0
+    },
+    "rangedCrit": {
+      "value": 2.5900002,
+      "ratingBonus": 0.0,
+      "ratingNormalized": 0
+    },
+    "rangedHaste": {
+      "value": 0.0,
+      "ratingBonus": 0.0,
+      "ratingNormalized": 0
+    },
+    "spellHaste": {
+      "value": 0.0,
+      "ratingBonus": 0.0,
+      "ratingNormalized": 0
+    },
+    "spirit": {
+      "base": 38,
+      "effective": 38
+    },
+    "defense": {
+      "base": 42,
+      "effective": 42
+    },
+    "fireResistance": {
+      "base": 0,
+      "effective": 0
+    },
+    "shadowResistance": {
+      "base": 0,
+      "effective": 0
+    },
+    "natureResistance": {
+      "base": 0,
+      "effective": 0
+    },
+    "arcaneResistance": {
+      "base": 0,
+      "effective": 0
+    },
+    "frostResistance": {
+      "base": 0,
+      "effective": 0
+    },
+    "movementSpeed": 100.0,
+    "rangedAttackPower": 0,
+    "rangedDamageMin": 1.0,
+    "rangedDamageMax": 1.0,
+    "expertise": 0.0,
+    "offHandExpertise": 0.0,
+    "armorPenetration": 0.0,
+    "spellHealing": 7,
+    "meleeHit": {
+      "value": 2.0,
+      "ratingBonus": 0.0,
+      "ratingNormalized": 0
+    },
+    "offHandHit": {
+      "value": 2.0,
+      "ratingBonus": 0.0,
+      "ratingNormalized": 0
+    },
+    "rangedHit": {
+      "value": 2.0,
+      "ratingBonus": 0.0,
+      "ratingNormalized": 0
+    },
+    "spellHit": {
+      "value": 2.0,
+      "ratingBonus": 0.0,
+      "ratingNormalized": 0
+    }
+  },
+  "talents": [
+    {
+      "specId": 355,
+      "specName": "Affliction",
+      "spentPoints": 7,
+      "talents": [
+        {
+          "rank": 2,
+          "talentId": 135456,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136230.jpg",
+          "spellId": 18174,
+          "spellName": "Suppression",
+          "description": "Improves your chance to hit by 2% and reduces all threat you generate by 8%.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 5,
+          "talentId": 135455,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136118.jpg",
+          "spellId": 17810,
+          "spellName": "Improved Corruption",
+          "description": "Reduces the casting time of your Corruption spell by 2 sec and increases the damage it deals by 10%.",
+          "castTime": "Passive"
+        }
+      ]
+    }
+  ],
+  "professions": {
+    "primaries": [
+      {
+        "id": 197,
+        "name": "Tailoring",
+        "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136249.jpg",
+        "tiers": [
+          {
+            "skillPoints": 150,
+            "maxSkillPoints": 150,
+            "tierId": 2948,
+            "tierName": "Tailoring",
+            "knownRecipes": [
+              {
+                "id": 6577,
+                "name": "Simple Linen Boots"
+              },
+              {
+                "id": 6578,
+                "name": "Simple Kilt"
+              },
+              {
+                "id": 55423,
+                "name": "Novice Arcanist's Sash"
+              },
+              {
+                "id": 6576,
+                "name": "Simple Linen Pants"
+              },
+              {
+                "id": 2401,
+                "name": "Stylish Red Shirt"
+              },
+              {
+                "id": 2405,
+                "name": "Formal White Shirt"
+              },
+              {
+                "id": 2408,
+                "name": "Brown Linen Pants"
+              },
+              {
+                "id": 2409,
+                "name": "Brown Linen Shirt"
+              },
+              {
+                "id": 4848,
+                "name": "Linen Belt"
+              },
+              {
+                "id": 4849,
+                "name": "Azure Silk Pants"
+              },
+              {
+                "id": 4850,
+                "name": "Azure Silk Hood"
+              },
+              {
+                "id": 2359,
+                "name": "Bolt of Linen Cloth"
+              },
+              {
+                "id": 2360,
+                "name": "Linen Cloak"
+              },
+              {
+                "id": 2361,
+                "name": "Brown Linen Vest"
+              },
+              {
+                "id": 2363,
+                "name": "Linen Boots"
+              },
+              {
+                "id": 2364,
+                "name": "Red Linen Shirt"
+              },
+              {
+                "id": 2365,
+                "name": "White Linen Shirt"
+              },
+              {
+                "id": 2366,
+                "name": "Blue Linen Shirt"
+              },
+              {
+                "id": 2367,
+                "name": "Reinforced Linen Cape"
+              },
+              {
+                "id": 2368,
+                "name": "Barbaric Linen Vest"
+              },
+              {
+                "id": 2369,
+                "name": "Green Linen Shirt"
+              },
+              {
+                "id": 2370,
+                "name": "Bolt of Woolen Cloth"
+              },
+              {
+                "id": 2371,
+                "name": "Woolen Cape"
+              },
+              {
+                "id": 2372,
+                "name": "Green Woolen Vest"
+              },
+              {
+                "id": 2373,
+                "name": "Woolen Boots"
+              },
+              {
+                "id": 2375,
+                "name": "Gray Woolen Shirt"
+              },
+              {
+                "id": 2376,
+                "name": "Bolt of Silk Cloth"
+              },
+              {
+                "id": 2377,
+                "name": "Bolt of Mageweave"
+              },
+              {
+                "id": 2378,
+                "name": "Heavy Linen Gloves"
+              },
+              {
+                "id": 2379,
+                "name": "Green Linen Bracers"
+              },
+              {
+                "id": 2380,
+                "name": "Handstitched Linen Britches"
+              },
+              {
+                "id": 2381,
+                "name": "Heavy Woolen Gloves"
+              },
+              {
+                "id": 2383,
+                "name": "Soft-soled Linen Boots"
+              },
+              {
+                "id": 2385,
+                "name": "Double-stitched Woolen Shoulders"
+              },
+              {
+                "id": 2387,
+                "name": "Heavy Woolen Pants"
+              },
+              {
+                "id": 2389,
+                "name": "Gloves of Meditation"
+              },
+              {
+                "id": 2391,
+                "name": "Spidersilk Boots"
+              },
+              {
+                "id": 2395,
+                "name": "Azure Silk Vest"
+              },
+              {
+                "id": 3973,
+                "name": "Pearl-clasped Cloak"
+              },
+              {
+                "id": 4001,
+                "name": "Linen Bag"
+              },
+              {
+                "id": 4002,
+                "name": "Woolen Bag"
+              },
+              {
+                "id": 4003,
+                "name": "Small Silk Pack"
+              },
+              {
+                "id": 4021,
+                "name": "Lesser Wizard's Robe"
+              },
+              {
+                "id": 4708,
+                "name": "Simple Dress"
+              },
+              {
+                "id": 4709,
+                "name": "White Woolen Dress"
+              },
+              {
+                "id": 4302,
+                "name": "Brown Linen Robe"
+              },
+              {
+                "id": 4303,
+                "name": "White Linen Robe"
+              },
+              {
+                "id": 52648,
+                "name": "Faction Banner"
+              },
+              {
+                "id": 55424,
+                "name": "Novice Ardent's Sash"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 171,
+        "name": "Alchemy",
+        "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136240.jpg",
+        "tiers": [
+          {
+            "skillPoints": 150,
+            "maxSkillPoints": 150,
+            "tierId": 2937,
+            "tierName": "Alchemy",
+            "knownRecipes": [
+              {
+                "id": 1814,
+                "name": "Elixir of Wisdom"
+              },
+              {
+                "id": 1816,
+                "name": "Lesser Mana Potion"
+              },
+              {
+                "id": 1819,
+                "name": "Lesser Troll's Blood Elixir"
+              },
+              {
+                "id": 1820,
+                "name": "Elixir of Lesser Defense"
+              },
+              {
+                "id": 1832,
+                "name": "Minor Troll's Blood Elixir"
+              },
+              {
+                "id": 1378,
+                "name": "Elixir of Minor Strength"
+              },
+              {
+                "id": 1379,
+                "name": "Minor Mana Potion"
+              },
+              {
+                "id": 1380,
+                "name": "Minor Rejuvenation Potion"
+              },
+              {
+                "id": 1382,
+                "name": "Elixir of Minor Fortitude"
+              },
+              {
+                "id": 4393,
+                "name": "Blackmouth Oil"
+              },
+              {
+                "id": 4394,
+                "name": "Fire Oil"
+              },
+              {
+                "id": 4395,
+                "name": "Swim Speed Potion"
+              },
+              {
+                "id": 4176,
+                "name": "Draught of Water Breathing"
+              },
+              {
+                "id": 4178,
+                "name": "Elixir of Minor Defense"
+              },
+              {
+                "id": 52646,
+                "name": "Mana Well"
+              },
+              {
+                "id": 54453,
+                "name": "Cerulean Dye"
+              },
+              {
+                "id": 54454,
+                "name": "Magenta Dye"
+              },
+              {
+                "id": 54456,
+                "name": "Sulfuric Acid"
+              },
+              {
+                "id": 54210,
+                "name": "Minor Arcane Elixir"
+              },
+              {
+                "id": 54211,
+                "name": "Elixir of Minor Force"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "secondaries": [
+      {
+        "id": 185,
+        "name": "Cooking",
+        "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133971.jpg",
+        "tiers": [
+          {
+            "skillPoints": 7,
+            "maxSkillPoints": 75,
+            "tierId": 2939,
+            "tierName": "Cooking",
+            "knownRecipes": [
+              {
+                "id": 1535,
+                "name": "Charred Wolf Meat"
+              },
+              {
+                "id": 1537,
+                "name": "Roasted Boar Meat"
+              },
+              {
+                "id": 4353,
+                "name": "Brilliant Smallfish"
+              },
+              {
+                "id": 4354,
+                "name": "Slitherskin Mackerel"
+              },
+              {
+                "id": 4786,
+                "name": "Herb Baked Egg"
+              },
+              {
+                "id": 52640,
+                "name": "Basic Campfire"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 356,
+        "name": "Fishing",
+        "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136245.jpg",
+        "tiers": [
+          {
+            "skillPoints": 20,
+            "maxSkillPoints": 75,
+            "tierId": 2943,
+            "tierName": "Fishing",
+            "knownRecipes": [
+              {
+                "id": 4344,
+                "name": "Fishing"
+              },
+              {
+                "id": 52639,
+                "name": "Fish Bowl"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 129,
+        "name": "First Aid",
+        "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135966.jpg",
+        "tiers": [
+          {
+            "skillPoints": 24,
+            "maxSkillPoints": 75,
+            "tierId": 2942,
+            "tierName": "First Aid",
+            "knownRecipes": [
+              {
+                "id": 1838,
+                "name": "Linen Bandage"
+              },
+              {
+                "id": 52641,
+                "name": "First Aid Kit"
+              },
+              {
+                "id": 54191,
+                "name": "Minor Healing Potion"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "reputations": [
+    {
+      "factionId": 81,
+      "factionName": "Thunder Bluff",
+      "standing": {
+        "raw": 581,
+        "value": 581,
+        "max": 3000,
+        "tier": 3,
+        "name": "Neutral"
+      }
+    },
+    {
+      "factionId": 76,
+      "factionName": "Orgrimmar",
+      "standing": {
+        "raw": 2081,
+        "value": 2081,
+        "max": 3000,
+        "tier": 3,
+        "name": "Neutral"
+      }
+    },
+    {
+      "factionId": 530,
+      "factionName": "Darkspear Trolls",
+      "standing": {
+        "raw": 2081,
+        "value": 2081,
+        "max": 3000,
+        "tier": 3,
+        "name": "Neutral"
+      }
+    },
+    {
+      "factionId": 529,
+      "factionName": "Argent Dawn",
+      "standing": {
+        "raw": 350,
+        "value": 350,
+        "max": 3000,
+        "tier": 3,
+        "name": "Neutral"
+      }
+    },
+    {
+      "factionId": 68,
+      "factionName": "Undercity",
+      "standing": {
+        "raw": 7485,
+        "value": 4485,
+        "max": 6000,
+        "tier": 4,
+        "name": "Friendly"
+      }
+    }
+  ],
+  "media": {
+    "avatar": "https://render.worldofwarcraft.com/forever-us/character/6923/253/91158269-avatar.jpg",
+    "avatarSd": "https://render.worldofwarcraft.com/forever-us/character/6923/253/91158269-avatar-sd.jpg",
+    "fullRender": "https://render.worldofwarcraft.com/forever-us/character/6923/253/91158269-main-raw.png"
+  }
+}

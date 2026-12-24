@@ -469,10 +469,10 @@
     },
     {
       "slot": "Back",
-      "name": "Engineer's Cloak",
+      "name": "Wildhunter Cloak",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133765.jpg",
-      "itemId": 6667,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133762.jpg",
+      "itemId": 16658,
       "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
@@ -486,7 +486,7 @@
       "stats": [
         {
           "value": 2,
-          "displayString": "+2 Intellect",
+          "displayString": "+2 Stamina",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -496,13 +496,24 @@
           }
         },
         {
-          "value": 5,
-          "displayString": "+5 Stamina",
-          "isEquipBonus": false,
+          "value": 10,
+          "displayString": "+10 Attack Power",
+          "isEquipBonus": true,
           "color": {
-            "r": 255,
+            "r": 0,
             "g": 255,
-            "b": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 9,
+          "displayString": "+9 Attack Power Vs Beasts",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
             "a": 1.0
           }
         }
@@ -523,7 +534,9 @@
         "id": 1,
         "name": "Axe"
       },
-      "enchants": [],
+      "enchants": [
+        "Flametongue 3"
+      ],
       "stats": [
         {
           "value": 8,
@@ -587,8 +600,8 @@
   },
   "achievementPoints": 0,
   "stats": {
-    "health": 1324,
-    "power": 1266,
+    "health": 1279,
+    "power": 1236,
     "powerType": {
       "id": 0,
       "name": "Mana"
@@ -608,14 +621,14 @@
     },
     "intellect": {
       "base": 43,
-      "effective": 61
+      "effective": 59
     },
     "stamina": {
       "base": 51,
-      "effective": 86
+      "effective": 83
     },
     "meleeCrit": {
-      "value": 2.9593,
+      "value": 4.0393004,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -644,19 +657,19 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "attackPower": 186,
-    "mainHandDamageMin": 102.842865,
-    "mainHandDamageMax": 132.84286,
+    "attackPower": 196,
+    "mainHandDamageMin": 105.200005,
+    "mainHandDamageMax": 135.20001,
     "mainHandSpeed": 3.3,
-    "mainHandDps": 35.70996,
-    "offHandDamageMin": 13.785715,
-    "offHandDamageMax": 13.785715,
+    "mainHandDps": 36.424248,
+    "offHandDamageMin": 14.500001,
+    "offHandDamageMax": 14.500001,
     "offHandSpeed": 2.0,
-    "offHandDps": 6.8928576,
+    "offHandDps": 7.2500005,
     "spellPower": 24,
     "spellPenetration": 0,
     "spellCrit": {
-      "value": 4.557,
+      "value": 4.483,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -664,10 +677,10 @@
     "manaRegenCombat": 1.0,
     "armor": {
       "base": 0,
-      "effective": 502
+      "effective": 504
     },
     "dodge": {
-      "value": 3.9993,
+      "value": 4.1993,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -677,7 +690,7 @@
       "ratingNormalized": 0
     },
     "block": {
-      "value": 4.64,
+      "value": 4.84,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -701,8 +714,8 @@
       "effective": 77
     },
     "defense": {
-      "base": 136,
-      "effective": 136
+      "base": 141,
+      "effective": 141
     },
     "fireResistance": {
       "base": 0,
@@ -725,9 +738,9 @@
       "effective": 0
     },
     "movementSpeed": 100.0,
-    "rangedAttackPower": 12,
-    "rangedDamageMin": 3.8285718,
-    "rangedDamageMax": 3.8285718,
+    "rangedAttackPower": 22,
+    "rangedDamageMin": 6.1857147,
+    "rangedDamageMax": 6.1857147,
     "expertise": 0.0,
     "offHandExpertise": 0.0,
     "armorPenetration": 0.0,
@@ -842,7 +855,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136240.jpg",
         "tiers": [
           {
-            "skillPoints": 169,
+            "skillPoints": 174,
             "maxSkillPoints": 225,
             "tierId": 2937,
             "tierName": "Alchemy",
@@ -949,7 +962,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136246.jpg",
         "tiers": [
           {
-            "skillPoints": 170,
+            "skillPoints": 174,
             "maxSkillPoints": 225,
             "tierId": 2944,
             "tierName": "Herbalism",
@@ -982,7 +995,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133971.jpg",
         "tiers": [
           {
-            "skillPoints": 6,
+            "skillPoints": 16,
             "maxSkillPoints": 75,
             "tierId": 2939,
             "tierName": "Cooking",
@@ -1006,6 +1019,25 @@
               {
                 "id": 52640,
                 "name": "Basic Campfire"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 356,
+        "name": "Fishing",
+        "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136245.jpg",
+        "tiers": [
+          {
+            "skillPoints": 1,
+            "maxSkillPoints": 75,
+            "tierId": 2943,
+            "tierName": "Fishing",
+            "knownRecipes": [
+              {
+                "id": 4344,
+                "name": "Fishing"
               }
             ]
           }
@@ -1077,8 +1109,8 @@
       "factionId": 577,
       "factionName": "Everlook",
       "standing": {
-        "raw": 2462,
-        "value": 2462,
+        "raw": 2512,
+        "value": 2512,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1088,8 +1120,8 @@
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 7461,
-        "value": 4461,
+        "raw": 7686,
+        "value": 4686,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1099,8 +1131,8 @@
       "factionId": 470,
       "factionName": "Ratchet",
       "standing": {
-        "raw": 4799,
-        "value": 1799,
+        "raw": 4899,
+        "value": 1899,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1110,8 +1142,8 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 13197,
-        "value": 4197,
+        "raw": 13385,
+        "value": 4385,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -1121,8 +1153,8 @@
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 9858,
-        "value": 858,
+        "raw": 10121,
+        "value": 1121,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -1132,8 +1164,8 @@
       "factionId": 21,
       "factionName": "Booty Bay",
       "standing": {
-        "raw": 2462,
-        "value": 2462,
+        "raw": 2512,
+        "value": 2512,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1154,8 +1186,8 @@
       "factionId": 369,
       "factionName": "Gadgetzan",
       "standing": {
-        "raw": 2462,
-        "value": 2462,
+        "raw": 2512,
+        "value": 2512,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1165,8 +1197,8 @@
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 3138,
-        "value": 138,
+        "raw": 3251,
+        "value": 251,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1187,8 +1219,8 @@
       "factionId": 2827,
       "factionName": "Powderfuse",
       "standing": {
-        "raw": 2462,
-        "value": 2462,
+        "raw": 2512,
+        "value": 2512,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"

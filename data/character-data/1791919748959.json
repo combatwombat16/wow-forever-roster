@@ -376,10 +376,10 @@
     },
     {
       "slot": "Feet",
-      "name": "Skulker's Leather Boots",
+      "name": "Mender's Leather Boots",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/340526.jpg",
-      "itemId": 252469,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132560.jpg",
+      "itemId": 252472,
       "quality": "RARE",
       "itemClass": {
         "id": 4,
@@ -390,23 +390,12 @@
         "name": "Leather"
       },
       "enchants": [
-        "Enchanted: Stamina +5 and Armor +40"
+        "Enchanted: Mithril Spurs"
       ],
       "stats": [
         {
-          "value": 13,
-          "displayString": "+13 Agility",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
           "value": 11,
-          "displayString": "+11 Strength",
+          "displayString": "+11 Intellect",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -423,6 +412,28 @@
             "r": 255,
             "g": 255,
             "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 9,
+          "displayString": "+9 Spell Damage",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 28,
+          "displayString": "+28 Spell Healing",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
             "a": 1.0
           }
         }
@@ -629,10 +640,10 @@
     },
     {
       "slot": "Trinket 1",
-      "name": "Rune of the Guard Captain",
+      "name": "Carrot on a Stick",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134420.jpg",
-      "itemId": 19120,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134010.jpg",
+      "itemId": 11122,
       "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
@@ -643,19 +654,7 @@
         "name": "Miscellaneous"
       },
       "enchants": [],
-      "stats": [
-        {
-          "value": 7,
-          "displayString": "+7 Hit",
-          "isEquipBonus": true,
-          "color": {
-            "r": 0,
-            "g": 255,
-            "b": 0,
-            "a": 1.0
-          }
-        }
-      ]
+      "stats": []
     },
     {
       "slot": "Trinket 2",
@@ -847,8 +846,8 @@
   },
   "achievementPoints": 0,
   "stats": {
-    "health": 4586,
-    "power": 2524,
+    "health": 4508,
+    "power": 2704,
     "powerType": {
       "id": 0,
       "name": "Mana"
@@ -860,19 +859,19 @@
     },
     "strength": {
       "base": 70,
-      "effective": 155
+      "effective": 144
     },
     "agility": {
       "base": 55,
-      "effective": 125
+      "effective": 112
     },
     "intellect": {
       "base": 95,
-      "effective": 104
+      "effective": 116
     },
     "stamina": {
       "base": 72,
-      "effective": 211
+      "effective": 206
     },
     "meleeCrit": {
       "value": 4.5,
@@ -889,7 +888,7 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "bonusArmor": 325,
+    "bonusArmor": 285,
     "lifesteal": {
       "value": 0.0,
       "ratingBonus": 0.0,
@@ -904,30 +903,30 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "attackPower": 397,
-    "mainHandDamageMin": 251.43645,
-    "mainHandDamageMax": 327.33646,
+    "attackPower": 361,
+    "mainHandDamageMin": 242.10216,
+    "mainHandDamageMax": 318.00217,
     "mainHandSpeed": 3.3,
-    "mainHandDps": 87.69286,
-    "offHandDamageMin": 31.742863,
-    "offHandDamageMax": 31.742863,
+    "mainHandDps": 84.86429,
+    "offHandDamageMin": 28.91429,
+    "offHandDamageMax": 28.91429,
     "offHandSpeed": 2.0,
-    "offHandDps": 15.871431,
-    "spellPower": 0,
+    "offHandDps": 14.457145,
+    "spellPower": 9,
     "spellPenetration": 0,
     "spellCrit": {
-      "value": 8.036799,
+      "value": 8.2372,
       "ratingBonus": 0.5,
       "ratingNormalized": 7
     },
     "manaRegen": 111.0,
     "manaRegenCombat": 0.0,
     "armor": {
-      "base": 325,
-      "effective": 1485
+      "base": 285,
+      "effective": 1419
     },
     "dodge": {
-      "value": 12.2241335,
+      "value": 11.614134,
       "ratingBonus": 1.5,
       "ratingNormalized": 18
     },
@@ -961,8 +960,8 @@
       "effective": 129
     },
     "defense": {
-      "base": 284,
-      "effective": 291
+      "base": 285,
+      "effective": 292
     },
     "fireResistance": {
       "base": 12,
@@ -985,32 +984,32 @@
       "effective": 0
     },
     "movementSpeed": 100.0,
-    "rangedAttackPower": 107,
-    "rangedDamageMin": 28.843573,
-    "rangedDamageMax": 28.843573,
+    "rangedAttackPower": 93,
+    "rangedDamageMin": 25.213573,
+    "rangedDamageMax": 25.213573,
     "expertise": 0.0,
     "offHandExpertise": 0.0,
     "armorPenetration": 0.0,
-    "spellHealing": 26,
+    "spellHealing": 57,
     "meleeHit": {
-      "value": 8.1,
-      "ratingBonus": 4.1,
-      "ratingNormalized": 41
+      "value": 7.4,
+      "ratingBonus": 3.4,
+      "ratingNormalized": 34
     },
     "offHandHit": {
-      "value": 8.1,
-      "ratingBonus": 4.1,
-      "ratingNormalized": 41
+      "value": 7.4,
+      "ratingBonus": 3.4,
+      "ratingNormalized": 34
     },
     "rangedHit": {
-      "value": 8.1,
-      "ratingBonus": 4.1,
-      "ratingNormalized": 41
+      "value": 7.4,
+      "ratingBonus": 3.4,
+      "ratingNormalized": 34
     },
     "spellHit": {
-      "value": 8.1,
-      "ratingBonus": 4.1,
-      "ratingNormalized": 41
+      "value": 7.4,
+      "ratingBonus": 3.4,
+      "ratingNormalized": 34
     }
   },
   "talents": [
@@ -1368,7 +1367,7 @@
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/236153.jpg",
           "spellId": 408120,
           "spellName": "Wild Growth",
-          "description": "Heals the target and their party for 382 over 7 sec. Party members must be within 43 yards of target. The amount healed is applied quickly at first, and slows down as Wild Growth reaches its full duration.",
+          "description": "Heals the target and their party for 398 over 7 sec. Party members must be within 43 yards of target. The amount healed is applied quickly at first, and slows down as Wild Growth reaches its full duration.",
           "castTime": "3 sec cast"
         }
       ]
@@ -2129,8 +2128,8 @@
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 20187,
-        "value": 11187,
+        "raw": 20287,
+        "value": 11287,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -2173,8 +2172,8 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 15713,
-        "value": 6713,
+        "raw": 15963,
+        "value": 6963,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -2184,8 +2183,8 @@
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 12416,
-        "value": 3416,
+        "raw": 12516,
+        "value": 3516,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -2261,8 +2260,8 @@
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 11271,
-        "value": 2271,
+        "raw": 11521,
+        "value": 2521,
         "max": 12000,
         "tier": 5,
         "name": "Honored"

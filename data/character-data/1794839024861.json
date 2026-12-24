@@ -638,7 +638,7 @@
         "name": "Mace"
       },
       "enchants": [
-        "Windfury 1"
+        "Frostbrand 2"
       ],
       "stats": [
         {
@@ -773,8 +773,8 @@
   },
   "achievementPoints": 0,
   "stats": {
-    "health": 2242,
-    "power": 1635,
+    "health": 2286,
+    "power": 1684,
     "powerType": {
       "id": 0,
       "name": "Mana"
@@ -785,23 +785,23 @@
       "ratingNormalized": 0
     },
     "strength": {
-      "base": 58,
-      "effective": 97
+      "base": 60,
+      "effective": 99
     },
     "agility": {
-      "base": 30,
-      "effective": 63
+      "base": 31,
+      "effective": 64
     },
     "intellect": {
-      "base": 48,
-      "effective": 73
+      "base": 49,
+      "effective": 74
     },
     "stamina": {
-      "base": 59,
-      "effective": 132
+      "base": 60,
+      "effective": 133
     },
     "meleeCrit": {
-      "value": 6.4518003,
+      "value": 6.3688,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -830,11 +830,11 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "attackPower": 262,
-    "mainHandDamageMin": 67.91429,
-    "mainHandDamageMax": 87.91429,
+    "attackPower": 268,
+    "mainHandDamageMin": 68.942856,
+    "mainHandDamageMax": 88.942856,
     "mainHandSpeed": 2.4,
-    "mainHandDps": 32.464287,
+    "mainHandDps": 32.892857,
     "offHandDamageMin": 0.0,
     "offHandDamageMax": 0.0,
     "offHandSpeed": 2.0,
@@ -842,18 +842,18 @@
     "spellPower": 48,
     "spellPenetration": 0,
     "spellCrit": {
-      "value": 4.5119004,
+      "value": 4.4682,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "manaRegen": 84.0,
+    "manaRegen": 85.0,
     "manaRegenCombat": 0.0,
     "armor": {
       "base": 88,
-      "effective": 1585
+      "effective": 1587
     },
     "dodge": {
-      "value": 6.2918,
+      "value": 6.3288,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -863,12 +863,12 @@
       "ratingNormalized": 0
     },
     "block": {
-      "value": 4.64,
+      "value": 4.7200003,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 2.5718002,
+      "value": 2.3288007,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -883,12 +883,12 @@
       "ratingNormalized": 0
     },
     "spirit": {
-      "base": 62,
-      "effective": 85
+      "base": 63,
+      "effective": 86
     },
     "defense": {
-      "base": 166,
-      "effective": 166
+      "base": 173,
+      "effective": 173
     },
     "fireResistance": {
       "base": 7,
@@ -943,7 +943,7 @@
     {
       "specId": 375,
       "specName": "Elemental Combat",
-      "spentPoints": 19,
+      "spentPoints": 21,
       "talents": [
         {
           "rank": 5,
@@ -973,12 +973,12 @@
           "castTime": "Passive"
         },
         {
-          "rank": 1,
+          "rank": 2,
           "talentId": 134231,
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135817.jpg",
           "spellId": 16038,
           "spellName": "Call of Flame",
-          "description": "Increases the damage done by your Fire Totems and by your Flame Shock and Fire Nova spells by 5%, as well as increases the duration of your Flame Shock spell by 3 sec.",
+          "description": "Increases the damage done by your Fire Totems and by your Flame Shock and Fire Nova spells by 10%, as well as increases the duration of your Flame Shock spell by 6 sec.",
           "castTime": "Passive"
         },
         {
@@ -991,12 +991,12 @@
           "castTime": "Passive"
         },
         {
-          "rank": 1,
+          "rank": 2,
           "talentId": 134225,
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135824.jpg",
           "spellId": 16086,
           "spellName": "Trial by Fire",
-          "description": "Increases the damage done by your Fire Nova spell by 10% and reduces its cooldown by 2 sec, and increases the duration of your Magma Totem by 10 sec.",
+          "description": "Increases the damage done by your Fire Nova spell by 20% and reduces its cooldown by 4 sec, and increases the duration of your Magma Totem by 20 sec.",
           "castTime": "Passive"
         },
         {
@@ -1306,7 +1306,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134366.jpg",
         "tiers": [
           {
-            "skillPoints": 244,
+            "skillPoints": 247,
             "maxSkillPoints": 300,
             "tierId": 2947,
             "tierName": "Skinning",
@@ -1436,8 +1436,8 @@
       "factionId": 577,
       "factionName": "Everlook",
       "standing": {
-        "raw": 2341,
-        "value": 2341,
+        "raw": 2379,
+        "value": 2379,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1458,8 +1458,8 @@
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 13012,
-        "value": 4012,
+        "raw": 13150,
+        "value": 4150,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -1480,8 +1480,8 @@
       "factionId": 470,
       "factionName": "Ratchet",
       "standing": {
-        "raw": 4168,
-        "value": 1168,
+        "raw": 4243,
+        "value": 1243,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1491,19 +1491,19 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 8738,
-        "value": 5738,
-        "max": 6000,
-        "tier": 4,
-        "name": "Friendly"
+        "raw": 9288,
+        "value": 288,
+        "max": 12000,
+        "tier": 5,
+        "name": "Honored"
       }
     },
     {
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 6318,
-        "value": 3318,
+        "raw": 6456,
+        "value": 3456,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1513,8 +1513,8 @@
       "factionId": 21,
       "factionName": "Booty Bay",
       "standing": {
-        "raw": 2356,
-        "value": 2356,
+        "raw": 2394,
+        "value": 2394,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1532,11 +1532,22 @@
       }
     },
     {
+      "factionId": 2587,
+      "factionName": "Durotar Supply and Logistics",
+      "standing": {
+        "raw": 300,
+        "value": 300,
+        "max": 3000,
+        "tier": 3,
+        "name": "Neutral"
+      }
+    },
+    {
       "factionId": 369,
       "factionName": "Gadgetzan",
       "standing": {
-        "raw": 2341,
-        "value": 2341,
+        "raw": 2379,
+        "value": 2379,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1546,8 +1557,8 @@
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 4300,
-        "value": 1300,
+        "raw": 4437,
+        "value": 1437,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1568,8 +1579,8 @@
       "factionId": 2827,
       "factionName": "Powderfuse",
       "standing": {
-        "raw": 2341,
-        "value": 2341,
+        "raw": 2379,
+        "value": 2379,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"

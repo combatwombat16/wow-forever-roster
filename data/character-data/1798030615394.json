@@ -196,10 +196,10 @@
     },
     {
       "slot": "Hands",
-      "name": "Buccaneer's Gloves of Shadow Wrath",
+      "name": "Gloves of Meditation",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132950.jpg",
-      "itemId": 14168,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132939.jpg",
+      "itemId": 4318,
       "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
@@ -214,8 +214,19 @@
       ],
       "stats": [
         {
+          "value": 5,
+          "displayString": "+5 Spell Power",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        },
+        {
           "value": 7,
-          "displayString": "+7 Shadow Damage",
+          "displayString": "+7 Spirit",
           "isEquipBonus": true,
           "color": {
             "r": 0,
@@ -364,9 +375,7 @@
         "id": 15,
         "name": "Dagger"
       },
-      "enchants": [
-        "Minor Wizard Oil"
-      ],
+      "enchants": [],
       "stats": [
         {
           "value": 3,
@@ -455,8 +464,8 @@
   ],
   "achievementPoints": 0,
   "stats": {
-    "health": 486,
-    "power": 812,
+    "health": 553,
+    "power": 1079,
     "powerType": {
       "id": 0,
       "name": "Mana"
@@ -467,23 +476,23 @@
       "ratingNormalized": 0
     },
     "strength": {
-      "base": 25,
-      "effective": 25
+      "base": 26,
+      "effective": 26
     },
     "agility": {
-      "base": 25,
-      "effective": 25
+      "base": 26,
+      "effective": 26
     },
     "intellect": {
-      "base": 40,
-      "effective": 49
+      "base": 44,
+      "effective": 53
     },
     "stamina": {
-      "base": 32,
-      "effective": 38
+      "base": 34,
+      "effective": 40
     },
     "meleeCrit": {
-      "value": 1.8374999,
+      "value": 1.44,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -512,30 +521,30 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "attackPower": 15,
-    "mainHandDamageMin": 8.607143,
-    "mainHandDamageMax": 14.607143,
+    "attackPower": 16,
+    "mainHandDamageMin": 8.714286,
+    "mainHandDamageMax": 14.714286,
     "mainHandSpeed": 1.5,
-    "mainHandDps": 7.7380958,
+    "mainHandDps": 7.809524,
     "offHandDamageMin": 0.0,
     "offHandDamageMax": 0.0,
     "offHandSpeed": 2.0,
     "offHandDps": 0.0,
-    "spellPower": 50,
+    "spellPower": 47,
     "spellPenetration": 0,
     "spellCrit": {
-      "value": 4.4881,
+      "value": 4.3129,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "manaRegen": 66.0,
+    "manaRegen": 73.0,
     "manaRegenCombat": 0.0,
     "armor": {
       "base": 48,
-      "effective": 250
+      "effective": 256
     },
     "dodge": {
-      "value": 4.5975,
+      "value": 4.24,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -550,7 +559,7 @@
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 4.3975,
+      "value": 4.2,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -565,12 +574,12 @@
       "ratingNormalized": 0
     },
     "spirit": {
-      "base": 48,
-      "effective": 57
+      "base": 52,
+      "effective": 68
     },
     "defense": {
-      "base": 93,
-      "effective": 93
+      "base": 101,
+      "effective": 101
     },
     "fireResistance": {
       "base": 0,
@@ -599,87 +608,96 @@
     "expertise": 0.0,
     "offHandExpertise": 0.0,
     "armorPenetration": 0.0,
-    "spellHealing": 50,
+    "spellHealing": 47,
     "meleeHit": {
-      "value": 4.0,
+      "value": 0.0,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "offHandHit": {
-      "value": 4.0,
+      "value": 0.0,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "rangedHit": {
-      "value": 4.0,
+      "value": 0.0,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "spellHit": {
-      "value": 4.0,
+      "value": 0.0,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     }
   },
   "talents": [
     {
-      "specId": 355,
-      "specName": "Affliction",
-      "spentPoints": 15,
+      "specId": 354,
+      "specName": "Demonology",
+      "spentPoints": 18,
       "talents": [
         {
-          "rank": 2,
-          "talentId": 135452,
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136126.jpg",
-          "spellId": 18182,
-          "spellName": "Improved Life Tap",
-          "description": "Increases the amount of Mana awarded by your Life Tap spell by 20%.",
-          "castTime": "Passive"
-        },
-        {
-          "rank": 4,
-          "talentId": 135456,
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136230.jpg",
-          "spellId": 18174,
-          "spellName": "Suppression",
-          "description": "Improves your chance to hit by 4% and reduces all threat you generate by 16%.",
-          "castTime": "Passive"
-        },
-        {
           "rank": 5,
-          "talentId": 135455,
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136118.jpg",
-          "spellId": 17810,
-          "spellName": "Improved Corruption",
-          "description": "Reduces the casting time of your Corruption spell by 2 sec and increases the damage it deals by 10%.",
+          "talentId": 135437,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136206.jpg",
+          "spellId": 18769,
+          "spellName": "Unholy Power",
+          "description": "Increases all damage done by your Imp, Voidwalker, Succubus, Incubus, and Felhunter pets by 10%.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 3,
+          "talentId": 135434,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136150.jpg",
+          "spellId": 18731,
+          "spellName": "Fel Vitality",
+          "description": "Increases the maximum health and Mana of your Imp, Voidwalker, Succubus, Incubus, and Felhunter by 15%, and increases your maximum Mana by 15%.",
           "castTime": "Passive"
         },
         {
           "rank": 2,
-          "talentId": 135454,
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136127.jpg",
-          "spellId": 18218,
-          "spellName": "Grim Reach",
-          "description": "Increases the range of your Affliction spells by 20%.",
+          "talentId": 135430,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/237564.jpg",
+          "spellId": 1225214,
+          "spellName": "Demonic Energies",
+          "description": "You heal your pet for 15% of all spell damage you deal. When you gain Mana from Life Tap, your summoned demon gains 100% of the Mana you gain.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 3,
+          "talentId": 135432,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/4352493.jpg",
+          "spellId": 18754,
+          "spellName": "Improved Sayaad",
+          "description": "Increases the effect of your Succubus' and Incubus' Lash of Pain and Soothing Kiss spells by 30%, and increases the duration of your Succubus' and Incubus' Seduction and Lesser Invisibility spells by 30%.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 2,
+          "talentId": 135429,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136164.jpg",
+          "spellId": 18709,
+          "spellName": "Master Summoner",
+          "description": "Reduces the casting time of your Imp, Voidwalker, Succubus, Incubus, and Felhunter Summoning spells by 4 sec and the Mana cost by 40%.",
           "castTime": "Passive"
         },
         {
           "rank": 1,
-          "talentId": 135450,
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136139.jpg",
-          "spellId": 18827,
-          "spellName": "Improved Bane of Agony",
-          "description": "Increases the damage done by your Bane of Agony by 5%.",
-          "castTime": "Passive"
-        },
-        {
-          "rank": 1,
-          "talentId": 135447,
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136132.jpg",
-          "spellId": 18288,
-          "spellName": "Amplify Curse",
-          "description": "Increases the effect of your next Curse of Weakness or Bane of Agony by 50%, or your next Curse of Exhaustion by 20%.  Lasts 30 sec.",
+          "talentId": 135426,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136082.jpg",
+          "spellId": 18708,
+          "spellName": "Fel Domination",
+          "description": "Your next Imp, Voidwalker, Succubus, Incubus, or Felhunter Summon spell has its casting time reduced by 5.5 sec and its Mana cost reduced by 50%.",
           "castTime": "Instant"
+        },
+        {
+          "rank": 2,
+          "talentId": 135427,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/4226151.jpg",
+          "spellId": 1293695,
+          "spellName": "Demonic Brand",
+          "description": "Your Searing Pain generates 33% less threat and brands the target for 10 sec. Your pet's next 4 attacks against the target deal 14 to 17 Fire or Shadow damage based on the pet. If Shadow damage is dealt, it has high threat.",
+          "castTime": "Passive"
         }
       ]
     }
@@ -914,8 +932,8 @@
       "factionId": 577,
       "factionName": "Everlook",
       "standing": {
-        "raw": 1337,
-        "value": 1337,
+        "raw": 1494,
+        "value": 1494,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -925,8 +943,8 @@
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 1112,
-        "value": 1112,
+        "raw": 1935,
+        "value": 1935,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -936,8 +954,8 @@
       "factionId": 470,
       "factionName": "Ratchet",
       "standing": {
-        "raw": 2175,
-        "value": 2175,
+        "raw": 2489,
+        "value": 2489,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -947,8 +965,8 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 3295,
-        "value": 295,
+        "raw": 4616,
+        "value": 1616,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -958,19 +976,19 @@
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 2762,
-        "value": 2762,
-        "max": 3000,
-        "tier": 3,
-        "name": "Neutral"
+        "raw": 3296,
+        "value": 296,
+        "max": 6000,
+        "tier": 4,
+        "name": "Friendly"
       }
     },
     {
       "factionId": 21,
       "factionName": "Booty Bay",
       "standing": {
-        "raw": 1337,
-        "value": 1337,
+        "raw": 1494,
+        "value": 1494,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -991,8 +1009,8 @@
       "factionId": 369,
       "factionName": "Gadgetzan",
       "standing": {
-        "raw": 1337,
-        "value": 1337,
+        "raw": 1494,
+        "value": 1494,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1002,8 +1020,8 @@
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 9877,
-        "value": 877,
+        "raw": 10411,
+        "value": 1411,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -1013,8 +1031,8 @@
       "factionId": 2827,
       "factionName": "Powderfuse",
       "standing": {
-        "raw": 1337,
-        "value": 1337,
+        "raw": 1494,
+        "value": 1494,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"

@@ -741,6 +741,20 @@
       "validation": {
         "state": "pending"
       }
+    },
+    {
+      "id": "1798117239292",
+      "player": "Pandamancer",
+      "name": "Pandamancer Newhere",
+      "track": "alts",
+      "role": "None",
+      "roleSec": "None",
+      "prof1": "None",
+      "prof2": "None",
+      "guild": "Flowmasters",
+      "validation": {
+        "state": "pending"
+      }
     }
   ]
 }

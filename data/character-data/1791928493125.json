@@ -341,10 +341,10 @@
     },
     {
       "slot": "Feet",
-      "name": "Officer's Sabatons",
+      "name": "Officer's Boots",
       "ilvl": null,
       "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/457761.jpg",
-      "itemId": 250561,
+      "itemId": 250546,
       "quality": "RARE",
       "itemClass": {
         "id": 4,
@@ -355,12 +355,12 @@
         "name": "Plate"
       },
       "enchants": [
-        "Enchanted: Stamina +5 and Armor +40"
+        "Enchanted: Mithril Spurs"
       ],
       "stats": [
         {
-          "value": 9,
-          "displayString": "+9 Agility",
+          "value": 7,
+          "displayString": "+7 Agility",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -381,8 +381,8 @@
           }
         },
         {
-          "value": 12,
-          "displayString": "+12 Stamina",
+          "value": 9,
+          "displayString": "+9 Stamina",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -592,10 +592,10 @@
     },
     {
       "slot": "Trinket 1",
-      "name": "Mark of the Chosen",
+      "name": "Carrot on a Stick",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133441.jpg",
-      "itemId": 17774,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134010.jpg",
+      "itemId": 11122,
       "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
@@ -839,7 +839,7 @@
   },
   "achievementPoints": 0,
   "stats": {
-    "health": 4978,
+    "health": 4852,
     "power": 100,
     "powerType": {
       "id": 1,
@@ -856,7 +856,7 @@
     },
     "agility": {
       "base": 69,
-      "effective": 128
+      "effective": 126
     },
     "intellect": {
       "base": 24,
@@ -864,10 +864,10 @@
     },
     "stamina": {
       "base": 104,
-      "effective": 240
+      "effective": 232
     },
     "meleeCrit": {
-      "value": 14.2904,
+      "value": 14.2618,
       "ratingBonus": 2.5,
       "ratingNormalized": 35
     },
@@ -881,7 +881,7 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "bonusArmor": 140,
+    "bonusArmor": 100,
     "lifesteal": {
       "value": 0.0,
       "ratingBonus": 0.0,
@@ -915,26 +915,26 @@
     "manaRegen": 0.0,
     "manaRegenCombat": 0.0,
     "armor": {
-      "base": 140,
-      "effective": 3189
+      "base": 100,
+      "effective": 3099
     },
     "dodge": {
-      "value": 6.7904005,
+      "value": 6.721801,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "parry": {
-      "value": 9.84,
+      "value": 9.879999,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "block": {
-      "value": 4.84,
+      "value": 4.88,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 8.1304,
+      "value": 8.1018,
       "ratingBonus": 2.5,
       "ratingNormalized": 35
     },
@@ -953,8 +953,8 @@
       "effective": 54
     },
     "defense": {
-      "base": 276,
-      "effective": 276
+      "base": 277,
+      "effective": 277
     },
     "fireResistance": {
       "base": 8,
@@ -977,9 +977,9 @@
       "effective": 0
     },
     "movementSpeed": 100.0,
-    "rangedAttackPower": 368,
-    "rangedDamageMin": 92.571434,
-    "rangedDamageMax": 128.57144,
+    "rangedAttackPower": 364,
+    "rangedDamageMin": 92.0,
+    "rangedDamageMax": 128.0,
     "expertise": 0.0,
     "offHandExpertise": 0.0,
     "armorPenetration": 0.0,
@@ -1365,7 +1365,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136248.jpg",
         "tiers": [
           {
-            "skillPoints": 287,
+            "skillPoints": 288,
             "maxSkillPoints": 300,
             "tierId": 2946,
             "tierName": "Mining",
@@ -2083,8 +2083,8 @@
       "factionId": 577,
       "factionName": "Everlook",
       "standing": {
-        "raw": 5889,
-        "value": 2889,
+        "raw": 6064,
+        "value": 3064,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -2105,8 +2105,8 @@
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 19562,
-        "value": 10562,
+        "raw": 19662,
+        "value": 10662,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -2138,8 +2138,8 @@
       "factionId": 470,
       "factionName": "Ratchet",
       "standing": {
-        "raw": 7933,
-        "value": 4933,
+        "raw": 8020,
+        "value": 5020,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -2149,8 +2149,8 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 15355,
-        "value": 6355,
+        "raw": 15380,
+        "value": 6380,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -2160,8 +2160,8 @@
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 10718,
-        "value": 1718,
+        "raw": 10743,
+        "value": 1743,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -2171,8 +2171,8 @@
       "factionId": 21,
       "factionName": "Booty Bay",
       "standing": {
-        "raw": 6926,
-        "value": 3926,
+        "raw": 7014,
+        "value": 4014,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -2237,8 +2237,8 @@
       "factionId": 369,
       "factionName": "Gadgetzan",
       "standing": {
-        "raw": 6614,
-        "value": 3614,
+        "raw": 6701,
+        "value": 3701,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -2259,8 +2259,8 @@
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 10046,
-        "value": 1046,
+        "raw": 10071,
+        "value": 1071,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -2303,8 +2303,8 @@
       "factionId": 2827,
       "factionName": "Powderfuse",
       "standing": {
-        "raw": 6921,
-        "value": 3921,
+        "raw": 7009,
+        "value": 4009,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"

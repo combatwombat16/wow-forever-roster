@@ -728,8 +728,8 @@
   },
   "achievementPoints": 0,
   "stats": {
-    "health": 2552,
-    "power": 3765,
+    "health": 2592,
+    "power": 3816,
     "powerType": {
       "id": 0,
       "name": "Mana"
@@ -748,12 +748,12 @@
       "effective": 27
     },
     "intellect": {
-      "base": 83,
-      "effective": 210
+      "base": 85,
+      "effective": 212
     },
     "stamina": {
-      "base": 36,
-      "effective": 143
+      "base": 37,
+      "effective": 144
     },
     "meleeCrit": {
       "value": 1.0,
@@ -797,18 +797,18 @@
     "spellPower": 71,
     "spellPenetration": 0,
     "spellCrit": {
-      "value": 6.5130005,
+      "value": 6.4364,
       "ratingBonus": 1.0,
       "ratingNormalized": 14
     },
-    "manaRegen": 98.0,
+    "manaRegen": 99.0,
     "manaRegenCombat": 0.0,
     "armor": {
       "base": 24,
       "effective": 455
     },
     "dodge": {
-      "value": 4.5567,
+      "value": 4.5167,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -823,7 +823,7 @@
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 5.7967,
+      "value": 5.7167,
       "ratingBonus": 1.0,
       "ratingNormalized": 14
     },
@@ -838,12 +838,12 @@
       "ratingNormalized": 0
     },
     "spirit": {
-      "base": 87,
-      "effective": 107
+      "base": 89,
+      "effective": 109
     },
     "defense": {
-      "base": 202,
-      "effective": 202
+      "base": 206,
+      "effective": 206
     },
     "fireResistance": {
       "base": 0,
@@ -898,7 +898,7 @@
     {
       "specId": 6,
       "specName": "Frost",
-      "spentPoints": 33,
+      "spentPoints": 34,
       "talents": [
         {
           "rank": 5,
@@ -1009,12 +1009,12 @@
           "castTime": "Passive"
         },
         {
-          "rank": 1,
+          "rank": 2,
           "talentId": 135293,
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135836.jpg",
           "spellId": 11180,
           "spellName": "Winter's Chill",
-          "description": "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a 20% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times. Frostbolt's chance is reduced for ranks with shorter base cast times.",
+          "description": "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a 40% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times. Frostbolt's chance is reduced for ranks with shorter base cast times.",
           "castTime": "Passive"
         },
         {
@@ -1023,7 +1023,7 @@
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135988.jpg",
           "spellId": 11426,
           "spellName": "Ice Barrier",
-          "description": "Shield yourself, absorbing 531 damage and increasing your Frost damage by 15% for 1 min. While shielded, your Frost damage is increased by an additional 5% and you do not lose casting time when you take damage.",
+          "description": "Shield yourself, absorbing 534 damage and increasing your Frost damage by 15% for 1 min. While shielded, your Frost damage is increased by an additional 5% and you do not lose casting time when you take damage.",
           "castTime": "Instant"
         }
       ]
@@ -1579,19 +1579,19 @@
       "factionId": 577,
       "factionName": "Everlook",
       "standing": {
-        "raw": 2897,
-        "value": 2897,
-        "max": 3000,
-        "tier": 3,
-        "name": "Neutral"
+        "raw": 3257,
+        "value": 257,
+        "max": 6000,
+        "tier": 4,
+        "name": "Friendly"
       }
     },
     {
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 6411,
-        "value": 3411,
+        "raw": 6473,
+        "value": 3473,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1612,8 +1612,8 @@
       "factionId": 87,
       "factionName": "Bloodsail Buccaneers",
       "standing": {
-        "raw": -15825,
-        "value": 26175,
+        "raw": -17425,
+        "value": 24575,
         "max": 36000,
         "tier": 0,
         "name": "Hated"
@@ -1623,8 +1623,8 @@
       "factionId": 470,
       "factionName": "Ratchet",
       "standing": {
-        "raw": 3782,
-        "value": 782,
+        "raw": 4142,
+        "value": 1142,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1634,8 +1634,8 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 8665,
-        "value": 5665,
+        "raw": 8840,
+        "value": 5840,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1645,8 +1645,8 @@
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 7325,
-        "value": 4325,
+        "raw": 7462,
+        "value": 4462,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1656,8 +1656,8 @@
       "factionId": 21,
       "factionName": "Booty Bay",
       "standing": {
-        "raw": 4010,
-        "value": 1010,
+        "raw": 4530,
+        "value": 1530,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1678,11 +1678,11 @@
       "factionId": 369,
       "factionName": "Gadgetzan",
       "standing": {
-        "raw": 2910,
-        "value": 2910,
-        "max": 3000,
-        "tier": 3,
-        "name": "Neutral"
+        "raw": 3470,
+        "value": 470,
+        "max": 6000,
+        "tier": 4,
+        "name": "Friendly"
       }
     },
     {
@@ -1700,8 +1700,8 @@
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 17671,
-        "value": 8671,
+        "raw": 17733,
+        "value": 8733,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -1733,8 +1733,8 @@
       "factionId": 2827,
       "factionName": "Powderfuse",
       "standing": {
-        "raw": 3285,
-        "value": 285,
+        "raw": 3645,
+        "value": 645,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"

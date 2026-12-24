@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-23T13:05:41Z",
+  "updatedAt": "2026-12-24T13:08:37Z",
   "entries": {
     "1791919748959": {
       "rosterName": "shiftybeef stroganoff",
@@ -472,14 +472,14 @@
     },
     "1797861294400": {
       "rosterName": "Dotty Trollop",
-      "status": "not_found",
-      "slug": null,
-      "href": null,
-      "bnetName": null,
-      "surname": null,
-      "matchedForm": null,
-      "mappedVia": null,
-      "note": "404 on all forms — likely not opted in (task 0.4)",
+      "status": "ok",
+      "slug": "dotty-trollop",
+      "href": "https://us.api.blizzard.com/profile/wow/character/dotty-trollop?namespace=profile-forever-us",
+      "bnetName": "Dotty",
+      "surname": "Trollop",
+      "matchedForm": "lower_hyphen",
+      "mappedVia": "direct",
+      "note": null,
       "candidates": []
     },
     "1797861294401": {
@@ -609,6 +609,18 @@
       "href": "https://us.api.blizzard.com/profile/wow/character/dorag-doomcrusher?namespace=profile-forever-us",
       "bnetName": "Dorag",
       "surname": "Doomcrusher",
+      "matchedForm": "guild_roster",
+      "mappedVia": "guild_roster",
+      "note": null,
+      "candidates": []
+    },
+    "1798117239292": {
+      "rosterName": "Pandamancer Newhere",
+      "status": "ok",
+      "slug": "pandamancer-newhere",
+      "href": "https://us.api.blizzard.com/profile/wow/character/pandamancer-newhere?namespace=profile-forever-us",
+      "bnetName": "Pandamancer",
+      "surname": "Newhere",
       "matchedForm": "guild_roster",
       "mappedVia": "guild_roster",
       "note": null,
