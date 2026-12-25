@@ -968,3 +968,16 @@ live `.pi/scripts/verify_twink_live.mjs` **48/48** (+11: select-bound
 auto-advance to the Priest build step for a real Lv-19 roster character,
 crumbs/aria-current/status message, `#char=` deep-link autofill, header link
 on the index, both new page contexts console-clean).
+
+### PR CI fix — doll probe on hosted runners (PR #1, `2c31552`)
+
+The first CI run of the new secret-free gate (PR run 51846548677) failed only
+in `verify_search_detail`'s doll alignment probe: `chrome-headless-shell`
+died with **SIGTRAP** on GitHub-hosted runners (no user namespaces, 64 MB
+`/dev/shm`) — 614 passed, 2 failed, both failures the probe's own
+"fails rather than skipping green" lines; every behavioural check passed.
+Fix: `probe_doll_art.py` now passes `--no-sandbox --disable-dev-shm-usage`
+(the same flags the live harness already uses); rendering is unaffected —
+the gate re-ran **616** green locally and CI went green on `2c31552`.
+The Node 20 deprecation annotations on the workflow are warnings about the
+pinned actions' runtime, not failures.
