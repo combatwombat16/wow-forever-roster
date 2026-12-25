@@ -52,6 +52,26 @@ export function isSafeRosterId(id) {
   return typeof id === 'string' && ROSTER_ID_RE.test(id) && !PROTOTYPE_KEYS.has(id);
 }
 
+// M12 safeguard (T2.4): the registry and its notes are PUBLIC Pages data.
+// Credential-shaped strings must never reach a plan commit; validateRegistry
+// refuses them, so saves (serialize/normalize), pulls, and
+// tools/validate_twink_plans.mjs all inherit the same scan. The patterns are
+// deliberately narrow named-token shapes, not generic entropy — prose about
+// "risk" or long item names must not trip it.
+const SECRET_PATTERNS = [
+  [/\b(?:ghp|gho|ghu|ghs|ghr)_[A-Za-z0-9]{16,}\b/, 'GitHub token'],
+  [/github_pat_[A-Za-z0-9_]{20,}/, 'GitHub fine-grained token'],
+  [/\bAKIA[0-9A-Z]{16}\b/, 'AWS access key'],
+  [/\bxox[baprs]-[A-Za-z0-9-]{10,}\b/, 'Slack token'],
+  [/\bsk-[A-Za-z0-9_-]{20,}\b/, 'API secret key'],
+  [/\bAIza[0-9A-Za-z_-]{35}\b/, 'Google API key'],
+  [/-----BEGIN [A-Z ]*PRIVATE KEY-----/, 'private key block'],
+];
+export function findSecretLabel(text) {
+  for (const [re, label] of SECRET_PATTERNS) if (re.test(text)) return label;
+  return null;
+}
+
 function isPlainObject(value) {
   return Boolean(value) && typeof value === 'object' && !Array.isArray(value);
 }
@@ -168,6 +188,13 @@ function normalizeRecord(raw, rosterId, errors, catalog) {
   } else if (raw.checks !== undefined) errors.push(`${where}: checks must be an object`);
   if (typeof raw.title !== 'string') errors.push(`${where}: title must be a string`);
   if (typeof raw.notes !== 'string') errors.push(`${where}: notes must be a string`);
+  for (const [field, value] of [['title', raw.title], ['notes', raw.notes]]) {
+    if (typeof value !== 'string') continue;
+    const secret = findSecretLabel(value);
+    if (secret) {
+      errors.push(`${where}: ${field} contains a credential-shaped string (${secret}); plans are public data — never store secrets`);
+    }
+  }
   if (typeof raw.plannerVersion !== 'string' || raw.plannerVersion === '') errors.push(`${where}: plannerVersion must be a non-empty string`);
   if (raw.createdAt !== undefined && !isIsoString(raw.createdAt)) errors.push(`${where}: createdAt is not an ISO date string`);
   if (raw.updatedAt !== undefined && !isIsoString(raw.updatedAt)) errors.push(`${where}: updatedAt is not an ISO date string`);

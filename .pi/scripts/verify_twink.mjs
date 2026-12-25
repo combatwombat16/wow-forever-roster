@@ -282,6 +282,14 @@ ok(!PR.validateRegistry({ schemaVersion: 1, plans: { '111': { ...goodRecord, che
 ok(PR.validateRegistry({ schemaVersion: 1, plans: { '111': { version: 1, deleted: true, updatedAt: '2026-12-25T00:00:00Z', deletedAt: '2026-12-25T00:00:00Z' } } }).ok, 'tombstone record validates');
 ok(PR.planToRegistryRecord({ faction: 'horde', race: 'orc', classId: 'warlock', buildId: 'x' }) === null, 'unbound draft cannot become a registry record');
 ok(PR.serializeRegistry({ schemaVersion: 1, plans: { '111': { ...goodRecord, notes: 'x'.repeat(300000) } } }) === null, 'over-ceiling registry is refused, not truncated');
+ok(!PR.validateRegistry({ schemaVersion: 1, plans: { '111': { ...goodRecord, notes: 'pat ghp_' + 'a'.repeat(36) } } }).ok,
+  'credential-shaped notes are rejected (M12 secret scan)');
+ok(!PR.validateRegistry({ schemaVersion: 1, plans: { '111': { ...goodRecord, notes: '-----BEGIN RSA PRIVATE KEY-----' } } }).ok,
+  'private key blocks in notes are rejected');
+ok(!PR.validateRegistry({ schemaVersion: 1, plans: { '111': { ...goodRecord, notes: 'key AKIAIOSFODNN7EXAMPLE here' } } }).ok,
+  'AWS-shaped notes are rejected');
+ok(PR.validateRegistry({ schemaVersion: 1, plans: { '111': { ...goodRecord, notes: 'risk: patrols; farming -sk- near-miss words are fine' } } }).ok,
+  'innocuous near-miss prose is not flagged by the secret scan');
 const analysis = PR.analyzeRegistry({ schemaVersion: 1, plans: { '111': goodRecord, '999': { ...goodRecord, ownerRosterId: '999', plannerVersion: 'old' }, '888': { version: 1, deleted: true, updatedAt: '2026-12-25T00:00:00Z', deletedAt: '2026-12-25T00:00:00Z' } } }, { rosterIds: ['111'], plannerVersion: core.version });
 ok(analysis.active.length === 1 && analysis.orphaned.length === 1 && analysis.staleVersion.length === 1 && analysis.deleted.length === 1, 'orphan/stale/deleted plans are flagged, not deleted');
 
@@ -301,6 +309,12 @@ ok(!staleSave.ok && staleSave.error === 'conflict' && branchState.text === befor
 pulled = await PR.pullPlansRegistry();
 const freshSave = await PR.savePlanToRegistry({ ...planDraft, notes: 'after pull' }, { manualProgress: { done: 1, total: 2, pct: 50 }, plannerVersion: core.version, now: '2026-12-25T02:00:00Z', expectedUpdatedAt: pulled.registry.plans['111'].updatedAt });
 ok(freshSave.ok && JSON.parse(branchState.text).plans['111'].notes === 'after pull', 'Save after Pull commits on the fresh record');
+const putBeforeSecret = fetchCalls.filter((c) => c.method === 'PUT').length;
+const secretSave = await PR.savePlanToRegistry({ ...planDraft, notes: 'ghp_' + 'x'.repeat(36) },
+  { manualProgress: { done: 1, total: 2, pct: 50 }, plannerVersion: core.version, now: '2026-12-25T02:30:00Z' });
+ok(!secretSave.ok && fetchCalls.filter((c) => c.method === 'PUT').length === putBeforeSecret,
+  'a save with a credential in notes is refused before any PUT');
+
 failNextPut409 = true;
 const conflict = await PR.updatePlansRegistry((reg) => { reg.plans['222'] = { ...goodRecord, ownerRosterId: '222' }; return reg; }, { message: 'should 409' });
 ok(!conflict.ok && conflict.error === 'conflict', '409 on PUT is mapped to pull-first conflict');

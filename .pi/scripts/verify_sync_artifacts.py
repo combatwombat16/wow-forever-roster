@@ -483,11 +483,17 @@ TWINK_PLANS_RECORD_KEYS = {
     "createdAt", "updatedAt", "deleted", "deletedAt",
 }
 TWINK_PLANS_ROSTER_ID_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9_-]{0,63}$")
+# Narrow named-token shapes only (mirrors js/twink/plans-repo.js SECRET_PATTERNS);
+# prose and long item names must not trip this.
+TWINK_PLANS_SECRET_RE = re.compile(
+    r"(?:ghp|gho|ghu|ghs|ghr)_[A-Za-z0-9]{16,}|github_pat_[A-Za-z0-9_]{20,}"
+    r"|AKIA[0-9A-Z]{16}|xox[baprs]-[A-Za-z0-9-]{10,}|sk-[A-Za-z0-9_-]{20,}"
+    r"|AIza[0-9A-Za-z_-]{35}|BEGIN [A-Z ]*PRIVATE KEY")
 
 
 def check_twink_plans():
     """The shared twink-plan registry (Phase 2): envelope, safe keys, record
-    shape, byte ceiling, no URLs. Deep enum/manualProgress validation lives in
+    shape, byte ceiling, no URLs, no credential-shaped strings. Deep enum/manualProgress validation lives in
     tools/validate_twink_plans.mjs (run by verify.yml); this gate only pins
     the artifact-level contract the Pages bundle ships."""
     path = ROOT / "data" / "twink-plans.json"
@@ -525,6 +531,11 @@ def check_twink_plans():
                       f"twink plans: record {str(rid)[:40]!r} carries manual (true-only) checks")
     check(not duplicate_json_keys(text), "twink plans: no duplicated JSON key at any depth")
     check(not re.findall(r"https?://", text), "twink plans: records carry no URLs")
+    # M12 safeguard (T2.4): plans/notes are public Pages data. Mirror of the
+    # SECRET_PATTERNS scan in js/twink/plans-repo.js — the gate pins the
+    # shipped artifact even if a commit bypassed the client.
+    check(not TWINK_PLANS_SECRET_RE.search(text),
+          "twink plans: no credential-shaped strings (public data, M12)")
     check(len(text.encode("utf-8")) <= TWINK_PLANS_MAX_BYTES,
           f"twink plans: is under the {TWINK_PLANS_MAX_BYTES}-byte ceiling (found {len(text.encode('utf-8'))}B)")
 
@@ -1583,7 +1594,9 @@ def main():
     # guess at the shape of a write call: a key with a slash or a .json suffix means some module keeps
     # a copy of a committed artifact in localStorage.
     storage_keys = set()
-    for js_module in sorted((ROOT / "js").glob("*.js")):
+    # Recursive: js/twink/*.js (the planner's own store.js) writes localStorage
+    # too, and the persistence-boundary rule applies to nested modules.
+    for js_module in sorted((ROOT / "js").rglob("*.js")):
         text = read(js_module) or ""
         for verb in ("setItem", "getItem", "removeItem"):
             # Parsed rather than regexed: the key is the first quoted argument, and there is no
