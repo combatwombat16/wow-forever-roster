@@ -749,12 +749,17 @@
       "track": "alts",
       "role": "None",
       "roleSec": "None",
-      "prof1": "None",
-      "prof2": "None",
+      "prof1": "Tailoring",
+      "prof2": "Alchemy",
       "guild": "Flowmasters",
       "validation": {
-        "state": "pending"
-      }
+        "state": "validated",
+        "confirmedSlug": "pandamancer-newhere",
+        "reviewedBy": "combatwombat16",
+        "reviewedAt": "2026-12-25T05:02:16Z"
+      },
+      "race": "Undead",
+      "class": "Warlock"
     }
   ]
 }
