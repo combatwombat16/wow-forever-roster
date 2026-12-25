@@ -839,7 +839,7 @@
   },
   "achievementPoints": 0,
   "stats": {
-    "health": 4852,
+    "health": 4951,
     "power": 100,
     "powerType": {
       "id": 1,
@@ -851,23 +851,23 @@
       "ratingNormalized": 0
     },
     "strength": {
-      "base": 116,
-      "effective": 219
+      "base": 118,
+      "effective": 221
     },
     "agility": {
-      "base": 69,
-      "effective": 126
+      "base": 71,
+      "effective": 128
     },
     "intellect": {
       "base": 24,
       "effective": 24
     },
     "stamina": {
-      "base": 104,
-      "effective": 232
+      "base": 106,
+      "effective": 234
     },
     "meleeCrit": {
-      "value": 14.2618,
+      "value": 14.1496,
       "ratingBonus": 2.5,
       "ratingNormalized": 35
     },
@@ -896,15 +896,15 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "attackPower": 662,
-    "mainHandDamageMin": 178.48572,
-    "mainHandDamageMax": 234.48572,
+    "attackPower": 669,
+    "mainHandDamageMin": 179.68573,
+    "mainHandDamageMax": 235.68573,
     "mainHandSpeed": 2.4,
-    "mainHandDps": 86.03571,
-    "offHandDamageMin": 77.11607,
-    "offHandDamageMax": 100.86607,
+    "mainHandDps": 86.53572,
+    "offHandDamageMin": 77.64732,
+    "offHandDamageMax": 101.39732,
     "offHandSpeed": 1.7,
-    "offHandDps": 52.34769,
+    "offHandDps": 52.66019,
     "spellPower": 0,
     "spellPenetration": 0,
     "spellCrit": {
@@ -916,25 +916,25 @@
     "manaRegenCombat": 0.0,
     "armor": {
       "base": 100,
-      "effective": 3099
+      "effective": 3103
     },
     "dodge": {
-      "value": 6.721801,
+      "value": 6.569599,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "parry": {
-      "value": 9.879999,
+      "value": 9.76,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "block": {
-      "value": 4.88,
+      "value": 4.76,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 8.1018,
+      "value": 7.8696,
       "ratingBonus": 2.5,
       "ratingNormalized": 35
     },
@@ -953,8 +953,8 @@
       "effective": 54
     },
     "defense": {
-      "base": 277,
-      "effective": 277
+      "base": 279,
+      "effective": 279
     },
     "fireResistance": {
       "base": 8,
@@ -977,9 +977,9 @@
       "effective": 0
     },
     "movementSpeed": 100.0,
-    "rangedAttackPower": 364,
-    "rangedDamageMin": 92.0,
-    "rangedDamageMax": 128.0,
+    "rangedAttackPower": 369,
+    "rangedDamageMin": 92.714294,
+    "rangedDamageMax": 128.7143,
     "expertise": 0.0,
     "offHandExpertise": 0.0,
     "armorPenetration": 0.0,
@@ -1219,7 +1219,7 @@
     {
       "specId": 256,
       "specName": "Fury",
-      "spentPoints": 34,
+      "spentPoints": 35,
       "talents": [
         {
           "rank": 5,
@@ -1258,12 +1258,12 @@
           "castTime": "Passive"
         },
         {
-          "rank": 1,
+          "rank": 2,
           "talentId": 135462,
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136224.jpg",
           "spellId": 12317,
           "spellName": "Enrage",
-          "description": "Gives you a 30% chance to deal 2% increased Physical damage after being the victim of any damaging attack, and a 100% chance to deal 5% increased Physical damage after being the victim of a Critical Strike. Lasts 12 sec.",
+          "description": "Gives you a 30% chance to deal 4% increased Physical damage after being the victim of any damaging attack, and a 100% chance to deal 10% increased Physical damage after being the victim of a Critical Strike. Lasts 12 sec.",
           "castTime": "Passive"
         },
         {
@@ -1365,7 +1365,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136248.jpg",
         "tiers": [
           {
-            "skillPoints": 288,
+            "skillPoints": 289,
             "maxSkillPoints": 300,
             "tierId": 2946,
             "tierName": "Mining",
@@ -2286,6 +2286,17 @@
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
+      }
+    },
+    {
+      "factionId": 2747,
+      "factionName": "Barkskin Burrow",
+      "standing": {
+        "raw": -3200,
+        "value": 2800,
+        "max": 3000,
+        "tier": 1,
+        "name": "Hostile"
       }
     },
     {

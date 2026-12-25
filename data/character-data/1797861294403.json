@@ -276,10 +276,10 @@
     },
     {
       "slot": "Legs",
-      "name": "Lunar Leggings of the Eagle",
+      "name": "Gossamer Pants of the Sorcerer",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134593.jpg",
-      "itemId": 14257,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134592.jpg",
+      "itemId": 7519,
       "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
@@ -289,13 +289,11 @@
         "id": 1,
         "name": "Cloth"
       },
-      "enchants": [
-        "Enchanted: Spell Power +4 and Armor +24"
-      ],
+      "enchants": [],
       "stats": [
         {
-          "value": 13,
-          "displayString": "+13 Intellect",
+          "value": 15,
+          "displayString": "+15 Intellect",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -305,13 +303,24 @@
           }
         },
         {
-          "value": 13,
-          "displayString": "+13 Stamina",
+          "value": 8,
+          "displayString": "+8 Stamina",
           "isEquipBonus": false,
           "color": {
             "r": 255,
             "g": 255,
             "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 7,
+          "displayString": "+7 Spell Power",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
             "a": 1.0
           }
         }
@@ -360,51 +369,10 @@
     },
     {
       "slot": "Wrist",
-      "name": "Royal Bands of the Eagle",
+      "name": "Opulent Bracers of the Sorcerer",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132608.jpg",
-      "itemId": 9909,
-      "quality": "UNCOMMON",
-      "itemClass": {
-        "id": 4,
-        "name": "Armor"
-      },
-      "itemSubclass": {
-        "id": 1,
-        "name": "Cloth"
-      },
-      "enchants": [],
-      "stats": [
-        {
-          "value": 7,
-          "displayString": "+7 Intellect",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 7,
-          "displayString": "+7 Stamina",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        }
-      ]
-    },
-    {
-      "slot": "Hands",
-      "name": "Bloodwoven Mitts of the Eagle",
-      "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132953.jpg",
-      "itemId": 14262,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132606.jpg",
+      "itemId": 14279,
       "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
@@ -428,13 +396,76 @@
           }
         },
         {
-          "value": 9,
-          "displayString": "+9 Stamina",
+          "value": 5,
+          "displayString": "+5 Stamina",
           "isEquipBonus": false,
           "color": {
             "r": 255,
             "g": 255,
             "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 4,
+          "displayString": "+4 Spell Power",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "slot": "Hands",
+      "name": "Abjurer's Gloves of the Sorcerer",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132951.jpg",
+      "itemId": 9939,
+      "quality": "UNCOMMON",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 1,
+        "name": "Cloth"
+      },
+      "enchants": [],
+      "stats": [
+        {
+          "value": 11,
+          "displayString": "+11 Intellect",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 6,
+          "displayString": "+6 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 6,
+          "displayString": "+6 Spell Power",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
             "a": 1.0
           }
         }
@@ -680,7 +711,7 @@
     },
     {
       "slot": "Ranged",
-      "name": "Umbral Wand of the Eagle",
+      "name": "Umbral Wand of Intellect",
       "ilvl": null,
       "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135468.jpg",
       "itemId": 5216,
@@ -696,19 +727,8 @@
       "enchants": [],
       "stats": [
         {
-          "value": 4,
-          "displayString": "+4 Intellect",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 4,
-          "displayString": "+4 Stamina",
+          "value": 6,
+          "displayString": "+6 Intellect",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -728,8 +748,8 @@
   },
   "achievementPoints": 0,
   "stats": {
-    "health": 2592,
-    "power": 3816,
+    "health": 2418,
+    "power": 3987,
     "powerType": {
       "id": 0,
       "name": "Mana"
@@ -744,16 +764,16 @@
       "effective": 25
     },
     "agility": {
-      "base": 27,
-      "effective": 27
+      "base": 28,
+      "effective": 28
     },
     "intellect": {
-      "base": 85,
-      "effective": 212
+      "base": 87,
+      "effective": 222
     },
     "stamina": {
       "base": 37,
-      "effective": 144
+      "effective": 130
     },
     "meleeCrit": {
       "value": 1.0,
@@ -770,7 +790,7 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "bonusArmor": 24,
+    "bonusArmor": 0,
     "lifesteal": {
       "value": 0.0,
       "ratingBonus": 0.0,
@@ -794,21 +814,21 @@
     "offHandDamageMax": 1.5714287,
     "offHandSpeed": 2.0,
     "offHandDps": 0.7857143,
-    "spellPower": 71,
+    "spellPower": 84,
     "spellPenetration": 0,
     "spellCrit": {
-      "value": 6.4364,
+      "value": 6.5502005,
       "ratingBonus": 1.0,
       "ratingNormalized": 14
     },
-    "manaRegen": 99.0,
+    "manaRegen": 100.0,
     "manaRegenCombat": 0.0,
     "armor": {
-      "base": 24,
-      "effective": 455
+      "base": 0,
+      "effective": 441
     },
     "dodge": {
-      "value": 4.5167,
+      "value": 4.6400003,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -823,7 +843,7 @@
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 5.7167,
+      "value": 5.8400006,
       "ratingBonus": 1.0,
       "ratingNormalized": 14
     },
@@ -838,12 +858,12 @@
       "ratingNormalized": 0
     },
     "spirit": {
-      "base": 89,
-      "effective": 109
+      "base": 91,
+      "effective": 111
     },
     "defense": {
-      "base": 206,
-      "effective": 206
+      "base": 214,
+      "effective": 214
     },
     "fireResistance": {
       "base": 0,
@@ -872,7 +892,7 @@
     "expertise": 0.0,
     "offHandExpertise": 0.0,
     "armorPenetration": 0.0,
-    "spellHealing": 77,
+    "spellHealing": 90,
     "meleeHit": {
       "value": 0.0,
       "ratingBonus": 0.0,
@@ -898,7 +918,7 @@
     {
       "specId": 6,
       "specName": "Frost",
-      "spentPoints": 34,
+      "spentPoints": 35,
       "talents": [
         {
           "rank": 5,
@@ -1009,12 +1029,12 @@
           "castTime": "Passive"
         },
         {
-          "rank": 2,
+          "rank": 3,
           "talentId": 135293,
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135836.jpg",
           "spellId": 11180,
           "spellName": "Winter's Chill",
-          "description": "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a 40% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times. Frostbolt's chance is reduced for ranks with shorter base cast times.",
+          "description": "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a 60% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times. Frostbolt's chance is reduced for ranks with shorter base cast times.",
           "castTime": "Passive"
         },
         {
@@ -1023,7 +1043,7 @@
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135988.jpg",
           "spellId": 11426,
           "spellName": "Ice Barrier",
-          "description": "Shield yourself, absorbing 534 damage and increasing your Frost damage by 15% for 1 min. While shielded, your Frost damage is increased by an additional 5% and you do not lose casting time when you take damage.",
+          "description": "Shield yourself, absorbing 539 damage and increasing your Frost damage by 15% for 1 min. While shielded, your Frost damage is increased by an additional 5% and you do not lose casting time when you take damage.",
           "castTime": "Instant"
         }
       ]
@@ -1081,6 +1101,10 @@
               {
                 "id": 6576,
                 "name": "Simple Linen Pants"
+              },
+              {
+                "id": 6615,
+                "name": "Red Mageweave Headband"
               },
               {
                 "id": 6619,
@@ -1579,8 +1603,8 @@
       "factionId": 577,
       "factionName": "Everlook",
       "standing": {
-        "raw": 3257,
-        "value": 257,
+        "raw": 3980,
+        "value": 980,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1590,8 +1614,8 @@
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 6473,
-        "value": 3473,
+        "raw": 6623,
+        "value": 3623,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1623,8 +1647,8 @@
       "factionId": 470,
       "factionName": "Ratchet",
       "standing": {
-        "raw": 4142,
-        "value": 1142,
+        "raw": 4865,
+        "value": 1865,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1634,8 +1658,8 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 8840,
-        "value": 5840,
+        "raw": 8877,
+        "value": 5877,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1645,8 +1669,8 @@
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 7462,
-        "value": 4462,
+        "raw": 7500,
+        "value": 4500,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1656,8 +1680,8 @@
       "factionId": 21,
       "factionName": "Booty Bay",
       "standing": {
-        "raw": 4530,
-        "value": 1530,
+        "raw": 5252,
+        "value": 2252,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1678,8 +1702,8 @@
       "factionId": 369,
       "factionName": "Gadgetzan",
       "standing": {
-        "raw": 3470,
-        "value": 470,
+        "raw": 4915,
+        "value": 1915,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1700,8 +1724,8 @@
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 17733,
-        "value": 8733,
+        "raw": 17771,
+        "value": 8771,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -1733,8 +1757,8 @@
       "factionId": 2827,
       "factionName": "Powderfuse",
       "standing": {
-        "raw": 3645,
-        "value": 645,
+        "raw": 4367,
+        "value": 1367,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"

@@ -137,11 +137,11 @@
     },
     {
       "slot": "Back",
-      "name": "Worn Hide Cloak",
+      "name": "Thrice-Stitched Flesh",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133766.jpg",
-      "itemId": 1421,
-      "quality": "POOR",
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133759.jpg",
+      "itemId": 286744,
+      "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
         "name": "Armor"
@@ -151,7 +151,19 @@
         "name": "Cloth"
       },
       "enchants": [],
-      "stats": []
+      "stats": [
+        {
+          "value": 1,
+          "displayString": "+1 Agility",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        }
+      ]
     },
     {
       "slot": "Main Hand",
@@ -233,8 +245,8 @@
   },
   "achievementPoints": 0,
   "stats": {
-    "health": 358,
-    "power": 482,
+    "health": 398,
+    "power": 553,
     "powerType": {
       "id": 0,
       "name": "Mana"
@@ -249,19 +261,19 @@
       "effective": 23
     },
     "agility": {
-      "base": 22,
-      "effective": 23
+      "base": 23,
+      "effective": 25
     },
     "intellect": {
-      "base": 33,
-      "effective": 35
+      "base": 35,
+      "effective": 37
     },
     "stamina": {
-      "base": 28,
-      "effective": 33
+      "base": 30,
+      "effective": 35
     },
     "meleeCrit": {
-      "value": 3.5949998,
+      "value": 3.2450001,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -302,18 +314,18 @@
     "spellPower": 1,
     "spellPenetration": 0,
     "spellCrit": {
-      "value": 4.5875,
+      "value": 4.3529,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "manaRegen": 51.0,
+    "manaRegen": 53.0,
     "manaRegenCombat": 0.0,
     "armor": {
       "base": 32,
-      "effective": 138
+      "effective": 145
     },
     "dodge": {
-      "value": 4.7149997,
+      "value": 4.405,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -328,7 +340,7 @@
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 4.835,
+      "value": 4.685,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -343,12 +355,12 @@
       "ratingNormalized": 0
     },
     "spirit": {
-      "base": 41,
-      "effective": 41
+      "base": 43,
+      "effective": 43
     },
     "defense": {
-      "base": 61,
-      "effective": 61
+      "base": 63,
+      "effective": 63
     },
     "fireResistance": {
       "base": 0,
@@ -441,7 +453,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136247.jpg",
         "tiers": [
           {
-            "skillPoints": 26,
+            "skillPoints": 39,
             "maxSkillPoints": 75,
             "tierId": 2945,
             "tierName": "Leatherworking",
@@ -488,7 +500,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134366.jpg",
         "tiers": [
           {
-            "skillPoints": 56,
+            "skillPoints": 88,
             "maxSkillPoints": 150,
             "tierId": 2947,
             "tierName": "Skinning",
@@ -549,8 +561,8 @@
       "factionId": 577,
       "factionName": "Everlook",
       "standing": {
-        "raw": 525,
-        "value": 525,
+        "raw": 925,
+        "value": 925,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -560,8 +572,8 @@
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 762,
-        "value": 762,
+        "raw": 862,
+        "value": 862,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -571,8 +583,8 @@
       "factionId": 470,
       "factionName": "Ratchet",
       "standing": {
-        "raw": 525,
-        "value": 525,
+        "raw": 1325,
+        "value": 1325,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -582,8 +594,8 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 2112,
-        "value": 2112,
+        "raw": 2437,
+        "value": 2437,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -593,8 +605,8 @@
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 2112,
-        "value": 2112,
+        "raw": 2212,
+        "value": 2212,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -604,8 +616,8 @@
       "factionId": 21,
       "factionName": "Booty Bay",
       "standing": {
-        "raw": 525,
-        "value": 525,
+        "raw": 925,
+        "value": 925,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -626,8 +638,8 @@
       "factionId": 369,
       "factionName": "Gadgetzan",
       "standing": {
-        "raw": 525,
-        "value": 525,
+        "raw": 925,
+        "value": 925,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -637,8 +649,8 @@
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 7985,
-        "value": 4985,
+        "raw": 8260,
+        "value": 5260,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -648,8 +660,8 @@
       "factionId": 2827,
       "factionName": "Powderfuse",
       "standing": {
-        "raw": 525,
-        "value": 525,
+        "raw": 925,
+        "value": 925,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"

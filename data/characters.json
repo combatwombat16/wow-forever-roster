@@ -760,6 +760,20 @@
       },
       "race": "Undead",
       "class": "Warlock"
+    },
+    {
+      "id": "1798203237257",
+      "player": "Shanku",
+      "name": "Shanku Ndback",
+      "track": "alts",
+      "role": "None",
+      "roleSec": "None",
+      "prof1": "None",
+      "prof2": "None",
+      "guild": "Flowmasters",
+      "validation": {
+        "state": "pending"
+      }
     }
   ]
 }

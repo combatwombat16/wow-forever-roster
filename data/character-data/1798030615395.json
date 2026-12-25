@@ -628,7 +628,7 @@
       "effective": 83
     },
     "meleeCrit": {
-      "value": 4.0393004,
+      "value": 4.1993,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -962,7 +962,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136246.jpg",
         "tiers": [
           {
-            "skillPoints": 174,
+            "skillPoints": 175,
             "maxSkillPoints": 225,
             "tierId": 2944,
             "tierName": "Herbalism",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-24T13:08:37Z",
+  "updatedAt": "2026-12-25T13:03:20Z",
   "entries": {
     "1791919748959": {
       "rosterName": "shiftybeef stroganoff",
@@ -621,6 +621,18 @@
       "href": "https://us.api.blizzard.com/profile/wow/character/pandamancer-newhere?namespace=profile-forever-us",
       "bnetName": "Pandamancer",
       "surname": "Newhere",
+      "matchedForm": "guild_roster",
+      "mappedVia": "confirmed",
+      "note": "user-confirmed",
+      "candidates": []
+    },
+    "1798203237257": {
+      "rosterName": "Shanku Ndback",
+      "status": "ok",
+      "slug": "shanku-ndback",
+      "href": "https://us.api.blizzard.com/profile/wow/character/shanku-ndback?namespace=profile-forever-us",
+      "bnetName": "Shanku",
+      "surname": "Ndback",
       "matchedForm": "guild_roster",
       "mappedVia": "guild_roster",
       "note": null,

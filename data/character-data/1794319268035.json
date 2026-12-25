@@ -688,35 +688,24 @@
     },
     {
       "slot": "Off Hand",
-      "name": "Sword of Omen",
+      "name": "White Bone Shredder",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135317.jpg",
-      "itemId": 6802,
-      "quality": "RARE",
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132369.jpg",
+      "itemId": 11863,
+      "quality": "UNCOMMON",
       "itemClass": {
         "id": 2,
         "name": "Weapon"
       },
       "itemSubclass": {
-        "id": 7,
-        "name": "Sword"
+        "id": 13,
+        "name": "Fist Weapon"
       },
       "enchants": [],
       "stats": [
         {
-          "value": 3,
-          "displayString": "+3 Agility",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 9,
-          "displayString": "+9 Strength",
+          "value": 7,
+          "displayString": "+7 Agility",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -727,7 +716,7 @@
         },
         {
           "value": 4,
-          "displayString": "+4 Stamina",
+          "displayString": "+4 Strength",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -782,7 +771,7 @@
   ],
   "achievementPoints": 0,
   "stats": {
-    "health": 3455,
+    "health": 3395,
     "power": 105,
     "powerType": {
       "id": 3,
@@ -795,11 +784,11 @@
     },
     "strength": {
       "base": 72,
-      "effective": 105
+      "effective": 100
     },
     "agility": {
       "base": 107,
-      "effective": 229
+      "effective": 233
     },
     "intellect": {
       "base": 29,
@@ -807,10 +796,10 @@
     },
     "stamina": {
       "base": 67,
-      "effective": 172
+      "effective": 168
     },
     "meleeCrit": {
-      "value": 14.689001,
+      "value": 14.893002,
       "ratingBonus": 0.5,
       "ratingNormalized": 7
     },
@@ -839,19 +828,19 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "attackPower": 472,
-    "mainHandDamageMin": 120.17143,
-    "mainHandDamageMax": 160.17143,
+    "attackPower": 471,
+    "mainHandDamageMin": 120.0143,
+    "mainHandDamageMax": 160.0143,
     "mainHandSpeed": 2.2,
-    "mainHandDps": 63.714287,
-    "offHandDamageMin": 103.057144,
-    "offHandDamageMax": 138.05714,
-    "offHandSpeed": 1.9,
-    "offHandDps": 63.45113,
+    "mainHandDps": 63.64286,
+    "offHandDamageMin": 77.100006,
+    "offHandDamageMax": 104.100006,
+    "offHandSpeed": 1.4,
+    "offHandDps": 64.714294,
     "spellPower": 8,
     "spellPenetration": 0,
     "spellCrit": {
-      "value": 5.5,
+      "value": 10.5,
       "ratingBonus": 0.5,
       "ratingNormalized": 7
     },
@@ -859,15 +848,15 @@
     "manaRegenCombat": 0.0,
     "armor": {
       "base": 24,
-      "effective": 1219
+      "effective": 1227
     },
     "dodge": {
-      "value": 18.378,
+      "value": 18.745998,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "parry": {
-      "value": 10.599999,
+      "value": 10.639999,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -877,7 +866,7 @@
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 9.129001,
+      "value": 9.293,
       "ratingBonus": 0.5,
       "ratingNormalized": 7
     },
@@ -896,8 +885,8 @@
       "effective": 62
     },
     "defense": {
-      "base": 250,
-      "effective": 250
+      "base": 251,
+      "effective": 251
     },
     "fireResistance": {
       "base": 0,
@@ -920,9 +909,9 @@
       "effective": 0
     },
     "movementSpeed": 100.0,
-    "rangedAttackPower": 544,
-    "rangedDamageMin": 117.714294,
-    "rangedDamageMax": 153.7143,
+    "rangedAttackPower": 552,
+    "rangedDamageMin": 118.857155,
+    "rangedDamageMax": 154.85715,
     "expertise": 1.0,
     "offHandExpertise": 1.0,
     "armorPenetration": 0.0,
@@ -1170,7 +1159,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136247.jpg",
         "tiers": [
           {
-            "skillPoints": 237,
+            "skillPoints": 241,
             "maxSkillPoints": 300,
             "tierId": 2945,
             "tierName": "Leatherworking",
@@ -1524,6 +1513,10 @@
                 "name": "Camp Tent"
               },
               {
+                "id": 55054,
+                "name": "Supple Scorpid Leggings"
+              },
+              {
                 "id": 55119,
                 "name": "Skulker's Leather Shoulders"
               },
@@ -1812,8 +1805,8 @@
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 11332,
-        "value": 2332,
+        "raw": 11357,
+        "value": 2357,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -1845,8 +1838,8 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 17372,
-        "value": 8372,
+        "raw": 17397,
+        "value": 8397,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -1856,8 +1849,8 @@
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 14491,
-        "value": 5491,
+        "raw": 14591,
+        "value": 5591,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -1872,6 +1865,17 @@
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
+      }
+    },
+    {
+      "factionId": 729,
+      "factionName": "Frostwolf Clan",
+      "standing": {
+        "raw": 0,
+        "value": 0,
+        "max": 3000,
+        "tier": 3,
+        "name": "Neutral"
       }
     },
     {
@@ -1911,8 +1915,8 @@
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 9510,
-        "value": 510,
+        "raw": 9535,
+        "value": 535,
         "max": 12000,
         "tier": 5,
         "name": "Honored"

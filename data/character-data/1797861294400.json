@@ -522,6 +522,69 @@
             ]
           }
         ]
+      },
+      {
+        "id": 202,
+        "name": "Engineering",
+        "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136243.jpg",
+        "tiers": [
+          {
+            "skillPoints": 150,
+            "maxSkillPoints": 150,
+            "tierId": 2941,
+            "tierName": "Engineering",
+            "knownRecipes": [
+              {
+                "id": 2441,
+                "name": "Heavy Blasting Powder"
+              },
+              {
+                "id": 2445,
+                "name": "Big Bronze Bomb"
+              },
+              {
+                "id": 2413,
+                "name": "Rough Blasting Powder"
+              },
+              {
+                "id": 2414,
+                "name": "Rough Dynamite"
+              },
+              {
+                "id": 2415,
+                "name": "Crafted Light Shot"
+              },
+              {
+                "id": 2417,
+                "name": "Handful of Copper Bolts"
+              },
+              {
+                "id": 2418,
+                "name": "Rough Copper Bomb"
+              },
+              {
+                "id": 2422,
+                "name": "Silver Contact"
+              },
+              {
+                "id": 2425,
+                "name": "Coarse Blasting Powder"
+              },
+              {
+                "id": 2427,
+                "name": "Coarse Dynamite"
+              },
+              {
+                "id": 2433,
+                "name": "Bronze Tube"
+              },
+              {
+                "id": 4294,
+                "name": "Arclight Spanner"
+              }
+            ]
+          }
+        ]
       }
     ],
     "secondaries": [

@@ -638,7 +638,7 @@
         "name": "Mace"
       },
       "enchants": [
-        "Frostbrand 2"
+        "Windfury 1"
       ],
       "stats": [
         {
@@ -773,8 +773,8 @@
   },
   "achievementPoints": 0,
   "stats": {
-    "health": 2286,
-    "power": 1684,
+    "health": 1577,
+    "power": 1084,
     "powerType": {
       "id": 0,
       "name": "Mana"
@@ -786,22 +786,22 @@
     },
     "strength": {
       "base": 60,
-      "effective": 99
+      "effective": 54
     },
     "agility": {
       "base": 31,
-      "effective": 64
+      "effective": 40
     },
     "intellect": {
       "base": 49,
-      "effective": 74
+      "effective": 34
     },
     "stamina": {
       "base": 60,
-      "effective": 133
+      "effective": 88
     },
     "meleeCrit": {
-      "value": 6.3688,
+      "value": 4.6080003,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -830,11 +830,11 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "attackPower": 268,
-    "mainHandDamageMin": 68.942856,
-    "mainHandDamageMax": 88.942856,
+    "attackPower": 178,
+    "mainHandDamageMin": 13.378572,
+    "mainHandDamageMax": 18.378572,
     "mainHandSpeed": 2.4,
-    "mainHandDps": 32.892857,
+    "mainHandDps": 6.6160717,
     "offHandDamageMin": 0.0,
     "offHandDamageMax": 0.0,
     "offHandSpeed": 2.0,
@@ -842,18 +842,18 @@
     "spellPower": 48,
     "spellPenetration": 0,
     "spellCrit": {
-      "value": 4.4682,
+      "value": 3.2961998,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "manaRegen": 85.0,
+    "manaRegen": 47.0,
     "manaRegenCombat": 0.0,
     "armor": {
-      "base": 88,
-      "effective": 1587
+      "base": 28,
+      "effective": 385
     },
     "dodge": {
-      "value": 6.3288,
+      "value": 4.5680003,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -863,12 +863,12 @@
       "ratingNormalized": 0
     },
     "block": {
-      "value": 4.7200003,
+      "value": 4.8,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 2.3288007,
+      "value": 0.48800027,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -884,15 +884,15 @@
     },
     "spirit": {
       "base": 63,
-      "effective": 86
+      "effective": 38
     },
     "defense": {
-      "base": 173,
-      "effective": 173
+      "base": 175,
+      "effective": 175
     },
     "fireResistance": {
-      "base": 7,
-      "effective": 7
+      "base": 2,
+      "effective": 2
     },
     "shadowResistance": {
       "base": 0,
@@ -912,8 +912,8 @@
     },
     "movementSpeed": 100.0,
     "rangedAttackPower": 18,
-    "rangedDamageMin": 4.0857143,
-    "rangedDamageMax": 4.0857143,
+    "rangedDamageMin": 1.0214286,
+    "rangedDamageMax": 1.0214286,
     "expertise": 0.0,
     "offHandExpertise": 0.0,
     "armorPenetration": 0.0,
@@ -1458,11 +1458,22 @@
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 13150,
-        "value": 4150,
+        "raw": 13312,
+        "value": 4312,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
+      }
+    },
+    {
+      "factionId": 92,
+      "factionName": "Gelkis Clan Centaur",
+      "standing": {
+        "raw": 6540,
+        "value": 3540,
+        "max": 6000,
+        "tier": 4,
+        "name": "Friendly"
       }
     },
     {
@@ -1491,8 +1502,8 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 9288,
-        "value": 288,
+        "raw": 9376,
+        "value": 376,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -1502,8 +1513,8 @@
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 6456,
-        "value": 3456,
+        "raw": 6693,
+        "value": 3693,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1543,6 +1554,17 @@
       }
     },
     {
+      "factionId": 529,
+      "factionName": "Argent Dawn",
+      "standing": {
+        "raw": 200,
+        "value": 200,
+        "max": 3000,
+        "tier": 3,
+        "name": "Neutral"
+      }
+    },
+    {
       "factionId": 369,
       "factionName": "Gadgetzan",
       "standing": {
@@ -1554,11 +1576,22 @@
       }
     },
     {
+      "factionId": 93,
+      "factionName": "Magram Clan Centaur",
+      "standing": {
+        "raw": -20700,
+        "value": 21300,
+        "max": 36000,
+        "tier": 0,
+        "name": "Hated"
+      }
+    },
+    {
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 4437,
-        "value": 1437,
+        "raw": 4562,
+        "value": 1562,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
