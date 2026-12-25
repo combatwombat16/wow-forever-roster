@@ -353,8 +353,24 @@ async function refreshEvidence(cacheBust = false) {
   const rosterId = draft.ownerRosterId;
   const row = manifestRowFor(rosterIndex, rosterId);
   const { detail, detailLoaded } = await loadCharacterDetail(rosterId, { cacheBust, manifestRow: row });
-  if (draft.ownerRosterId !== rosterId) return; // binding changed mid-flight
-  evidenceBundle = buildCharacterBundle({ manifestRow: row ?? { id: rosterId }, detail, detailLoaded, fetchedAt: row?.fetchedAt ?? null });
+  if (draft.ownerRosterId !== rosterId) {
+    // Binding changed mid-flight: clear the pending flag so the new
+    // binding's load can start, then re-render to kick it off. Returning
+    // with evidencePending stuck true froze the planner on the old
+    // "loading synced detail…" line forever.
+    evidencePending = false;
+    if (step === 'plan') renderPlan();
+    return;
+  }
+  // The manifest map is KEYED by roster id; rows themselves carry no `id`
+  // field. Stamp it explicitly — buildCharacterBundle derives
+  // bundle.rosterId from manifestRow.id, and renderPlan re-triggers this
+  // load whenever bundle.rosterId !== draft.ownerRosterId. Without the
+  // stamp the memoised detail promise resolved as a microtask and the
+  // renderPlan ↔ refreshEvidence pair looped forever on the microtask
+  // queue: 100% CPU, no network, page frozen.
+  const manifestRow = row ? { ...row, id: rosterId } : { id: rosterId };
+  evidenceBundle = buildCharacterBundle({ manifestRow, detail, detailLoaded, fetchedAt: row?.fetchedAt ?? null });
   evidencePending = false;
   renderPlan();
 }
@@ -689,6 +705,10 @@ async function init() {
     renderSyncPanel();
   };
   await loadRosterOptions();
+  // The default step must be set BEFORE applying the hash route: a
+  // build route calls showStep('plan'), and doing showStep('faction')
+  // afterwards hid the deep-linked plan behind the wizard's first step.
+  showStep('faction');
   // Hash routes (T4.3): #char= binds, #build= opens a build, &tab=
   // selects a plan tab. Re-applied on hashchange so back/forward
   // re-enters a previous route instead of reloading.
@@ -700,7 +720,6 @@ async function init() {
     try { await importPlan(await e.target.files[0].text()); }
     catch (err) { alert(`Import failed: ${err.message}`); }
   };
-  showStep('faction');
 }
 
 init();

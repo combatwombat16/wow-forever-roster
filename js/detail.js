@@ -2615,7 +2615,10 @@ async function refreshTwinkPlanAuto(id, token) {
       if (!view) {
         twinkAuto = { id: String(id), result: { available: false, reason: 'no-view' } };
       } else {
-        const bundle = buildCharacterBundle({ manifestRow: sidecar, detail: sidecar, detailLoaded: true, fetchedAt: sidecar?.fetchedAt ?? null });
+        // Manifest/sidecar rows carry no `id` field (the manifest is keyed
+        // by id); stamp it so bundle.rosterId is the roster id, matching
+        // js/twink/main.js refreshEvidence.
+        const bundle = buildCharacterBundle({ manifestRow: { ...(sidecar ?? {}), id }, detail: sidecar, detailLoaded: true, fetchedAt: sidecar?.fetchedAt ?? null });
         twinkAuto = {
           id: String(id),
           result: matchPlan(view, bundle, { maps: data.matchMaps, identity: data.itemIdentity, core: data.core, checks: record.checks ?? {}, raceId: record.race }),

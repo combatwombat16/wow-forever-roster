@@ -634,5 +634,26 @@ ok(detailMod.twinkPlanSectionHtml(modalChar, modalSidecar, { loaded: { ok: true,
 const detailSrc = readText('js/detail.js');
 ok(detailSrc.includes('${twinkPlanSectionHtml(character, sidecar)}') && detailSrc.includes('refreshTwinkPlanAuto(id, ++twinkAutoToken)') && detailSrc.includes('loadTwinkClassFile(record.classId)'), 'detail.js renders the twink section from detailHtml and refreshes its auto split after detail loads');
 
+// ------------------------------------ 12. Deep-link freeze regression (2026-12-25 live test)
+console.log('\n[12] Regression — evidence bundle identity and boot order (deep-link freeze)');
+// Root cause: manifest rows are keyed by roster id but carry no `id` field.
+// buildCharacterBundle derives bundle.rosterId from manifestRow.id, and
+// renderPlan re-triggers refreshEvidence whenever that differs from the
+// bound id — an unstamped row made the pair loop forever on the microtask
+// queue (memoised detail = no network, 100% CPU, frozen page).
+{
+  const unstamped = match.buildCharacterBundle({ manifestRow: { status: 'ok', level: 38 }, detail: null, detailLoaded: false });
+  ok(unstamped.rosterId === null, 'an unstamped manifest row yields a null bundle rosterId (the hazard)');
+  const stamped = match.buildCharacterBundle({ manifestRow: { id: '1791922047617', status: 'ok', level: 38 }, detail: null, detailLoaded: false });
+  ok(stamped.rosterId === '1791922047617', 'a stamped manifest row yields the roster id, so renderPlan\'s re-trigger guard terminates');
+}
+ok(mainSrc.includes('{ ...row, id: rosterId }'), 'refreshEvidence stamps the roster id onto the manifest row before building the bundle');
+ok(mainSrc.includes('evidencePending = false;\n    if (step === ') || /evidencePending = false;\s*if \(step === 'plan'\)/.test(mainSrc), 'a mid-flight binding change clears evidencePending instead of wedging the loader');
+const bootShow = mainSrc.indexOf('showStep(\'faction\');');
+const bootRoute = mainSrc.indexOf('applyHashRoute();');
+ok(bootShow !== -1 && bootRoute !== -1 && bootShow < bootRoute, 'init shows the default step before applying the hash route, so a deep-linked plan is not hidden behind step 1');
+ok(mainSrc.includes("window.addEventListener('hashchange', applyHashRoute)"), 'hashchange still re-applies routes after boot');
+ok(readText('js/detail.js').includes('...(sidecar ?? {}), id'), 'the roster modal stamps the roster id on the sidecar row too');
+
 console.log(`\n${passes} passed, ${fails} failed`);
 if (fails) process.exit(1);
