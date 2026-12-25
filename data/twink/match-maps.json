@@ -1,6 +1,6 @@
 {
-  "version": 1,
-  "note": "Generated from the Gulch planner class files (data/twink/classes/*.json). Build-level mapsTo is authoritative when present; otherwise twink-match falls back to the class-level source name.",
+  "version": 2,
+  "note": "v1: generated from the Gulch planner class files (data/twink/classes/*.json). Build-level mapsTo is authoritative when present; otherwise twink-match falls back to the class-level source name. v2: adds evidence-matching maps (slotAliases, enchants, repTiers, wsgRepIds, professions, pvpRank) authored for T3.2 against the roster detail-file schema (data/character-data/*.json, schemaVersion 3). Enchant entries are explicit exact Battle.net display strings only — never substring/stat matching — and generic slugs whose amount is not in the slug stay unmapped. Item ids live in data/twink/item-identity.json, not here.",
   "classes": {
     "druid": {
       "name": "Druid",
@@ -88,6 +88,9 @@
           "mapsTo": "flag-carrier",
           "coverage": "partial"
         }
+      ],
+      "battleNetNames": [
+        "Druid"
       ]
     },
     "hunter": {
@@ -180,6 +183,9 @@
           "mapsTo": null,
           "coverage": "partial"
         }
+      ],
+      "battleNetNames": [
+        "Hunter"
       ]
     },
     "mage": {
@@ -270,6 +276,9 @@
           "mapsTo": "flag-carrier",
           "coverage": "partial"
         }
+      ],
+      "battleNetNames": [
+        "Mage"
       ]
     },
     "paladin": {
@@ -371,6 +380,9 @@
           "mapsTo": "flag-carrier",
           "coverage": "partial"
         }
+      ],
+      "battleNetNames": [
+        "Paladin"
       ]
     },
     "priest": {
@@ -447,6 +459,9 @@
           "mapsTo": null,
           "coverage": "partial"
         }
+      ],
+      "battleNetNames": [
+        "Priest"
       ]
     },
     "rogue": {
@@ -540,6 +555,9 @@
           "mapsTo": null,
           "coverage": "partial"
         }
+      ],
+      "battleNetNames": [
+        "Rogue"
       ]
     },
     "shaman": {
@@ -636,6 +654,9 @@
           "mapsTo": null,
           "coverage": "partial"
         }
+      ],
+      "battleNetNames": [
+        "Shaman"
       ]
     },
     "warlock": {
@@ -696,6 +717,9 @@
           "mapsTo": "affliction-utility",
           "coverage": "full"
         }
+      ],
+      "battleNetNames": [
+        "Warlock"
       ]
     },
     "warrior": {
@@ -762,49 +786,82 @@
           "mapsTo": "flag-carrier",
           "coverage": "partial"
         }
+      ],
+      "battleNetNames": [
+        "Warrior"
       ]
     }
   },
   "races": {
     "gnome": {
       "name": "Gnome",
-      "faction": "alliance"
+      "faction": "alliance",
+      "battleNetNames": [
+        "Gnome"
+      ]
     },
     "night-elf": {
       "name": "Night Elf",
-      "faction": "alliance"
+      "faction": "alliance",
+      "battleNetNames": [
+        "Night Elf"
+      ]
     },
     "human": {
       "name": "Human",
-      "faction": "alliance"
+      "faction": "alliance",
+      "battleNetNames": [
+        "Human"
+      ]
     },
     "dwarf": {
       "name": "Dwarf",
-      "faction": "alliance"
+      "faction": "alliance",
+      "battleNetNames": [
+        "Dwarf"
+      ]
     },
     "high-order-skyborne": {
       "name": "High Order Skyborne",
-      "faction": "alliance"
+      "faction": "alliance",
+      "battleNetNames": [
+        "High Order Skyborne"
+      ]
     },
     "undead": {
       "name": "Undead",
-      "faction": "horde"
+      "faction": "horde",
+      "battleNetNames": [
+        "Undead"
+      ]
     },
     "orc": {
       "name": "Orc",
-      "faction": "horde"
+      "faction": "horde",
+      "battleNetNames": [
+        "Orc"
+      ]
     },
     "troll": {
       "name": "Troll",
-      "faction": "horde"
+      "faction": "horde",
+      "battleNetNames": [
+        "Troll"
+      ]
     },
     "windshaper-skyborne": {
       "name": "Windshaper Skyborne",
-      "faction": "horde"
+      "faction": "horde",
+      "battleNetNames": [
+        "Windshaper Skyborne"
+      ]
     },
     "tauren": {
       "name": "Tauren",
-      "faction": "horde"
+      "faction": "horde",
+      "battleNetNames": [
+        "Tauren"
+      ]
     }
   },
   "raceClasses": {
@@ -884,5 +941,601 @@
       "shaman",
       "warrior"
     ]
+  },
+  "slotAliases": {
+    "Head": [
+      "Head"
+    ],
+    "Neck": [
+      "Neck"
+    ],
+    "Shoulders": [
+      "Shoulders"
+    ],
+    "Shoulder": [
+      "Shoulders"
+    ],
+    "Back": [
+      "Back"
+    ],
+    "Chest": [
+      "Chest"
+    ],
+    "Shirt": [
+      "Shirt"
+    ],
+    "Tabard": [
+      "Tabard"
+    ],
+    "Wrist": [
+      "Wrist"
+    ],
+    "Hands": [
+      "Hands"
+    ],
+    "Gloves": [
+      "Hands"
+    ],
+    "Waist": [
+      "Waist"
+    ],
+    "Belt": [
+      "Waist"
+    ],
+    "Legs": [
+      "Legs"
+    ],
+    "Feet": [
+      "Feet"
+    ],
+    "Main Hand": [
+      "Main Hand"
+    ],
+    "Off Hand": [
+      "Off Hand"
+    ],
+    "Weapon": [
+      "Main Hand",
+      "Off Hand"
+    ],
+    "Ring 1": [
+      "Ring 1"
+    ],
+    "Ring 2": [
+      "Ring 2"
+    ],
+    "Finger": [
+      "Ring 1",
+      "Ring 2"
+    ],
+    "Trinket 1": [
+      "Trinket 1"
+    ],
+    "Trinket 2": [
+      "Trinket 2"
+    ],
+    "Trinket": [
+      "Trinket 1",
+      "Trinket 2"
+    ],
+    "Ranged": [
+      "Ranged"
+    ],
+    "Quiver": [
+      "Ranged"
+    ],
+    "Ammo": [
+      "Ammo"
+    ]
+  },
+  "enchants": {
+    "10-stamina": {
+      "basis": "numeric-stat",
+      "slots": {
+        "Chest": [
+          "Enchanted: Stamina +10",
+          "Enchanted: +10 Stamina"
+        ]
+      }
+    },
+    "12-stamina": {
+      "basis": "numeric-stat",
+      "slots": {
+        "Off Hand": [
+          "Enchanted: Stamina +12",
+          "Enchanted: +12 Stamina"
+        ]
+      }
+    },
+    "15-agility": {
+      "basis": "numeric-stat",
+      "slots": {
+        "Gloves": [
+          "Enchanted: Agility +15",
+          "Enchanted: +15 Agility"
+        ],
+        "Main Hand": [
+          "Enchanted: Agility +15",
+          "Enchanted: +15 Agility"
+        ]
+      }
+    },
+    "15-strength": {
+      "basis": "numeric-stat",
+      "slots": {
+        "Gloves": [
+          "Enchanted: Strength +15",
+          "Enchanted: +15 Strength"
+        ]
+      }
+    },
+    "16-spell-power": {
+      "basis": "numeric-stat",
+      "slots": {
+        "Wrist": [
+          "Enchanted: Spell Power +16",
+          "Enchanted: +16 Spell Power"
+        ]
+      }
+    },
+    "22-intellect": {
+      "basis": "numeric-stat",
+      "slots": {
+        "Main Hand": [
+          "Enchanted: Intellect +22",
+          "Enchanted: +22 Intellect"
+        ],
+        "Weapon": [
+          "Enchanted: Intellect +22",
+          "Enchanted: +22 Intellect"
+        ]
+      }
+    },
+    "30-spell-power": {
+      "basis": "numeric-stat",
+      "slots": {
+        "Main Hand": [
+          "Enchanted: Spell Power +30",
+          "Enchanted: +30 Spell Power"
+        ]
+      }
+    },
+    "5-agility": {
+      "basis": "numeric-stat",
+      "slots": {
+        "Back": [
+          "Enchanted: Agility +5",
+          "Enchanted: +5 Agility"
+        ],
+        "Neck": [
+          "Enchanted: Agility +5",
+          "Enchanted: +5 Agility"
+        ]
+      }
+    },
+    "5-all-resistances": {
+      "basis": "numeric-stat",
+      "slots": {
+        "Back": [
+          "Enchanted: All Resistances +5",
+          "Enchanted: +5 All Resistances"
+        ]
+      }
+    },
+    "5-strength": {
+      "basis": "numeric-stat",
+      "slots": {
+        "Neck": [
+          "Enchanted: Strength +5",
+          "Enchanted: +5 Strength"
+        ]
+      }
+    },
+    "6-spell-power": {
+      "basis": "numeric-stat",
+      "slots": {
+        "Neck": [
+          "Enchanted: Spell Power +6",
+          "Enchanted: +6 Spell Power"
+        ]
+      }
+    },
+    "8-agility": {
+      "basis": "numeric-stat",
+      "slots": {
+        "Head": [
+          "Enchanted: Agility +8",
+          "Enchanted: +8 Agility"
+        ],
+        "Legs": [
+          "Enchanted: Agility +8",
+          "Enchanted: +8 Agility"
+        ]
+      }
+    },
+    "9-agility": {
+      "basis": "numeric-stat",
+      "slots": {
+        "Wrist": [
+          "Enchanted: Agility +9",
+          "Enchanted: +9 Agility"
+        ]
+      }
+    },
+    "9-intellect": {
+      "basis": "numeric-stat",
+      "slots": {
+        "Off Hand": [
+          "Enchanted: Intellect +9",
+          "Enchanted: +9 Intellect"
+        ]
+      }
+    },
+    "9-stamina": {
+      "basis": "numeric-stat",
+      "slots": {
+        "Wrist": [
+          "Enchanted: Stamina +9",
+          "Enchanted: +9 Stamina"
+        ]
+      }
+    },
+    "excellent-stamina": {
+      "basis": "numeric-stat",
+      "slots": {
+        "Off Hand": [
+          "Enchanted: Stamina +12",
+          "Enchanted: +12 Stamina"
+        ]
+      }
+    },
+    "superior-agility": {
+      "basis": "corpus-observed",
+      "slots": {
+        "Hands": [
+          "Agility +7",
+          "+7 Agility"
+        ]
+      }
+    },
+    "superior-strength": {
+      "basis": "numeric-stat",
+      "slots": {
+        "Hands": [
+          "Enchanted: Strength +7",
+          "Enchanted: +7 Strength"
+        ],
+        "Wrist": [
+          "Enchanted: Strength +7",
+          "Enchanted: +7 Strength"
+        ]
+      }
+    },
+    "superior-stamina": {
+      "basis": "numeric-stat",
+      "slots": {
+        "Wrist": [
+          "Enchanted: Stamina +7",
+          "Enchanted: +7 Stamina"
+        ]
+      }
+    },
+    "greater-spellpower": {
+      "basis": "numeric-stat",
+      "slots": {
+        "Wrist": [
+          "Enchanted: Spell Power +16",
+          "Enchanted: +16 Spell Power"
+        ]
+      }
+    },
+    "greater-stamina": {
+      "basis": "numeric-stat",
+      "slots": {
+        "Feet": [
+          "Enchanted: Stamina +9",
+          "Enchanted: +9 Stamina"
+        ]
+      }
+    },
+    "greater-agility": {
+      "basis": "numeric-stat",
+      "slots": {
+        "Feet": [
+          "Enchanted: Agility +7",
+          "Enchanted: +7 Agility"
+        ]
+      }
+    },
+    "mighty-intellect": {
+      "basis": "numeric-stat",
+      "slots": {
+        "Main Hand": [
+          "Enchanted: Intellect +12",
+          "Enchanted: +12 Intellect"
+        ]
+      }
+    },
+    "mighty-healing-power": {
+      "basis": "numeric-stat",
+      "slots": {
+        "Main Hand": [
+          "Enchanted: Healing Power +22",
+          "Enchanted: +22 Healing Power"
+        ],
+        "Weapon": [
+          "Enchanted: Healing Power +22",
+          "Enchanted: +22 Healing Power"
+        ]
+      }
+    },
+    "off-hand-superior-intellect": {
+      "basis": "numeric-stat",
+      "slots": {
+        "Off Hand": [
+          "Enchanted: Intellect +7",
+          "Enchanted: +7 Intellect"
+        ]
+      }
+    },
+    "off-hand-excellent-spirit": {
+      "basis": "numeric-stat",
+      "slots": {
+        "Off Hand": [
+          "Enchanted: Spirit +12",
+          "Enchanted: +12 Spirit"
+        ]
+      }
+    },
+    "greater-resistance": {
+      "basis": "numeric-stat",
+      "slots": {
+        "Back": [
+          "Enchanted: All Resistances +5",
+          "Enchanted: +5 All Resistances"
+        ]
+      }
+    },
+    "fiery-weapon": {
+      "basis": "corpus-observed",
+      "slots": {
+        "Main Hand": [
+          "Enchanted: Fiery Weapon"
+        ],
+        "Off Hand": [
+          "Enchanted: Fiery Weapon"
+        ]
+      }
+    },
+    "crusader": {
+      "basis": "named-form",
+      "slots": {
+        "Main Hand": [
+          "Enchanted: Crusader"
+        ],
+        "Weapon": [
+          "Enchanted: Crusader"
+        ]
+      }
+    },
+    "spellblasting": {
+      "basis": "named-form",
+      "slots": {
+        "Main Hand": [
+          "Enchanted: Spellblasting"
+        ],
+        "Weapon": [
+          "Enchanted: Spellblasting"
+        ]
+      }
+    },
+    "deflection": {
+      "basis": "named-form",
+      "slots": {
+        "Neck": [
+          "Enchanted: Deflection"
+        ]
+      }
+    },
+    "grand-inquisitor": {
+      "basis": "named-form",
+      "slots": {
+        "Main Hand": [
+          "Enchanted: Grand Inquisitor"
+        ]
+      }
+    },
+    "lifestealing": {
+      "basis": "named-form",
+      "slots": {
+        "Main Hand": [
+          "Enchanted: Lifestealing"
+        ]
+      }
+    },
+    "law-of-nature": {
+      "basis": "named-form",
+      "slots": {
+        "Off Hand": [
+          "Enchanted: Law of Nature"
+        ]
+      }
+    },
+    "arcanum-of-focus": {
+      "basis": "named-form",
+      "slots": {
+        "Head": [
+          "Enchanted: Arcanum of Focus"
+        ],
+        "Legs": [
+          "Enchanted: Arcanum of Focus"
+        ]
+      }
+    },
+    "lesser-arcane-amalgamation": {
+      "basis": "named-form",
+      "slots": {
+        "Head": [
+          "Enchanted: Lesser Arcane Amalgamation"
+        ],
+        "Legs": [
+          "Enchanted: Lesser Arcane Amalgamation"
+        ]
+      }
+    },
+    "lesser-arcanum-of-constitution": {
+      "basis": "named-form",
+      "slots": {
+        "Head": [
+          "Enchanted: Lesser Arcanum of Constitution"
+        ],
+        "Legs": [
+          "Enchanted: Lesser Arcanum of Constitution"
+        ]
+      }
+    },
+    "fire-power": {
+      "basis": "named-form",
+      "slots": {
+        "Hands": [
+          "Enchanted: Fire Power"
+        ]
+      }
+    },
+    "frost-power": {
+      "basis": "named-form",
+      "slots": {
+        "Hands": [
+          "Enchanted: Frost Power"
+        ]
+      }
+    },
+    "nature-power": {
+      "basis": "named-form",
+      "slots": {
+        "Hands": [
+          "Enchanted: Nature Power"
+        ]
+      }
+    },
+    "shadow-power": {
+      "basis": "named-form",
+      "slots": {
+        "Hands": [
+          "Enchanted: Shadow Power"
+        ]
+      }
+    },
+    "natural-power": {
+      "basis": "named-form",
+      "slots": {
+        "Hands": [
+          "Enchanted: Natural Power"
+        ]
+      }
+    },
+    "minor-haste": {
+      "basis": "corpus-observed",
+      "slots": {
+        "Hands": [
+          "Enchanted: Haste +1%"
+        ]
+      }
+    },
+    "minor-speed": {
+      "basis": "corpus-observed",
+      "slots": {
+        "Feet": [
+          "Enchanted: Minor Speed Increase"
+        ]
+      }
+    },
+    "sniper-scope": {
+      "basis": "corpus-observed",
+      "slots": {
+        "Ranged": [
+          "Enchanted: Scope (+7 Damage)"
+        ]
+      }
+    }
+  },
+  "repTiers": {
+    "Hated": 0,
+    "Hostile": 1,
+    "Unfriendly": 2,
+    "Neutral": 3,
+    "Friendly": 4,
+    "Honored": 5,
+    "Revered": 6,
+    "Exalted": 7
+  },
+  "wsgRepIds": {
+    "wsg-honored-alliance": {
+      "factionName": "Silverwing Sentinels",
+      "minRep": "Honored"
+    },
+    "wsg-honored-horde": {
+      "factionName": "Warsong Outriders",
+      "minRep": "Honored"
+    },
+    "wsg-honored": {
+      "minRep": "Honored"
+    },
+    "pvp-rank-2-alliance": {
+      "minRank": 2
+    },
+    "pvp-rank-2-horde": {
+      "minRank": 2
+    },
+    "rank-2": {
+      "minRank": 2
+    }
+  },
+  "professions": {
+    "nameAliases": {
+      "blacksmithing": [
+        "Blacksmithing"
+      ],
+      "tailoring": [
+        "Tailoring"
+      ],
+      "leatherworking": [
+        "Leatherworking"
+      ],
+      "engineering": [
+        "Engineering"
+      ],
+      "enchanting": [
+        "Enchanting"
+      ],
+      "alchemy": [
+        "Alchemy"
+      ],
+      "herbalism": [
+        "Herbalism"
+      ],
+      "mining": [
+        "Mining"
+      ],
+      "skinning": [
+        "Skinning"
+      ],
+      "cooking": [
+        "Cooking"
+      ],
+      "fishing": [
+        "Fishing"
+      ],
+      "first-aid": [
+        "First Aid"
+      ]
+    },
+    "skillRule": "highest-maxSkillPoints-tier",
+    "recipeMatch": "exact-normalized-name"
+  },
+  "pvpRank": {
+    "field": "progress.pvp.pvpRank",
+    "honorableKillsField": "progress.pvp.honorableKills",
+    "note": "Honor kills are informational only and never satisfy a rank requirement."
   }
 }

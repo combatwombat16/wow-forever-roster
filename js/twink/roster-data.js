@@ -84,6 +84,19 @@ export function identityFor(index, id) {
   return { ok: false, reason: 'identity-missing', hasRosterRow: Boolean(row), hasManifestRow: Boolean(manifestRowFor(index, id)) };
 }
 
+// Minimal hash route for the planner page: `#char=<roster-id>` deep-links
+// a binding. Full hash routing (plans, builds) is Phase 4 T4.3; this is
+// deliberately narrow — one parameter, validated through the same safe-id
+// rule as the registry, malformed hashes return null instead of throwing.
+export function charIdFromHash(hash) {
+  if (typeof hash !== 'string') return null;
+  const m = /^#char=([^&]*)$/.exec(hash.trim());
+  if (!m) return null;
+  let decoded;
+  try { decoded = decodeURIComponent(m[1]); } catch { return null; }
+  return isSafeRosterId(decoded) ? decoded : null;
+}
+
 export function rosterLabel(index, id) {
   const row = (index?.characters ?? []).find((c) => c && String(c.id) === id) ?? null;
   if (!row) return id;

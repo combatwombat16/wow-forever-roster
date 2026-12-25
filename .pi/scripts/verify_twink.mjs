@@ -36,6 +36,7 @@ globalThis.localStorage = {
 let branchState = { sha: 'sha-1', text: JSON.stringify({ schemaVersion: 1, plans: {} }, null, 2) + '\n' };
 let failNextPut409 = false;
 let rosterDown = false;
+const detailFixtures = {}; // rosterId -> detail doc served for data/character-data/<id>.json
 let fetchCalls = [];
 globalThis.fetch = async (url, opts = {}) => {
   const u = String(url);
@@ -61,6 +62,11 @@ globalThis.fetch = async (url, opts = {}) => {
   if (u === 'data/characters.json') {
     if (rosterDown) return jsonRes(404, { message: 'Not Found' });
     return jsonRes(200, { schemaVersion: 2, characters: [{ id: '111', player: 'P', name: 'A', race: 'Orc', class: 'Warlock' }] });
+  }
+  if (/^data\/character-data\/[^/?]+\.json$/.test(u)) {
+    const id = u.split('/').pop().replace('.json', '');
+    if (detailFixtures[id]) return jsonRes(200, detailFixtures[id]);
+    return jsonRes(404, { message: 'Not Found' });
   }
   if (u === 'data/character-data.json') {
     return jsonRes(200, { schemaVersion: 3, characters: { '111': { status: 'ok', race: { name: 'Orc' }, class: { name: 'Warlock' }, level: 19 } } });
@@ -89,7 +95,7 @@ console.log('\n[1] copied data and match-maps');
 ok(CLASS_FILES.every((c) => classData[c].class === c), 'all 9 class files present and self-labelled (incl. warlock)');
 ok(CLASS_FILES.reduce((n, c) => n + classData[c].builds.length, 0) === 74, '74 builds copied');
 ok(Object.keys(core.races).length === 10 && core.version, 'core.json carries 10 races and a version stamp');
-ok(matchMaps.version === 1 && Object.keys(matchMaps.classes).length === 9, 'match-maps covers 9 classes');
+ok(matchMaps.version === 2 && Object.keys(matchMaps.classes).length === 9, 'match-maps v2 covers 9 classes with evidence sections');
 for (const cls of CLASS_FILES) {
   const ids = classData[cls].builds.map((b) => b.id);
   ok(JSON.stringify(matchMaps.classes[cls].builds.map((b) => b.id)) === JSON.stringify(ids),
@@ -360,6 +366,163 @@ for (const needle of ['id="syncPanel"', 'id="characterSelect"', 'id="saveToRoste
 }
 ok(mainSrc.includes("from './plans-repo.js'") && mainSrc.includes("from './roster-data.js'") && mainSrc.includes('savePlanToRegistry') && mainSrc.includes('pullPlansRegistry'), 'twink main wires the registry and roster-data modules');
 ok(readText('css/twink.css').includes('.sync-panel'), 'sync panel is styled in twink.css');
+
+// ----------------------------------------------------------- 10. evidence matching
+console.log('\n[10] Phase 3 evidence matching');
+const match = await import(moduleUrl('js/twink/match.js'));
+const charData = await import(moduleUrl('js/twink/character-data.js'));
+const itemIdentity = loadJson('data/twink/item-identity.json');
+ok(itemIdentity.version === 1 && itemIdentity.coverage.mapped === Object.keys(itemIdentity.items).length, 'item-identity coverage agrees with items');
+ok(Object.values(itemIdentity.items).every((e) => e.provenance === `https://forevertwinking.com/items/${e.itemId}` && Number.isInteger(e.itemId) && e.itemId > 0), 'every mapped itemId is a positive integer with own-page provenance');
+ok(!Object.values(itemIdentity.items).some((e) => e.name === 'Empty'), 'placeholder Empty is never mapped');
+const allGearNames = new Set();
+for (const cls of CLASS_FILES) for (const b of classData[cls].builds) for (const s of b.gear) for (const o of s.options) if (o.item) allGearNames.add(o.item);
+ok(Object.values(itemIdentity.items).every((e) => allGearNames.has(e.name)), 'every mapped name is a planner gear name');
+ok(allGearNames.size === itemIdentity.coverage.gearNames && itemIdentity.unresolved.every((u) => u.reason), 'identity map covers every gear name exactly once, with reasons');
+for (const section of ['slotAliases', 'enchants', 'repTiers', 'wsgRepIds', 'professions', 'pvpRank']) {
+  ok(section in matchMaps, `match-maps v2 carries ${section}`);
+}
+const plannerSlots = new Set();
+for (const cls of CLASS_FILES) for (const b of classData[cls].builds) for (const s of b.gear) plannerSlots.add(s.slot);
+ok([...plannerSlots].filter((s) => s !== 'Relic').every((s) => s in matchMaps.slotAliases), 'every planner gear slot label has a detail-slot alias (Relic intentionally has none: detail files carry no Relic slot)');
+
+// Pure helpers.
+ok(match.parseRequires('tailoring:75')?.minSkill === 75 && match.parseRequires('See FTW item page') === null, 'parseRequires parses <slug>:<n> and rejects prose');
+ok(match.currentSkill({ tiers: [{ skillPoints: 75, maxSkillPoints: 75 }, { skillPoints: 60, maxSkillPoints: 150 }] }) === 60, 'multi-tier skill uses the highest-cap tier, not max()');
+ok(match.currentSkill({ tiers: [{ skillPoints: 85, maxSkillPoints: 150 }] }) === 85, 'single-tier skill reads through');
+ok(match.slugify("Nat Pagle's Extreme Anglin' Boots") === 'nat-pagle-s-extreme-anglin-boots', 'slugify matches the generator');
+
+// Fixture detail files, both factions. Alliance: lvl 19 human mage.
+// Horde: lvl 18 orc warlock, Friendly WSG, rank 2.
+const allianceDetail = {
+  schemaVersion: 3, id: 'a1',
+  gear: [
+    { slot: 'Head', name: 'Shadow Goggles', itemId: 4373, enchants: [] },
+    { slot: 'Head', name: 'Foo Bar', itemId: 111, enchants: [] },
+    { slot: 'Neck', name: 'Foo Bar', itemId: 222, enchants: [] },
+    { slot: 'Wrist', name: 'Mindthrust Bracers', itemId: 1974, enchants: ['Enchanted: Agility +9'] },
+    { slot: 'Wrist', name: 'Other Bracers', itemId: 333, enchants: ['Enchanted: Agility +4'] },
+    { slot: 'Waist', name: 'Belt of the Fang', itemId: 444, enchants: [] },
+    { slot: 'Feet', name: "Nat Pagle's Extreme Anglin' Boots", itemId: 555, enchants: [] },
+  ],
+  professions: { primaries: [{ name: 'Tailoring', tiers: [{ skillPoints: 75, maxSkillPoints: 75, knownRecipes: [{ id: 1, name: 'Spellfire Vest' }] }, { skillPoints: 85, maxSkillPoints: 150, knownRecipes: [{ id: 2, name: 'Spellfire Vest' }] }] }], secondaries: [] },
+  reputations: [{ factionId: 577, factionName: 'Silverwing Sentinels', standing: { tier: 5, name: 'Honored' } }],
+  progress: { pvp: { honorableKills: 500, pvpRank: 0 } },
+};
+const hordeDetail = {
+  schemaVersion: 3, id: 'h1',
+  gear: [{ slot: 'Ring 2', name: 'Sludge-Stained Band', itemId: 286535, enchants: [] }],
+  professions: { primaries: [], secondaries: [] },
+  reputations: [{ factionId: 578, factionName: 'Warsong Outriders', standing: { tier: 4, name: 'Friendly' } }],
+  progress: { pvp: { honorableKills: 999, pvpRank: 2 } },
+};
+const allianceBundle = match.buildCharacterBundle({ manifestRow: { id: 'a1', race: { name: 'Human' }, class: { name: 'Mage' }, level: 19, fetchedAt: '2026-12-25T00:00:00Z' }, detail: allianceDetail, detailLoaded: true, fetchedAt: '2026-12-25T00:00:00Z', now: Date.parse('2026-12-25T01:00:00Z') });
+const hordeBundle = match.buildCharacterBundle({ manifestRow: { id: 'h1', race: { name: 'Orc' }, class: { name: 'Warlock' }, level: 18, fetchedAt: '2026-12-25T00:00:00Z' }, detail: hordeDetail, detailLoaded: true, fetchedAt: '2026-12-25T00:00:00Z', now: Date.parse('2026-12-25T01:00:00Z') });
+ok(allianceBundle.fresh === true && allianceBundle.level === 19 && allianceBundle.gear.length === 7, 'bundle normalizes manifest race/class objects and freshness');
+ok(allianceBundle.professions[0].skill === 85 && allianceBundle.professions[0].recipes.includes('spellfire vest'), 'bundle profession skill + recipes normalize');
+
+const miniView = ({ slots = [], tasks = [], faction = 'alliance', classId = 'mage' } = {}) => ({ buildId: 'fixture', classId, faction, title: 'Fixture', slots, tasks, risk: 'none' });
+const miniSlot = (slot, options, selected = null) => ({ id: slot.toLowerCase().replace(/\s+/g, '-'), slot, options, selected, selectedOption: null, enchant: null });
+const miniTask = (kind, id, extra = {}) => ({ key: `${kind}:${id}`, kind, section: kind, id, ...extra });
+const run = (view, bundle, checks = {}, raceId = 'human') => match.matchPlan(view, bundle, { maps: matchMaps, identity: itemIdentity, core, checks, raceId });
+
+// Gear: itemId first, then unambiguous name, slot-gated, Empty never matches.
+const idView = miniView({ slots: [miniSlot('Head', [{ id: 'g1', item: 'Shadow Goggles' }], 'g1')] });
+ok(run(idView, allianceBundle).gear[0].selected.status === 'id', 'gear matches by itemId from the identity map');
+const nameView = miniView({ slots: [miniSlot('Head', [{ id: 'g1', item: 'Foo Bar' }], 'g1')] });
+// Two Foo Bars, one per slot: the Head option must be ambiguous across the
+// equipped set? No — slot gating leaves only the Head one.
+ok(run(nameView, allianceBundle).gear[0].selected.status === 'name', 'name fallback matches when slot-gated to one hit');
+const wrongSlotView = miniView({ slots: [miniSlot('Neck', [{ id: 'g1', item: 'Shadow Goggles' }], 'g1')] });
+ok(run(wrongSlotView, allianceBundle).gear[0].selected.status === 'none', 'itemId in the wrong slot does not match');
+const emptyView = miniView({ slots: [miniSlot('Relic', [{ id: 'g1', item: 'Empty' }], 'g1')] });
+ok(run(emptyView, allianceBundle).gear[0].selected.status === 'none', 'Empty placeholder never matches');
+const dupBundle = match.buildCharacterBundle({ manifestRow: { id: 'a1', race: { name: 'Human' }, class: { name: 'Mage' }, level: 19 }, detail: { gear: [{ slot: 'Main Hand', name: 'Foo Bar', itemId: 111, enchants: [] }, { slot: 'Off Hand', name: 'Foo Bar', itemId: 222, enchants: [] }] }, detailLoaded: true });
+const dupView = miniView({ slots: [miniSlot('Weapon', [{ id: 'g1', item: 'Foo Bar' }], 'g1')] });
+ok(run(dupView, dupBundle).gear[0].selected.status === 'ambiguous', 'duplicate name across slots is ambiguous, not guessed');
+const setView = miniView({ slots: [miniSlot('Belt', [{ id: 'g1', item: 'Belt of the Fang', setWith: ["Nat Pagle's Extreme Anglin' Boots"] }], 'g1')] });
+ok(run(setView, allianceBundle).gear[0].selected.status === 'name', 'setWith option matches when every companion is equipped');
+const setMissingBundle = match.buildCharacterBundle({ manifestRow: { id: 'a1', race: { name: 'Human' }, class: { name: 'Mage' }, level: 19 }, detail: { ...allianceDetail, gear: allianceDetail.gear.filter((g) => g.name !== "Nat Pagle's Extreme Anglin' Boots") }, detailLoaded: true });
+ok(run(setView, setMissingBundle).gear[0].selected.status === 'set-incomplete', 'setWith option is set-incomplete without its companion');
+
+// Enchants: exact display strings only.
+const enchantView = miniView({ tasks: [miniTask('enchant', 'e1', { slot: 'Wrist', slug: '9-agility', text: 'x' })] });
+ok(run(enchantView, allianceBundle).evidence['enchant:e1'].auto === true, 'exact enchant display string auto-satisfies');
+const wrongEnchantBundle = match.buildCharacterBundle({ manifestRow: { id: 'a1', race: { name: 'Human' }, class: { name: 'Mage' }, level: 19 }, detail: { ...allianceDetail, gear: allianceDetail.gear.filter((g) => g.name !== 'Mindthrust Bracers') }, detailLoaded: true });
+ok(run(enchantView, wrongEnchantBundle).evidence['enchant:e1'].auto === false, 'a different amount on the same slot is not a match');
+const genericEnchantView = miniView({ tasks: [miniTask('enchant', 'e2', { slot: 'Wrist', slug: 'agility', text: 'x' })] });
+ok(run(genericEnchantView, allianceBundle).evidence['enchant:e2'].status === 'unavailable', 'generic enchant slug stays manual, never substring-matched');
+const altView = miniView({ tasks: [miniTask('enchant', 'e3', { slot: '(alternate)', slug: 'arcanum-of-focus', text: 'x' })] });
+ok(run(altView, allianceBundle).evidence['enchant:e3'].status === 'unavailable', 'alternate-slot enchants stay manual');
+
+// Reps and ranks: tier ints, rank only — kills never count.
+const repView = miniView({ tasks: [miniTask('rep', 'wsg-honored-alliance', { minRep: 'Honored' })] });
+ok(run(repView, allianceBundle).evidence['rep:wsg-honored-alliance'].auto === true, 'WSG Honored tier auto-satisfies');
+const friendlyBundle = match.buildCharacterBundle({ manifestRow: { id: 'a1', race: { name: 'Human' }, class: { name: 'Mage' }, level: 19 }, detail: { ...allianceDetail, reputations: [{ factionName: 'Silverwing Sentinels', standing: { tier: 4, name: 'Friendly' } }] }, detailLoaded: true });
+ok(run(repView, friendlyBundle).evidence['rep:wsg-honored-alliance'].status === 'below', 'Friendly is below Honored');
+const rankView = miniView({ tasks: [miniTask('rep', 'pvp-rank-2-alliance', { minRank: 2 })] });
+ok(run(rankView, allianceBundle, {}, 'human').evidence['rep:pvp-rank-2-alliance'].auto === false, '500 honor kills at rank 0 do not satisfy rank 2');
+ok(run(miniView({ tasks: [miniTask('rep', 'pvp-rank-2-horde', { minRank: 2 })], classId: 'warlock' }), hordeBundle, {}, 'orc').evidence['rep:pvp-rank-2-horde'].auto === true, 'rank 2 satisfies rank 2');
+const bareWsgView = miniView({ tasks: [miniTask('rep', 'wsg-honored', {})], faction: 'horde', classId: 'warlock' });
+ok(run(bareWsgView, hordeBundle, {}, 'orc').evidence['rep:wsg-honored'].status === 'below', 'bare wsg-honored resolves faction from core.wsg and reports below');
+
+// Crafts: informational only. Quest: equipped chip only.
+const craftView = miniView({ tasks: [miniTask('craft', 'spellfire-vest', { name: 'Spellfire Vest', requires: 'tailoring:75', alternateRequires: 'tailoring:85' })] });
+const craftEv = run(craftView, allianceBundle).evidence['craft:spellfire-vest'];
+ok(craftEv.auto === false && craftEv.skillMet === true && craftEv.recipeKnown === true, 'craft reports skill-met + recipe-known without auto-completing');
+const questView = miniView({ tasks: [miniTask('quest', 'q1', { reward: 'shadow-goggles' })] });
+const questEv = run(questView, allianceBundle).evidence['quest:q1'];
+ok(questEv.auto === false && questEv.equipped === true && questEv.rewardHits[0].via === 'id', 'quest reward equipped chip via itemId, never auto');
+const manualView = miniView({ tasks: [miniTask('task', 't1'), miniTask('dungeon', 'd1'), miniTask('consumable', 'c1'), miniTask('prep', 'p1')] });
+ok(Object.values(run(manualView, allianceBundle).evidence).every((e) => e.manualOnly && !e.auto), 'task/dungeon/consumable/prep are manual-only');
+
+// Level and identity gates.
+const levelView = miniView({ tasks: [miniTask('quest', 'q19', { minLevel: 19 })] });
+ok(run(levelView, hordeBundle, {}, 'orc').evidence['quest:q19'].levelInfo === 'too-low', 'level 18 is too-low for a min-19 quest');
+const oldBundle = match.buildCharacterBundle({ manifestRow: { id: 'a1', race: { name: 'Human' }, class: { name: 'Mage' }, level: 25 }, detail: allianceDetail, detailLoaded: true });
+ok(run(levelView, oldBundle).warnings.some((w) => w.code === 'alt-reference'), 'level 25 warns alt-reference instead of failing');
+const noDetail = match.buildCharacterBundle({ manifestRow: { id: 'a1', race: { name: 'Human' }, class: { name: 'Mage' }, level: 19 }, detail: null, detailLoaded: false });
+ok(run(enchantView, noDetail).available === false && run(enchantView, noDetail).reason === 'detail-unavailable', 'missing sidecar disables matching, not guesses');
+const mismatched = run(enchantView, allianceBundle, {}, 'orc');
+ok(mismatched.available === true && mismatched.autoAllowed === false && mismatched.evidence['enchant:e1'].auto === false, 'race mismatch disables auto but keeps equipped evidence');
+const noIdentity = match.buildCharacterBundle({ manifestRow: null, detail: allianceDetail, detailLoaded: true });
+ok(run(enchantView, noIdentity).identity.reason === 'identity-missing', 'missing manifest identity is reported');
+
+// Combined progress: manual ∪ auto.
+const combined = run(enchantView, allianceBundle, {});
+ok(combined.progress.auto.done === 1 && combined.progress.combined.done === 1, 'auto counts into combined progress');
+ok(run(enchantView, allianceBundle, { 'enchant:e1': true }).progress.combined.done === 1, 'manual + auto on one key counts once');
+
+// Real views end-to-end (both factions).
+const warlockView = planView.buildPlanView(classData.warlock.builds[0], {}, 'horde', shared);
+ok(warlockView && run(warlockView, hordeBundle, {}, 'orc').available === true, 'horde warlock view matches against a horde bundle');
+const mageView = planView.buildPlanView(classData.mage.builds[0], {}, 'alliance', shared);
+ok(mageView && run(mageView, allianceBundle, {}, 'human').available === true, 'alliance mage view matches against an alliance bundle');
+
+// Detail loading discipline: secure path, memoization, cache-bust, reset.
+ok(charData.characterDetailPath('111') === 'data/character-data/111.json', 'detail path is the roster path');
+ok(charData.characterDetailPath('../evil') === null && charData.characterDetailPath('') === null, 'unsafe detail ids build no path');
+detailFixtures['111'] = { schemaVersion: 3, id: '111', gear: [] };
+charData.resetCharacterDetailCache();
+const beforeLoads = fetchCalls.filter((c) => c.url.startsWith('data/character-data/')).length;
+await charData.loadCharacterDetail('111'); await charData.loadCharacterDetail('111');
+ok(fetchCalls.filter((c) => c.url.startsWith('data/character-data/')).length === beforeLoads + 1, 'detail loads are memoized per id');
+await charData.loadCharacterDetail('111', { cacheBust: true });
+ok(fetchCalls.filter((c) => c.url.startsWith('data/character-data/')).length === beforeLoads + 2, 'cache-bust refresh re-fetches');
+const missingDetail = await charData.loadCharacterDetail('999');
+ok(missingDetail.detailLoaded === false && missingDetail.detail === null, 'missing detail file degrades to detailLoaded:false');
+
+// Hash deep-link: narrow, safe, malformed hashes return null.
+ok(rosterData.charIdFromHash('#char=111') === '111', '#char= deep-link resolves');
+ok(rosterData.charIdFromHash('#char=../evil') === null && rosterData.charIdFromHash('#char=') === null && rosterData.charIdFromHash('#foo=1') === null && rosterData.charIdFromHash('#char=%zz') === null, 'malformed hashes are rejected');
+
+// Wiring: matcher + detail loader in the page, notes still escaped, and no
+// planner fetch escapes the site's own data tree.
+ok(mainSrc.includes("from './match.js'") && mainSrc.includes("from './character-data.js'") && mainSrc.includes('evidenceChip') && mainSrc.includes('refreshEvidence'), 'twink main wires Phase 3 evidence matching');
+ok(mainSrc.includes('${esc(draft.notes)}'), 'notes are still rendered escaped');
+const fetchUrls = [...mainSrc.matchAll(/fetch\('([^']+)'\)/g)].map((m) => m[1]);
+ok(fetchUrls.length > 0 && fetchUrls.every((u) => u.startsWith('data/')), 'planner fetches only the site data tree');
+ok(readText('.github/workflows/pages.yml').includes('cp data/twink/*.json'), 'Pages bundle glob ships item-identity.json with the other twink data');
 
 console.log(`\n${passes} passed, ${fails} failed`);
 if (fails) process.exit(1);

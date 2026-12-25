@@ -11,7 +11,9 @@ import { normalizePlan, planStore } from './store.js';
 import { riskBadge } from './xp.js';
 import { analyzeRegistry, deletePlanFromRegistry, pullPlansRegistry, savePlanToRegistry } from './plans-repo.js';
 import { ghConfig, ghHasPat, setGhConfig } from '../github-client.js';
-import { fetchRosterIndex, rosterLabel } from './roster-data.js';
+import { charIdFromHash, fetchRosterIndex, manifestRowFor, rosterLabel } from './roster-data.js';
+import { buildCharacterBundle, matchPlan } from './match.js';
+import { loadCharacterDetail } from './character-data.js';
 
 const CLASS_FILES = ['druid', 'hunter', 'mage', 'paladin', 'priest', 'rogue', 'shaman', 'warlock', 'warrior'];
 const STEPS = ['faction', 'race', 'class', 'build', 'plan'];
@@ -28,7 +30,11 @@ const PLAN_TABS = [
 let core = null;
 let consumables = null;
 let matchMaps = null;
+let itemIdentity = null;
 let classData = {};
+let evidenceBundle = null; // last built bundle for the bound character
+let evidenceMatch = null; // last matchPlan result for the current view
+let evidencePending = false;
 let step = 'faction';
 let planTab = 'overview';
 // The draft being edited. `id` is null until the first save; edits are
@@ -53,6 +59,8 @@ async function loadData() {
   core = await (await fetch('data/twink/core.json')).json();
   consumables = await (await fetch('data/twink/consumables.json')).json();
   matchMaps = await (await fetch('data/twink/match-maps.json')).json();
+  try { itemIdentity = await (await fetch('data/twink/item-identity.json')).json(); }
+  catch { itemIdentity = null; console.error('failed to load item-identity'); }
   for (const cls of CLASS_FILES) {
     try { classData[cls] = await (await fetch(`data/twink/classes/${cls}.json`)).json(); }
     catch { console.error('failed to load class', cls); }
@@ -252,6 +260,40 @@ async function loadRosterOptions() {
   renderSyncPanel();
 }
 
+// Evidence matching (Phase 3): load the bound character's synced detail,
+// build a bundle from it + its manifest row, and match the current view.
+// Evidence is display-only — it never writes checks. A roster change or an
+// explicit refresh clears the memo and re-fetches (cache-busted).
+async function refreshEvidence(cacheBust = false) {
+  if (!draft.ownerRosterId) { evidenceBundle = null; evidenceMatch = null; return; }
+  evidencePending = true;
+  const rosterId = draft.ownerRosterId;
+  const row = manifestRowFor(rosterIndex, rosterId);
+  const { detail, detailLoaded } = await loadCharacterDetail(rosterId, { cacheBust, manifestRow: row });
+  if (draft.ownerRosterId !== rosterId) return; // binding changed mid-flight
+  evidenceBundle = buildCharacterBundle({ manifestRow: row ?? { id: rosterId }, detail, detailLoaded, fetchedAt: row?.fetchedAt ?? null });
+  evidencePending = false;
+  renderPlan();
+}
+
+function currentEvidence() {
+  const view = currentView();
+  if (!view || !evidenceBundle) return null;
+  return matchPlan(view, evidenceBundle, { maps: matchMaps, identity: itemIdentity, core, checks: draft.checks, raceId: draft.race });
+}
+
+function evidenceChip(task) {
+  const ev = evidenceMatch?.evidence?.[task.key];
+  if (!ev) return '';
+  if (ev.auto) return ' <span class="badge badge-evidence">✓ auto</span>';
+  if (task.kind === 'craft' && (ev.skillMet || ev.recipeKnown)) {
+    return ` <span class="badge badge-evidence">${ev.skillMet ? 'skill ✓' : ''}${ev.skillMet && ev.recipeKnown ? ' · ' : ''}${ev.recipeKnown ? 'recipe ✓' : ''}</span>`;
+  }
+  if (task.kind === 'quest' && ev.equipped) return ' <span class="badge badge-evidence">equipped</span>';
+  if (ev.levelInfo === 'too-low') return ' <span class="badge badge-low">below min level</span>';
+  return '';
+}
+
 function renderSyncPanel() {
   const select = $('#characterSelect');
   if (!select) return;
@@ -391,14 +433,27 @@ function renderPlan() {
     el.innerHTML = '<p>Complete steps 1–4 first.</p>';
     return;
   }
+  // Evidence matching is display-only and needs the bound character's
+  // synced detail. Kick off (or re-use) the load; refreshEvidence
+  // re-renders when it lands. A roster change invalidates the bundle.
+  if (draft.ownerRosterId && (!evidenceBundle || evidenceBundle.rosterId !== draft.ownerRosterId) && !evidencePending) {
+    refreshEvidence();
+  }
+  evidenceMatch = currentEvidence();
   const pct = planProgress(view, draft.checks);
   const checked = (key) => draft.checks[key] === true;
   const count = (keys) => keys.length ? `${keys.filter(checked).length}/${keys.length}` : '';
 
   const gearRows = view.slots.map((slot) => {
     const sel = slot.options.find((o) => o.id === slot.selected) ?? null;
+    const gearEvidence = evidenceMatch?.gear?.find((g) => g.slot === slot.slot);
+    const selectedEvidence = gearEvidence?.selected ?? null;
+    const equippedChip = selectedEvidence && (selectedEvidence.status === 'id' || selectedEvidence.status === 'name')
+      ? ` <span class="badge badge-evidence">✓ equipped (${esc(selectedEvidence.status)})</span>`
+      : selectedEvidence?.status === 'ambiguous' ? ' <span class="badge badge-low">⚠ duplicate name — manual</span>'
+      : selectedEvidence?.status === 'set-incomplete' ? ' <span class="badge badge-low">set incomplete</span>' : '';
     return `<div class="gear-row">
-      <div class="slot-head">${esc(slot.slot)}${slot.enchant ? ` <span class="enchant">✦ ${esc(slot.enchant)}</span>` : ''}</div>
+      <div class="slot-head">${esc(slot.slot)}${slot.enchant ? ` <span class="enchant">✦ ${esc(slot.enchant)}</span>` : ''}${equippedChip}</div>
       <div>
         <select data-slot="${esc(slot.id)}" aria-label="${esc(slot.slot)}">
           ${slot.options.map((o) => `<option value="${esc(o.id)}" ${o.id === slot.selected ? 'selected' : ''}>${esc(o.item)}${o.factions?.length ? ` (${o.factions.join('/')})` : ''}</option>`).join('')}
@@ -420,27 +475,27 @@ function renderPlan() {
     gear: `
       <div class="panel"><h3>Gear — choose per slot</h3><div class="gear-list">${gearRows}</div></div>
       <div class="panel"><h3>Enchants</h3><div class="checks">
-        ${tasksOfKind(view, 'enchant').map((t) => checkRow(t, `<strong>${esc(t.slot)}</strong> — ${esc(t.text)}`)).join('') || '<p class="meta">No enchants listed.</p>'}
+        ${tasksOfKind(view, 'enchant').map((t) => checkRow(t, `<strong>${esc(t.slot)}</strong> — ${esc(t.text)}`, evidenceChip(t))).join('') || '<p class="meta">No enchants listed.</p>'}
       </div></div>`,
     quests: `
       <div class="panel"><h3>Quest gear route</h3><div class="checks">
         ${tasksOfKind(view, 'quest').map((q) => checkRow(q,
           `<strong>${esc(q.reward ?? q.rewards?.[0] ?? '')}</strong> ${esc(q.name)}${q.minLevel != null ? ` (Min ${q.minLevel})` : ''}${q.start ? ` — starts: ${esc(q.start)}` : ''}${q.zone ? ` (${esc(q.zone)})` : ''}${q.rewardNote ? ` · ${esc(q.rewardNote)}` : ''}`,
-          riskNote(q) + (q.mitigation ? `<details class="src"><summary>XP mitigation</summary><p>${esc(q.mitigation)}</p></details>` : ''))).join('') || '<p class="meta">No quest route in the captured source for this build.</p>'}
+          riskNote(q) + evidenceChip(q) + (q.mitigation ? `<details class="src"><summary>XP mitigation</summary><p>${esc(q.mitigation)}</p></details>` : ''))).join('') || '<p class="meta">No quest route in the captured source for this build.</p>'}
       </div></div>
       <div class="panel"><h3>Other tasks</h3><div class="checks">
         ${tasksOfKind(view, 'task').map((t) => checkRow(t, esc(t.text) + (t.sub ? ` — <span class="meta">${esc(t.sub)}</span>` : ''), riskNote(t))).join('') || '<p class="meta">No other tasks.</p>'}
       </div></div>`,
     reps: `
       <div class="panel"><h3>Reputations &amp; ranks</h3><div class="checks">
-        ${tasksOfKind(view, 'rep').map((r) => checkRow(r, `<strong>${esc(r.name || r.id.replace(/-/g, ' '))}</strong>${r.minRep ? ` — ${esc(r.minRep)}` : ''}${r.minRank ? ` — ${esc(r.minRank)}` : ''}${r.rewards?.length ? ` — ${r.rewards.map((id) => esc(id)).join(', ')}` : ''}${r.contact ? ` · ${esc(r.contact)}` : ''}${r.xpNote ? ` · ${esc(r.xpNote)}` : ''}`)).join('') || '<p class="meta">No build-specific reps; see WSG tab.</p>'}
+        ${tasksOfKind(view, 'rep').map((r) => checkRow(r, `<strong>${esc(r.name || r.id.replace(/-/g, ' '))}</strong>${r.minRep ? ` — ${esc(r.minRep)}` : ''}${r.minRank ? ` — ${esc(r.minRank)}` : ''}${r.rewards?.length ? ` — ${r.rewards.map((id) => esc(id)).join(', ')}` : ''}${r.contact ? ` · ${esc(r.contact)}` : ''}${r.xpNote ? ` · ${esc(r.xpNote)}` : ''}`, evidenceChip(r))).join('') || '<p class="meta">No build-specific reps; see WSG tab.</p>'}
       </div></div>
       <div class="panel"><h3>Dungeons</h3><div class="checks">
         ${tasksOfKind(view, 'dungeon').map((d) => checkRow(d, `<strong>${esc(d.name || d.id.replace(/-/g, ' '))}</strong> — ${esc(d.purposes?.join('; ') ?? d.purpose ?? '')} · ${esc(d.xpRule ?? 'helper 13+')}`)).join('') || '<p class="meta">No build-specific dungeon notes.</p>'}
       </div></div>`,
     prof: `
       <div class="panel"><h3>Crafts</h3><div class="checks">
-        ${tasksOfKind(view, 'craft').map((c) => checkRow(c, `<strong>${esc(c.name)}</strong> (${esc(c.id)})${c.requires ? ` — ${esc(c.requires)}` : ''}${c.alternateRequires ? ` · alternate: ${esc(c.alternateRequires)}` : ''}${c.bop ? ' · BoP' : ' · BoE'}`)).join('') || '<p class="meta">No build-specific crafts.</p>'}
+        ${tasksOfKind(view, 'craft').map((c) => checkRow(c, `<strong>${esc(c.name)}</strong> (${esc(c.id)})${c.requires ? ` — ${esc(c.requires)}` : ''}${c.alternateRequires ? ` · alternate: ${esc(c.alternateRequires)}` : ''}${c.bop ? ' · BoP' : ' · BoE'}`, evidenceChip(c))).join('') || '<p class="meta">No build-specific crafts.</p>'}
       </div></div>`,
     wsg: `
       ${view.wsg ? `<div class="panel"><h3>War &amp; Soul Games</h3><p>${esc(view.wsg.blurb)}</p>
@@ -477,13 +532,18 @@ function renderPlan() {
       <span class="fact">Coverage <strong>${esc(view.coverage ?? '')}</strong></span>
       <span class="fact">Plan risk ${badge(view.risk)}</span>
       <span class="fact">Progress <strong>${pct.done}/${pct.total} (${pct.pct}%)</strong></span>
+      ${evidenceMatch?.available ? `<span class="fact">Evidence <strong>auto ${evidenceMatch.progress.auto.done} · combined ${evidenceMatch.progress.combined.done}/${evidenceMatch.progress.combined.total}</strong></span>
+      <span class="fact">Gear equipped <strong>${evidenceMatch.progress.gear.equippedSlots}/${evidenceMatch.progress.gear.totalSlots}</strong></span>` : ''}
     </div>
     <div class="progress"><div style="width:${pct.pct}%"></div></div>
+    ${draft.ownerRosterId ? `<p class="meta">Evidence: ${evidencePending ? 'loading synced detail…' : evidenceMatch?.available ? `character ${esc(evidenceMatch.bundle.rosterId)}${evidenceMatch.bundle.level != null ? ` · Lv ${evidenceMatch.bundle.level}` : ''} · ${evidenceMatch.bundle.fresh === false ? 'stale (>36h)' : evidenceMatch.bundle.fetchedAt ? `synced ${esc(evidenceMatch.bundle.fetchedAt)}` : 'synced'} <button type="button" id="refreshEvidence">Refresh evidence</button>` : evidenceMatch ? `unavailable (${esc(evidenceMatch.reason)})` : 'loading…'}</p>` : '<p class="meta">Bind a character (sync panel) to see evidence matching against synced Battle.net data.</p>'}
+    ${evidenceMatch?.warnings?.length ? `<p class="meta">${evidenceMatch.warnings.map((w) => esc(w.message)).join(' ')}</p>` : ''}
     <div class="plan-tabs">
       ${PLAN_TABS.map((t) => `<button type="button" data-tab="${t.id}" class="${t.id === planTab ? 'active' : ''}">${esc(t.label)}${tabCount(t.id)}</button>`).join('')}
     </div>
     ${panels[planTab] ?? panels.overview}`;
 
+  $('#refreshEvidence', el)?.addEventListener('click', () => refreshEvidence(true));
   $$('[data-tab]', el).forEach((b) => b.onclick = () => { planTab = b.dataset.tab; renderPlan(); });
   $$('[data-slot]', el).forEach((select) => {
     select.onchange = () => mutate((d) => { d.selections[select.dataset.slot] = select.value; });
@@ -519,8 +579,10 @@ async function init() {
   $('#characterSelect').onchange = (e) => {
     draft.ownerRosterId = e.target.value || null;
     draft.syncedUpdatedAt = null;
+    evidenceBundle = null; // re-fetch for the new binding
     autosave();
     renderSyncPanel();
+    renderPlan();
   };
   $('#saveToRoster').onclick = saveToRoster;
   $('#pullLatest').onclick = pullLatest;
@@ -536,7 +598,14 @@ async function init() {
     setSyncStatus('GitHub settings saved to the shared wow_gh_config store.');
     renderSyncPanel();
   };
-  loadRosterOptions();
+  await loadRosterOptions();
+  // `#char=<roster-id>` deep-links a binding (Phase 4 T4.3 owns full routing).
+  const hashChar = charIdFromHash(location.hash);
+  if (hashChar && rosterIndex?.characters?.some((c) => String(c.id) === hashChar)) {
+    draft.ownerRosterId = hashChar;
+    autosave();
+    renderSyncPanel();
+  }
   $('#exportPlan').onclick = exportPlan;
   $('#importPlan').onclick = () => $('#importFile').click();
   $('#importFile').onchange = async (e) => {

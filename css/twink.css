@@ -69,6 +69,7 @@ button:disabled { opacity: .45; cursor: default; }
 .badge-safe { color: #052e16; background: var(--safe); }
 .badge-low { color: #451a03; background: var(--low); }
 .badge-high { color: #fff; background: var(--high); }
+.badge-evidence { color: #1e3a8a; background: #dbeafe; }
 .progress { height: 8px; background: var(--panel-2); border-radius: 999px; overflow: hidden; }
 .progress > div { height: 100%; background: var(--accent); }
 .plan-facts { display: flex; gap: 1rem; flex-wrap: wrap; margin: .5rem 0; }
