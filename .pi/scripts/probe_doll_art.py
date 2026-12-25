@@ -118,7 +118,13 @@ def measure(chrome, slug, tuned, box, tmpdir, tag):
     png = os.path.join(tmpdir, f"{tag}.png")
     with open(html, "w") as fh:
         fh.write(page_html(slug, tuned, int(box[0]), int(box[1])))
+    # --no-sandbox / --disable-dev-shm-usage: hosted runners (and containers
+    # without user namespaces) kill the sandboxed headless shell with SIGTRAP,
+    # and their /dev/shm is 64 MB. These flags change nothing about the
+    # rendered pixels (the gate measures this same binary deterministically);
+    # they only make the probe survivable where a sandbox cannot start.
     subprocess.run([chrome, "--headless", "--disable-gpu", "--hide-scrollbars",
+                    "--no-sandbox", "--disable-dev-shm-usage",
                     "--force-device-scale-factor=1", "--virtual-time-budget=1500",
                     f"--window-size={int(box[0])},{int(box[1])}",
                     f"--screenshot={png}", f"file://{html}"],
