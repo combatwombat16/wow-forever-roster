@@ -5,59 +5,71 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Twink Planner — WoW Forever Roster</title>
 <meta name="description" content="Level-19 PvP twink builds for WoW: Forever, bound to roster characters with evidence-backed auto-satisfaction.">
-<meta name="theme-color" content="#0f172a">
+<meta name="theme-color" content="#0a0c10">
+<!-- Visual language shared with the roster index (owner request, 2026-12-26): the same
+     Cinzel/Inter webfonts and css/app.css (body gradient, .cinzel, .wow-border) are reused
+     here; css/twink.css then re-skins the planner-specific classes onto that amber/gold
+     palette. app.css stays before twink.css so planner overrides win the cascade. No build
+     step is involved — both files ship as-is via the Pages bundle (css/*.css). -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/app.css">
 <link rel="stylesheet" href="css/twink.css">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to planner</a>
 <header class="topbar">
   <div>
-    <h1>Twink Planner</h1>
-    <p class="meta">Level 19 PvP builds · drafts autosave in this browser; Save to roster publishes the plan to data/twink-plans.json</p>
+    <div class="kicker">
+      <span class="kicker-tag">Level 19 · PvP</span>
+      <span class="kicker-meta">Twink build planner</span>
+    </div>
+    <h1 class="cinzel">Twink Planner</h1>
+    <p class="meta">Drafts autosave in this browser</p>
   </div>
+
+  <!-- Roster sync lives in the banner (owner request), mirroring the roster index's
+       top-right cluster: Repo / Sync status lines, a pull action and a ⚙️ that opens
+       the GitHub settings modal. The ids the planner JS binds to are unchanged; the
+       cluster keeps id="syncPanel" so it remains the sync surface the gates name. -->
+  <div id="syncPanel" class="sync-panel" aria-label="Roster sync">
+    <div class="sync-status">
+      <div class="sync-line">
+        <span class="sync-label">Repo:</span>
+        <span id="repoDisplay" class="sync-repo">Not Set</span>
+      </div>
+      <div class="sync-line">
+        <span class="sync-label">Sync:</span>
+        <span id="syncStatus" class="sync-msg" role="status">Ready</span>
+      </div>
+    </div>
+    <select id="characterSelect" aria-label="Roster character"></select>
+    <div class="sync-actions">
+      <button id="saveToRoster" type="button" class="primary">💾 Save to roster</button>
+      <button id="pullLatest" type="button" title="Pull the latest plans registry">🔄 Pull</button>
+      <button id="deleteFromRoster" type="button" title="Delete this character's roster plan">🗑 Delete</button>
+      <button id="exportPlan" type="button" title="Download the current draft as JSON">⬇ Export</button>
+      <button id="importPlan" type="button" title="Import a Gulch or planner JSON backup">⬆ Import</button>
+      <input id="importFile" type="file" accept=".json,application/json" hidden>
+    </div>
+    <button id="ghSettingsBtn" type="button" class="gh-gear" title="GitHub Settings" aria-haspopup="dialog">⚙️</button>
+  </div>
+
   <nav aria-label="Page">
-    <a href="index.html">← Roster</a>
-    <a href="#aboutPanel">About</a>
-    <button id="exportPlan" type="button">Export plan</button>
-    <button id="importPlan" type="button">Import plan</button>
-    <input id="importFile" type="file" accept=".json,application/json" hidden>
+    <a href="index.html" class="btn-ghost">← Roster</a>
+    <button id="aboutBtn" type="button" class="btn-ghost" aria-haspopup="dialog">About</button>
   </nav>
 </header>
 
 <main id="main">
+  <!-- Planning is the point of the page: saved-plan chips, the wizard and the plan
+       itself fill the screen. Roster sync and export/import live in the top banner
+       (owner request); the legacy wow19hordelock tracker panel was removed from the
+       page entirely — Gulch JSON backups still import through the banner's ⬆ Import,
+       and the pure tracker mapper remains in js/twink/legacy.js as gated library code. -->
   <section id="savedPlans" aria-label="Saved plans"></section>
-
-  <section id="syncPanel" class="panel sync-panel" aria-label="Roster sync">
-    <h3>Roster sync</h3>
-    <p class="meta">Bind this draft to a roster character, then Save to roster. Plans and notes are <strong>public</strong> repository data in <code>data/twink-plans.json</code> — no secrets or personal notes. A save commits to <code>main</code> without <code>[skip ci]</code>; Pages deploys it shortly after (deployment pending, not instant).</p>
-    <label>Character <select id="characterSelect" aria-label="Roster character"></select></label>
-    <div class="sync-actions">
-      <button id="saveToRoster" type="button">Save to roster</button>
-      <button id="pullLatest" type="button">Pull latest</button>
-      <button id="deleteFromRoster" type="button">Delete roster plan</button>
-    </div>
-    <p id="syncStatus" class="meta" role="status"></p>
-    <div id="remotePlans"></div>
-    <details class="src">
-      <summary>GitHub settings (shared PAT store)</summary>
-      <form id="ghSettingsForm">
-        <label>Owner <input id="ghTwinkOwner" type="text" autocomplete="off"></label>
-        <label>Repo <input id="ghTwinkRepo" type="text" autocomplete="off"></label>
-        <label>Branch <input id="ghTwinkBranch" type="text" value="main"></label>
-        <label>PAT <input id="ghTwinkToken" type="password" autocomplete="off"></label>
-        <button type="submit">Save GitHub settings</button>
-      </form>
-      <p class="meta">Stored under the same <code>wow_gh_config</code> key as the roster index; plan commits require branch <code>main</code>.</p>
-    </details>
-  </section>
-
-  <section id="legacyPanel" class="panel" aria-label="Legacy imports">
-    <h3>Legacy imports</h3>
-    <p class="meta">Old <code>gulch:</code> and <code>wow19hordelock</code> <code>localStorage</code> lives on the old site's origin and cannot be read from this page — export a JSON backup from the old app first, then import it here. Gulch exports use the header <strong>Import plan</strong> button; the tracker below imports the Horde warlock (Affliction Utility) checklist.</p>
-    <label>Tracker race (the tracker did not record one) <select id="legacyRace" aria-label="Legacy tracker race"><option value="">— pick a race —</option></select></label>
-    <label>Tracker export <input id="legacyFile" type="file" accept=".json,application/json"></label>
-    <p id="legacyStatus" class="meta" role="status"></p>
-  </section>
+  <div id="remotePlans" aria-label="Remote plans"></div>
 
   <nav class="steps" aria-label="Planner steps">
     <button type="button" data-step="faction">1 · Faction</button>
@@ -74,17 +86,70 @@
   <section class="step" id="step-build" hidden></section>
   <section class="step" id="step-plan" hidden></section>
 
-  <section id="aboutPanel" class="panel" aria-label="About the twink planner">
-    <h2>About this planner</h2>
-    <div id="aboutBody"><p class="meta">Loading data versions…</p></div>
-    <h3>Evolution disclaimer</h3>
-    <p class="meta">WoW: Forever is a living server: guides describe the patch they were written for, and XP rules, quest rewards, availability and item values change between patches. Treat every build here as a starting point to verify in-game — especially XP-risk actions and never-pass-19 rules — not as a guarantee for the current patch. Saved plans keep the planner-data version they were made with, so a refresh never silently rewrites your progress.</p>
-    <p class="meta">Spotted something wrong? <a href="https://github.com/combatwombat16/wow-forever-roster/issues">Report a correction on GitHub</a> — include the class, build and source guide where you found the discrepancy.</p>
-  </section>
-
   <p id="dataMeta" class="meta" role="status"></p>
   <p class="meta">Data snapshot <span id="footerVersion">…</span> · Source: Gulch planner (data/twink).</p>
 </main>
+
+<!-- GitHub Settings modal: the roster index's #gh-modal mirrored for the planner
+     (same overlay/gold-card/labelled-field structure, hand-styled in css/twink.css
+     because this page ships without the Tailwind bundle). It keeps the planner's
+     own field ids and the #ghSettingsForm the JS submits — the values land in the
+     same shared wow_gh_config store, so owner/repo/PAT set here also drive the
+     roster index and vice versa. -->
+<div id="ghModal" class="modal-overlay" hidden role="dialog" aria-modal="true" aria-labelledby="ghModalTitle">
+  <div class="modal-card wow-border-gold">
+    <h3 id="ghModalTitle" class="cinzel">GitHub Sync Settings</h3>
+    <p class="gh-note">
+      Configure your repository to read and write <code>data/twink-plans.json</code> directly.
+      Every value below stays in this browser's local storage, and the token is sent to
+      <code>api.github.com</code> and nowhere else.
+    </p>
+    <form id="ghSettingsForm">
+      <label>GitHub Username / Owner
+        <input id="ghTwinkOwner" type="text" required autocomplete="off" placeholder="e.g. your-github-user">
+      </label>
+      <label>Repository Name
+        <input id="ghTwinkRepo" type="text" required autocomplete="off" placeholder="e.g. wow-forever-roster">
+      </label>
+      <label>Branch
+        <input id="ghTwinkBranch" type="text" value="main" required>
+      </label>
+      <label>Personal Access Token (PAT) <span class="gh-hint">(required to write plans)</span>
+        <input id="ghTwinkToken" type="password" autocomplete="off" placeholder="github_pat_... or ghp_...">
+      </label>
+      <p class="gh-fineprint">
+        Fine-grained token scope: <strong>Contents: read &amp; write</strong> on this repository.
+        Plan commits require branch <code>main</code>; a save is published to <code>main</code> without
+        <code>[skip ci]</code> and Pages deploys shortly after. Plans and notes are <strong>public</strong>
+        repository data — no secrets or personal notes. Stored under the same <code>wow_gh_config</code>
+        key as the roster index; settings saved here apply there too.
+      </p>
+      <div class="gh-foot">
+        <button id="ghCancel" type="button" class="gh-cancel">Cancel</button>
+        <button type="submit" class="gh-save">Save &amp; Connect</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- About flyout: the planner's versions/citations and the evolution disclaimer
+     moved out of the page flow into a modal opened by the header's About button.
+     #aboutPanel/#aboutBody keep their ids (main.js renders into #aboutBody at
+     boot; the gates read both), the modal is just a new home for them. -->
+<div id="aboutModal" class="modal-overlay" hidden role="dialog" aria-modal="true" aria-labelledby="aboutModalTitle">
+  <div class="modal-card wow-border">
+    <section id="aboutPanel" aria-label="About the twink planner">
+      <h2 id="aboutModalTitle" class="cinzel">About this planner</h2>
+      <div id="aboutBody"><p class="meta">Loading data versions…</p></div>
+      <h3>Evolution disclaimer</h3>
+      <p class="meta">WoW: Forever is a living server: guides describe the patch they were written for, and XP rules, quest rewards, availability and item values change between patches. Treat every build here as a starting point to verify in-game — especially XP-risk actions and never-pass-19 rules — not as a guarantee for the current patch. Saved plans keep the planner-data version they were made with, so a refresh never silently rewrites your progress.</p>
+      <p class="meta">Spotted something wrong? <a href="https://github.com/combatwombat16/wow-forever-roster/issues">Report a correction on GitHub</a> — include the class, build and source guide where you found the discrepancy.</p>
+    </section>
+    <div class="gh-foot">
+      <button id="aboutClose" type="button" class="gh-cancel">Close</button>
+    </div>
+  </div>
+</div>
 
 <script type="module" src="js/twink/main.js"></script>
 </body>

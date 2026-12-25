@@ -96,11 +96,6 @@ const stepVisible = async (s, name) => {
 
 async function main() {
   // Fixtures
-  fs.writeFileSync('/tmp/tracker-export.json', JSON.stringify({
-    q1: true, q2: true, c1: true, d1: true, r1: true, pr2: true, k1: true, k7: true, k8: true, k10: true,
-    a_staff: true, e_0: true, e_head_engi: true, g_head: true, g_mh_witching: true, bogus_id: true,
-    picks: { head: 'engi', ring1: 'sludge', neck: 'base' }, __celebrated: true,
-  }));
   fs.writeFileSync('/tmp/gulch-export.json', JSON.stringify({
     app: 'gulch', schemaVersion: 1, exportedAt: '2026-12-25T00:00:00Z',
     profile: { id: 'old', name: 'Old lock', schemaVersion: 1, data: {
@@ -120,10 +115,23 @@ async function main() {
     ok(true, 'boot: shared data loaded');
     const bootFetches = await s.ev(`return performance.getEntriesByType('resource').map((r) => r.name).filter((u) => u.includes('data/twink/'));`);
     ok(!bootFetches.some((u) => u.includes('/classes/')), `boot is lazy: no class files fetched before the class step (${bootFetches.join(', ')})`);
-    ok(await s.ev(`return /Planner data/.test(document.querySelector('#aboutBody').textContent) && /ForeverTwinking/.test(document.querySelector('#aboutBody').textContent);`), 'About panel shows planner data version and FTW citation (T6.3)');
+    ok(await s.ev(`return /Planner data/.test(document.querySelector('#aboutBody').textContent) && /ForeverTwinking/.test(document.querySelector('#aboutBody').textContent);`), 'About flyout content renders at boot: planner data version and FTW citation (T6.3)');
+    ok(await s.ev(`return document.querySelector('#aboutModal').hidden && !document.querySelector('main #aboutPanel');`), 'About is a hidden flyout, not an in-page section');
+    await s.ev(`document.querySelector('#aboutBtn').click(); return 1;`);
+    ok(await s.ev(`return !document.querySelector('#aboutModal').hidden && document.querySelector('#aboutModal').contains(document.activeElement);`), 'About button opens the flyout and moves focus into it');
+    await s.ev(`document.querySelector('#aboutClose').click(); return 1;`);
+    ok(await s.ev(`return document.querySelector('#aboutModal').hidden;`), 'About flyout closes');
     ok(await s.ev(`return !document.querySelector('#step-faction').hidden;`), 'boot: faction step visible by default');
-    ok(await s.ev(`return !!document.querySelector('#legacyPanel') && document.querySelector('#legacyRace').options.length >= 4;`), 'legacy panel present with Horde race picker');
-    ok((await s.ev(`return document.querySelector('#legacyRace').innerHTML;`)).includes('undead'), 'legacy race picker offers undead');
+    // The skip link must stay parked off-canvas until keyboard focus (it used to
+    // sit over the banner permanently, shrouding the header).
+    ok(await s.ev(`const a = document.querySelector('.skip-link'); const r = a.getBoundingClientRect();
+      return r.bottom <= 0 && r.width > 0;`), 'skip link is invisible at rest (parked above the viewport)');
+    await s.ev(`document.querySelector('.skip-link').focus(); return 1;`);
+    ok(await s.ev(`const r = document.querySelector('.skip-link').getBoundingClientRect();
+      return r.top >= 0 && r.bottom > 0 && r.width > 0;`), 'skip link slides into view on keyboard focus');
+    // Legacy imports UI removed from the page (owner request, 2026-12-26); the
+    // wow19hordelock mapper survives as library code under the module gate.
+    ok(await s.ev(`return !document.querySelector('#legacyPanel') && !document.querySelector('#legacyFile') && !document.querySelector('#legacyRace');`), 'legacy tracker UI absent from the planner page');
     const rosterOpts = await s.ev(`return document.querySelector('#characterSelect').options.length;`);
     ok(rosterOpts > 1, `roster character select populated (${rosterOpts - 1} characters)`);
 
@@ -179,24 +187,8 @@ async function main() {
     const storeState1 = await s.ev(`const m = await import('/js/twink/store.js'); return m.planStore.list().map((p) => p.title);`);
     ok(storeState1.includes('Renamed lock'), `saved plan renamed via ✎ and persisted to store: ${JSON.stringify(storeState1)}`);
 
-    // ---------- legacy tracker import (T5.1) ----------
-    await s.ev(`const sel = document.querySelector('#legacyRace'); sel.value = 'undead'; sel.dispatchEvent(new Event('change', { bubbles: true })); return sel.value;`);
-    {
-      const doc = await s.send('DOM.getDocument');
-      const { nodeId } = await s.send('DOM.querySelector', { nodeId: doc.root.nodeId, selector: '#legacyFile' });
-      await s.send('DOM.setFileInputFiles', { nodeId, files: ['/tmp/tracker-export.json'] });
-      await s.waitFor(`/Imported|Import failed/.test(document.querySelector('#legacyStatus').textContent)`);
-      const status = await s.ev(`return document.querySelector('#legacyStatus').textContent;`);
-      ok(/Imported \d+ checks/.test(status), `tracker import status: "${status.slice(0, 120)}"`);
-      ok(status.includes('k7') && status.includes('k10') && status.includes('a_staff') && status.includes('bogus_id'), 'unmapped ids (k7/k8 ambiguous, k10, a_staff, bogus) reported, not dropped silently');
-      ok(status.includes('pr2'), 'pr2 reported as dropped by design');
-      const legacyPlan = await s.ev(`const m = await import('/js/twink/store.js'); return m.planStore.list().find((p) => p.title.includes('legacy tracker'));`);
-      ok(legacyPlan && legacyPlan.race === 'undead' && legacyPlan.classId === 'warlock' && legacyPlan.buildId === 'affliction-utility', 'tracker plan saved with caller race + fixed build');
-      ok(legacyPlan.checks['quest:leaders-of-the-fang'] === true && legacyPlan.checks['enchant:arcanum-of-focus-enchant'] === true, 'tracker checks mapped to canonical keys in the live store');
-      ok(legacyPlan.selections.head === 'green-tinted-goggles' && legacyPlan.selections.ring2 === 'sludge-stained-band' && legacyPlan.selections.mainhand === 'witching-stave', 'gear picks resolved by item name incl. ring1→ring2 correction');
-    }
-
-    // ---------- Gulch export import (T5.2) ----------
+    // ---------- Gulch export import (T5.2) ---------- — the banner's ⬆ Import
+    // is the only import surface now (the legacy tracker panel was removed).
     {
       const doc = await s.send('DOM.getDocument');
       const { nodeId } = await s.send('DOM.querySelector', { nodeId: doc.root.nodeId, selector: '#importFile' });
@@ -217,17 +209,6 @@ async function main() {
       await sleep(400);
       const dialogs = await s.ev(`return window.__dialogs;`);
       ok(dialogs.some((d) => d.startsWith('alert:Import failed') && /newer/i.test(d)), `newer schema version refused: ${dialogs.filter((d) => d.startsWith('alert')).slice(-1)}`);
-    }
-
-    // ---------- race-required ----------
-    {
-      await s.ev(`const sel = document.querySelector('#legacyRace'); sel.value = ''; return 1;`);
-      const doc = await s.send('DOM.getDocument');
-      const { nodeId } = await s.send('DOM.querySelector', { nodeId: doc.root.nodeId, selector: '#legacyFile' });
-      await s.send('DOM.setFileInputFiles', { nodeId, files: ['/tmp/tracker-export.json'] });
-      await s.waitFor(`/race-required/.test(document.querySelector('#legacyStatus').textContent)`);
-      const status = await s.ev(`return document.querySelector('#legacyStatus').textContent;`);
-      ok(/race-required/.test(status), 'tracker import without a race refused in the UI');
     }
 
     const twErrs = s.consoleErrors.filter((e) => !/favicon/i.test(e));

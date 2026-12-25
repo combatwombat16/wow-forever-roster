@@ -10,7 +10,7 @@
 
 import { buildPlanView, planProgress, planTitle } from './plan-view.js';
 import { filterTasks, groupByMinLevel, planComplete, xpRollup } from './progress.js';
-import { exportPlanJson, importPlanJson, importWow19Hordelock } from './legacy.js';
+import { exportPlanJson, importPlanJson } from './legacy.js';
 import { normalizePlan, planStore } from './store.js';
 import { riskBadge } from './xp.js';
 import { analyzeRegistry, deletePlanFromRegistry, pullPlansRegistry, savePlanToRegistry } from './plans-repo.js';
@@ -331,7 +331,30 @@ function setSyncStatus(message, tone = '') {
   const el = $('#syncStatus');
   if (!el) return;
   el.textContent = message;
-  el.className = `meta${tone ? ` ${tone}` : ''}`;
+  el.className = `sync-msg${tone ? ` ${tone}` : ''}`;
+}
+
+// GitHub settings modal — mirrors js/github.js's openGhModal/closeGhModal on the
+// roster index: fill the fields from the shared wow_gh_config store, show the
+// overlay, and let #ghSettingsForm's submit handler persist via setGhConfig.
+function openGhModal() {
+  $('#ghTwinkOwner').value = ghConfig.owner || '';
+  $('#ghTwinkRepo').value = ghConfig.repo || '';
+  $('#ghTwinkBranch').value = ghConfig.branch || 'main';
+  $('#ghTwinkToken').value = ghConfig.token || '';
+  const modal = $('#ghModal');
+  modal.hidden = false;
+  $('#ghTwinkOwner').focus();
+}
+
+function closeGhModal() {
+  $('#ghModal').hidden = true;
+}
+
+// The roster opens the settings modal when a write/pull is refused for want of
+// config (js/github.js pushToGitHub does the same on no-pat/no-repo/bad-repo).
+function ghConfigError(result) {
+  if (result && (result.error === 'no-pat' || result.error === 'no-repo' || result.error === 'bad-repo')) openGhModal();
 }
 
 async function loadRosterOptions() {
@@ -525,6 +548,10 @@ function evidenceChip(task) {
 function renderSyncPanel() {
   const select = $('#characterSelect');
   if (!select) return;
+  // Banner repo readout, mirroring the roster's #repo-display: what the next
+  // pull/commit targets, straight from the shared config.
+  const repo = $('#repoDisplay');
+  if (repo) repo.textContent = ghConfig.owner && ghConfig.repo ? `${ghConfig.owner}/${ghConfig.repo}` : 'Not Set';
   const rows = rosterIndex?.characters ?? [];
   select.innerHTML = '<option value="">— no character bound —</option>' + rows.map((c) =>
     `<option value="${esc(String(c.id))}" ${String(c.id) === draft.ownerRosterId ? 'selected' : ''}>${esc(rosterLabel(rosterIndex, c.id))}</option>`).join('');
@@ -583,6 +610,7 @@ async function saveToRoster() {
     // The draft stays exactly as authored: a conflict or refusal never edits
     // local state. Pull latest is the recovery path for drift.
     setSyncStatus(`${result.message} Your local draft was left untouched.`, 'error');
+    ghConfigError(result);
   }
   renderSyncPanel();
 }
@@ -591,7 +619,7 @@ async function pullLatest() {
   setSyncStatus('Pulling latest plans…');
   const result = await pullPlansRegistry();
   remoteRegistry = result;
-  if (!result.ok) { setSyncStatus(result.message, 'error'); return; }
+  if (!result.ok) { setSyncStatus(result.message, 'error'); ghConfigError(result); return; }
   const count = Object.values(result.registry.plans).filter((r) => r && !r.deleted).length;
   const local = draft.ownerRosterId ? result.registry.plans[draft.ownerRosterId] : null;
   const differs = local && local.updatedAt !== draft.syncedUpdatedAt;
@@ -856,26 +884,6 @@ function importPlan(text) {
   showStep('plan');
 }
 
-// Legacy tracker import (T5.1): the tracker recorded no race, so the
-// user picks one; the build is fixed to Affliction Utility (the
-// tracker's build section). Unmapped ids are reported in the status
-// line, not dropped silently.
-async function importLegacyTracker(file) {
-  const status = $('#legacyStatus');
-  const race = $('#legacyRace')?.value || '';
-  await ensureClass('warlock'); // lazy: the tracker import needs this one file
-  const build = classData.warlock?.builds.find((b) => b.id === 'affliction-utility');
-  const result = importWow19Hordelock(await file.text(), { race, core, build });
-  if (!result.ok) { status.textContent = `Import failed: ${result.error}`; status.className = 'meta error'; return; }
-  const saved = planStore.upsert(result.plan);
-  if (!saved) { status.textContent = 'Import failed: could not save the imported plan.'; status.className = 'meta error'; return; }
-  draft = { ...saved, selections: { ...saved.selections }, checks: { ...saved.checks }, syncedUpdatedAt: null };
-  const r = result.report;
-  status.textContent = `Imported ${r.mapped} checks (${r.mappedGear.length} gear selections).${r.unmapped.length ? ` Unmapped: ${r.unmapped.map((u) => u.id).join(', ')} — complete those by hand.` : ''}${r.dropped.length ? ` Dropped (no new equivalent): ${r.dropped.join(', ')}.` : ''}${r.unmappedPicks.length ? ` Unmapped gear picks: ${r.unmappedPicks.map((p) => p.choiceId).join(', ')}.` : ''}`;
-  status.className = 'meta ok';
-  showStep('plan');
-}
-
 async function init() {
   await loadSharedData();
   $$('.steps button').forEach((b) => b.onclick = () => showStep(b.dataset.step, { focus: true }));
@@ -897,6 +905,25 @@ async function init() {
   $('#saveToRoster').onclick = saveToRoster;
   $('#pullLatest').onclick = pullLatest;
   $('#deleteFromRoster').onclick = deleteFromRoster;
+  // GitHub settings modal (roster-index shape: gear opens, Cancel/overlay/Esc
+  // close, submit saves the shared wow_gh_config store and re-renders).
+  $('#ghSettingsBtn').onclick = openGhModal;
+  $('#ghCancel').onclick = closeGhModal;
+  $('#ghModal').onclick = (e) => { if (e.target.id === 'ghModal') closeGhModal(); };
+  // About flyout: the old in-page #aboutPanel section is now a modal, opened by
+  // the header button and dismissed the same way as the settings one (Close,
+  // backdrop click, Escape).
+  $('#aboutBtn').onclick = () => {
+    $('#aboutModal').hidden = false;
+    $('#aboutClose').focus();
+  };
+  $('#aboutClose').onclick = () => { $('#aboutModal').hidden = true; };
+  $('#aboutModal').onclick = (e) => { if (e.target.id === 'aboutModal') $('#aboutModal').hidden = true; };
+  window.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape') return;
+    if (!$('#ghModal').hidden) closeGhModal();
+    else if (!$('#aboutModal').hidden) $('#aboutModal').hidden = true;
+  });
   $('#ghSettingsForm').onsubmit = (e) => {
     e.preventDefault();
     setGhConfig({
@@ -905,7 +932,8 @@ async function init() {
       branch: $('#ghTwinkBranch').value.trim() || 'main',
       token: $('#ghTwinkToken').value.trim(),
     });
-    setSyncStatus('GitHub settings saved to the shared wow_gh_config store.');
+    closeGhModal();
+    setSyncStatus('GitHub settings saved to the shared wow_gh_config store.', 'ok');
     renderSyncPanel();
   };
   await loadRosterOptions();
@@ -925,20 +953,6 @@ async function init() {
     try { await importPlan(await e.target.files[0].text()); }
     catch (err) { alert(`Import failed: ${err.message}`); }
     e.target.value = '';
-  };
-  // Populate the legacy tracker race picker: Horde races eligible for
-  // warlock, from the authoritative core + raceClasses tables.
-  const legacyRace = $('#legacyRace');
-  if (legacyRace) {
-    // raceClasses is keyed by race id.
-    legacyRace.innerHTML = '<option value="">— pick a race —</option>' + Object.entries(core.races)
-      .filter(([id, r]) => r.faction === 'horde' && (matchMaps.raceClasses?.[id] ?? []).includes('warlock'))
-      .map(([id, r]) => `<option value="${esc(id)}">${esc(r.name)}</option>`).join('');
-  }
-  $('#legacyFile').onchange = async (e) => {
-    const file = e.target.files[0];
-    e.target.value = '';
-    if (file) await importLegacyTracker(file);
   };
 }
 
