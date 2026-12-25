@@ -157,7 +157,11 @@ function emptyState(text) {
   return `<div class="text-[11px] text-slate-500 italic p-3 text-center bg-slate-900/40 rounded border border-slate-800">${escapeHtml(text)}</div>`;
 }
 
+// null/undefined/''/booleans are "absent", not zero: Number(null) is 0, which would make every
+// `=== null` guard below print a phantom value ("Item Level 0" for gear whose ilvl synced as null).
 function numberOr(value) {
+  if (typeof value !== 'number' && typeof value !== 'string') return null;
+  if (typeof value === 'string' && value.trim() === '') return null;
   const n = Number(value);
   return Number.isFinite(n) ? n : null;
 }
@@ -699,7 +703,7 @@ function namedThing(value) {
 // One gear tooltip: quality-coloured name, ilvl, slot, class/subclass, enchant strings and the
 // stat lines the equipment endpoint carries. Gem/socket lines are absent by design — this API has
 // no gem data (Phase 0), and an item with no stats renders only what it does have.
-function itemTooltipHtml(item) {
+export function itemTooltipHtml(item) {
   if (!item || typeof item !== 'object') return '';
   const name = scalarText(item.name);
   if (name === '') return '';

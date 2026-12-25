@@ -52,8 +52,13 @@ def find_chrome():
     env = os.environ.get("DOLL_CHROME")
     if env:
         return env
-    candidates = sorted(glob.glob(os.path.expanduser(
-        "~/.cache/ms-playwright/chromium_headless_shell-*/chrome-headless-shell-linux64/chrome-headless-shell")))
+    # Newer Playwright ships chrome-headless-shell-linux64/chrome-headless-shell; the 1.49
+    # layout ships chrome-linux/headless_shell. Accept both or a fresh install is invisible.
+    candidates = sorted(
+        glob.glob(os.path.expanduser(
+            "~/.cache/ms-playwright/chromium_headless_shell-*/chrome-headless-shell-linux64/chrome-headless-shell"))
+        + glob.glob(os.path.expanduser(
+            "~/.cache/ms-playwright/chromium_headless_shell-*/chrome-linux/headless_shell")))
     return candidates[-1] if candidates else None
 
 

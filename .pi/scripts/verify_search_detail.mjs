@@ -1098,9 +1098,16 @@ ok(headStatLines.every(text => tip.innerHTML.includes(text)),
 const headColor = headItem.stats[0].color;
 ok(tip.innerHTML.includes(`style="color:rgba(${headColor.r}, ${headColor.g}, ${headColor.b}, 1)"`),
   `stat colour reaches the page as a rebuilt rgba(${headColor.r}, ${headColor.g}, ${headColor.b}, 1)`);
-ok(tip.innerHTML.includes(`Item Level ${headItem.ilvl}`)
+// Live gear carries ilvl: null — the equipment payload has no item-level node, so
+// fetch.py writes null and the tooltip must omit the line rather than print "Item Level null".
+// The ilvl branch itself is pinned below against a synthetic item, not rented from live data.
+ok(headItem.ilvl === null && !tip.innerHTML.includes('Item Level')
   && tip.innerHTML.includes(headItem.itemClass.name) && tip.innerHTML.includes(headItem.itemSubclass.name),
-  'ilvl + class/subclass meta line renders');
+  'class/subclass meta line renders and a null ilvl is omitted');
+const ilvlTip = detail.itemTooltipHtml({ name: 'Fixture Helm', ilvl: 42, slot: 'Head',
+  itemClass: { name: 'Armor' }, itemSubclass: { name: 'Plate' } });
+ok(ilvlTip.includes('Item Level 42 · Head · Armor Plate'),
+  'a present ilvl renders on the meta line (Item Level 42 · Head · Armor Plate)');
 ok(!tip.innerHTML.includes('<img') && !tip.innerHTML.includes(headItem.iconUrl),
   'the tooltip carries text only: the item icon URL never reaches it as markup');
 
@@ -2316,8 +2323,11 @@ ok(t2Subs.length === 2
   && t2Subs.filter(t => t.specActive === 'true').map(t => t.subtab).join() === '1'
   && t2Subs.filter(t => t.tabindex === '0').map(t => t.subtab).join() === '1',
   `a modal opened on a character whose active spec is the SECOND group opens on that tab (${t2Subs.map(t => `${t.subtab}:${t.selected}/${t.specActive}`).join(', ')})`);
+// The fixture's specIds (253/255) do not line up with its spell names against the committed
+// tree geometry, so spell names cannot prove a panel was built — the group headings can.
 ok(subTabPanels(t2Talents).filter(p => !p.classes.includes('hidden')).map(p => p.id).join() === 'detail-subpanel-1'
-  && subPanelSlice(t2Talents, 1).includes('Rapid Fire') && subPanelSlice(t2Talents, 0).includes('Bestial Wrath'),
+  && subPanelSlice(t2Talents, 1).includes('Survival') && subPanelSlice(t2Talents, 1).includes('Active')
+  && subPanelSlice(t2Talents, 0).includes('Beast Mastery'),
   'the visible sub-panel is the active group\'s, and the inactive group is hidden rather than unbuilt');
 detail.closeDetail();
 
