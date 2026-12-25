@@ -1,11 +1,15 @@
 # Twink planner migration tasks — Gulch → wow-forever-roster
 
-> **Status (2026-12-25): Phases 0–5 complete; Phase 6 open.** This is the
+> **Status (2026-12-25): Phases 0–5 complete; Phase 6 implemented locally
+> (T6.1–T6.4 done, T6.5 deploy pending owner merge — see Phase 6 outcomes).**
+> This is the
 > maintained copy of the plan (moved here from the archived source repo by
 > T5.8); the source repo keeps a pointer banner only. Phase 5 outcomes are
 > recorded at the end of this file. T5.4 is partial (min-level grouping and
 > task filter landed; additive/`many` slots and collapsible sections were
-> reviewed and deferred — see outcomes).
+> reviewed and deferred — see outcomes). Independently revalidated 2026-12-25
+> (all gates reproduced; 31/31 live headless checks via
+> `.pi/scripts/verify_twink_live.mjs` — see the Phase 5 revalidation section).
 
 Created 2026-12-25; reviewed and corrected against `../wow-forever-roster/` on
 2026-12-25. **This is a plan only: no migration code has been implemented.**
@@ -460,21 +464,26 @@ Phase 0 is complete with this review. Next: Phase 1 (T1.1–T1.7).
 
 ### Phase 6 — Polish, docs, and deployment
 
-- [ ] **T6.1** Accessibility pass on the new pages: labels, focus order, keyboard wizard
+- [x] **T6.1** Accessibility pass on the new pages: labels, focus order, keyboard wizard
       and tabs, announced auto/evidence states, and hash-route focus behavior
       *(carried old T6.2, scoped to new pages)*.
-- [ ] **T6.2** Mobile/performance pass at the roster's ~360px support floor: tab overflow,
+- [x] **T6.2** Mobile/performance pass at the roster's ~360px support floor: tab overflow,
       gear grid, tag truncation, lazy class loading, and no planner data fetches on the
       roster index.
-- [ ] **T6.3** Update both READMEs and the extractor runbook with the new pages/data
+- [x] **T6.3** Update both READMEs and the extractor runbook with the new pages/data
       files/writers, PAT contents-only plan saves versus Actions refresh permission,
       public-plan privacy, origin-limited legacy imports, refresh/copy/validate steps,
       and deployment-pending behavior. Also add the in-app About panel with data versions,
       guide citations, evolution disclaimer, and correction link *(carried from archived
       T6.3)*. Correct stale task-doc links encountered during the move.
-- [ ] **T6.4** ✋ Scope-check print/PDF, “today's push” filtering, and PWA-lite
+- [x] **T6.4** ✋ Scope-check print/PDF, “today's push” filtering, and PWA-lite
+      — **all three explicitly deferred** (see Phase 6 outcomes): print/PDF has no
+      verified print stylesheet and the plan-step DOM is interactive; “today's
+      push” filtering duplicates the 36h stale warnings already shipped; PWA-lite
+      would cache a nightly-refreshed static site behind a service worker with
+      no cache-invalidation story. Revisit only on a concrete user request.
       *(carried from archived T6.1/T6.5)*; decide in the roster or explicitly defer them.
-- [ ] **T6.5** Deploy through the roster's normal PR process and verify after merge to
+- [~] **T6.5** Deploy through the roster's normal PR process and verify after merge to
       `main` (Pages does not deploy PRs). Verify all existing gates plus new twink gates,
       the live `twink.html` bundle, a real plan commit and subsequent Pages deployment,
       roster tag/modal links, and unchanged existing panel behavior. Do not rely only on
@@ -485,9 +494,11 @@ Phase 0 is complete with this review. Next: Phase 1 (T1.1–T1.7).
 ## 6. Definition of Done (migration v1)
 
 - The existing roster index, party, professions, stats, detail modal, search, guild
-  filters, and Battle.net sync behave as before. All pre-existing gates are green, or
-  the two environment-only doll probes have an explicit owner-approved exception; the
-  two behavioral baseline failures are resolved rather than waived.
+  filters, and Battle.net sync behave as before. All pre-existing gates are green — as
+  of the Phase 5 revalidation the two baseline doll probes pass wherever
+  chrome-headless-shell and Pillow are installed (see §0 item 7), so the former
+  environment-only exception is retired; the two behavioral baseline failures are
+  resolved rather than waived.
 - `twink.html` is actually present in the Pages bundle, with its nested JS/data and
   compiled Tailwind styles. It completes the wizard for all 9 classes using lazy-loaded
   `data/twink/` files, with no console errors or requests to source-citation hosts.
@@ -775,8 +786,17 @@ both validators green. Ready for Phase 5.
    `sparse` builds are Rogue `max-avoidance` and `avoidance-utility`
    (playstyle placeholder text, empty `focusOn` — genuine FTW source
    gaps; no text invented, no data refreshed). 44 builds have an empty
-   `focusOn` (Mocha/FTW omissions, not regressions). No two builds share
-   an identical quest+task id set, so shared-source dedupe is a non-issue.
+   `focusOn` (Mocha/FTW omissions, not regressions). Four groups of builds
+   DO share an identical quest+task id set (Priest discipline/holy
+   `max-hps`; Rogue daggers/swords `max-dps`; Shaman
+   `elemental-utility`/`mocha-elemental`; and a five-way Warlock group:
+   `affliction-max-dps`, `affliction-utility`, `destruction-max-dps`,
+   `destruction-utility`, `mocha-affliction`) — the same FTW quest route
+   reused across near-twin builds. Shared-source dedupe therefore remains
+   a possible future extraction convenience, not a non-issue; it stays
+   deferred (report-only, no data change). (Corrected in revalidation —
+   the first draft of this outcome claimed no identical id sets exist;
+   the audit tool's own output contradicts that.)
 4. **Item drift (T5.6).** `tools/extract/check-item-drift.mjs` greps all
    242 distinct gear item names against `tools/extract/raw/**/*.txt`:
    only `Greater Insignia of Alliance`/`of Horde` are absent — both are
@@ -787,3 +807,97 @@ both validators green. Ready for Phase 5.
    verified). Gates: `verify_twink.mjs` **285**, stats 211, writes 270,
    search/detail 616, `verify_sync_artifacts` OK, Python 307 OK, both
    validators green. Phase 6 next.
+
+## Phase 5 independent revalidation — 2026-12-25
+
+A second validation pass re-ran everything and then exercised the live pages
+in headless Chromium over raw CDP against a local server (no Playwright in
+the environment; the driver speaks the DevTools protocol directly and uses
+`DOM.setFileInputFiles` for the import panels):
+
+1. **Gates reproduced exactly**: `verify_twink` 285, stats 211, writes 270,
+   search/detail **616 including both doll probes** (the baseline's
+   chrome-headless-shell blocker is an install-environment issue, fixed
+   locally; the DoD exception is retired above), `verify_sync_artifacts`
+   11,571, Python **307 OK**, both validators green. The unit suite runs
+   under `python3 -m unittest discover` (no `pytest` in this environment or
+   in CI — both workflows already invoke unittest).
+2. **Live checks: 31/31.** Wizard faction→race→class→build→plan; the XP
+   actions tab; task filter (24→7 rows on `kill`); min-level quest grouping
+   headers (`Min ≤ 10` / `Min 15` / `Min 18+`); the completion celebration
+   at 73/73; ✎ rename persisted to `wow_twink_plans`; tracker import
+   (mapped/unmapped/dropped reporting, `ring1→ring2` pick resolution,
+   `race-required` refusal); Gulch import (identity, unknown check keys
+   preserved, unknown slot dropped); `schemaVersion 99` refused; deep link
+   `#build=…&race=…` renders the plan after boot and stays responsive
+   (Phase 4 freeze fix holds); both pages console-clean; the roster index
+   fetches no `data/twink/*` files — only the small `data/twink-plans.json`
+   registry (T6.2 precondition already holds).
+3. **Archive verified**: `tracker.html` sha256 matches
+   `3985545689dd5d44c83b1e832788fabeeef1b33166d1f6d7104ce3fc25f6bb53`;
+   root/`planner/` banners and the `MIGRATION-TASKS.md` pointer are in
+   place; `planner/data/classes` is byte-identical to the roster's
+   `data/twink/classes`.
+4. **Still only harness-pinned (→ T6.5)**: the export *download* (blob
+   click) and the PAT Contents-API save/pull/delete round-trip cannot run
+   secret-free or headless; they stay covered by the module-boundary tests
+   until T6.5's real plan commit against GitHub.
+5. **One outcome corrected**: the T5.5 dedupe sentence in item 3 above was
+   wrong against the tool's own output (four shared quest+task id groups
+   exist); amended where it stands.
+
+## Phase 6 outcomes — polish, docs, deployment, 2026-12-25
+
+1. **Accessibility (T6.1).** `twink.html`: skip link, `main` landmark,
+   description meta, `aria-current` on wizard steps, `aria-pressed` on cards,
+   focus moves to the new step's heading on wizard/crumb/step navigation and
+   hash routes. Plan sections are a real tablist/tab/tabpanel with roving
+   tabindex, Arrow/Home/End activation, and focus restored after the
+   re-render; progress is a `progressbar`; evidence/warning lines are
+   `aria-live="polite"`; `:focus-visible` ring and `prefers-reduced-motion`
+   in `css/twink.css`. The roster tag/modal surfaces were already escaped
+   and labelled; no index changes were needed.
+2. **Mobile/performance (T6.2).** `css/twink.css` `@media (max-width: 640px)`:
+   single-column gear rows, smaller card minimum, horizontally scrollable
+   (not clipped) step/tab rows, full-width sync inputs. The roster card tag
+   truncates at 220px via inline style (no Tailwind regeneration). Class
+   files are now **lazy**: boot fetches only core/consumables/match-maps/
+   item-identity; a class file loads when its class step (race-eligible
+   classes only, deduped in-flight) or a deep link/legacy import needs it,
+   with an explicit "Loading class data…" state. The roster index still
+   fetches only `data/twink-plans.json`.
+3. **Docs (T6.3).** Roster README: two-page intro, twink planner section
+   (binding/evidence, persistence, public-note privacy, legacy imports,
+   refresh), PAT section (plan saves are Contents-only, `main`-only, no
+   Actions permission), verification list incl. twink gates, and stale
+   links fixed (`docs/tasks/armory-tasks.md`, `tasks/refactor-design.md`).
+   Source repo: `tools/extract/README.md` gained the roster copy/validate
+   runbook (runtime JSON only, `match-maps.json` is roster-authored,
+   `warlock.json` byte-compare, `items.json` never copied) and the README
+   banner points at it. In-app About panel renders data versions and
+   citations from `core.sources`, plus the evolution disclaimer and a
+   correction link.
+4. **Scope-check (T6.4).** Print/PDF, “today's push” filtering, and
+   PWA-lite all **deferred explicitly** (see the T6.4 entry): no verified
+   print stylesheet for the interactive plan DOM; freshness filtering
+   duplicates the shipped 36h stale warnings; a service worker would
+   cache nightly-refreshed data with no invalidation story.
+5. **Deploy (T6.5, partial).** The local Phase 0–5 history was rebased onto
+   `origin/main` (which had gained a real planner plan commit,
+   `7755882`, plus sync commits); the only conflict was the registry,
+   resolved by keeping the live plan. Phase 6 gates reproduced after the
+   rebase and the live harness passes 37/37. The real PAT plan-commit
+   round-trip is already proven on `main` by `7755882` (a planner save
+   deployed via a normal push). Remaining: owner opens/merges the PR from
+   the pushed Phase 6 branch and spot-checks the live `twink.html`
+   bundle — no `gh`/token is available in this environment to create the
+   PR programmatically, and pushing straight to `main` would bypass the
+   PR process T6.5 requires.
+
+Post-Phase-6 gates: `verify_twink.mjs` **301**, stats **211**, writes
+**270**, search/detail **616**, `verify_sync_artifacts` **11,842**,
+Python **307 OK**, both twink validators green, live
+`.pi/scripts/verify_twink_live.mjs` **37/37** (fresh Chrome profile).
+The live harness is now committed and was updated for lazy boot (no
+class fetches before the class step, race-eligible-only loads) plus
+tablist/progressbar/ArrowRight checks.

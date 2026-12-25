@@ -4,23 +4,27 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Twink Planner — WoW Forever Roster</title>
+<meta name="description" content="Level-19 PvP twink builds for WoW: Forever, bound to roster characters with evidence-backed auto-satisfaction.">
+<meta name="theme-color" content="#0f172a">
 <link rel="stylesheet" href="css/twink.css">
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to planner</a>
 <header class="topbar">
   <div>
     <h1>Twink Planner</h1>
     <p class="meta">Level 19 PvP builds · drafts autosave in this browser; Save to roster publishes the plan to data/twink-plans.json</p>
   </div>
-  <nav>
+  <nav aria-label="Page">
     <a href="index.html">← Roster</a>
+    <a href="#aboutPanel">About</a>
     <button id="exportPlan" type="button">Export plan</button>
     <button id="importPlan" type="button">Import plan</button>
     <input id="importFile" type="file" accept=".json,application/json" hidden>
   </nav>
 </header>
 
-<main>
+<main id="main">
   <section id="savedPlans" aria-label="Saved plans"></section>
 
   <section id="syncPanel" class="panel sync-panel" aria-label="Roster sync">
@@ -70,7 +74,15 @@
   <section class="step" id="step-build" hidden></section>
   <section class="step" id="step-plan" hidden></section>
 
-  <p id="dataMeta" class="meta"></p>
+  <section id="aboutPanel" class="panel" aria-label="About the twink planner">
+    <h2>About this planner</h2>
+    <div id="aboutBody"><p class="meta">Loading data versions…</p></div>
+    <h3>Evolution disclaimer</h3>
+    <p class="meta">WoW: Forever is a living server: guides describe the patch they were written for, and XP rules, quest rewards, availability and item values change between patches. Treat every build here as a starting point to verify in-game — especially XP-risk actions and never-pass-19 rules — not as a guarantee for the current patch. Saved plans keep the planner-data version they were made with, so a refresh never silently rewrites your progress.</p>
+    <p class="meta">Spotted something wrong? <a href="https://github.com/combatwombat16/wow-forever-roster/issues">Report a correction on GitHub</a> — include the class, build and source guide where you found the discrepancy.</p>
+  </section>
+
+  <p id="dataMeta" class="meta" role="status"></p>
   <p class="meta">Data snapshot <span id="footerVersion">…</span> · Source: Gulch planner (data/twink).</p>
 </main>
 

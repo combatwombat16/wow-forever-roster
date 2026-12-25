@@ -3,8 +3,10 @@
 // Steps: faction → race → class → build → plan. All derivation goes through
 // the canonical plan view (plan-view.js) over the ported pure modules
 // (choices.js, xp.js); all persistence goes through the local plan store
-// (store.js, key `wow_twink_plans`). Nothing here fetches outside the
-// site's own data/twink/ files — GitHub sync is Phase 2.
+// (store.js, key `wow_twink_plans`) plus the shared registry
+// (plans-repo.js). Shared planner files load at boot; class files load
+// lazily per race/class (T6.2). Nothing here fetches outside the site's
+// own data/twink/ files and the GitHub Contents API for plan saves.
 
 import { buildPlanView, planProgress, planTitle } from './plan-view.js';
 import { filterTasks, groupByMinLevel, planComplete, xpRollup } from './progress.js';
@@ -34,7 +36,8 @@ let core = null;
 let consumables = null;
 let matchMaps = null;
 let itemIdentity = null;
-let classData = {};
+let classData = {}; // classId -> loaded class file (lazy, see ensureClass)
+const classLoads = new Map(); // classId -> in-flight promise (dedupes, evicted on failure)
 let evidenceBundle = null; // last built bundle for the bound character
 let evidenceMatch = null; // last matchPlan result for the current view
 let evidencePending = false;
@@ -59,18 +62,55 @@ const $ = (sel, el = document) => el.querySelector(sel);
 const $$ = (sel, el = document) => [...el.querySelectorAll(sel)];
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
-async function loadData() {
+// Shared files only at boot (T6.2): the nine class files are ~2.4 MB in
+// total, so fetching all of them on every visit — including a first visit
+// that only picks a faction — was the planner's biggest cost. A class file
+// loads when the wizard reaches its class step (only the race-eligible
+// classes, typically 2–4) or a deep link names it, and is memoised.
+async function loadSharedData() {
   core = await (await fetch('data/twink/core.json')).json();
   consumables = await (await fetch('data/twink/consumables.json')).json();
   matchMaps = await (await fetch('data/twink/match-maps.json')).json();
   try { itemIdentity = await (await fetch('data/twink/item-identity.json')).json(); }
   catch { itemIdentity = null; console.error('failed to load item-identity'); }
-  for (const cls of CLASS_FILES) {
-    try { classData[cls] = await (await fetch(`data/twink/classes/${cls}.json`)).json(); }
-    catch { console.error('failed to load class', cls); }
-  }
-  $('#dataMeta').textContent = `Data snapshot ${core.version} · ${Object.keys(classData).length}/9 classes loaded`;
+  $('#dataMeta').textContent = `Data snapshot ${core.version} · class files load on demand`;
   $('#footerVersion').textContent = core.version;
+  renderAbout();
+}
+
+async function ensureClass(cls) {
+  if (classData[cls] || !CLASS_FILES.includes(cls)) return classData[cls] ?? null;
+  if (!classLoads.has(cls)) {
+    classLoads.set(cls, fetch(`data/twink/classes/${cls}.json`)
+      .then(async (res) => { if (!res.ok) throw new Error(`HTTP ${res.status}`); return res.json(); })
+      .then((doc) => { classLoads.delete(cls); classData[cls] = doc; return doc; })
+      .catch((err) => { classLoads.delete(cls); console.error('failed to load class', cls, err.message); return null; }));
+  }
+  return classLoads.get(cls);
+}
+
+// About panel (T6.3): versions and citations come from the loaded data
+// themselves (core.sources), never from a second hand-maintained copy.
+function renderAbout() {
+  const box = $('#aboutBody');
+  if (!box || !core) return;
+  const ftw = core.sources?.ftw ?? {};
+  const mocha = core.sources?.mocha ?? {};
+  box.innerHTML = `
+    <p>Level-19 PvP builds for WoW: Forever, ported from the Gulch planner and bound to roster characters. Manual checks autosave locally; <strong>Save to roster</strong> publishes a single public record to <code>data/twink-plans.json</code>.</p>
+    <dl class="plan-facts">
+      <div class="fact">Planner data <strong>${esc(core.version)}</strong></div>
+      <div class="fact">match-maps <strong>v${esc(matchMaps?.version ?? '?')}</strong></div>
+      <div class="fact">Item identity <strong>${itemIdentity ? `v${esc(itemIdentity.version)} (${esc(itemIdentity.coverage?.mapped ?? '?')} mapped)` : 'unavailable'}</strong></div>
+      <div class="fact">Classes <strong>${Object.keys(classData).length}/9 loaded (on demand)</strong></div>
+    </dl>
+    <h3>Sources</h3>
+    <ul>
+      <li><strong>${esc(ftw.name ?? 'ForeverTwinking')}</strong> — per-class level-19 gear guides at <code>${esc(ftw.pattern ?? '')}</code> (updated ${esc(ftw.updated ?? 'see guide')}).</li>
+      <li><strong>${esc(mocha.name ?? "Mocha's guide")}</strong> — ${mocha.url ? `<a href="${esc(mocha.url)}" rel="noopener noreferrer">XPOff thread</a>` : 'XPOff thread'} (patch ${esc(mocha.patch ?? '?')}, updated ${esc(mocha.updated ?? '?')}).</li>
+      <li>Item-page provenance for mapped item ids: <code>forevertwinking.com/items/&lt;id&gt;</code>.</li>
+    </ul>
+    <p class="meta">Source disagreements are kept visible in each plan (source notes, alternate requirements, maps-to links) rather than merged away. A/H variants are never combined.</p>`;
 }
 
 function getBuild() {
@@ -114,10 +154,10 @@ function mutate(fn) {
 
 function chooseAndAdvance(mutator, next) {
   mutate(mutator);
-  if (next) showStep(next);
+  if (next) showStep(next, { focus: true });
 }
 
-function showStep(name) {
+function showStep(name, opts = {}) {
   if (name === 'race' && !draft.faction) name = 'faction';
   if (name === 'class' && !draft.race) name = draft.faction ? 'race' : 'faction';
   if (name === 'build' && !draft.classId) name = draft.race ? 'class' : (draft.faction ? 'race' : 'faction');
@@ -125,10 +165,20 @@ function showStep(name) {
   step = name;
   for (const s of STEPS) $('#step-' + s).hidden = s !== name;
   $$('.steps button').forEach((b) => {
-    b.classList.toggle('active', b.dataset.step === name);
+    const isCurrent = b.dataset.step === name;
+    b.classList.toggle('active', isCurrent);
     b.classList.toggle('done', STEPS.indexOf(b.dataset.step) < STEPS.indexOf(name));
+    if (isCurrent) b.setAttribute('aria-current', 'step'); else b.removeAttribute('aria-current');
   });
   render();
+  // Keyboard wizard (T6.1): on user-initiated navigation, move focus to
+  // the new step's heading so screen-reader and keyboard users land on
+  // the content, not on a hidden step. Boot renders without stealing
+  // focus; hash routes pass focus:true.
+  if (opts.focus) {
+    const heading = $(`#step-${name} h2`);
+    if (heading) { heading.setAttribute('tabindex', '-1'); heading.focus({ preventScroll: true }); }
+  }
 }
 
 function render() {
@@ -191,12 +241,12 @@ function renderCrumbs() {
   if (build) push(build.name, 'build');
   if (!parts.length) push('Start: pick a faction', 'faction');
   el.innerHTML = parts.join(' ');
-  $$('[data-crumb]', el).forEach((b) => b.onclick = () => showStep(b.dataset.crumb));
+  $$('[data-crumb]', el).forEach((b) => b.onclick = () => showStep(b.dataset.crumb, { focus: true }));
 }
 
 function cardButtons(items, currentKey, onPick) {
   return `<div class="cards">` + items.map((item) => `
-    <button type="button" class="card ${item.key === currentKey ? 'active' : ''}" data-key="${esc(item.key)}">
+    <button type="button" class="card ${item.key === currentKey ? 'active' : ''}" data-key="${esc(item.key)}" aria-pressed="${item.key === currentKey}">
       <h3>${esc(item.title)}</h3>${item.sub ? `<p>${esc(item.sub)}</p>` : ''}
     </button>`).join('') + `</div>`;
 }
@@ -234,17 +284,33 @@ function renderClass() {
   const el = $('#step-class');
   const eligible = matchMaps.raceClasses[draft.race] ?? [];
   el.innerHTML = `<h2>3 · Class — ${esc(core.races[draft.race].name)}</h2>` + cardButtons(
-    eligible.map((cls) => ({ key: cls, title: classData[cls]?.name ?? cls, sub: classData[cls]?.builds.length ? `${classData[cls].builds.length} builds` : '' })),
+    eligible.map((cls) => ({ key: cls, title: classData[cls]?.name ?? cls, sub: classData[cls]?.builds.length ? `${classData[cls].builds.length} builds` : 'loading…' })),
     draft.classId,
   );
   wireCards(el, (key) => chooseAndAdvance((d) => {
     if (d.classId !== key) { d.buildId = null; d.selections = {}; d.checks = {}; }
     d.classId = key;
   }, 'build'));
+  // Lazy (T6.2): only the race-eligible class files, then re-paint the
+  // build counts once they land — if the user has not moved on.
+  const missing = eligible.filter((cls) => !classData[cls]);
+  if (missing.length) {
+    Promise.all(missing.map((cls) => ensureClass(cls))).then(() => {
+      if (step === 'class' && draft.race) renderClass();
+    });
+  }
 }
 
 function renderBuild() {
   const el = $('#step-build');
+  if (!classData[draft.classId]) {
+    // Deep links and step clicks can reach the build step before this
+    // class file has landed; say so and retry rather than rendering an
+    // empty grid that looks like a build with no builds.
+    el.innerHTML = `<h2>4 · Build — ${esc(draft.classId)}</h2><p class="meta" role="status">Loading class data…</p>`;
+    ensureClass(draft.classId).then(() => { if (step === 'build' && draft.classId) renderBuild(); });
+    return;
+  }
   el.innerHTML = `<h2>4 · Build — ${esc(classData[draft.classId]?.name ?? draft.classId)}</h2>` + cardButtons(
     (classData[draft.classId]?.builds ?? []).map((b) => ({
       key: b.id,
@@ -313,7 +379,7 @@ function applyIdentityToDraft(next) {
 // character, open a build, or set a plan tab. Malformed parameters warn
 // and leave the current state alone; an unknown character id binds
 // nothing (the authoritative roster is the only source of truth).
-function applyHashRoute() {
+async function applyHashRoute() {
   if (!core) return;
   const route = parseTwinkHash(location.hash);
   if (route.problems.length) {
@@ -336,6 +402,10 @@ function applyHashRoute() {
     }
   }
   if (route.build) {
+    // Lazy class loading: a deep link names a class that may not be
+    // fetched yet. Wait for it (failures fall through to the unknown-
+    // build warning below, not a hang).
+    await ensureClass(route.build.classId);
     const build = classData[route.build.classId]?.builds.find((b) => b.id === route.build.buildId);
     if (!build) {
       setSyncStatus(`Unknown build “${route.build.classId}/${route.build.buildId}” — not in the loaded planner data.`, 'error');
@@ -343,12 +413,12 @@ function applyHashRoute() {
       if (route.tab && PLAN_TABS.some((t) => t.id === route.tab)) planTab = route.tab;
       applyIdentityToDraft({ faction: core.races[route.race].faction, race: route.race, classId: route.build.classId, buildId: route.build.buildId });
       autosave();
-      showStep('plan');
+      showStep('plan', { focus: true });
     } else if (draft.faction && draft.race && draft.classId === route.build.classId) {
       if (route.tab && PLAN_TABS.some((t) => t.id === route.tab)) planTab = route.tab;
       applyIdentityToDraft({ buildId: route.build.buildId });
       autosave();
-      showStep('plan');
+      showStep('plan', { focus: true });
     } else {
       setSyncStatus('Build link needs a race (and faction) to open the plan — pick them in steps 1–3.', 'error');
     }
@@ -637,7 +707,7 @@ function renderPlan() {
         ${tasksOfKind(view, 'prep').map((p) => checkRow(p, `<strong>${esc(p.title)}</strong> — ${esc(p.detail)}`, riskNote(p))).join('')}
       </div></div>
       <div class="panel"><h3>Notes</h3>
-        <textarea id="planNotes" rows="5" placeholder="Build-specific notes…">${esc(draft.notes)}</textarea>
+        <textarea id="planNotes" rows="5" placeholder="Build-specific notes…" aria-label="Plan notes">${esc(draft.notes)}</textarea>
         <p class="meta">Progress autosaves locally.</p>
       </div>`,
   };
@@ -666,18 +736,33 @@ function renderPlan() {
       ${evidenceMatch?.available ? `<span class="fact">Evidence <strong>auto ${evidenceMatch.progress.auto.done} · combined ${evidenceMatch.progress.combined.done}/${evidenceMatch.progress.combined.total}</strong></span>
       <span class="fact">Gear equipped <strong>${evidenceMatch.progress.gear.equippedSlots}/${evidenceMatch.progress.gear.totalSlots}</strong></span>` : ''}
     </div>
-    <div class="progress"><div style="width:${pct.pct}%"></div></div>
+    <div class="progress" role="progressbar" aria-label="Plan progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${pct.pct}"><div style="width:${pct.pct}%"></div></div>
     ${planComplete(view, draft.checks) ? '<p class="celebration" role="status">🎉 Plan complete — every task is checked. See you in the Gulch!</p>' : ''}
     <label class="filter-row">Filter tasks <input id="taskFilter" type="search" value="${esc(taskFilter)}" placeholder="text, kind, risk…" aria-label="Filter tasks"></label>
-    ${draft.ownerRosterId ? `<p class="meta">Evidence: ${evidencePending ? 'loading synced detail…' : evidenceMatch?.available ? `character ${esc(evidenceMatch.bundle.rosterId)}${evidenceMatch.bundle.level != null ? ` · Lv ${evidenceMatch.bundle.level}` : ''} · ${evidenceMatch.bundle.fresh === false ? 'stale (>36h)' : evidenceMatch.bundle.fetchedAt ? `synced ${esc(evidenceMatch.bundle.fetchedAt)}` : 'synced'} <button type="button" id="refreshEvidence">Refresh evidence</button>` : evidenceMatch ? `unavailable (${esc(evidenceMatch.reason)}) <button type="button" id="refreshEvidence">Retry evidence</button>` : 'loading…'}</p>` : '<p class="meta">Bind a character (sync panel) to see evidence matching against synced Battle.net data.</p>'}
-    ${evidenceMatch?.warnings?.length ? `<p class="meta">${evidenceMatch.warnings.map((w) => esc(w.message)).join(' ')}</p>` : ''}
-    <div class="plan-tabs">
-      ${PLAN_TABS.map((t) => `<button type="button" data-tab="${t.id}" class="${t.id === planTab ? 'active' : ''}">${esc(t.label)}${tabCount(t.id)}</button>`).join('')}
+    <p class="meta" aria-live="polite">${draft.ownerRosterId ? `Evidence: ${evidencePending ? 'loading synced detail…' : evidenceMatch?.available ? `character ${esc(evidenceMatch.bundle.rosterId)}${evidenceMatch.bundle.level != null ? ` · Lv ${evidenceMatch.bundle.level}` : ''} · ${evidenceMatch.bundle.fresh === false ? 'stale (>36h)' : evidenceMatch.bundle.fetchedAt ? `synced ${esc(evidenceMatch.bundle.fetchedAt)}` : 'synced'} <button type="button" id="refreshEvidence">Refresh evidence</button>` : evidenceMatch ? `unavailable (${esc(evidenceMatch.reason)}) <button type="button" id="refreshEvidence">Retry evidence</button>` : 'loading…'}` : 'Bind a character (sync panel) to see evidence matching against synced Battle.net data.'}</p>
+    ${evidenceMatch?.warnings?.length ? `<p class="meta" aria-live="polite">${evidenceMatch.warnings.map((w) => esc(w.message)).join(' ')}</p>` : ''}
+    <div class="plan-tabs" role="tablist" aria-label="Plan sections">
+      ${PLAN_TABS.map((t) => `<button type="button" role="tab" id="tab-${t.id}" data-tab="${t.id}" aria-selected="${t.id === planTab}" aria-controls="plan-panel" tabindex="${t.id === planTab ? '0' : '-1'}" class="${t.id === planTab ? 'active' : ''}">${esc(t.label)}${tabCount(t.id)}</button>`).join('')}
     </div>
-    ${panels[planTab] ?? panels.overview}`;
+    <div role="tabpanel" id="plan-panel" aria-labelledby="tab-${planTab}" tabindex="0">
+    ${panels[planTab] ?? panels.overview}
+    </div>`;
 
   $('#refreshEvidence', el)?.addEventListener('click', () => refreshEvidence(true));
-  $$('[data-tab]', el).forEach((b) => b.onclick = () => { planTab = b.dataset.tab; renderPlan(); });
+  $$('[data-tab]', el).forEach((b) => {
+    b.onclick = () => { planTab = b.dataset.tab; renderPlan(); refocusTab(b.dataset.tab); };
+    // Roving-tabindex keyboard model: arrows/Home/End move between tabs
+    // and activate on focus (Automatic Activation), per ARIA tabs.
+    b.onkeydown = (e) => {
+      const idx = PLAN_TABS.findIndex((t) => t.id === b.dataset.tab);
+      let next = null;
+      if (e.key === 'ArrowRight') next = PLAN_TABS[(idx + 1) % PLAN_TABS.length];
+      else if (e.key === 'ArrowLeft') next = PLAN_TABS[(idx - 1 + PLAN_TABS.length) % PLAN_TABS.length];
+      else if (e.key === 'Home') next = PLAN_TABS[0];
+      else if (e.key === 'End') next = PLAN_TABS[PLAN_TABS.length - 1];
+      if (next) { e.preventDefault(); planTab = next.id; renderPlan(); refocusTab(next.id); }
+    };
+  });
   $$('[data-slot]', el).forEach((select) => {
     select.onchange = () => mutate((d) => { d.selections[select.dataset.slot] = select.value; });
   });
@@ -692,6 +777,13 @@ function renderPlan() {
   wireChecks(el);
   const notes = $('#planNotes');
   if (notes) notes.onchange = () => { draft.notes = notes.value; autosave(); };
+}
+
+// renderPlan replaces the tab row's DOM, so a tab switch would drop
+// focus to <body>; put it back on the newly rendered tab button.
+function refocusTab(tabId) {
+  const btn = $(`#tab-${tabId}`);
+  if (btn) btn.focus({ preventScroll: true });
 }
 
 function exportPlan() {
@@ -727,6 +819,7 @@ function importPlan(text) {
 async function importLegacyTracker(file) {
   const status = $('#legacyStatus');
   const race = $('#legacyRace')?.value || '';
+  await ensureClass('warlock'); // lazy: the tracker import needs this one file
   const build = classData.warlock?.builds.find((b) => b.id === 'affliction-utility');
   const result = importWow19Hordelock(await file.text(), { race, core, build });
   if (!result.ok) { status.textContent = `Import failed: ${result.error}`; status.className = 'meta error'; return; }
@@ -740,8 +833,8 @@ async function importLegacyTracker(file) {
 }
 
 async function init() {
-  await loadData();
-  $$('.steps button').forEach((b) => b.onclick = () => showStep(b.dataset.step));
+  await loadSharedData();
+  $$('.steps button').forEach((b) => b.onclick = () => showStep(b.dataset.step, { focus: true }));
   $('#characterSelect').onchange = (e) => {
     draft.ownerRosterId = e.target.value || null;
     draft.syncedUpdatedAt = null;
@@ -776,8 +869,9 @@ async function init() {
   showStep('faction');
   // Hash routes (T4.3): #char= binds, #build= opens a build, &tab=
   // selects a plan tab. Re-applied on hashchange so back/forward
-  // re-enters a previous route instead of reloading.
-  applyHashRoute();
+  // re-enters a previous route instead of reloading. Async: a build
+  // route first lazily loads its class file.
+  await applyHashRoute();
   window.addEventListener('hashchange', applyHashRoute);
   $('#exportPlan').onclick = exportPlan;
   $('#importPlan').onclick = () => $('#importFile').click();

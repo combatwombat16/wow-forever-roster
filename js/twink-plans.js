@@ -186,7 +186,11 @@ export function twinkPlanTagHtml(loaded, id, opts = {}) {
   const title = warnings.length
     ? warnings.map((w) => w.message).join(' ')
     : `Twink plan: ${twinkBuildLabel(record)} — open in the planner`;
-  return `<a href="${escapeHtml(href)}" data-twink-plan="${escapeHtml(String(id))}" title="${escapeHtml(title)}" class="text-[10px] font-bold px-1 py-0.5 rounded border text-amber-300 border-amber-500/40 bg-amber-500/20 hover:brightness-125">${escapeHtml(display)}</a>`;
+  // Inline max-width/ellipsis (T6.2): a long build name must truncate
+  // on a ~360px card instead of wrapping into the micro-action row.
+  // Inline, not a new Tailwind arbitrary class, so no tailwind.css
+  // regeneration is needed for this markup.
+  return `<a href="${escapeHtml(href)}" data-twink-plan="${escapeHtml(String(id))}" title="${escapeHtml(title)}" style="max-width:220px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap" class="text-[10px] font-bold px-1 py-0.5 rounded border text-amber-300 border-amber-500/40 bg-amber-500/20 hover:brightness-125">${escapeHtml(display)}</a>`;
 }
 
 // Searchable text for one plan record: build name, build-id slug, class

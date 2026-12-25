@@ -363,7 +363,7 @@ const loaderSrc = readText('js/twink-plans.js');
 ok(!loaderSrc.includes('localStorage.setItem') && !loaderSrc.includes('api.github.com'), 'read-only loader writes no storage and calls no GitHub API');
 twinkPlansLoader.resetTwinkPlansCache();
 const loadedPlans = await twinkPlansLoader.loadTwinkPlans();
-ok(loadedPlans.ok && twinkPlansLoader.twinkPlanEntries(loadedPlans).length === 0, 'loader reads the committed empty registry');
+ok(loadedPlans.ok && twinkPlansLoader.twinkPlanEntries(loadedPlans).every(({ record }) => record && typeof record.title === 'string'), 'loader reads the committed registry (non-deleted entries are well-formed plans)');
 const twinkHtml = readText('twink.html');
 for (const needle of ['id="syncPanel"', 'id="characterSelect"', 'id="saveToRoster"', 'id="pullLatest"', 'id="deleteFromRoster"', 'id="ghSettingsForm"', 'public']) {
   ok(twinkHtml.includes(needle), `twink.html carries ${needle}`);
@@ -728,6 +728,35 @@ ok(mainSrc.includes("id: 'xp', label: 'XP actions'") && mainSrc.includes('xpRoll
 ok(mainSrc.includes('data-rename') && mainSrc.includes("prompt('Plan title"), 'saved plans can be renamed');
 ok(mainSrc.includes('id="taskFilter"') && mainSrc.includes('groupByMinLevel(tasksOfKind'), 'task filter input and min-level quest grouping are rendered');
 ok(mainSrc.includes("title: draft.title") && mainSrc.includes('title: \'\''), 'draft title is autosaved and reset with the draft');
+
+// -------------------------------------------------- 15. Phase 6: a11y, mobile/lazy, About
+console.log('\n[15] Phase 6 — accessibility, lazy class loading, About panel');
+{
+  const html = readText('twink.html');
+  ok(html.includes('class="skip-link" href="#main"') && html.includes('<main id="main">'), 'skip link targets the planner main landmark');
+  ok(html.includes('id="aboutPanel"') && html.includes('Evolution disclaimer') && html.includes('github.com/combatwombat16/wow-forever-roster/issues'), 'About panel carries the evolution disclaimer and a correction link');
+  ok(html.includes('meta name="description"'), 'twink.html carries a description meta');
+  const twinkCss = readText('css/twink.css');
+  ok(twinkCss.includes(':focus-visible') && twinkCss.includes('@media (max-width: 640px)') && twinkCss.includes('.gear-row { grid-template-columns: 1fr;'), 'twink.css has a visible focus ring and a 360px-floor layout (single-column gear rows, scrollable tabs)');
+  ok(twinkCss.includes('prefers-reduced-motion'), 'twink.css honours prefers-reduced-motion');
+  ok(mainSrc.includes('role="tablist"') && mainSrc.includes('role="tab"') && mainSrc.includes('aria-selected') && mainSrc.includes('aria-controls="plan-panel"') && mainSrc.includes('role="tabpanel"'), 'plan sections are a proper tablist/tab/tabpanel');
+  ok(mainSrc.includes("e.key === 'ArrowRight'") && mainSrc.includes("e.key === 'ArrowLeft'") && mainSrc.includes("e.key === 'Home'") && mainSrc.includes("e.key === 'End'"), 'plan tabs support Arrow/Home/End keyboard navigation');
+  ok(mainSrc.includes('refocusTab') && mainSrc.includes('opts.focus') && mainSrc.includes("heading.setAttribute('tabindex', '-1')"), 'tab switches restore focus and step navigation focuses the new heading');
+  ok(mainSrc.includes("b.setAttribute('aria-current', 'step')") && mainSrc.includes('aria-pressed="'), 'wizard steps expose aria-current and cards expose aria-pressed');
+  ok(mainSrc.includes('role="progressbar"') && mainSrc.includes('aria-valuenow') && mainSrc.includes('aria-live="polite"'), 'progress bar and evidence/warning lines announce state');
+  // Lazy class loading (T6.2): boot fetches shared files only; class
+  // files load on demand through ensureClass with inflight dedupe.
+  const bootBlock = mainSrc.slice(mainSrc.indexOf('async function loadSharedData'), mainSrc.indexOf('async function ensureClass'));
+  ok(!bootBlock.includes('CLASS_FILES') && !bootBlock.includes('data/twink/classes/'), 'boot loads shared files only — no eager all-class fetch');
+  ok(mainSrc.includes('async function ensureClass') && mainSrc.includes('const classLoads = new Map()') && mainSrc.includes('await ensureClass(route.build.classId)'), 'class files load lazily via a deduped ensureClass, including from hash routes');
+  ok(mainSrc.includes("await ensureClass('warlock')") && mainSrc.includes('Loading class data…'), 'legacy import and build step handle an unloaded class file explicitly');
+  ok(mainSrc.includes('function renderAbout') && mainSrc.includes('core.sources') && mainSrc.includes("$('#aboutBody')"), 'About panel renders versions/citations from core.sources');
+  // Index stays free of heavy planner fetches: plan-data (the modal's
+  // lazy loader) is imported by detail.js only, never by main.js.
+  ok(!readText('js/main.js').includes('plan-data') && !readText('js/roster.js').includes('data/twink/'), 'roster index boot does not import the lazy planner-data loader or fetch planner files');
+  const tagHtml = TP.twinkPlanTagHtml(fixtureLoaded, '111', {});
+  ok(tagHtml.includes('max-width:220px') && tagHtml.includes('text-overflow:ellipsis'), 'roster card tag truncates on narrow cards (T6.2)');
+}
 
 console.log(`\n${passes} passed, ${fails} failed`);
 if (fails) process.exit(1);
