@@ -1,0 +1,83 @@
+name: Verify (offline gates)
+
+# Secret-free PR/push gate for the whole repo (migration T0.7). Runs every offline
+# harness that needs no Blizzard credential and no network beyond fetching the
+# toolchains themselves: the Python unit tests, the artifact gate, and the three
+# JS harnesses. It deliberately does NOT run tools/bnet sync and never touches
+# BLIZZARD_CLIENT_ID/SECRET — that credential lives only in sync-bnet.yml, which
+# keeps its schedule + manual-dispatch triggers and gains none here.
+#
+# pages.yml deploys on push to main without waiting for this workflow, so a red
+# run here is a signal to revert/fix, not a deploy blocker; the gates that must
+# block a publish are the ones sync-bnet.yml itself runs before its commit.
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+# Least privilege: these jobs only read the checkout. Nothing here writes.
+permissions:
+  contents: read
+
+concurrency:
+  group: verify-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      # Same entry points sync-bnet.yml runs before any credential-bearing step:
+      # the security helpers and artifact schemas, proven offline first.
+      - name: Unit tests
+        run: python3 -m unittest discover -s tools -p "test_*"
+
+      - name: Verify sync artifacts
+        run: python3 .pi/scripts/verify_sync_artifacts.py
+
+  js:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Set up Python (doll-probe harness)
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      # verify_search_detail.mjs shells out to probe_doll_art.py, which needs
+      # Pillow and a chrome-headless-shell binary. Both are test-only tooling,
+      # fetched into the runner cache — never committed, never a runtime dep.
+      # The Playwright pin matches the layout probe_doll_art.py's find_chrome()
+      # accepts (chrome-linux/headless_shell).
+      - name: Install doll-probe dependencies
+        run: |
+          python3 -m pip install --quiet pillow
+          npx --yes playwright@1.49.1 install --with-deps chromium-headless-shell
+
+      - name: Verify stats
+        run: node .pi/scripts/verify_stats.mjs
+
+      - name: Verify writes
+        run: node .pi/scripts/verify_writes.mjs
+
+      - name: Verify search and detail
+        run: node .pi/scripts/verify_search_detail.mjs
