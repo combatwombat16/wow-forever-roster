@@ -1,7 +1,11 @@
 # Twink planner migration tasks — Gulch → wow-forever-roster
 
-> **Status (2026-12-25): Phases 0–5 complete; Phase 6 implemented locally
-> (T6.1–T6.4 done, T6.5 deploy pending owner merge — see Phase 6 outcomes).**
+> **Status (2026-12-26): Phases 0–5 complete; Phase 6 implemented locally and
+> independently validated (T6.1–T6.4 confirmed against the code and all gates
+> reproduced; T6.5 deploy still pending owner merge). Two post-Phase-6 tweaks
+> landed: the roster-header planner entry button and character-bound step
+> autofill — see "Phase 6 validation and post-Phase-6 tweaks" at the end of
+> this file.**
 > This is the
 > maintained copy of the plan (moved here from the archived source repo by
 > T5.8); the source repo keeps a pointer banner only. Phase 5 outcomes are
@@ -901,3 +905,66 @@ Python **307 OK**, both twink validators green, live
 The live harness is now committed and was updated for lazy boot (no
 class fetches before the class step, race-eligible-only loads) plus
 tablist/progressbar/ArrowRight checks.
+
+## Phase 6 validation and post-Phase-6 tweaks — 2026-12-26
+
+### Validation of the Phase 6 claims (all reproduced)
+
+- **Gates.** Every Phase 6 outcome number reproduced exactly at HEAD
+  (`807f6ca`, branch `phase-6-polish`): `verify_twink.mjs` 301, stats 211,
+  writes 270, search/detail 616, `verify_sync_artifacts` 11,842, Python 307
+  OK, both twink validators green, live harness 37/37 on a fresh Chrome
+  profile.
+- **T6.1 (a11y)** spot-checked in the code: skip link + `<main>` landmark and
+  description meta in `twink.html`; real tablist/tab/tabpanel with roving
+  tabindex and Arrow/Home/End activation, `aria-current`/`aria-pressed`,
+  heading focus on step navigation, `role="progressbar"`, `aria-live` status
+  lines in `js/twink/main.js`; `:focus-visible` + `prefers-reduced-motion` in
+  `css/twink.css`.
+- **T6.2 (mobile/lazy)** spot-checked: `@media (max-width: 640px)` block in
+  `css/twink.css`; boot fetches only `core`/`consumables`/`match-maps`/
+  `item-identity`, class files load via the deduped `ensureClass` (race-
+  eligible classes or explicit deep-link/import need), "Loading class data…"
+  state present; the roster index still fetches only `data/twink-plans.json`
+  (live-verified).
+- **T6.3 (docs/About)** spot-checked: README planner/PAT sections, extractor
+  runbook pointer, and the About panel rendering versions/citations from
+  `core.sources` with the evolution disclaimer and correction link.
+- **T6.4 (scope-check)** matches the recorded deferrals (print/PDF, "today's
+  push", PWA-lite) — no code for them exists, as decided.
+- **T6.5 remains open**: `main` is ahead of `origin/main` and
+  `origin/phase-6-polish` is pushed; the owner PR/merge and live spot-check
+  are still pending. Nothing in the tweaks below changes that.
+
+### Tweak 1 — planner entry button on the roster page
+
+`index.html` header (top-right cluster) gained a plain relative
+`<a href="twink.html">⚔ Twink Planner</a>` — no JS, subpath-safe, and styled
+only with classes already present in the compiled `css/tailwind.css` (no
+Tailwind regeneration needed for local preview). The index still fetches no
+planner files because of it (live gate asserts the registry-only fetch set).
+
+### Tweak 2 — character-bound step autofill
+
+`js/twink/main.js` gained `prefillFromCharacter(rosterId)`, called from both
+binding paths: the sync-panel `#characterSelect` change and a bare `#char=`
+hash route (a `#build=` route carries its own identity and skips it). Binding
+a character resolves its identity through the same `match-maps` tables the
+evidence matcher uses (`resolveIdentity`), validates race/class eligibility
+and faction, then fills faction/race/class and jumps to the first step that
+still needs a decision (`build`, or `plan` when the draft already has a
+build). Semantics mirror the manual wizard: a genuinely changed identity
+drops selections/checks and a changed class drops the build; re-entering an
+already-matching binding (hashchange replay, re-selecting the same
+character) never re-navigates or wipes progress; an unresolved/conflicting
+identity or an unmapped race/class leaves the wizard untouched and the
+existing T4.5 binding warnings still show. The class file is awaited before
+navigating so the build step renders cards, not the loading state.
+
+Post-tweak gates: `verify_twink.mjs` **312** (+11: entry link, autofill
+wiring/refusals), stats **211**, writes **270**, search/detail **616**,
+`verify_sync_artifacts` **11,842**, Python **307 OK**, both validators green,
+live `.pi/scripts/verify_twink_live.mjs` **48/48** (+11: select-bound
+auto-advance to the Priest build step for a real Lv-19 roster character,
+crumbs/aria-current/status message, `#char=` deep-link autofill, header link
+on the index, both new page contexts console-clean).

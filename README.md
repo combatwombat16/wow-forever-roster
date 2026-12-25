@@ -137,13 +137,20 @@ in the heavy tabs. A missing detail file is never a blank page and never a stuck
 ## The twink planner (`twink.html`)
 
 Level-19 PvP builds for all nine classes, ported from the archived Gulch planner
-(`wow-pvp-twink`, frozen as port source). Pick faction → race → class → build and get
+(`wow-pvp-twink`, frozen as port source). The **⚔ Twink Planner** button in the roster
+header opens `twink.html` (a plain relative link — the index still fetches no planner
+data because of it). Pick faction → race → class → build and get
 the full plan: gear per slot, quests (grouped by minimum level), enchants, reps,
 dungeons, professions, WSG and preparation, with XP-risk badges throughout. The
 never-pass-19 policy is enforced in the UI: XP-risk actions are labelled, never
 auto-cleared, and evidence never bypasses an XP warning.
 
-- **Binding and evidence.** Bind a draft to a roster character and the planner
+- **Binding and evidence.** Bind a draft to a roster character — from the sync-panel
+  picker or a `#char=` deep link — and the planner auto-fills the faction, race and
+  class steps from that character's actual roster identity and jumps to the build
+  step (an identity change drops the previous build's selections/checks, exactly as
+  the manual steps do; a conflicting/unresolved identity is never guessed, and the
+  binding warnings still apply). The planner then
   matches synced Battle.net data against the plan: equipped gear (`equipped`),
   exactly-mapped enchants, WSG reputation tiers and PvP rank can auto-satisfy
   checklist rows; profession skill/recipe knowledge is shown as informational

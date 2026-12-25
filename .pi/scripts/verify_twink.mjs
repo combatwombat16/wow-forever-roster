@@ -758,5 +758,28 @@ console.log('\n[15] Phase 6 — accessibility, lazy class loading, About panel')
   ok(tagHtml.includes('max-width:220px') && tagHtml.includes('text-overflow:ellipsis'), 'roster card tag truncates on narrow cards (T6.2)');
 }
 
+// ------------------------------ 16. Post-phase-6 tweaks (owner request, 2026-12-26)
+console.log('\n[16] Post-phase-6 — planner entry button and character autofill');
+{
+  const indexHtml = readText('index.html');
+  const entry = /<a[^>]+href="twink\.html"[^>]*>/.exec(indexHtml);
+  ok(Boolean(entry), 'the roster index header links to twink.html');
+  ok(entry && !/onclick|javascript:/i.test(entry[0]), 'the planner entry is a plain relative link — no index JS, subpath-safe');
+  ok(twinkMainSrc.includes('buildCharacterBundle, matchPlan, resolveIdentity'), 'twink main imports resolveIdentity for the autofill');
+  const prefillCalls = (twinkMainSrc.match(/prefillFromCharacter\(/g) ?? []).length;
+  ok(prefillCalls >= 3, 'autofill is defined and wired into both binding paths (select onchange + hash route)');
+  const prefillBlock = twinkMainSrc.slice(twinkMainSrc.indexOf('async function prefillFromCharacter'), twinkMainSrc.indexOf('// Write a hash route'));
+  ok(prefillBlock.includes('if (!identity.ok) return null;'), 'autofill refuses unresolved/conflicting identities (warnings still explain)');
+  ok(prefillBlock.includes('if (!resolved.ok) return null;') && prefillBlock.includes('CLASS_FILES.includes(classId)') && prefillBlock.includes('raceClasses'), 'autofill resolves only through match-maps and refuses unmapped/ineligible race+class');
+  ok(prefillBlock.includes("if (!changed && step !== 'faction') return null;"), 're-entering a matching binding never re-navigates or wipes progress');
+  ok(prefillBlock.includes('if (draft.classId !== classId) draft.buildId = null;'), 'a changed class drops the old build');
+  ok(prefillBlock.includes("showStep(draft.buildId ? 'plan' : 'build', { focus: true })"), 'autofill lands on the first step still needing a decision');
+  ok(prefillBlock.includes('await ensureClass(classId)'), 'autofill waits for the class file before opening the build step');
+  // The autofill must not turn the bare #char= hash route into a loop:
+  // only the select onchange and the char-route branch call it, and the
+  // build route keeps its own identity path.
+  ok(twinkMainSrc.includes('route.build ? null : await prefillFromCharacter(route.charId)'), 'a #build= route skips the autofill (it carries its own identity)');
+}
+
 console.log(`\n${passes} passed, ${fails} failed`);
 if (fails) process.exit(1);

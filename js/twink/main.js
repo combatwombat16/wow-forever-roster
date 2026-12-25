@@ -16,7 +16,7 @@ import { riskBadge } from './xp.js';
 import { analyzeRegistry, deletePlanFromRegistry, pullPlansRegistry, savePlanToRegistry } from './plans-repo.js';
 import { ghConfig, ghHasPat, setGhConfig } from '../github-client.js';
 import { fetchRosterIndex, identityFor, manifestRowFor, parseTwinkHash, rosterLabel, twinkHashFor } from './roster-data.js';
-import { buildCharacterBundle, matchPlan } from './match.js';
+import { buildCharacterBundle, matchPlan, resolveIdentity } from './match.js';
 import { loadCharacterDetail } from './character-data.js';
 
 const CLASS_FILES = ['druid', 'hunter', 'mage', 'paladin', 'priest', 'rogue', 'shaman', 'warlock', 'warrior'];
@@ -356,6 +356,46 @@ function bindingWarningFor(id) {
   return '';
 }
 
+// Autofill (owner request, 2026-12-26): binding a character fills the wizard's
+// identity steps (faction → race → class) from the character's actual roster
+// identity, so the user lands on the step that still needs a decision. Race
+// and class resolve through the same match-maps tables the evidence matcher
+// uses; an unresolved/conflicting identity, or a race/class the planner
+// cannot map, leaves the wizard where it is — the binding warnings already
+// explain those cases. A re-entry of an already-matching binding (hashchange
+// replay, re-selecting the same character) never re-navigates or wipes
+// progress; only a genuinely changed identity drops selections/checks the
+// same way the manual wizard steps do. Returns a status message, or null
+// when nothing was filled.
+async function prefillFromCharacter(rosterId) {
+  if (!rosterIndex || !core || !rosterId) return null;
+  const identity = identityFor(rosterIndex, rosterId);
+  if (!identity.ok) return null;
+  const resolved = resolveIdentity(matchMaps, null, { race: identity.race, class: identity.className });
+  if (!resolved.ok) return null;
+  const { raceId, classId } = resolved;
+  const faction = core.races[raceId]?.faction;
+  if (!faction || !CLASS_FILES.includes(classId)) return null;
+  if (!(matchMaps.raceClasses?.[raceId] ?? []).includes(classId)) return null;
+  const changed = draft.faction !== faction || draft.race !== raceId || draft.classId !== classId;
+  if (!changed && step !== 'faction') return null;
+  // Wait for the class file before navigating, so the build step renders
+  // its cards rather than the transient "Loading class data…" state.
+  await ensureClass(classId);
+  if (changed) {
+    draft.selections = {};
+    draft.checks = {};
+    if (draft.classId !== classId) draft.buildId = null; // builds are per-class
+  }
+  Object.assign(draft, { faction, race: raceId, classId });
+  autosave();
+  const label = rosterLabel(rosterIndex, rosterId);
+  showStep(draft.buildId ? 'plan' : 'build', { focus: true });
+  return draft.buildId
+    ? `Steps 1–4 filled from ${label}.`
+    : `Faction, race and class filled from ${label} — pick a build.`;
+}
+
 // Write a hash route into the address bar (relative, subpath-safe).
 // pushState, not location assignment, so back/forward re-enters the
 // previous route through hashchange instead of reloading the page.
@@ -395,8 +435,12 @@ async function applyHashRoute() {
         renderSyncPanel();
         if (step === 'plan') renderPlan();
       }
+      // A build route carries its own identity and renders the plan; the
+      // autofill only applies to a bare #char= route.
+      const filled = route.build ? null : await prefillFromCharacter(route.charId);
       const warning = bindingWarningFor(route.charId);
-      if (warning) setSyncStatus(warning);
+      const status = [filled, warning].filter(Boolean).join(' ');
+      if (status) setSyncStatus(status);
     } else {
       setSyncStatus(`Unknown character id “${route.charId}” — not in the authoritative roster; no binding was made.`, 'error');
     }
@@ -835,7 +879,7 @@ async function importLegacyTracker(file) {
 async function init() {
   await loadSharedData();
   $$('.steps button').forEach((b) => b.onclick = () => showStep(b.dataset.step, { focus: true }));
-  $('#characterSelect').onchange = (e) => {
+  $('#characterSelect').onchange = async (e) => {
     draft.ownerRosterId = e.target.value || null;
     draft.syncedUpdatedAt = null;
     evidenceBundle = null; // re-fetch for the new binding
@@ -844,8 +888,10 @@ async function init() {
     renderPlan();
     setHashRoute({ charId: draft.ownerRosterId });
     if (draft.ownerRosterId) {
+      const filled = await prefillFromCharacter(draft.ownerRosterId);
       const warning = bindingWarningFor(draft.ownerRosterId);
-      if (warning) setSyncStatus(warning);
+      const status = [filled, warning].filter(Boolean).join(' ');
+      if (status) setSyncStatus(status);
     }
   };
   $('#saveToRoster').onclick = saveToRoster;

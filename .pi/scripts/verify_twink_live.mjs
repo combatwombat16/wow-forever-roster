@@ -242,6 +242,45 @@ async function main() {
     ok(await s.ev(`return !document.querySelector('#step-plan').hidden;`), 'deep-linked plan stays rendered (no re-hide loop)');
     await s.send('Page.close').catch(() => {});
 
+    // ---------- character autofill (post-phase-6 tweak, 2026-12-26) ----------
+    // 1794319268034 = Eleventy Fiver: manifest identity Undead Priest Lv 19,
+    // so the binding resolves cleanly with no level warning.
+    s = await openPage(BASE + '/twink.html');
+    await s.waitFor(`document.querySelector('#characterSelect').options.length > 1`);
+    {
+      const label = await s.ev(`
+        const sel = document.querySelector('#characterSelect');
+        sel.value = '1794319268034';
+        if (!sel.value) return null;
+        sel.dispatchEvent(new Event('change', { bubbles: true }));
+        return sel.options[sel.selectedIndex].textContent;`);
+      ok(label !== null, `binding character selected: ${String(label).slice(0, 60)}`);
+      const landed = await s.waitFor(`!document.querySelector('#step-build').hidden`, 10000).then(() => true).catch(() => false);
+      ok(landed, 'selecting a character auto-advances past faction/race/class to the build step');
+      const buildH2 = await s.ev(`return document.querySelector('#step-build h2')?.textContent ?? '';`);
+      ok(/Priest/.test(buildH2), `build step shows the bound character's class: "${buildH2}"`);
+      ok(await s.ev(`return document.querySelector('#step-plan').hidden;`), 'plan step stays hidden until a build is chosen');
+      const status = await s.ev(`return document.querySelector('#syncStatus').textContent;`);
+      ok(/filled from/i.test(status) && !/⚠/.test(status), `sync status explains the prefill: "${status.slice(0, 90)}"`);
+      const crumbs = await s.ev(`return [...document.querySelectorAll('#crumbs [data-crumb]')].map((b) => b.dataset.crumb).join(',');`);
+      ok(crumbs === 'faction,race,class', `crumbs show faction, race and class all filled: ${crumbs}`);
+      const aria = await s.ev(`return document.querySelector('.steps [data-step=build]')?.getAttribute('aria-current');`);
+      ok(aria === 'step', 'build step carries aria-current after the autofill');
+      const errs = s.consoleErrors.filter((e) => !/favicon/i.test(e));
+      ok(errs.length === 0, `autofill page console clean${errs.length ? ': ' + errs.slice(0, 3).join(' | ') : ''}`);
+    }
+    await s.send('Page.close').catch(() => {});
+
+    // Same prefill via the deep link a roster card tag produces.
+    s = await openPage(BASE + '/twink.html#char=1794319268034');
+    {
+      const landed = await s.waitFor(`!document.querySelector('#step-build').hidden && /Priest/.test(document.querySelector('#step-build h2')?.textContent ?? '')`, 10000).then(() => true).catch(() => false);
+      ok(landed, 'deep link #char= auto-fills identity and lands on the build step');
+      const errs = s.consoleErrors.filter((e) => !/favicon/i.test(e));
+      ok(errs.length === 0, `#char= autofill console clean${errs.length ? ': ' + errs.slice(0, 3).join(' | ') : ''}`);
+    }
+    await s.send('Page.close').catch(() => {});
+
     // ---------- index.html regression ----------
     s = await openPage(BASE + '/index.html');
     await s.waitFor(`document.querySelectorAll('#character-grid > *').length > 0`, 15000).catch(() => {});
@@ -251,6 +290,8 @@ async function main() {
     ok(idx.twinkHeavy.length === 0, `roster index fetches NO heavy planner files (data/twink/*): ${JSON.stringify(idx.twinkHeavy)}`);
     ok(idx.twinkPlans.length <= 1, `index reads only the plan registry (${idx.twinkPlans.length} fetch of data/twink-plans.json)`);
     ok(idx.cards > 0, `roster index renders ${idx.cards} character cards`);
+    const plannerLink = await s.ev(`const a = document.querySelector('header a[href="twink.html"]'); return a ? a.textContent.trim() : null;`);
+    ok(plannerLink !== null && /Twink Planner/i.test(plannerLink), `index header links to the twink planner ("${plannerLink}")`);
     const idxErrs = s.consoleErrors.filter((e) => !/favicon/i.test(e));
     ok(idxErrs.length === 0, `index.html console clean${idxErrs.length ? ': ' + idxErrs.slice(0, 3).join(' | ') : ''}`);
     await s.send('Page.close').catch(() => {});

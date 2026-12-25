@@ -33,6 +33,15 @@
 
     <!-- Top-Right Cluster: Repo Status & GitHub Settings -->
     <div class="flex flex-wrap items-center gap-2.5 w-full xl:w-auto justify-start xl:justify-end">
+      <!-- Twink planner entry (owner request, 2026-12-26): a plain relative link, not a
+           script — the index never fetches planner data because of it (twink live gate
+           asserts the index still fetches only the plan registry). Styling reuses only
+           classes already present in the compiled css/tailwind.css. -->
+      <a href="twink.html"
+         title="Open the level-19 twink planner"
+         class="px-2.5 py-1 rounded text-xs font-bold bg-amber-500/20 hover:bg-amber-500/30 text-amber-300 border border-amber-500/40 transition-all">
+        ⚔ Twink Planner
+      </a>
       <!-- Repo Status & GitHub Settings -->
       <div class="wow-border bg-slate-900/90 rounded-lg px-2.5 py-1 flex items-center gap-2.5 text-xs">
         <div class="flex flex-col text-[10px] leading-tight">
