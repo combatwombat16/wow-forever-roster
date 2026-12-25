@@ -720,9 +720,12 @@ ok(progress.filterTasks(wlView.tasks, '') === wlView.tasks, 'empty filter return
   ok(progress.xpRollup(wlView, { [rollup.actions[0].key]: true }).xpActionsRemaining === rollup.xpActions - 1, 'checked XP actions drop out of the remaining count');
   ok(progress.planComplete(wlView, Object.fromEntries(wlView.tasks.map((t) => [t.key, true]))) === true && progress.planComplete(wlView, {}) === false, 'planComplete requires every task checked');
 }
-ok(mainSrc.includes('importWow19Hordelock') && mainSrc.includes('importPlanJson') && mainSrc.includes('exportPlanJson'), 'main.js imports the legacy importers');
-ok(mainSrc.includes('id="legacyFile"') || readText('twink.html').includes('id="legacyFile"'), 'twink.html carries the legacy tracker file input');
-ok(readText('twink.html').includes('id="legacyRace"') && readText('twink.html').includes('cannot be read from this page'), 'legacy section documents that old localStorage is cross-origin unreachable');
+ok(mainSrc.includes('importPlanJson') && mainSrc.includes('exportPlanJson'), 'main.js imports the plan JSON import/export (banner Import/Export buttons)');
+// Legacy imports UI removed from the planner page (owner request, 2026-12-26); the
+// pure wow19hordelock mapper above stays in legacy.js as gated library code.
+ok(!mainSrc.includes('importWow19Hordelock') && !readText('twink.html').includes('legacyPanel')
+  && !readText('twink.html').includes('legacyRace') && !readText('twink.html').includes('legacyFile'),
+  'legacy tracker UI is gone from main.js and twink.html (library importer untouched)');
 ok(mainSrc.includes('planComplete(view, draft.checks)') && mainSrc.includes('🎉 Plan complete'), 'renderPlan celebrates a complete plan');
 ok(mainSrc.includes("id: 'xp', label: 'XP actions'") && mainSrc.includes('xpRollup(view, draft.checks)'), 'XP-actions rollup tab is wired to xpRollup');
 ok(mainSrc.includes('data-rename') && mainSrc.includes("prompt('Plan title"), 'saved plans can be renamed');
@@ -749,8 +752,10 @@ console.log('\n[15] Phase 6 — accessibility, lazy class loading, About panel')
   const bootBlock = mainSrc.slice(mainSrc.indexOf('async function loadSharedData'), mainSrc.indexOf('async function ensureClass'));
   ok(!bootBlock.includes('CLASS_FILES') && !bootBlock.includes('data/twink/classes/'), 'boot loads shared files only — no eager all-class fetch');
   ok(mainSrc.includes('async function ensureClass') && mainSrc.includes('const classLoads = new Map()') && mainSrc.includes('await ensureClass(route.build.classId)'), 'class files load lazily via a deduped ensureClass, including from hash routes');
-  ok(mainSrc.includes("await ensureClass('warlock')") && mainSrc.includes('Loading class data…'), 'legacy import and build step handle an unloaded class file explicitly');
+  ok(mainSrc.includes('await ensureClass(classId)') && mainSrc.includes('Loading class data…'), 'build step handles an unloaded class file explicitly');
   ok(mainSrc.includes('function renderAbout') && mainSrc.includes('core.sources') && mainSrc.includes("$('#aboutBody')"), 'About panel renders versions/citations from core.sources');
+  ok(html.includes('id="aboutModal"') && html.includes('id="aboutBtn"') && mainSrc.includes("$('#aboutBtn').onclick")
+    && !html.includes('<section id="aboutPanel" class="panel"'), 'About is a flyout modal opened from the header, not an in-page section');
   // Index stays free of heavy planner fetches: plan-data (the modal's
   // lazy loader) is imported by detail.js only, never by main.js.
   ok(!readText('js/main.js').includes('plan-data') && !readText('js/roster.js').includes('data/twink/'), 'roster index boot does not import the lazy planner-data loader or fetch planner files');
