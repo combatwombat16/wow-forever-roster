@@ -7,6 +7,8 @@
 // site's own data/twink/ files — GitHub sync is Phase 2.
 
 import { buildPlanView, planProgress, planTitle } from './plan-view.js';
+import { filterTasks, groupByMinLevel, planComplete, xpRollup } from './progress.js';
+import { exportPlanJson, importPlanJson, importWow19Hordelock } from './legacy.js';
 import { normalizePlan, planStore } from './store.js';
 import { riskBadge } from './xp.js';
 import { analyzeRegistry, deletePlanFromRegistry, pullPlansRegistry, savePlanToRegistry } from './plans-repo.js';
@@ -25,6 +27,7 @@ const PLAN_TABS = [
   { id: 'prof', label: 'Professions' },
   { id: 'wsg', label: 'WSG & consumables' },
   { id: 'prep', label: 'Preparation' },
+  { id: 'xp', label: 'XP actions' },
 ];
 
 let core = null;
@@ -37,6 +40,7 @@ let evidenceMatch = null; // last matchPlan result for the current view
 let evidencePending = false;
 let step = 'faction';
 let planTab = 'overview';
+let taskFilter = ''; // plan-step task filter (progress.js filterTasks)
 // The draft being edited. `id` is null until the first save; edits are
 // autosaved through the store once the identity is complete, mirroring the
 // source wizard's autosave without its multi-profile layer. `ownerRosterId`
@@ -46,7 +50,7 @@ let planTab = 'overview';
 let draft = {
   id: null, ownerRosterId: null, syncedUpdatedAt: null,
   faction: null, race: null, classId: null, buildId: null,
-  selections: {}, checks: {}, notes: '',
+  selections: {}, checks: {}, notes: '', title: '',
 };
 let rosterIndex = null; // authoritative roster+manifest read, or null when unavailable
 let remoteRegistry = null; // last Pull-latest result, for explicit remote-plan loading
@@ -96,6 +100,7 @@ function autosave() {
     selections: draft.selections,
     checks: draft.checks,
     notes: draft.notes,
+    title: draft.title,
   });
   if (saved) draft.id = saved.id;
   return saved;
@@ -143,6 +148,7 @@ function renderSaved() {
   box.innerHTML = `<p class="meta" style="width:100%;margin:0">Saved plans (local only):</p>` + plans.map((p) => `
     <span class="plan-chip ${p.id === draft.id ? 'active' : ''}">
       <button type="button" data-load="${esc(p.id)}">${esc(planTitle(p, core, classData))}</button>
+      <button type="button" data-rename="${esc(p.id)}" aria-label="Rename plan">✎</button>
       <button type="button" data-delete="${esc(p.id)}" aria-label="Delete plan">✕</button>
     </span>`).join('');
   $$('[data-load]', box).forEach((b) => b.onclick = () => {
@@ -151,12 +157,21 @@ function renderSaved() {
     draft = { ...saved, selections: { ...saved.selections }, checks: { ...saved.checks }, syncedUpdatedAt: null };
     showStep('plan');
   });
+  $$('[data-rename]', box).forEach((b) => b.onclick = () => {
+    const plan = planStore.get(b.dataset.rename);
+    if (!plan) return;
+    const next = prompt('Plan title (leave blank for the automatic title)', plan.title ?? '');
+    if (next === null) return; // cancelled
+    const renamed = planStore.upsert({ ...plan, title: next.trim() });
+    if (renamed && draft.id === plan.id) draft.title = renamed.title;
+    render();
+  });
   $$('[data-delete]', box).forEach((b) => b.onclick = () => {
     if (!confirm('Delete this plan?')) return;
     const wasDraft = draft.id === b.dataset.delete;
     planStore.remove(b.dataset.delete);
     if (wasDraft) {
-      draft = { id: null, ownerRosterId: null, syncedUpdatedAt: null, faction: null, race: null, classId: null, buildId: null, selections: {}, checks: {}, notes: '' };
+      draft = { id: null, ownerRosterId: null, syncedUpdatedAt: null, faction: null, race: null, classId: null, buildId: null, selections: {}, checks: {}, notes: '', title: '' };
       showStep('faction');
     } else render();
   });
@@ -524,7 +539,7 @@ function wireChecks(container) {
 }
 
 function tasksOfKind(view, kind) {
-  return view.tasks.filter((t) => t.kind === kind);
+  return filterTasks(view.tasks.filter((t) => t.kind === kind), taskFilter);
 }
 
 function renderPlan() {
@@ -579,11 +594,12 @@ function renderPlan() {
         ${tasksOfKind(view, 'enchant').map((t) => checkRow(t, `<strong>${esc(t.slot)}</strong> — ${esc(t.text)}`, evidenceChip(t))).join('') || '<p class="meta">No enchants listed.</p>'}
       </div></div>`,
     quests: `
-      <div class="panel"><h3>Quest gear route</h3><div class="checks">
-        ${tasksOfKind(view, 'quest').map((q) => checkRow(q,
+      ${groupByMinLevel(tasksOfKind(view, 'quest')).map((group) => `
+      <div class="panel"><h3>Quest gear route — ${esc(group.label)}</h3><div class="checks">
+        ${group.tasks.map((q) => checkRow(q,
           `<strong>${esc(q.reward ?? q.rewards?.[0] ?? '')}</strong> ${esc(q.name)}${q.minLevel != null ? ` (Min ${q.minLevel})` : ''}${q.start ? ` — starts: ${esc(q.start)}` : ''}${q.zone ? ` (${esc(q.zone)})` : ''}${q.rewardNote ? ` · ${esc(q.rewardNote)}` : ''}`,
-          riskNote(q) + evidenceChip(q) + (q.mitigation ? `<details class="src"><summary>XP mitigation</summary><p>${esc(q.mitigation)}</p></details>` : ''))).join('') || '<p class="meta">No quest route in the captured source for this build.</p>'}
-      </div></div>
+          riskNote(q) + evidenceChip(q) + (q.mitigation ? `<details class="src"><summary>XP mitigation</summary><p>${esc(q.mitigation)}</p></details>` : ''))).join('')}
+      </div></div>`).join('') || '<div class="panel"><p class="meta">No quest route in the captured source for this build.</p></div>'}
       <div class="panel"><h3>Other tasks</h3><div class="checks">
         ${tasksOfKind(view, 'task').map((t) => checkRow(t, esc(t.text) + (t.sub ? ` — <span class="meta">${esc(t.sub)}</span>` : ''), riskNote(t))).join('') || '<p class="meta">No other tasks.</p>'}
       </div></div>`,
@@ -606,6 +622,16 @@ function renderPlan() {
       <div class="panel"><h3>Consumables</h3><div class="checks">
         ${tasksOfKind(view, 'consumable').map((c) => checkRow(c, `<strong>${esc(c.name)}</strong> — ${esc(c.detail)}${c.classRestriction ? ` (${c.classRestriction.join(', ')})` : ''}${c.factionRestriction ? ` (${c.factionRestriction})` : ''}`, riskNote(c))).join('')}
       </div></div>`,
+    xp: (() => {
+      const rollup = xpRollup(view, draft.checks);
+      const row = (t) => checkRow(t, `<strong>${esc(t.text ?? t.name ?? t.title ?? t.id)}</strong>${t.sub ? ` — <span class="meta">${esc(t.sub)}</span>` : ''}`, riskNote(t));
+      return `
+      <div class="panel"><h3>XP actions — ${rollup.xpActionsRemaining} of ${rollup.xpActions} still unchecked</h3>
+        <p class="meta">By risk: ${Object.entries(rollup.byRisk).filter(([, n]) => n).map(([k, n]) => `${esc(k)} ${n}`).join(' · ')}</p>
+        <div class="checks">${rollup.actions.map(row).join('') || '<p class="meta">No XP-risk actions in this plan.</p>'}</div></div>
+      <div class="panel"><h3>Zero-XP safe list — ${rollup.safeCount} tasks</h3>
+        <div class="checks">${rollup.safe.map(row).join('') || '<p class="meta">No zero-XP tasks.</p>'}</div></div>`;
+    })(),
     prep: `
       <div class="panel"><h3>Preparation</h3><div class="checks">
         ${tasksOfKind(view, 'prep').map((p) => checkRow(p, `<strong>${esc(p.title)}</strong> — ${esc(p.detail)}`, riskNote(p))).join('')}
@@ -618,9 +644,13 @@ function renderPlan() {
 
   const tabKinds = {
     overview: [], gear: ['enchant'], quests: ['quest', 'task'],
-    reps: ['rep', 'dungeon'], prof: ['craft'], wsg: ['consumable'], prep: ['prep'],
+    reps: ['rep', 'dungeon'], prof: ['craft'], wsg: ['consumable'], prep: ['prep'], xp: [],
   };
   const tabCount = (tabId) => {
+    if (tabId === 'xp') {
+      const remaining = xpRollup(view, draft.checks).xpActionsRemaining;
+      return remaining ? ` (${remaining} XP actions left)` : '';
+    }
     const keys = view.tasks.filter((t) => tabKinds[tabId].includes(t.kind)).map((t) => t.key);
     return keys.length ? ` (${count(keys)})` : '';
   };
@@ -637,6 +667,8 @@ function renderPlan() {
       <span class="fact">Gear equipped <strong>${evidenceMatch.progress.gear.equippedSlots}/${evidenceMatch.progress.gear.totalSlots}</strong></span>` : ''}
     </div>
     <div class="progress"><div style="width:${pct.pct}%"></div></div>
+    ${planComplete(view, draft.checks) ? '<p class="celebration" role="status">🎉 Plan complete — every task is checked. See you in the Gulch!</p>' : ''}
+    <label class="filter-row">Filter tasks <input id="taskFilter" type="search" value="${esc(taskFilter)}" placeholder="text, kind, risk…" aria-label="Filter tasks"></label>
     ${draft.ownerRosterId ? `<p class="meta">Evidence: ${evidencePending ? 'loading synced detail…' : evidenceMatch?.available ? `character ${esc(evidenceMatch.bundle.rosterId)}${evidenceMatch.bundle.level != null ? ` · Lv ${evidenceMatch.bundle.level}` : ''} · ${evidenceMatch.bundle.fresh === false ? 'stale (>36h)' : evidenceMatch.bundle.fetchedAt ? `synced ${esc(evidenceMatch.bundle.fetchedAt)}` : 'synced'} <button type="button" id="refreshEvidence">Refresh evidence</button>` : evidenceMatch ? `unavailable (${esc(evidenceMatch.reason)}) <button type="button" id="refreshEvidence">Retry evidence</button>` : 'loading…'}</p>` : '<p class="meta">Bind a character (sync panel) to see evidence matching against synced Battle.net data.</p>'}
     ${evidenceMatch?.warnings?.length ? `<p class="meta">${evidenceMatch.warnings.map((w) => esc(w.message)).join(' ')}</p>` : ''}
     <div class="plan-tabs">
@@ -649,6 +681,14 @@ function renderPlan() {
   $$('[data-slot]', el).forEach((select) => {
     select.onchange = () => mutate((d) => { d.selections[select.dataset.slot] = select.value; });
   });
+  const filterInput = $('#taskFilter', el);
+  if (filterInput) filterInput.oninput = () => {
+    taskFilter = filterInput.value;
+    renderPlan();
+    const again = $('#taskFilter', el);
+    again.focus();
+    again.setSelectionRange(again.value.length, again.value.length);
+  };
   wireChecks(el);
   const notes = $('#planNotes');
   if (notes) notes.onchange = () => { draft.notes = notes.value; autosave(); };
@@ -658,19 +698,44 @@ function exportPlan() {
   if (!draft.buildId) { alert('Complete steps 1–4 first.'); return; }
   const saved = autosave() ?? draft;
   const a = document.createElement('a');
-  a.href = URL.createObjectURL(new Blob([JSON.stringify(saved, null, 2)], { type: 'application/json' }));
+  a.href = URL.createObjectURL(new Blob([exportPlanJson(saved)], { type: 'application/json' }));
   a.download = `wow-twink-${saved.race}-${saved.classId}-${saved.buildId}.json`;
   a.click();
   URL.revokeObjectURL(a.href);
 }
 
+// Accepts this app's export wrapper (or bare plan JSON) and Gulch
+// profile exports (T5.2). A bound character becomes the imported plan's
+// owner; nothing is claimed about old localStorage, which cannot be
+// read cross-origin.
 function importPlan(text) {
-  const parsed = JSON.parse(text);
-  const plan = normalizePlan(parsed);
-  if (!plan) { alert('Import failed: not a twink plan.'); return; }
-  const saved = planStore.upsert(plan);
+  const result = importPlanJson(text, {
+    ownerRosterId: $('#characterSelect')?.value || null,
+    build: getBuild() ?? undefined,
+  });
+  if (!result.ok) { alert(`Import failed: ${result.error}`); return; }
+  const saved = planStore.upsert(result.plan);
   if (!saved) { alert('Import failed.'); return; }
-  draft = { ...saved, selections: { ...saved.selections }, checks: { ...saved.checks } };
+  draft = { ...saved, selections: { ...saved.selections }, checks: { ...saved.checks }, syncedUpdatedAt: null };
+  showStep('plan');
+}
+
+// Legacy tracker import (T5.1): the tracker recorded no race, so the
+// user picks one; the build is fixed to Affliction Utility (the
+// tracker's build section). Unmapped ids are reported in the status
+// line, not dropped silently.
+async function importLegacyTracker(file) {
+  const status = $('#legacyStatus');
+  const race = $('#legacyRace')?.value || '';
+  const build = classData.warlock?.builds.find((b) => b.id === 'affliction-utility');
+  const result = importWow19Hordelock(await file.text(), { race, core, build });
+  if (!result.ok) { status.textContent = `Import failed: ${result.error}`; status.className = 'meta error'; return; }
+  const saved = planStore.upsert(result.plan);
+  if (!saved) { status.textContent = 'Import failed: could not save the imported plan.'; status.className = 'meta error'; return; }
+  draft = { ...saved, selections: { ...saved.selections }, checks: { ...saved.checks }, syncedUpdatedAt: null };
+  const r = result.report;
+  status.textContent = `Imported ${r.mapped} checks (${r.mappedGear.length} gear selections).${r.unmapped.length ? ` Unmapped: ${r.unmapped.map((u) => u.id).join(', ')} — complete those by hand.` : ''}${r.dropped.length ? ` Dropped (no new equivalent): ${r.dropped.join(', ')}.` : ''}${r.unmappedPicks.length ? ` Unmapped gear picks: ${r.unmappedPicks.map((p) => p.choiceId).join(', ')}.` : ''}`;
+  status.className = 'meta ok';
   showStep('plan');
 }
 
@@ -719,6 +784,21 @@ async function init() {
   $('#importFile').onchange = async (e) => {
     try { await importPlan(await e.target.files[0].text()); }
     catch (err) { alert(`Import failed: ${err.message}`); }
+    e.target.value = '';
+  };
+  // Populate the legacy tracker race picker: Horde races eligible for
+  // warlock, from the authoritative core + raceClasses tables.
+  const legacyRace = $('#legacyRace');
+  if (legacyRace) {
+    // raceClasses is keyed by race id.
+    legacyRace.innerHTML = '<option value="">— pick a race —</option>' + Object.entries(core.races)
+      .filter(([id, r]) => r.faction === 'horde' && (matchMaps.raceClasses?.[id] ?? []).includes('warlock'))
+      .map(([id, r]) => `<option value="${esc(id)}">${esc(r.name)}</option>`).join('');
+  }
+  $('#legacyFile').onchange = async (e) => {
+    const file = e.target.files[0];
+    e.target.value = '';
+    if (file) await importLegacyTracker(file);
   };
 }
 

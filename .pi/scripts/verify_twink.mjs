@@ -655,5 +655,79 @@ ok(bootShow !== -1 && bootRoute !== -1 && bootShow < bootRoute, 'init shows the 
 ok(mainSrc.includes("window.addEventListener('hashchange', applyHashRoute)"), 'hashchange still re-applies routes after boot');
 ok(readText('js/detail.js').includes('...(sidecar ?? {}), id'), 'the roster modal stamps the roster id on the sidecar row too');
 
+// -------------------------------------------------- 13. Legacy imports (Phase 5)
+console.log('\n[13] Legacy imports — wow19hordelock + Gulch (T5.1, T5.2)');
+const legacy = await import(moduleUrl('js/twink/legacy.js'));
+const progress = await import(moduleUrl('js/twink/progress.js'));
+const warlockBuild = classData.warlock.builds.find((b) => b.id === 'affliction-utility');
+const wlView = planView.buildPlanView(warlockBuild, {}, 'horde', { core, consumables });
+const wlRawIds = new Set([
+  ...warlockBuild.quests.map((q) => `quest:${q.id}`),
+  ...(warlockBuild.extraTasks ?? []).map((t) => `task:${t.id}`),
+  ...warlockBuild.enchants.map((e) => `enchant:${e.id}`),
+  ...warlockBuild.professions.crafts.map((c) => `craft:${c.item}`),
+  ...warlockBuild.gear.flatMap((s) => (s.options ?? []).flatMap((o) => (o.effects?.task ? [`task:${o.effects.task.id}`] : []))),
+  ...consumables.items.map((c) => `consumable:${c.id}`),
+]);
+ok(warlockBuild.talents.trees.Affliction.some((t) => t.name === 'Suppression' && t.points === 4),
+  'affliction-utility is the tracker build (FTW Utility talents)');
+ok(Object.entries(legacy.LEGACY_WARLOCK_CHECK_MAP).every(([oldId, key]) => wlRawIds.has(key)),
+  'every mapped legacy check id resolves in the affliction-utility build data');
+ok(Object.keys(legacy.LEGACY_WARLOCK_GEAR_MAP).every((id) => typeof legacy.LEGACY_WARLOCK_GEAR_MAP[id] === 'string'),
+  'every legacy gear id maps to an item name');
+{
+  const trackerState = { q1: true, q2: true, q3: true, q4: true, q5: true, c1: true, d1: true, r1: true, r2: true, pr2: true, k1: true, k7: true, k10: true, e_0: true, e_6: true, e_head_engi: true, e_feet_greenweave: true, g_head: true, g_mh_witching: true, bogus_id: true, picks: { head: 'engi', ring1: 'sludge', neck: 'base' }, __celebrated: true };
+  const res = legacy.importWow19Hordelock(JSON.stringify(trackerState), { race: 'orc', core, build: warlockBuild });
+  ok(res.ok && res.plan.faction === 'horde' && res.plan.race === 'orc' && res.plan.classId === 'warlock' && res.plan.buildId === 'affliction-utility', 'tracker import targets Horde warlock / affliction-utility with the caller-supplied race');
+  ok(res.plan.checks['quest:leaders-of-the-fang'] === true && res.plan.checks['quest:arugal-must-die'] === true && res.plan.checks['task:c1'] === true && res.plan.checks['consumable:frog-leg-stew'] === true, 'tracker quest/task/consumable checks map to canonical keys');
+  ok(res.plan.checks['enchant:head-enchant'] === true && res.plan.checks['enchant:hands-enchant'] === true && res.plan.checks['enchant:arcanum-of-focus-enchant'] === true && res.plan.checks['enchant:greater-stamina-enchant'] === true, 'positional and choice-derived enchants map');
+  ok(res.plan.selections.head === 'green-tinted-goggles' && res.plan.selections.ring2 === 'sludge-stained-band' && res.plan.selections.mainhand === 'witching-stave', 'picks and checked gear become selections by item name (pick wins, base is a default)');
+  ok(res.report.mapped === 14 && res.report.dropped.includes('pr2') && res.report.unmapped.some((u) => u.id === 'k7') && res.report.unmapped.some((u) => u.id === 'k10') && res.report.unmapped.some((u) => u.id === 'bogus_id'), 'report counts mapped, drops pr2 by design, and surfaces ambiguous/unknown ids instead of dropping them');
+  ok(res.report.mappedGear.includes('g_head') && res.report.mappedGear.includes('g_mh_witching'), 'checked gear ids are reported as mapped gear, not unmapped checks');
+  ok(legacy.importWow19Hordelock(JSON.stringify(trackerState), { build: warlockBuild }).ok === false, 'tracker import without a race is refused (race is never guessed)');
+  ok(legacy.importWow19Hordelock(JSON.stringify(trackerState), { race: 'human', core, build: warlockBuild }).ok === false, 'tracker import rejects an Alliance race');
+  ok(legacy.importWow19Hordelock('not json', { race: 'orc' }).ok === false, 'tracker import rejects malformed JSON');
+  const noBuild = legacy.importWow19Hordelock(JSON.stringify({ q1: true, picks: { head: 'engi' } }), { race: 'troll' });
+  ok(noBuild.ok && noBuild.plan.checks['quest:leaders-of-the-fang'] === true && Object.keys(noBuild.plan.selections).length === 0 && noBuild.report.unmappedPicks.length === 1, 'without a target build, checks still import and picks are reported unmapped');
+}
+{
+  const gulchText = JSON.stringify({ app: 'gulch', schemaVersion: 1, exportedAt: '2026-12-25T00:00:00Z', profile: { id: 'old', name: 'Old lock', schemaVersion: 1, data: { faction: 'horde', race: 'undead', class: 'warlock', build: 'affliction-utility', selections: { head: 'shadow-goggles', bogus: 'x' }, checks: { 'task:c1': true, 'unknown:kept': true }, notes: 'hi' } } });
+  const res = legacy.importGulchProfile(gulchText, { build: warlockBuild, ownerRosterId: '111' });
+  ok(res.ok && res.plan.classId === 'warlock' && res.plan.buildId === 'affliction-utility' && res.plan.ownerRosterId === '111' && res.plan.title === 'Old lock', 'Gulch export maps class/build and binds the selected roster id');
+  ok(res.plan.selections.head === 'shadow-goggles' && !('bogus' in res.plan.selections) && res.report.droppedSelections.includes('bogus'), 'selections are filtered to known slots when a build is supplied');
+  ok(res.plan.checks['unknown:kept'] === true, 'unknown Gulch check keys are preserved, never silently deleted');
+  ok(legacy.importGulchProfile(JSON.stringify({ app: 'gulch', schemaVersion: 99, profile: { data: {} } })).ok === false, 'Gulch import rejects newer schema versions');
+  ok(legacy.importGulchProfile(JSON.stringify({ profile: { data: { faction: 'horde' } } })).ok === false, 'Gulch import rejects a profile without full identity');
+  const round = legacy.importPlanJson(legacy.exportPlanJson(res.plan), { build: warlockBuild });
+  ok(round.ok && round.plan.buildId === 'affliction-utility' && round.plan.checks['task:c1'] === true, 'exportPlanJson round-trips through importPlanJson');
+  const bare = legacy.importPlanJson(JSON.stringify(res.plan));
+  ok(bare.ok && bare.report.source === 'bare-plan', 'bare plan JSON (older export shape) is still importable');
+  const gulchViaDispatch = legacy.importPlanJson(gulchText, { build: warlockBuild });
+  ok(gulchViaDispatch.ok && gulchViaDispatch.plan.classId === 'warlock', 'importPlanJson dispatches Gulch exports');
+  ok(legacy.importPlanJson('{"app":"wow-twink","schemaVersion":99,"plan":{}}').ok === false, 'importPlanJson rejects newer export versions');
+}
+
+// ------------------------------------------- 14. Progress helpers + T5.3 UI wiring
+console.log('\n[14] Progress helpers and plan-step UI (T5.3, T5.4)');
+ok(JSON.stringify(progress.groupByMinLevel(wlView.tasks.filter((t) => t.kind === 'quest')).map((g) => g.label)) === JSON.stringify(['Min ≤ 10', 'Min 15', 'Min 18+']), 'quest grouping buckets by min level in ascending order');
+ok(JSON.stringify(progress.groupByMinLevel([{ minLevel: null }, { minLevel: 20 }]).map((g) => g.label)) === JSON.stringify(['Min 18+', 'No min level']), 'grouping keeps no-min-level tasks in a trailing bucket');
+ok(progress.filterTasks(wlView.tasks, 'kill').length > 0 && progress.filterTasks(wlView.tasks, 'kill').every((t) => (t.text ?? '').toLowerCase().includes('kill') || (t.risk ?? '') === 'kill' || JSON.stringify(t).toLowerCase().includes('kill')), 'task filter matches on text and risk');
+ok(progress.filterTasks(wlView.tasks, '') === wlView.tasks, 'empty filter returns the input unchanged');
+{
+  const rollup = progress.xpRollup(wlView, {});
+  ok(rollup.xpActions === rollup.actions.length && rollup.actions.every((t) => t.risk !== 'none') && rollup.safe.every((t) => t.risk === 'none'), 'XP rollup splits actions from the zero-XP safe list');
+  ok(rollup.byRisk.none + rollup.byRisk.turnin + rollup.byRisk.kill + rollup.byRisk.discovery + rollup.byRisk.marks + rollup.byRisk.consumable + rollup.byRisk.accept === wlView.tasks.length, 'XP rollup byRisk counts cover every task');
+  ok(progress.xpRollup(wlView, { [rollup.actions[0].key]: true }).xpActionsRemaining === rollup.xpActions - 1, 'checked XP actions drop out of the remaining count');
+  ok(progress.planComplete(wlView, Object.fromEntries(wlView.tasks.map((t) => [t.key, true]))) === true && progress.planComplete(wlView, {}) === false, 'planComplete requires every task checked');
+}
+ok(mainSrc.includes('importWow19Hordelock') && mainSrc.includes('importPlanJson') && mainSrc.includes('exportPlanJson'), 'main.js imports the legacy importers');
+ok(mainSrc.includes('id="legacyFile"') || readText('twink.html').includes('id="legacyFile"'), 'twink.html carries the legacy tracker file input');
+ok(readText('twink.html').includes('id="legacyRace"') && readText('twink.html').includes('cannot be read from this page'), 'legacy section documents that old localStorage is cross-origin unreachable');
+ok(mainSrc.includes('planComplete(view, draft.checks)') && mainSrc.includes('🎉 Plan complete'), 'renderPlan celebrates a complete plan');
+ok(mainSrc.includes("id: 'xp', label: 'XP actions'") && mainSrc.includes('xpRollup(view, draft.checks)'), 'XP-actions rollup tab is wired to xpRollup');
+ok(mainSrc.includes('data-rename') && mainSrc.includes("prompt('Plan title"), 'saved plans can be renamed');
+ok(mainSrc.includes('id="taskFilter"') && mainSrc.includes('groupByMinLevel(tasksOfKind'), 'task filter input and min-level quest grouping are rendered');
+ok(mainSrc.includes("title: draft.title") && mainSrc.includes('title: \'\''), 'draft title is autosaved and reset with the draft');
+
 console.log(`\n${passes} passed, ${fails} failed`);
 if (fails) process.exit(1);

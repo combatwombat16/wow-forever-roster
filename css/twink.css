@@ -89,3 +89,12 @@ details.src summary { cursor: pointer; color: var(--muted); font-size: .875rem; 
 #syncStatus.ok { color: var(--safe); }
 #remotePlans .plan-chip { margin: .25rem .25rem 0 0; }
 .enchant { color: var(--accent-2); font-weight: 600; }
+.celebration {
+  background: var(--safe); color: #052e16; font-weight: 600;
+  border-radius: .5rem; padding: .6rem 1rem; margin: .75rem 0;
+}
+.filter-row { display: flex; gap: .5rem; align-items: center; margin: .75rem 0; }
+.filter-row input { flex: 1; padding: .4rem .6rem; background: var(--bg); color: var(--text); border: 1px solid var(--border); border-radius: .375rem; font: inherit; }
+#legacyPanel label { display: flex; flex-direction: column; gap: .3rem; margin: .5rem 0; }
+#legacyStatus.error { color: var(--high); }
+#legacyStatus.ok { color: var(--safe); }

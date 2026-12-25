@@ -47,6 +47,14 @@
     </details>
   </section>
 
+  <section id="legacyPanel" class="panel" aria-label="Legacy imports">
+    <h3>Legacy imports</h3>
+    <p class="meta">Old <code>gulch:</code> and <code>wow19hordelock</code> <code>localStorage</code> lives on the old site's origin and cannot be read from this page — export a JSON backup from the old app first, then import it here. Gulch exports use the header <strong>Import plan</strong> button; the tracker below imports the Horde warlock (Affliction Utility) checklist.</p>
+    <label>Tracker race (the tracker did not record one) <select id="legacyRace" aria-label="Legacy tracker race"><option value="">— pick a race —</option></select></label>
+    <label>Tracker export <input id="legacyFile" type="file" accept=".json,application/json"></label>
+    <p id="legacyStatus" class="meta" role="status"></p>
+  </section>
+
   <nav class="steps" aria-label="Planner steps">
     <button type="button" data-step="faction">1 · Faction</button>
     <button type="button" data-step="race">2 · Race</button>
