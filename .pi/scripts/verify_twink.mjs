@@ -30,10 +30,42 @@ globalThis.localStorage = {
   setItem: (k, v) => storageBacking.set(k, String(v)),
   removeItem: (k) => storageBacking.delete(k),
 };
+// Simulated branch for data/twink-plans.json (Phase 2): a Contents-API
+// GET/PUT pair with a real SHA, so drift and 409 behaviour are exercised
+// against the same contract the live API presents, not a mock of the client.
+let branchState = { sha: 'sha-1', text: JSON.stringify({ schemaVersion: 1, plans: {} }, null, 2) + '\n' };
+let failNextPut409 = false;
+let rosterDown = false;
 let fetchCalls = [];
 globalThis.fetch = async (url, opts = {}) => {
-  fetchCalls.push({ url: String(url), method: opts.method || 'GET', headers: opts.headers || {} });
-  return { status: 200, json: async () => ({ login: 'octocat' }) };
+  const u = String(url);
+  fetchCalls.push({ url: u, method: opts.method || 'GET', headers: opts.headers || {}, body: opts.body });
+  const jsonRes = (status, data) => ({ status, ok: status >= 200 && status < 300, json: async () => data, text: async () => JSON.stringify(data) });
+  if (u === 'https://api.github.com/user') return jsonRes(200, { login: 'octocat' });
+  if (u.includes('/contents/data/twink-plans.json')) {
+    if ((opts.method || 'GET') === 'PUT') {
+      if (failNextPut409) { failNextPut409 = false; return jsonRes(409, { message: 'sha does not match' }); }
+      const body = JSON.parse(opts.body);
+      if (body.sha && body.sha !== branchState.sha) return jsonRes(409, { message: 'sha does not match' });
+      branchState.text = Buffer.from(body.content, 'base64').toString('utf8');
+      branchState.sha = `sha-${Number(branchState.sha.slice(4)) + 1}`;
+      return jsonRes(200, { content: { sha: branchState.sha } });
+    }
+    if (branchState.text === null) return jsonRes(404, { message: 'Not Found' });
+    return jsonRes(200, { sha: branchState.sha, content: Buffer.from(branchState.text, 'utf8').toString('base64') });
+  }
+  if (u === 'data/twink-plans.json') {
+    const text = fs.readFileSync(path.join(ROOT, 'data/twink-plans.json'), 'utf8');
+    return { status: 200, ok: true, text: async () => text, json: async () => JSON.parse(text) };
+  }
+  if (u === 'data/characters.json') {
+    if (rosterDown) return jsonRes(404, { message: 'Not Found' });
+    return jsonRes(200, { schemaVersion: 2, characters: [{ id: '111', player: 'P', name: 'A', race: 'Orc', class: 'Warlock' }] });
+  }
+  if (u === 'data/character-data.json') {
+    return jsonRes(200, { schemaVersion: 3, characters: { '111': { status: 'ok', race: { name: 'Orc' }, class: { name: 'Warlock' }, level: 19 } } });
+  }
+  return jsonRes(404, { message: 'not found' });
 };
 
 const xp = await import(moduleUrl('js/twink/xp.js'));
@@ -41,6 +73,9 @@ const choices = await import(moduleUrl('js/twink/choices.js'));
 const planView = await import(moduleUrl('js/twink/plan-view.js'));
 const store = await import(moduleUrl('js/twink/store.js'));
 const ghClient = await import(moduleUrl('js/github-client.js'));
+const plansRepo = await import(moduleUrl('js/twink/plans-repo.js'));
+const rosterData = await import(moduleUrl('js/twink/roster-data.js'));
+const twinkPlansLoader = await import(moduleUrl('js/twink-plans.js'));
 
 const core = loadJson('data/twink/core.json');
 const consumables = loadJson('data/twink/consumables.json');
@@ -229,6 +264,88 @@ for (const needle of ['cp twink.html', 'cp js/twink/*.js', 'cp data/twink/*.json
 }
 const tailwindCfg = readText('tailwind.config.js');
 ok(tailwindCfg.includes('twink.html'), 'tailwind.config scans twink.html');
+
+// ----------------------------------------------------------- 8. plan registry
+console.log('\n[8] shared plan registry (Phase 2)');
+const PR = plansRepo;
+ok(PR.PLANS_PATH === 'data/twink-plans.json' && PR.PLANS_MAX_BYTES === 262144, 'registry path and byte ceiling pinned');
+ok(PR.isSafeRosterId('1791919748959') && !PR.isSafeRosterId('__proto__') && !PR.isSafeRosterId('constructor')
+  && !PR.isSafeRosterId('a/b') && !PR.isSafeRosterId('../x') && !PR.isSafeRosterId(''), 'roster-id safety rejects prototype keys and path separators');
+const goodRecord = PR.planToRegistryRecord(
+  { ownerRosterId: '111', faction: 'horde', race: 'orc', classId: 'warlock', buildId: classData.warlock.builds[0].id, selections: {}, checks: { 'quest:a': true, 'unknown-from-older-data:z': true }, notes: 'hi' },
+  { manualProgress: { done: 1, total: 2, pct: 50 }, plannerVersion: core.version, now: '2026-12-25T00:00:00Z' });
+ok(goodRecord && goodRecord.checks['unknown-from-older-data:z'] === true, 'unknown check keys are preserved, never silently deleted');
+ok(PR.validateRegistry({ schemaVersion: 1, plans: { '111': goodRecord } }).ok, 'a well-formed record validates');
+ok(!PR.validateRegistry({ schemaVersion: 1, plans: { '111': { ...goodRecord, faction: 'neutral' } } }).ok, 'unknown faction enum rejected');
+ok(!PR.validateRegistry({ schemaVersion: 1, plans: { '111': { ...goodRecord, manualProgress: { done: 1, total: 2, pct: 99 } } } }).ok, 'inconsistent manualProgress pct rejected');
+ok(!PR.validateRegistry({ schemaVersion: 1, plans: { '111': { ...goodRecord, checks: { 'quest:a': false } } } }).ok, 'non-true check values rejected (manual checks only)');
+ok(PR.validateRegistry({ schemaVersion: 1, plans: { '111': { version: 1, deleted: true, updatedAt: '2026-12-25T00:00:00Z', deletedAt: '2026-12-25T00:00:00Z' } } }).ok, 'tombstone record validates');
+ok(PR.planToRegistryRecord({ faction: 'horde', race: 'orc', classId: 'warlock', buildId: 'x' }) === null, 'unbound draft cannot become a registry record');
+ok(PR.serializeRegistry({ schemaVersion: 1, plans: { '111': { ...goodRecord, notes: 'x'.repeat(300000) } } }) === null, 'over-ceiling registry is refused, not truncated');
+const analysis = PR.analyzeRegistry({ schemaVersion: 1, plans: { '111': goodRecord, '999': { ...goodRecord, ownerRosterId: '999', plannerVersion: 'old' }, '888': { version: 1, deleted: true, updatedAt: '2026-12-25T00:00:00Z', deletedAt: '2026-12-25T00:00:00Z' } } }, { rosterIds: ['111'], plannerVersion: core.version });
+ok(analysis.active.length === 1 && analysis.orphaned.length === 1 && analysis.staleVersion.length === 1 && analysis.deleted.length === 1, 'orphan/stale/deleted plans are flagged, not deleted');
+
+// GitHub-backed writes against the simulated branch.
+ghClient.setGhConfig({ owner: 'acme', repo: 'wow-forever-roster', branch: 'main', token: 'ghp_test_never_sent_elsewhere' });
+branchState = { sha: 'sha-1', text: JSON.stringify({ schemaVersion: 1, plans: {} }, null, 2) + '\n' };
+let pulled = await PR.pullPlansRegistry();
+ok(pulled.ok && Object.keys(pulled.registry.plans).length === 0, 'Pull reads the empty registry');
+const planDraft = { ownerRosterId: '111', faction: 'horde', race: 'orc', classId: 'warlock', buildId: classData.warlock.builds[0].id, selections: {}, checks: { 'quest:a': true }, notes: 'first' };
+let saved = await PR.savePlanToRegistry(planDraft, { manualProgress: { done: 1, total: 2, pct: 50 }, plannerVersion: core.version, now: '2026-12-25T00:00:00Z' });
+ok(saved.ok && saved.deployed === false && saved.record?.updatedAt === '2026-12-25T00:00:00Z', 'Save commits via fresh SHA and reports deployment pending');
+ok(JSON.parse(branchState.text).plans['111'].checks['quest:a'] === true, 'committed registry holds the manual check');
+ok(!branchState.text.includes('ghp_'), 'committed registry carries no token');
+const beforeDriftText = branchState.text;
+const staleSave = await PR.savePlanToRegistry({ ...planDraft, notes: 'stale overwrite' }, { manualProgress: { done: 1, total: 2, pct: 50 }, plannerVersion: core.version, now: '2026-12-25T01:00:00Z', expectedUpdatedAt: '2026-12-24T00:00:00Z' });
+ok(!staleSave.ok && staleSave.error === 'conflict' && branchState.text === beforeDriftText, 'stale expectedUpdatedAt refuses without a PUT');
+pulled = await PR.pullPlansRegistry();
+const freshSave = await PR.savePlanToRegistry({ ...planDraft, notes: 'after pull' }, { manualProgress: { done: 1, total: 2, pct: 50 }, plannerVersion: core.version, now: '2026-12-25T02:00:00Z', expectedUpdatedAt: pulled.registry.plans['111'].updatedAt });
+ok(freshSave.ok && JSON.parse(branchState.text).plans['111'].notes === 'after pull', 'Save after Pull commits on the fresh record');
+failNextPut409 = true;
+const conflict = await PR.updatePlansRegistry((reg) => { reg.plans['222'] = { ...goodRecord, ownerRosterId: '222' }; return reg; }, { message: 'should 409' });
+ok(!conflict.ok && conflict.error === 'conflict', '409 on PUT is mapped to pull-first conflict');
+const putCallsBefore = fetchCalls.filter((c) => c.method === 'PUT').length;
+const skipCi = await PR.updatePlansRegistry((reg) => reg, { message: 'bad [skip ci]' });
+ok(!skipCi.ok && skipCi.error === 'bad-payload' && fetchCalls.filter((c) => c.method === 'PUT').length === putCallsBefore, '[skip ci] plan commits are refused before any PUT');
+globalsGuard: {
+  const before = fetchCalls.length;
+  const forbidden = await PR.updateContentsFile('data/characters.json', (v) => v, {});
+  ok(!forbidden.ok && forbidden.error === 'forbidden-path' && fetchCalls.length === before, 'generic writer refuses to touch data/characters.json');
+}
+ghClient.setGhConfig({ owner: 'acme', repo: 'wow-forever-roster', branch: 'feature', token: 'ghp_test_never_sent_elsewhere' });
+const branchRefusal = await PR.savePlanToRegistry(planDraft, { plannerVersion: core.version, now: '2026-12-25T03:00:00Z' });
+ok(!branchRefusal.ok && branchRefusal.error === 'branch', 'non-main branch plan commits are refused');
+ghClient.setGhConfig({ owner: 'acme', repo: 'wow-forever-roster', branch: 'main', token: 'ghp_test_never_sent_elsewhere' });
+const deleted = await PR.deletePlanFromRegistry('111');
+ok(deleted.ok && PR.isDeletedPlan(JSON.parse(branchState.text).plans['111']), 'deletion writes a tombstone, not an erasure');
+branchState.text = null;
+const missingPull = await PR.pullPlansRegistry();
+ok(missingPull.ok && missingPull.upstreamMissing === true && Object.keys(missingPull.registry.plans).length === 0, 'missing registry file pulls as an empty envelope');
+
+// ----------------------------------------------------------- 9. roster binding
+console.log('\n[9] roster binding + read-only loader');
+const idx = await rosterData.fetchRosterIndex();
+ok(idx.ok && idx.characters.length === 1 && idx.manifestOk, 'roster index fetches characters + manifest authoritatively');
+const identity = rosterData.identityFor(idx, '111');
+ok(identity.ok && identity.source === 'manifest' && identity.className === 'Warlock', 'manifest identity wins when ok');
+const conflictIdx = { characters: [{ id: '222', race: 'Troll', class: 'Warlock' }], manifest: { characters: { '222': { status: 'ok', race: { name: 'Orc' }, class: { name: 'Warlock' } } } }, manifestOk: true };
+ok(rosterData.identityFor(conflictIdx, '222').reason === 'identity-conflict', 'manifest/roster disagreement is reported, not resolved');
+ok(rosterData.identityFor({ characters: [{ id: '333' }], manifest: { characters: {} }, manifestOk: true }, '333').reason === 'identity-missing', 'missing identity is flagged');
+ok(rosterData.identityFor(idx, '__proto__').reason === 'unsafe-id', 'unsafe ids never reach identity lookup');
+rosterDown = true;
+ok((await rosterData.fetchRosterIndex()).ok === false, 'roster fetch failure is reported, not papered over with demo characters');
+rosterDown = false;
+const loaderSrc = readText('js/twink-plans.js');
+ok(!loaderSrc.includes('localStorage.setItem') && !loaderSrc.includes('api.github.com'), 'read-only loader writes no storage and calls no GitHub API');
+twinkPlansLoader.resetTwinkPlansCache();
+const loadedPlans = await twinkPlansLoader.loadTwinkPlans();
+ok(loadedPlans.ok && twinkPlansLoader.twinkPlanEntries(loadedPlans).length === 0, 'loader reads the committed empty registry');
+const twinkHtml = readText('twink.html');
+for (const needle of ['id="syncPanel"', 'id="characterSelect"', 'id="saveToRoster"', 'id="pullLatest"', 'id="deleteFromRoster"', 'id="ghSettingsForm"', 'public']) {
+  ok(twinkHtml.includes(needle), `twink.html carries ${needle}`);
+}
+ok(mainSrc.includes("from './plans-repo.js'") && mainSrc.includes("from './roster-data.js'") && mainSrc.includes('savePlanToRegistry') && mainSrc.includes('pullPlansRegistry'), 'twink main wires the registry and roster-data modules');
+ok(readText('css/twink.css').includes('.sync-panel'), 'sync panel is styled in twink.css');
 
 console.log(`\n${passes} passed, ${fails} failed`);
 if (fails) process.exit(1);

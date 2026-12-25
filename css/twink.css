@@ -79,4 +79,12 @@ textarea { width: 100%; background: var(--bg); color: var(--text); border: 1px s
 .saved .plan-chip { display: inline-flex; gap: .4rem; align-items: center; }
 .saved .plan-chip.active { border-color: var(--accent); }
 details.src summary { cursor: pointer; color: var(--muted); font-size: .875rem; }
+.sync-panel label { display: flex; flex-direction: column; gap: .3rem; margin: .5rem 0; }
+.sync-panel input, .sync-panel select { padding: .4rem .6rem; }
+.sync-actions { display: flex; gap: .5rem; flex-wrap: wrap; margin: .5rem 0; }
+.sync-panel code { background: var(--panel-2); padding: 0 .3rem; border-radius: .25rem; }
+#syncStatus:empty { display: none; }
+#syncStatus.error { color: var(--high); }
+#syncStatus.ok { color: var(--safe); }
+#remotePlans .plan-chip { margin: .25rem .25rem 0 0; }
 .enchant { color: var(--accent-2); font-weight: 600; }

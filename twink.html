@@ -10,7 +10,7 @@
 <header class="topbar">
   <div>
     <h1>Twink Planner</h1>
-    <p class="meta">Level 19 PvP builds · plans save in this browser only (sync arrives with the roster in Phase 2)</p>
+    <p class="meta">Level 19 PvP builds · drafts autosave in this browser; Save to roster publishes the plan to data/twink-plans.json</p>
   </div>
   <nav>
     <a href="index.html">← Roster</a>
@@ -22,6 +22,30 @@
 
 <main>
   <section id="savedPlans" aria-label="Saved plans"></section>
+
+  <section id="syncPanel" class="panel sync-panel" aria-label="Roster sync">
+    <h3>Roster sync</h3>
+    <p class="meta">Bind this draft to a roster character, then Save to roster. Plans and notes are <strong>public</strong> repository data in <code>data/twink-plans.json</code> — no secrets or personal notes. A save commits to <code>main</code> without <code>[skip ci]</code>; Pages deploys it shortly after (deployment pending, not instant).</p>
+    <label>Character <select id="characterSelect" aria-label="Roster character"></select></label>
+    <div class="sync-actions">
+      <button id="saveToRoster" type="button">Save to roster</button>
+      <button id="pullLatest" type="button">Pull latest</button>
+      <button id="deleteFromRoster" type="button">Delete roster plan</button>
+    </div>
+    <p id="syncStatus" class="meta" role="status"></p>
+    <div id="remotePlans"></div>
+    <details class="src">
+      <summary>GitHub settings (shared PAT store)</summary>
+      <form id="ghSettingsForm">
+        <label>Owner <input id="ghTwinkOwner" type="text" autocomplete="off"></label>
+        <label>Repo <input id="ghTwinkRepo" type="text" autocomplete="off"></label>
+        <label>Branch <input id="ghTwinkBranch" type="text" value="main"></label>
+        <label>PAT <input id="ghTwinkToken" type="password" autocomplete="off"></label>
+        <button type="submit">Save GitHub settings</button>
+      </form>
+      <p class="meta">Stored under the same <code>wow_gh_config</code> key as the roster index; plan commits require branch <code>main</code>.</p>
+    </details>
+  </section>
 
   <nav class="steps" aria-label="Planner steps">
     <button type="button" data-step="faction">1 · Faction</button>

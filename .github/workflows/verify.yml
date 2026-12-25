@@ -88,3 +88,6 @@ jobs:
 
       - name: Validate twink data
         run: node tools/validate_twink_data.mjs
+
+      - name: Validate twink plans registry
+        run: node tools/validate_twink_plans.mjs

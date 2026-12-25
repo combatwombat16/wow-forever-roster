@@ -9,6 +9,9 @@
 import { buildPlanView, planProgress, planTitle } from './plan-view.js';
 import { normalizePlan, planStore } from './store.js';
 import { riskBadge } from './xp.js';
+import { analyzeRegistry, deletePlanFromRegistry, pullPlansRegistry, savePlanToRegistry } from './plans-repo.js';
+import { ghConfig, ghHasPat, setGhConfig } from '../github-client.js';
+import { fetchRosterIndex, rosterLabel } from './roster-data.js';
 
 const CLASS_FILES = ['druid', 'hunter', 'mage', 'paladin', 'priest', 'rogue', 'shaman', 'warlock', 'warrior'];
 const STEPS = ['faction', 'race', 'class', 'build', 'plan'];
@@ -30,11 +33,17 @@ let step = 'faction';
 let planTab = 'overview';
 // The draft being edited. `id` is null until the first save; edits are
 // autosaved through the store once the identity is complete, mirroring the
-// source wizard's autosave without its multi-profile layer.
+// source wizard's autosave without its multi-profile layer. `ownerRosterId`
+// binds the draft to a roster character for Save to roster; `syncedUpdatedAt`
+// is the remote record's updatedAt last seen, the freshness check a save
+// uses to refuse overwriting a newer upstream plan.
 let draft = {
-  id: null, faction: null, race: null, classId: null, buildId: null,
+  id: null, ownerRosterId: null, syncedUpdatedAt: null,
+  faction: null, race: null, classId: null, buildId: null,
   selections: {}, checks: {}, notes: '',
 };
+let rosterIndex = null; // authoritative roster+manifest read, or null when unavailable
+let remoteRegistry = null; // last Pull-latest result, for explicit remote-plan loading
 
 const $ = (sel, el = document) => el.querySelector(sel);
 const $$ = (sel, el = document) => [...el.querySelectorAll(sel)];
@@ -71,6 +80,7 @@ function autosave() {
   if (!draft.faction || !draft.race || !draft.classId || !draft.buildId) return null;
   const saved = planStore.upsert({
     id: draft.id,
+    ownerRosterId: draft.ownerRosterId,
     faction: draft.faction,
     race: draft.race,
     classId: draft.classId,
@@ -110,6 +120,7 @@ function showStep(name) {
 
 function render() {
   renderSaved();
+  renderSyncPanel();
   renderCrumbs();
   ({ faction: renderFaction, race: renderRace, class: renderClass, build: renderBuild, plan: renderPlan }[step])();
 }
@@ -129,7 +140,7 @@ function renderSaved() {
   $$('[data-load]', box).forEach((b) => b.onclick = () => {
     const saved = planStore.get(b.dataset.load);
     if (!saved) return;
-    draft = { ...saved, selections: { ...saved.selections }, checks: { ...saved.checks } };
+    draft = { ...saved, selections: { ...saved.selections }, checks: { ...saved.checks }, syncedUpdatedAt: null };
     showStep('plan');
   });
   $$('[data-delete]', box).forEach((b) => b.onclick = () => {
@@ -137,7 +148,7 @@ function renderSaved() {
     const wasDraft = draft.id === b.dataset.delete;
     planStore.remove(b.dataset.delete);
     if (wasDraft) {
-      draft = { id: null, faction: null, race: null, classId: null, buildId: null, selections: {}, checks: {}, notes: '' };
+      draft = { id: null, ownerRosterId: null, syncedUpdatedAt: null, faction: null, race: null, classId: null, buildId: null, selections: {}, checks: {}, notes: '' };
       showStep('faction');
     } else render();
   });
@@ -223,6 +234,120 @@ function renderBuild() {
     if (d.buildId !== key) { d.selections = {}; d.checks = {}; }
     d.buildId = key;
   }, 'plan'));
+}
+
+// ---------- roster sync (Phase 2) ----------
+
+function setSyncStatus(message, tone = '') {
+  const el = $('#syncStatus');
+  if (!el) return;
+  el.textContent = message;
+  el.className = `meta${tone ? ` ${tone}` : ''}`;
+}
+
+async function loadRosterOptions() {
+  const result = await fetchRosterIndex();
+  rosterIndex = result.ok ? result : null;
+  if (!result.ok) setSyncStatus(`Character binding unavailable: ${result.message} Local drafts still work.`);
+  renderSyncPanel();
+}
+
+function renderSyncPanel() {
+  const select = $('#characterSelect');
+  if (!select) return;
+  const rows = rosterIndex?.characters ?? [];
+  select.innerHTML = '<option value="">— no character bound —</option>' + rows.map((c) =>
+    `<option value="${esc(String(c.id))}" ${String(c.id) === draft.ownerRosterId ? 'selected' : ''}>${esc(rosterLabel(rosterIndex, c.id))}</option>`).join('');
+  const canSave = Boolean(draft.buildId && draft.ownerRosterId && ghHasPat() && ghConfig.branch === 'main');
+  $('#saveToRoster').disabled = !canSave;
+  $('#pullLatest').disabled = !ghConfig.owner || !ghConfig.repo;
+  $('#deleteFromRoster').disabled = !draft.ownerRosterId || !ghHasPat() || ghConfig.branch !== 'main';
+  const form = $('#ghSettingsForm');
+  if (form && document.activeElement?.id !== 'ghTwinkOwner' && document.activeElement?.id !== 'ghTwinkToken') {
+    $('#ghTwinkOwner').value = ghConfig.owner || '';
+    $('#ghTwinkRepo').value = ghConfig.repo || '';
+    $('#ghTwinkBranch').value = ghConfig.branch || 'main';
+    $('#ghTwinkToken').value = ghConfig.token || '';
+  }
+  const remote = $('#remotePlans');
+  const entries = remoteRegistry && !remoteRegistry.ok ? [] : Object.entries(remoteRegistry?.registry?.plans ?? {})
+    .filter(([, r]) => r && r.deleted !== true)
+    .map(([rosterId, record]) => ({ rosterId, record }));
+  remote.innerHTML = entries.length
+    ? `<p class="meta">Remote plans (latest pull):</p>` + entries.map(({ rosterId, record }) => `
+      <span class="plan-chip">
+        <button type="button" data-load-remote="${esc(rosterId)}">${esc(record.title || `${record.race} ${record.classId} ${record.buildId}`)} · manual ${esc(record.manualProgress?.pct ?? 0)}%</button>
+      </span>`).join('') : '';
+  $$('[data-load-remote]', remote).forEach((b) => { b.onclick = () => loadRemotePlan(b.dataset.loadRemote); });
+}
+
+function loadRemotePlan(rosterId) {
+  const record = remoteRegistry?.registry?.plans?.[rosterId];
+  if (!record || record.deleted) return;
+  const saved = planStore.upsert({
+    ownerRosterId: rosterId, faction: record.faction, race: record.race,
+    classId: record.classId, buildId: record.buildId,
+    selections: record.selections ?? {}, checks: record.checks ?? {}, notes: record.notes ?? '',
+  });
+  if (!saved) { setSyncStatus('Could not load that remote plan locally.', 'error'); return; }
+  draft = { ...saved, selections: { ...saved.selections }, checks: { ...saved.checks }, syncedUpdatedAt: record.updatedAt };
+  setSyncStatus(`Loaded remote plan for ${rosterId} into a local draft. Edit, then Save to roster to publish changes.`, 'ok');
+  showStep('plan');
+}
+
+async function saveToRoster() {
+  const view = currentView();
+  if (!view || !draft.ownerRosterId) { setSyncStatus('Complete steps 1–4 and bind a character first.', 'error'); return; }
+  setSyncStatus('Saving to roster…');
+  const result = await savePlanToRegistry(draft, {
+    manualProgress: planProgress(view, draft.checks),
+    plannerVersion: core?.version ?? null,
+    expectedUpdatedAt: draft.syncedUpdatedAt,
+  });
+  if (result.ok) {
+    if (result.record) draft.syncedUpdatedAt = result.record.updatedAt;
+    setSyncStatus(result.noop ? 'Already saved — the roster registry already holds this plan.' : result.message, 'ok');
+  } else {
+    // The draft stays exactly as authored: a conflict or refusal never edits
+    // local state. Pull latest is the recovery path for drift.
+    setSyncStatus(`${result.message} Your local draft was left untouched.`, 'error');
+  }
+  renderSyncPanel();
+}
+
+async function pullLatest() {
+  setSyncStatus('Pulling latest plans…');
+  const result = await pullPlansRegistry();
+  remoteRegistry = result;
+  if (!result.ok) { setSyncStatus(result.message, 'error'); return; }
+  const count = Object.values(result.registry.plans).filter((r) => r && !r.deleted).length;
+  const local = draft.ownerRosterId ? result.registry.plans[draft.ownerRosterId] : null;
+  const differs = local && local.updatedAt !== draft.syncedUpdatedAt;
+  // T2.5: orphaned and stale-version plans are flagged here, never deleted.
+  const report = analyzeRegistry(result.registry, {
+    rosterIds: rosterIndex?.characters?.map((c) => String(c.id)),
+    plannerVersion: core?.version ?? null,
+  });
+  const flagged = [];
+  if (report.orphaned.length) flagged.push(`${report.orphaned.length} orphaned (roster row gone)`);
+  if (report.staleVersion.length) flagged.push(`${report.staleVersion.length} on an older planner version`);
+  if (report.unknownIdentity.length) flagged.push(`${report.unknownIdentity.length} with unknown race/build`);
+  setSyncStatus((differs
+    ? `Pulled ${count} plan(s). The remote plan for this character differs from your draft — load it above, or Save to roster after reviewing.`
+    : `Pulled ${count} plan(s) from ${ghConfig.owner}/${ghConfig.repo}.`)
+    + (flagged.length ? ` Flagged, kept: ${flagged.join('; ')}.` : ''), 'ok');
+  renderSyncPanel();
+}
+
+async function deleteFromRoster() {
+  if (!draft.ownerRosterId) return;
+  if (!confirm(`Delete the roster plan for ${draft.ownerRosterId}? This writes a tombstone to data/twink-plans.json; your local draft is removed too.`)) return;
+  const result = await deletePlanFromRegistry(draft.ownerRosterId);
+  if (!result.ok) { setSyncStatus(result.message, 'error'); return; }
+  if (draft.id) planStore.remove(draft.id);
+  draft = { id: null, ownerRosterId: null, syncedUpdatedAt: null, faction: null, race: null, classId: null, buildId: null, selections: {}, checks: {}, notes: '' };
+  setSyncStatus('Roster plan deleted (tombstone committed — deployment pending).', 'ok');
+  showStep('faction');
 }
 
 // ---------- plan step ----------
@@ -391,6 +516,27 @@ function importPlan(text) {
 async function init() {
   await loadData();
   $$('.steps button').forEach((b) => b.onclick = () => showStep(b.dataset.step));
+  $('#characterSelect').onchange = (e) => {
+    draft.ownerRosterId = e.target.value || null;
+    draft.syncedUpdatedAt = null;
+    autosave();
+    renderSyncPanel();
+  };
+  $('#saveToRoster').onclick = saveToRoster;
+  $('#pullLatest').onclick = pullLatest;
+  $('#deleteFromRoster').onclick = deleteFromRoster;
+  $('#ghSettingsForm').onsubmit = (e) => {
+    e.preventDefault();
+    setGhConfig({
+      owner: $('#ghTwinkOwner').value.trim(),
+      repo: $('#ghTwinkRepo').value.trim(),
+      branch: $('#ghTwinkBranch').value.trim() || 'main',
+      token: $('#ghTwinkToken').value.trim(),
+    });
+    setSyncStatus('GitHub settings saved to the shared wow_gh_config store.');
+    renderSyncPanel();
+  };
+  loadRosterOptions();
   $('#exportPlan').onclick = exportPlan;
   $('#importPlan').onclick = () => $('#importFile').click();
   $('#importFile').onchange = async (e) => {
