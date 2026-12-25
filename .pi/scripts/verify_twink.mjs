@@ -445,6 +445,15 @@ ok(run(setView, allianceBundle).gear[0].selected.status === 'name', 'setWith opt
 const setMissingBundle = match.buildCharacterBundle({ manifestRow: { id: 'a1', race: { name: 'Human' }, class: { name: 'Mage' }, level: 19 }, detail: { ...allianceDetail, gear: allianceDetail.gear.filter((g) => g.name !== "Nat Pagle's Extreme Anglin' Boots") }, detailLoaded: true });
 ok(run(setView, setMissingBundle).gear[0].selected.status === 'set-incomplete', 'setWith option is set-incomplete without its companion');
 
+// Hidden slots (T3.3 truth table): effects.hideSlots removes the row before
+// the matcher ever sees it, even when the character equips a match there.
+// Real data: hunter mocha-balanced-int-stam hides Off Hand under a staff.
+const hideBuild = classData.hunter.builds.find((b) => b.id === 'mocha-balanced-int-stam');
+const hideBundle = match.buildCharacterBundle({ manifestRow: { id: 'h1', race: { name: 'Human' }, class: { name: 'Hunter' }, level: 19 }, detail: { gear: [{ slot: 'Main Hand', name: "Twisted Chanter's Staff", itemId: 1234, enchants: [] }, { slot: 'Off Hand', name: 'Stacked Shield', itemId: 4321, enchants: [] }] }, detailLoaded: true });
+const staffSelected = planView.buildPlanView(hideBuild, { 'main-hand': 'twisted-chanter-s-staff' }, 'alliance', shared);
+ok(run(staffSelected, hideBundle, {}, 'human').gear.every((g) => g.slot !== 'Off Hand'), 'effects.hideSlots removes the row before the matcher sees it');
+ok(run(staffSelected, hideBundle, {}, 'human').gear.some((g) => g.slot === 'Main Hand' && g.equipped), 'the hiding slot still matches normally');
+
 // Enchants: exact display strings only.
 const enchantView = miniView({ tasks: [miniTask('enchant', 'e1', { slot: 'Wrist', slug: '9-agility', text: 'x' })] });
 ok(run(enchantView, allianceBundle).evidence['enchant:e1'].auto === true, 'exact enchant display string auto-satisfies');
@@ -511,6 +520,9 @@ await charData.loadCharacterDetail('111', { cacheBust: true });
 ok(fetchCalls.filter((c) => c.url.startsWith('data/character-data/')).length === beforeLoads + 2, 'cache-bust refresh re-fetches');
 const missingDetail = await charData.loadCharacterDetail('999');
 ok(missingDetail.detailLoaded === false && missingDetail.detail === null, 'missing detail file degrades to detailLoaded:false');
+detailFixtures['999'] = { schemaVersion: 3, id: '999', gear: [] };
+const lateSync = await charData.loadCharacterDetail('999');
+ok(lateSync.detailLoaded === true && lateSync.detail.schemaVersion === 3, 'a miss is never memoized: a detail synced later is picked up without cache-bust (T3.5, no session-long no-match)');
 
 // Hash deep-link: narrow, safe, malformed hashes return null.
 ok(rosterData.charIdFromHash('#char=111') === '111', '#char= deep-link resolves');
@@ -519,6 +531,9 @@ ok(rosterData.charIdFromHash('#char=../evil') === null && rosterData.charIdFromH
 // Wiring: matcher + detail loader in the page, notes still escaped, and no
 // planner fetch escapes the site's own data tree.
 ok(mainSrc.includes("from './match.js'") && mainSrc.includes("from './character-data.js'") && mainSrc.includes('evidenceChip') && mainSrc.includes('refreshEvidence'), 'twink main wires Phase 3 evidence matching');
+ok((mainSrc.match(/id="refreshEvidence"/g) || []).length === 2, 'evidence offers retry on both the unavailable and the fresh states (no dead-end after a miss)');
+const rosterFreshHours = Number(/SIDECAR_FRESH_HOURS\s*=\s*(\d+)/.exec(readText('js/data.js'))?.[1]);
+ok(Number.isInteger(rosterFreshHours) && match.SIDECAR_FRESH_HOURS === rosterFreshHours, 'planner freshness window is pinned to the roster isSidecarFresh constant');
 ok(mainSrc.includes('${esc(draft.notes)}'), 'notes are still rendered escaped');
 const fetchUrls = [...mainSrc.matchAll(/fetch\('([^']+)'\)/g)].map((m) => m[1]);
 ok(fetchUrls.length > 0 && fetchUrls.every((u) => u.startsWith('data/')), 'planner fetches only the site data tree');

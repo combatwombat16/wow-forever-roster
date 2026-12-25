@@ -15,7 +15,11 @@
 //
 // Failures degrade to { detailLoaded: false } with the manifest row still
 // available: evidence matching then reports unavailable instead of
-// inventing evidence from a stale or absent sidecar.
+// inventing evidence from a stale or absent sidecar. A failure is never
+// memoized — the same discipline js/data.js applies with its identity test
+// (`record !== base`) — so a character synced after a miss is picked up on
+// the next load without cache-bust: a missing detail cannot become a
+// session-long "no match" (migration T3.5).
 
 import { isSafeRosterId } from './plans-repo.js';
 
@@ -24,7 +28,7 @@ export function characterDetailPath(id) {
   return `data/character-data/${id}.json`;
 }
 
-const detailCache = new Map(); // path -> Promise<{ detail, detailLoaded, path }>
+const detailCache = new Map(); // path -> Promise; only successful loads survive to answer later
 
 export function resetCharacterDetailCache() {
   detailCache.clear();
@@ -43,7 +47,15 @@ export function loadCharacterDetail(id, { cacheBust = false, manifestRow = null 
   if (cacheBust) detailCache.delete(path);
   let pending = detailCache.get(path);
   if (!pending) {
-    pending = fetchDetail(path, cacheBust).catch(() => ({ detail: null, detailLoaded: false, path }));
+    pending = fetchDetail(path, cacheBust)
+      .catch(() => null)
+      .then((result) => {
+        // Arrival is the test for what may be remembered: a 404 or a dead
+        // connection evicts itself so the next load retries, mirroring the
+        // `record !== base` rule in js/data.js loadCharacterDetail.
+        if (result === null && detailCache.get(path) === pending) detailCache.delete(path);
+        return result ?? { detail: null, detailLoaded: false, path };
+      });
     detailCache.set(path, pending);
   }
   return pending.then((result) => ({ ...result, manifestRow }));
