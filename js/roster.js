@@ -5,8 +5,9 @@
 // Everything Battle.net-sourced is display-only (design §2): it is read through the
 // data.js join, escaped like any other untrusted string, and never written back.
 
-import { LIFECYCLE, accountGroupFor, characters, deriveLifecycleState, getFilteredCharacters, getQuery, isLifecycleEditable, registerRenderHook } from './state.js';
+import { LIFECYCLE, accountGroupFor, characters, deriveLifecycleState, getFilteredCharacters, getQuery, isLifecycleEditable, registerRenderHook, registerSearchProvider } from './state.js';
 import { byRosterId, formatSyncedAt, isSidecarFresh } from './data.js';
+import { getLoadedTwinkPlans, twinkPlanSearchTerms, twinkPlanTagHtml } from './twink-plans.js';
 import { party } from './party.js';
 import { CLASS_COLORS, PROF_ABBR, escapeHtml, getFaction, ownString, ownValue } from './util.js';
 
@@ -216,6 +217,11 @@ export function renderRoster() {
     const accountChip = getAccountChip(c);
     const bnetLine = `${getSidecarDot(sidecar, mapEntry)}${sidecarMeta ? `<span class="flex items-center gap-1">${sidecarMeta}</span>` : ''}${accountChip}${getLifecycleBadge(c, lifecycle, badgeClickId,
       Array.isArray(mapEntry && mapEntry.candidates) && mapEntry.candidates.length > 0)}`;
+    // The twink-build tag (Phase 4): read-only, from the committed
+    // registry only, and '' when there is no plan (or the registry has
+    // not loaded) — a missing plan is never a placeholder. It is a
+    // deep link into the planner, so its click is stopped below.
+    const twinkTag = twinkPlanTagHtml(getLoadedTwinkPlans(), c.id, { character: c, sidecar });
 
     // Faction-based backdrop and border styling. The third branch is the whole C2 fix on the card:
     // a race-less auto-add row (getFaction answers "unknown") gets a neutral slate row, never the
@@ -271,6 +277,7 @@ export function renderRoster() {
           </div>
           <!-- Battle.net status dot, synced display data, lifecycle badge -->
           <div class="flex items-center gap-1.5 text-[10px] mt-0.5 leading-none min-w-0 flex-wrap">${bnetLine}</div>
+          ${twinkTag ? `<div class="flex items-center gap-1.5 text-[10px] mt-0.5 leading-none min-w-0 flex-wrap">${twinkTag}</div>` : ''}
         </div>
       </div>
 
@@ -301,6 +308,11 @@ export function renderRoster() {
     card.querySelectorAll('button').forEach(btn => {
       btn.addEventListener('click', e => e.stopPropagation());
     });
+    // The twink tag is a link, not a button: stop its click too, so
+    // opening the planner never also opens the character modal.
+    card.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', e => e.stopPropagation());
+    });
     grid.appendChild(card);
   });
 }
@@ -318,6 +330,13 @@ export function exportData() {
 
 // Registered first so the grid leads every repaint.
 registerRenderHook(renderRoster);
+
+// Plan build names/ids are searchable through the one query owner in
+// state.js (Phase 4 T4.4): the provider contributes haystack text only,
+// read from the read-only registry load, so a query such as
+// "frost utility" finds the character through the normal
+// track AND guild AND query predicate. No plan loaded yet is [] .
+registerSearchProvider(c => twinkPlanSearchTerms(getLoadedTwinkPlans(), c && c.id));
 
 // Inline on*="…" handlers resolve against the global scope.
 window.exportData = exportData;

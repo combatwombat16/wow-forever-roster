@@ -8,12 +8,12 @@
 // Nothing here writes anywhere; binding is a local draft decision until an
 // explicit Save to roster (plans-repo.js).
 
-import { isSafeRosterId } from './plans-repo.js';
+import { TWINK_CLASS_IDS, isSafeRosterId } from './plans-repo.js';
 
 export const ROSTER_INDEX_PATH = 'data/characters.json';
 export const MANIFEST_INDEX_PATH = 'data/character-data.json';
 
-async function fetchJson(path) {
+async function fetchRosterJson(path) {
   const res = await fetch(path, { headers: { 'Accept': 'application/json' } });
   if (!res.ok) throw new Error(`HTTP ${res.status} for ${path}`);
   return res.json();
@@ -29,7 +29,7 @@ function charactersFrom(doc) {
 // still allows binding by roster row (with the identity-missing flag).
 export async function fetchRosterIndex() {
   const [roster, manifest] = await Promise.allSettled([
-    fetchJson(ROSTER_INDEX_PATH), fetchJson(MANIFEST_INDEX_PATH),
+    fetchRosterJson(ROSTER_INDEX_PATH), fetchRosterJson(MANIFEST_INDEX_PATH),
   ]);
   const characters = roster.status === 'fulfilled' ? charactersFrom(roster.value) : null;
   const manifestDoc = manifest.status === 'fulfilled'
@@ -84,17 +84,85 @@ export function identityFor(index, id) {
   return { ok: false, reason: 'identity-missing', hasRosterRow: Boolean(row), hasManifestRow: Boolean(manifestRowFor(index, id)) };
 }
 
-// Minimal hash route for the planner page: `#char=<roster-id>` deep-links
-// a binding. Full hash routing (plans, builds) is Phase 4 T4.3; this is
-// deliberately narrow — one parameter, validated through the same safe-id
-// rule as the registry, malformed hashes return null instead of throwing.
+// Hash routes for the planner page (Phase 4 T4.3). The planner had no
+// hash routes before the migration, so these are defined here from
+// scratch; the build-id slugs they carry are the class files' own ids,
+// unchanged:
+//
+//   #char=<roster-id>                       bind a roster character
+//   #build=<classId>/<buildId>              open a build (needs a race/
+//                                           faction in the route or in
+//                                           the current draft to render)
+//   #char=<id>&build=<classId>/<buildId>    bind and open that build
+//   &race=<raceId> &faction=<faction> &tab=<plan-tab>
+//
+// Parsing is structural only: race/faction/tab values are validated
+// against the loaded planner data by the page, not here. Malformed
+// values are reported in `problems` instead of throwing, and a bad
+// parameter never discards a good one — the page applies what parsed
+// and warns about the rest.
+const BUILD_SLUG_RE = /^[a-z0-9][a-z0-9-]{0,63}$/;
+
+export function parseTwinkHash(hash) {
+  const result = { ok: true, problems: [], charId: null, build: null, race: null, faction: null, tab: null };
+  if (typeof hash !== 'string' || hash.trim() === '' || hash.trim() === '#') return result;
+  if (!hash.startsWith('#')) {
+    result.problems.push('hash must start with #');
+    result.ok = false;
+    return result;
+  }
+  const params = new Map();
+  for (const pair of hash.slice(1).split('&')) {
+    if (pair === '') continue;
+    const eq = pair.indexOf('=');
+    if (eq < 0) { result.problems.push(`malformed parameter ${JSON.stringify(pair)}`); continue; }
+    params.set(pair.slice(0, eq), pair.slice(eq + 1));
+  }
+  const decode = (value) => {
+    try { return decodeURIComponent(value); } catch { return null; }
+  };
+  if (params.has('char')) {
+    const decoded = decode(params.get('char'));
+    if (decoded !== null && isSafeRosterId(decoded)) result.charId = decoded;
+    else result.problems.push('malformed char id');
+  }
+  if (params.has('build')) {
+    const decoded = decode(params.get('build'));
+    const parts = decoded === null ? [] : decoded.split('/');
+    if (parts.length === 2 && TWINK_CLASS_IDS.includes(parts[0]) && BUILD_SLUG_RE.test(parts[1])) {
+      result.build = { classId: parts[0], buildId: parts[1] };
+    } else {
+      result.problems.push('malformed build (expected <classId>/<buildId>)');
+    }
+  }
+  for (const key of ['race', 'faction', 'tab']) {
+    if (!params.has(key)) continue;
+    const decoded = decode(params.get(key));
+    if (decoded && decoded.trim() !== '') result[key] = decoded.trim();
+    else result.problems.push(`malformed ${key}`);
+  }
+  result.ok = result.problems.length === 0;
+  return result;
+}
+
+// Serialise a route back to a hash string ('' for an empty route), the
+// inverse of parseTwinkHash for the values the page itself writes.
+export function twinkHashFor(route = {}) {
+  const parts = [];
+  if (typeof route.charId === 'string' && isSafeRosterId(route.charId)) parts.push(`char=${encodeURIComponent(route.charId)}`);
+  if (route.build && TWINK_CLASS_IDS.includes(route.build.classId) && BUILD_SLUG_RE.test(route.build.buildId)) {
+    parts.push(`build=${route.build.classId}/${route.build.buildId}`);
+  }
+  for (const key of ['race', 'faction', 'tab']) {
+    if (typeof route[key] === 'string' && route[key].trim() !== '') parts.push(`${key}=${encodeURIComponent(route[key].trim())}`);
+  }
+  return parts.length ? `#${parts.join('&')}` : '';
+}
+
+// Back-compat narrow accessor: the #char= binding only, malformed
+// hashes return null instead of throwing.
 export function charIdFromHash(hash) {
-  if (typeof hash !== 'string') return null;
-  const m = /^#char=([^&]*)$/.exec(hash.trim());
-  if (!m) return null;
-  let decoded;
-  try { decoded = decodeURIComponent(m[1]); } catch { return null; }
-  return isSafeRosterId(decoded) ? decoded : null;
+  return parseTwinkHash(hash).charId;
 }
 
 export function rosterLabel(index, id) {

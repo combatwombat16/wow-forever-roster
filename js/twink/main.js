@@ -11,7 +11,7 @@ import { normalizePlan, planStore } from './store.js';
 import { riskBadge } from './xp.js';
 import { analyzeRegistry, deletePlanFromRegistry, pullPlansRegistry, savePlanToRegistry } from './plans-repo.js';
 import { ghConfig, ghHasPat, setGhConfig } from '../github-client.js';
-import { charIdFromHash, fetchRosterIndex, manifestRowFor, rosterLabel } from './roster-data.js';
+import { fetchRosterIndex, identityFor, manifestRowFor, parseTwinkHash, rosterLabel, twinkHashFor } from './roster-data.js';
 import { buildCharacterBundle, matchPlan } from './match.js';
 import { loadCharacterDetail } from './character-data.js';
 
@@ -260,6 +260,89 @@ async function loadRosterOptions() {
   renderSyncPanel();
 }
 
+// Binding warnings (T4.5), from the authoritative index only — never
+// from state.js's demo DEFAULT_CHARACTERS. Identity conflicts and
+// missing identity disable auto-matching (match.js does the same from
+// the manifest side); a level above 19 is an alt/reference plan.
+function bindingWarningFor(id) {
+  const identity = identityFor(rosterIndex, id);
+  if (!identity.ok) {
+    if (identity.reason === 'identity-conflict') return `⚠ Identity conflict for ${id}: roster and Battle.net disagree — auto-matching is disabled until resolved.`;
+    if (identity.reason === 'identity-missing') return `⚠ Identity unresolved for ${id}: no usable race/class — auto-matching is unavailable.`;
+    return `⚠ Could not resolve identity for ${id} (${identity.reason}).`;
+  }
+  if (typeof identity.level === 'number' && identity.level > 19) return `⚠ Level ${identity.level} — this is a level-19 reference plan, not a live progression state.`;
+  return '';
+}
+
+// Write a hash route into the address bar (relative, subpath-safe).
+// pushState, not location assignment, so back/forward re-enters the
+// previous route through hashchange instead of reloading the page.
+function setHashRoute(route) {
+  const hash = twinkHashFor(route);
+  try { history.pushState(null, '', hash ? `${location.pathname}${hash}` : location.pathname); } catch { /* sandboxed contexts */ }
+}
+
+// Apply a full identity change the way the wizard steps do: a changed
+// race/class/build drops selections and checks so progress from one
+// build never leaks into another.
+function applyIdentityToDraft(next) {
+  // Only the fields the route actually carries can change the identity:
+  // re-entering the same build via back/forward must not wipe progress.
+  const changed = ['faction', 'race', 'classId', 'buildId'].some((key) => key in next && draft[key] !== next[key]);
+  if (changed) { draft.selections = {}; draft.checks = {}; }
+  Object.assign(draft, next);
+}
+
+// Hash routing (T4.3), run on boot and on every hashchange: bind a
+// character, open a build, or set a plan tab. Malformed parameters warn
+// and leave the current state alone; an unknown character id binds
+// nothing (the authoritative roster is the only source of truth).
+function applyHashRoute() {
+  if (!core) return;
+  const route = parseTwinkHash(location.hash);
+  if (route.problems.length) {
+    setSyncStatus(`Could not read link (${route.problems.join('; ')}). Showing the planner as-is.`, 'error');
+  }
+  if (route.charId) {
+    if (rosterIndex?.characters?.some((c) => String(c.id) === route.charId)) {
+      if (draft.ownerRosterId !== route.charId) {
+        draft.ownerRosterId = route.charId;
+        draft.syncedUpdatedAt = null;
+        evidenceBundle = null;
+        autosave();
+        renderSyncPanel();
+        if (step === 'plan') renderPlan();
+      }
+      const warning = bindingWarningFor(route.charId);
+      if (warning) setSyncStatus(warning);
+    } else {
+      setSyncStatus(`Unknown character id “${route.charId}” — not in the authoritative roster; no binding was made.`, 'error');
+    }
+  }
+  if (route.build) {
+    const build = classData[route.build.classId]?.builds.find((b) => b.id === route.build.buildId);
+    if (!build) {
+      setSyncStatus(`Unknown build “${route.build.classId}/${route.build.buildId}” — not in the loaded planner data.`, 'error');
+    } else if (route.race && core.races[route.race]) {
+      if (route.tab && PLAN_TABS.some((t) => t.id === route.tab)) planTab = route.tab;
+      applyIdentityToDraft({ faction: core.races[route.race].faction, race: route.race, classId: route.build.classId, buildId: route.build.buildId });
+      autosave();
+      showStep('plan');
+    } else if (draft.faction && draft.race && draft.classId === route.build.classId) {
+      if (route.tab && PLAN_TABS.some((t) => t.id === route.tab)) planTab = route.tab;
+      applyIdentityToDraft({ buildId: route.build.buildId });
+      autosave();
+      showStep('plan');
+    } else {
+      setSyncStatus('Build link needs a race (and faction) to open the plan — pick them in steps 1–3.', 'error');
+    }
+  } else if (route.tab && draft.buildId && PLAN_TABS.some((t) => t.id === route.tab)) {
+    planTab = route.tab;
+    if (step === 'plan') renderPlan();
+  }
+}
+
 // Evidence matching (Phase 3): load the bound character's synced detail,
 // build a bundle from it + its manifest row, and match the current view.
 // Evidence is display-only — it never writes checks. A roster change or an
@@ -333,7 +416,9 @@ function loadRemotePlan(rosterId) {
   });
   if (!saved) { setSyncStatus('Could not load that remote plan locally.', 'error'); return; }
   draft = { ...saved, selections: { ...saved.selections }, checks: { ...saved.checks }, syncedUpdatedAt: record.updatedAt };
-  setSyncStatus(`Loaded remote plan for ${rosterId} into a local draft. Edit, then Save to roster to publish changes.`, 'ok');
+  const staleVersion = core?.version && record.plannerVersion && record.plannerVersion !== core.version
+    ? ` Saved with planner data ${record.plannerVersion}; current planner data is ${core.version}.` : '';
+  setSyncStatus(`Loaded remote plan for ${rosterId} into a local draft. Edit, then Save to roster to publish changes.${staleVersion}`, 'ok');
   showStep('plan');
 }
 
@@ -341,7 +426,7 @@ async function saveToRoster() {
   const view = currentView();
   if (!view || !draft.ownerRosterId) { setSyncStatus('Complete steps 1–4 and bind a character first.', 'error'); return; }
   setSyncStatus('Saving to roster…');
-  const result = await savePlanToRegistry(draft, {
+  const result = await savePlanToRegistry({ ...draft, title: view.title }, {
     manualProgress: planProgress(view, draft.checks),
     plannerVersion: core?.version ?? null,
     expectedUpdatedAt: draft.syncedUpdatedAt,
@@ -583,6 +668,11 @@ async function init() {
     autosave();
     renderSyncPanel();
     renderPlan();
+    setHashRoute({ charId: draft.ownerRosterId });
+    if (draft.ownerRosterId) {
+      const warning = bindingWarningFor(draft.ownerRosterId);
+      if (warning) setSyncStatus(warning);
+    }
   };
   $('#saveToRoster').onclick = saveToRoster;
   $('#pullLatest').onclick = pullLatest;
@@ -599,13 +689,11 @@ async function init() {
     renderSyncPanel();
   };
   await loadRosterOptions();
-  // `#char=<roster-id>` deep-links a binding (Phase 4 T4.3 owns full routing).
-  const hashChar = charIdFromHash(location.hash);
-  if (hashChar && rosterIndex?.characters?.some((c) => String(c.id) === hashChar)) {
-    draft.ownerRosterId = hashChar;
-    autosave();
-    renderSyncPanel();
-  }
+  // Hash routes (T4.3): #char= binds, #build= opens a build, &tab=
+  // selects a plan tab. Re-applied on hashchange so back/forward
+  // re-enters a previous route instead of reloading.
+  applyHashRoute();
+  window.addEventListener('hashchange', applyHashRoute);
   $('#exportPlan').onclick = exportPlan;
   $('#importPlan').onclick = () => $('#importFile').click();
   $('#importFile').onchange = async (e) => {

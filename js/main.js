@@ -8,6 +8,7 @@
 
 import { renderAll } from './state.js';
 import { loadRoster, loadSidecars } from './data.js';
+import { loadTwinkPlans } from './twink-plans.js';
 import { ghConfig, pullFromGitHub, setSyncStatus, updateRepoDisplay } from './github.js';
 import './roster.js';
 import './party.js';
@@ -33,7 +34,7 @@ renderAll();
 // repo is configured, so the pull (which knows the user's branch) always wins the last
 // write. A failed fetch leaves the localStorage / DEFAULT_CHARACTERS seed from state.js
 // in place, and a failed sidecar leaves the badges in their no-sidecar shape.
-loadSidecars().then(() => loadRoster()).then(() => {
+loadSidecars().then(() => loadRoster()).then(() => loadTwinkPlans().then(() => renderAll())).then(() => {
   if (ghConfig.owner && ghConfig.repo) {
     pullFromGitHub();
   } else {

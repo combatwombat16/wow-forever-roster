@@ -71,6 +71,10 @@ globalThis.fetch = async (url, opts = {}) => {
   if (u === 'data/character-data.json') {
     return jsonRes(200, { schemaVersion: 3, characters: { '111': { status: 'ok', race: { name: 'Orc' }, class: { name: 'Warlock' }, level: 19 } } });
   }
+  if (u.startsWith('data/twink/')) {
+    try { return jsonRes(200, JSON.parse(fs.readFileSync(path.join(ROOT, u), 'utf8'))); }
+    catch { return jsonRes(404, { message: 'not found' }); }
+  }
   return jsonRes(404, { message: 'not found' });
 };
 
@@ -538,6 +542,97 @@ ok(mainSrc.includes('${esc(draft.notes)}'), 'notes are still rendered escaped');
 const fetchUrls = [...mainSrc.matchAll(/fetch\('([^']+)'\)/g)].map((m) => m[1]);
 ok(fetchUrls.length > 0 && fetchUrls.every((u) => u.startsWith('data/')), 'planner fetches only the site data tree');
 ok(readText('.github/workflows/pages.yml').includes('cp data/twink/*.json'), 'Pages bundle glob ships item-identity.json with the other twink data');
+
+// -------------------------------------------------------------- 11. Phase 4: roster surfaces
+console.log('\n[11] Phase 4 — roster cards, modal, search, hash routing');
+const TP = twinkPlansLoader;
+const fixtureRecord = { version: 1, ownerRosterId: '111', title: 'Frost Utility', faction: 'alliance', race: 'human', classId: 'mage', buildId: 'frost-utility', selections: {}, checks: {}, notes: '', plannerVersion: core.version, manualProgress: { done: 1, total: 4, pct: 25 }, createdAt: '2026-12-25T00:00:00Z', updatedAt: '2026-12-25T01:00:00Z' };
+const fixtureLoaded = { ok: true, registry: { schemaVersion: 1, plans: { '111': fixtureRecord } } };
+ok(TP.TWINK_PLAN_FRESH_HOURS === rosterFreshHours, 'plan-tag freshness window is pinned to the roster constant');
+ok(TP.twinkPlanHref('111') === 'twink.html#char=111', 'tag href is a relative #char= deep link');
+ok(TP.twinkPlanHref('../evil') === '' && TP.twinkPlanHref('__proto__') === '' && TP.twinkPlanHref('') === '', 'unsafe ids build no tag href');
+ok(TP.twinkBuildLabel(fixtureRecord) === 'Frost Utility' && TP.twinkBuildLabel({ ...fixtureRecord, title: '' }) === 'frost-utility'
+  && TP.twinkBuildLabel({ ...fixtureRecord, title: 'Human — Mage — Frost Utility' }) === 'Frost Utility', 'build label prefers the saved title, falls back to the build-id slug');
+ok(TP.twinkPlanTagText(fixtureRecord) === '🎯 Frost Utility · manual 25%', 'tag text is 🎯 <build> · manual <n>%');
+ok(TP.twinkManualPct({ manualProgress: { done: 1, total: 2, pct: 999 } }) === 0, 'malformed manualProgress pct renders 0%, not garbage');
+const tagHtml = TP.twinkPlanTagHtml(fixtureLoaded, '111', { character: { race: 'Human', class: 'Mage' }, sidecar: { race: { name: 'Human' }, class: { name: 'Mage' }, level: 19, fetchedAt: '2026-12-25T00:00:00Z' } });
+ok(tagHtml.includes('🎯 Frost Utility · manual 25%') && tagHtml.includes('href="twink.html#char=111"') && tagHtml.includes('data-twink-plan="111"'), 'tag renders a deep-linked anchor with the manual percentage');
+ok(TP.twinkPlanTagHtml({ ok: true, registry: { schemaVersion: 1, plans: {} } }, '111') === ''
+  && TP.twinkPlanTagHtml(fixtureLoaded, '999') === ''
+  && TP.twinkPlanTagHtml({ ok: false, registry: null }, '111') === ''
+  && TP.twinkPlanTagHtml({ ok: true, registry: { schemaVersion: 1, plans: { '111': { version: 1, deleted: true, updatedAt: '2026-12-25T00:00:00Z', deletedAt: '2026-12-25T00:00:00Z' } } } }, '111') === '', 'missing, deleted, or failed plans render no tag');
+const xssTag = TP.twinkPlanTagHtml({ ok: true, registry: { schemaVersion: 1, plans: { '111': { ...fixtureRecord, title: '<script>alert(1)</script>' } } } }, '111');
+ok(xssTag.includes('&lt;script&gt;') && !xssTag.includes('<script>alert'), 'tag escapes a hostile build title');
+const warnNow = Date.parse('2026-12-26T00:00:00Z');
+ok(TP.twinkPlanWarnings(fixtureRecord, { sidecar: { level: 60 } }).some((w) => w.code === 'level-above-19'), 'level 60 warns as a level-19 reference plan');
+ok(TP.twinkPlanWarnings(fixtureRecord, { sidecar: { fetchedAt: '2026-12-24T00:00:00Z' }, now: warnNow }).some((w) => w.code === 'stale'), 'fetchedAt over 36h warns stale');
+ok(TP.twinkPlanWarnings(fixtureRecord, { character: { race: 'Orc', class: 'Shaman' }, sidecar: { race: { name: 'Orc' }, class: { name: 'Hunter' } } }).some((w) => w.code === 'identity-mismatch'), 'roster/Battle.net disagreement warns identity-mismatch');
+ok(TP.twinkPlanWarnings(fixtureRecord, { character: {}, sidecar: {} }).some((w) => w.code === 'identity-unresolved'), 'no race/class anywhere warns identity-unresolved');
+ok(TP.twinkPlanWarnings(fixtureRecord, { character: { race: 'Human', class: 'Mage' }, sidecar: { race: { name: 'Human' }, class: { name: 'Mage' }, level: 19, fetchedAt: '2026-12-25T23:00:00Z' }, now: warnNow }).length === 0, 'a consistent, fresh, level-19 binding warns nothing');
+ok(TP.twinkPlanWarnings({ ...fixtureRecord, race: 'orc' }, { sidecar: { race: { name: 'Human' } } }).some((w) => w.code === 'plan-identity-mismatch'), 'plan race disagreeing with Battle.net warns');
+const terms = TP.twinkPlanSearchTerms(fixtureLoaded, '111');
+const fields = terms.map((t) => String(t).toLowerCase());
+ok(['frost', 'utility'].every((t) => fields.some((f) => f.includes(t))) && fields.includes('frost-utility'), 'search terms carry build name and id ("frost utility" matches)');
+ok(TP.twinkPlanSearchTerms(fixtureLoaded, '999').length === 0 && TP.twinkPlanSearchTerms({ ok: false, registry: null }, '111').length === 0, 'no plan contributes no search terms');
+const rosterSrc = readText('js/roster.js');
+ok(rosterSrc.includes('twinkPlanTagHtml(getLoadedTwinkPlans()') && rosterSrc.includes("querySelectorAll('a')") && rosterSrc.includes('registerSearchProvider(c => twinkPlanSearchTerms('), 'roster.js renders the tag through renderRoster, stops anchor clicks, and registers the plan search provider');
+const indexMainSrc = readText('js/main.js');
+ok(indexMainSrc.includes('loadTwinkPlans().then(() => renderAll())') && indexMainSrc.indexOf("import './roster.js'") < indexMainSrc.indexOf("import './party.js'") && indexMainSrc.indexOf("import './party.js'") < indexMainSrc.indexOf("import './detail.js'"), 'index boot loads plans after the roster and preserves panel render order');
+
+// Hash routing (T4.3): structural parsing, safe ids, build slugs.
+ok(rosterData.parseTwinkHash('#char=111').charId === '111', 'hash: #char= binds');
+const parsedBuild = rosterData.parseTwinkHash('#char=111&build=mage/frost-utility&tab=gear');
+ok(parsedBuild.ok && parsedBuild.charId === '111' && parsedBuild.build.classId === 'mage' && parsedBuild.build.buildId === 'frost-utility' && parsedBuild.tab === 'gear', 'hash: char + build + tab parse together');
+ok(rosterData.parseTwinkHash('#build=warlock/affliction-max-dps').build?.buildId === 'affliction-max-dps', 'hash: planner-only build route keeps the build-id slug');
+ok(rosterData.parseTwinkHash('').ok && rosterData.parseTwinkHash('').charId === null, 'hash: empty hash is a clean no-op');
+for (const bad of ['#char=../evil', '#char=', '#char=%zz', '#build=necromancer/x', '#build=mage', '#build=mage/Bad Slug', '#char=__proto__']) {
+  const parsed = rosterData.parseTwinkHash(bad);
+  ok(parsed.ok === false && parsed.charId === null && parsed.build === null, `hash: malformed ${bad} yields no binding and reports problems`);
+}
+ok(rosterData.parseTwinkHash('#char=111&build=mage/').charId === '111' && rosterData.parseTwinkHash('#char=111&build=mage/').build === null, 'hash: a bad build does not discard a good char');
+const roundTrip = rosterData.twinkHashFor({ charId: '111', build: { classId: 'mage', buildId: 'frost-utility' } });
+ok(roundTrip === '#char=111&build=mage/frost-utility' && rosterData.parseTwinkHash(roundTrip).build.buildId === 'frost-utility', 'hash: serializer round-trips through the parser');
+ok(rosterData.twinkHashFor({ charId: '../evil' }) === '' && rosterData.twinkHashFor({ build: { classId: 'mage', buildId: 'bad/slug' } }) === '', 'hash: serializer refuses unsafe ids and bad slugs');
+const twinkMainSrc = readText('js/twink/main.js');
+ok(twinkMainSrc.includes('applyHashRoute()') && twinkMainSrc.includes("addEventListener('hashchange', applyHashRoute)") && twinkMainSrc.includes('bindingWarningFor') && twinkMainSrc.includes('title: view.title'), 'twink main applies hash routes on boot and hashchange, warns on bad bindings, and saves the build name as title');
+
+// Lazy planner-data loading for the modal (plan-data.js).
+const planData = await import(moduleUrl('js/twink/plan-data.js'));
+planData.resetTwinkPlanDataCache();
+const coreLoadsBefore = fetchCalls.filter((c) => c.url === 'data/twink/core.json').length;
+const sharedData = await planData.loadTwinkPlanData();
+ok(sharedData.core.version === core.version && sharedData.matchMaps.version === 2 && sharedData.itemIdentity !== null, 'plan-data loads shared planner data once');
+await planData.loadTwinkPlanData();
+ok(fetchCalls.filter((c) => c.url === 'data/twink/core.json').length === coreLoadsBefore + 1, 'plan-data memoises the shared load');
+const mageFile = await planData.loadTwinkClassFile('mage');
+ok(mageFile && mageFile.builds.length === classData.mage.builds.length, 'plan-data lazy-loads one class file');
+ok((await planData.loadTwinkClassFile('necromancer')) === null && (await planData.loadTwinkClassFile('../evil')) === null, 'plan-data refuses unknown and unsafe class ids');
+
+// Modal twink section: manual progress, auto split, warnings, escaping.
+// detail.js touches document at module top level, so install a minimal
+// stub before importing it (the same module-boundary strength the
+// other sections verify at).
+globalThis.window = globalThis;
+globalThis.document = {
+  getElementById: () => ({ addEventListener() {}, classList: { add() {}, remove() {}, toggle() {}, contains: () => false }, style: {} }),
+  addEventListener() {}, querySelectorAll: () => [], createElement: () => ({}),
+};
+const detailMod = await import(moduleUrl('js/detail.js'));
+const modalRecord = { version: 1, ownerRosterId: '111', title: 'Affliction Max DPS', faction: 'horde', race: 'orc', classId: 'warlock', buildId: 'affliction-max-dps', selections: {}, checks: {}, notes: '', plannerVersion: core.version, manualProgress: { done: 2, total: 10, pct: 20 }, createdAt: '2026-12-25T00:00:00Z', updatedAt: '2026-12-25T01:00:00Z' };
+const modalLoaded = { ok: true, registry: { schemaVersion: 1, plans: { '111': modalRecord } } };
+const modalChar = { id: '111', name: 'A', race: 'Orc', class: 'Warlock' };
+const modalSidecar = { race: { name: 'Orc' }, class: { name: 'Warlock' }, level: 19, fetchedAt: '2026-12-25T00:00:00Z' };
+const manualOnly = detailMod.twinkPlanSectionHtml(modalChar, modalSidecar, { loaded: modalLoaded, detailLoaded: false });
+ok(manualOnly.includes('Affliction Max DPS') && manualOnly.includes('Manual 2/10 (20%)') && manualOnly.includes('href="twink.html#char=111"') && manualOnly.includes('Evidence unavailable'), 'modal section shows build, manual progress, Open planner link, and unavailable evidence without detail');
+const withAuto = detailMod.twinkPlanSectionHtml(modalChar, modalSidecar, { loaded: modalLoaded, detailLoaded: true, auto: { id: '111', plannerVersion: core.version, result: { available: true, progress: { manual: { done: 2, total: 10, pct: 20 }, auto: { done: 3, total: 10, pct: 30 }, combined: { done: 4, total: 10, pct: 40 }, gear: { equippedSlots: 2, totalSlots: 5 } }, warnings: [{ code: 'stale', message: 'Synced data is stale.' }] } } });
+ok(withAuto.includes('Auto 3/10 (30%)') && withAuto.includes('combined 4/10 (40%)') && withAuto.includes('gear equipped 2/5') && withAuto.includes('Synced data is stale.'), 'modal section shows the live auto/combined split and evidence warnings when detail is available');
+const staleVersion = detailMod.twinkPlanSectionHtml(modalChar, modalSidecar, { loaded: { ok: true, registry: { schemaVersion: 1, plans: { '111': { ...modalRecord, plannerVersion: '2026-01-01' } } } }, detailLoaded: true, auto: { id: '111', plannerVersion: core.version, result: { available: true, progress: { manual: { done: 0, total: 10, pct: 0 }, auto: { done: 0, total: 10, pct: 0 }, combined: { done: 0, total: 10, pct: 0 }, gear: { equippedSlots: 0, totalSlots: 0 } }, warnings: [] } } });
+ok(staleVersion.includes('Saved with planner data 2026-01-01'), 'modal section warns when the plan predates the current planner data');
+const xssModal = detailMod.twinkPlanSectionHtml(modalChar, modalSidecar, { loaded: { ok: true, registry: { schemaVersion: 1, plans: { '111': { ...modalRecord, title: '<b>x</b>' } } } }, detailLoaded: false });
+ok(xssModal.includes('&lt;b&gt;x&lt;/b&gt;') && !xssModal.includes('<b>x</b>'), 'modal section escapes the build title');
+ok(detailMod.twinkPlanSectionHtml(modalChar, modalSidecar, { loaded: { ok: true, registry: { schemaVersion: 1, plans: {} } }, detailLoaded: false }) === '', 'modal section is absent when the registry holds no plan');
+const detailSrc = readText('js/detail.js');
+ok(detailSrc.includes('${twinkPlanSectionHtml(character, sidecar)}') && detailSrc.includes('refreshTwinkPlanAuto(id, ++twinkAutoToken)') && detailSrc.includes('loadTwinkClassFile(record.classId)'), 'detail.js renders the twink section from detailHtml and refreshes its auto split after detail loads');
 
 console.log(`\n${passes} passed, ${fails} failed`);
 if (fails) process.exit(1);
