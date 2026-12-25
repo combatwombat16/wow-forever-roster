@@ -1499,7 +1499,11 @@ ok(github.isOwnerRepoShape('acme') && github.isOwnerRepoShape('wow-forever-roste
 // The token may appear in exactly one source construct: the Authorization header line. Nothing
 // else may interpolate it into a template (a URL, a log line, an element), which is the
 // source-level counterpart of the behavioural "no token in any URL" check above.
-const ghSrc = fs.readFileSync(path.join(ROOT, 'js', 'github.js'), 'utf8').split('\n');
+// The PAT choke point moved to js/github-client.js (Phase 1); the roster
+// adapter js/github.js re-exports it. The single-Authorization invariant
+// covers both files together.
+const ghSrc = ['github.js', 'github-client.js']
+  .flatMap(name => fs.readFileSync(path.join(ROOT, 'js', name), 'utf8').split('\n'));
 const tokenTemplates = ghSrc.filter(line => /`[^`]*ghConfig\.token[^`]*`/.test(line));
 ok(tokenTemplates.length === 1 && /headers\['Authorization'\] = `token \$\{ghConfig\.token\}`;/.test(tokenTemplates[0]),
   `ghConfig.token is interpolated into exactly one template string, the header (${tokenTemplates.length})`);

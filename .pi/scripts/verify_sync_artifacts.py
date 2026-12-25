@@ -1887,11 +1887,18 @@ def main():
         # nothing wider, so a future `cp -r assets _site/assets` (or any other asset tree)
         # still trips this check.
         copied = [ln.strip() for ln in pages.splitlines() if re.match(r"^\s*cp ", ln)]
+        # Phase 1 (Gulch -> twink): the bundle gains twink.html, js/twink/*.js and the
+        # data/twink/ tree (depth-1 JSON + classes/*.json). The allow-list names those
+        # exact shapes and nothing wider — a recursive `cp -r data/twink` would publish
+        # the tree by accident rather than by decision, so it is not permitted here.
         check(bool(copied)
-              and all(re.search(r"(index\.html|css/\*\.css|js/\*\.js|data/\*\.json"
+              and all(re.search(r"(index\.html|twink\.html|css/\*\.css|js/\*\.js"
+                                r"|js/twink/\*\.js|data/\*\.json"
+                                r"|data/twink/\*\.json|data/twink/classes/\*\.json"
                                 r"|assets/silhouettes/\*\.svg"
                                 r"|-r data/character-data _site/data)", ln) for ln in copied),
-              f"the bundle copies only index.html, css/, js/, data/, data/character-data/ and "
+              f"the bundle copies only index.html, twink.html, css/, js/, js/twink/, data/, "
+              f"data/twink/, data/twink/classes/, data/character-data/ and "
               f"assets/silhouettes/*.svg ({copied})")
         # Schema v3, and the one failure mode the allow-list above cannot catch on its own:
         # ``cp data/*.json _site/data/`` is a DEPTH-1 glob. It copies the manifest and stops — a
@@ -1903,6 +1910,10 @@ def main():
         check(any(re.search(r"cp\s+-r\s+data/character-data\s+_site/data", ln) for ln in copied),
               f"pages.yml copies the per-character detail directory (the depth-1 data/*.json glob "
               f"cannot reach it) ({copied})")
+        check(any(re.search(r"cp\s+data/twink/\*\.json\s+_site/data/twink", ln) for ln in copied)
+              and any(re.search(r"cp\s+data/twink/classes/\*\.json\s+_site/data/twink/classes", ln) for ln in copied),
+              f"pages.yml copies the twink planner data (core/consumables/match-maps + classes/) "
+              f"({copied})")
         # The listing that publishes the bundle has to stay meaningful under the split: it is the only
         # place a reader of the deploy log can see WHICH detail files shipped, which is what an
         # orphan-or-missing report is argued from.

@@ -1,0 +1,888 @@
+{
+  "version": 1,
+  "note": "Generated from the Gulch planner class files (data/twink/classes/*.json). Build-level mapsTo is authoritative when present; otherwise twink-match falls back to the class-level source name.",
+  "classes": {
+    "druid": {
+      "name": "Druid",
+      "source": {
+        "ftw": {
+          "url": "https://forevertwinking.com/guides/druid-19-gear",
+          "updated": "2026-12-03"
+        },
+        "mocha": {
+          "section": 4,
+          "url": "https://xpoff.com/threads/mochas-19-twink-forever-bis-all-classes-master-guide.103698/"
+        }
+      },
+      "factions": {
+        "alliance": [
+          "night-elf",
+          "high-order-skyborne"
+        ],
+        "horde": [
+          "tauren",
+          "windshaper-skyborne"
+        ]
+      },
+      "builds": [
+        {
+          "id": "feral-max-dps",
+          "name": "Feral Max DPS",
+          "source": "ftw",
+          "mapsTo": null,
+          "coverage": "full"
+        },
+        {
+          "id": "feral-utility",
+          "name": "Feral Utility",
+          "source": "ftw",
+          "mapsTo": null,
+          "coverage": "full"
+        },
+        {
+          "id": "balance-max-dps",
+          "name": "Balance Max DPS",
+          "source": "ftw",
+          "mapsTo": null,
+          "coverage": "full"
+        },
+        {
+          "id": "balance-utility",
+          "name": "Balance Utility",
+          "source": "ftw",
+          "mapsTo": null,
+          "coverage": "full"
+        },
+        {
+          "id": "resto-max-hps",
+          "name": "Resto Max HPS",
+          "source": "ftw",
+          "mapsTo": null,
+          "coverage": "full"
+        },
+        {
+          "id": "resto-utility",
+          "name": "Resto Utility",
+          "source": "ftw",
+          "mapsTo": null,
+          "coverage": "full"
+        },
+        {
+          "id": "flag-carrier",
+          "name": "Flag Carrier",
+          "source": "ftw",
+          "mapsTo": null,
+          "coverage": "full"
+        },
+        {
+          "id": "mocha-resto",
+          "name": "Mocha Resto",
+          "source": "mocha",
+          "mapsTo": "resto-utility",
+          "coverage": "partial"
+        },
+        {
+          "id": "mocha-fc",
+          "name": "Mocha FC",
+          "source": "mocha",
+          "mapsTo": "flag-carrier",
+          "coverage": "partial"
+        }
+      ]
+    },
+    "hunter": {
+      "name": "Hunter",
+      "source": {
+        "ftw": {
+          "url": "https://forevertwinking.com/guides/hunter-19-gear",
+          "updated": "2026-12-22"
+        },
+        "mocha": {
+          "section": 5,
+          "url": "https://xpoff.com/threads/mochas-19-twink-forever-bis-all-classes-master-guide.103698/"
+        }
+      },
+      "factions": {
+        "alliance": [
+          "night-elf",
+          "human",
+          "dwarf",
+          "high-order-skyborne"
+        ],
+        "horde": [
+          "orc",
+          "tauren",
+          "troll",
+          "windshaper-skyborne"
+        ]
+      },
+      "builds": [
+        {
+          "id": "beast-mastery-max-dps",
+          "name": "Beast Mastery Max DPS",
+          "source": "ftw",
+          "mapsTo": null,
+          "coverage": "full"
+        },
+        {
+          "id": "beast-mastery-utility",
+          "name": "Beast Mastery Utility",
+          "source": "ftw",
+          "mapsTo": null,
+          "coverage": "full"
+        },
+        {
+          "id": "marksmanship-max-dps",
+          "name": "Marksmanship Max DPS",
+          "source": "ftw",
+          "mapsTo": null,
+          "coverage": "full"
+        },
+        {
+          "id": "marksmanship-utility",
+          "name": "Marksmanship Utility",
+          "source": "ftw",
+          "mapsTo": null,
+          "coverage": "full"
+        },
+        {
+          "id": "survival-max-dps",
+          "name": "Survival - Max DPS",
+          "source": "ftw",
+          "mapsTo": null,
+          "coverage": "full"
+        },
+        {
+          "id": "survival-utility",
+          "name": "Survival - Utility",
+          "source": "ftw",
+          "mapsTo": null,
+          "coverage": "full"
+        },
+        {
+          "id": "mocha-damage-agi-ap",
+          "name": "Mocha Damage (Agi / AP)",
+          "source": "mocha",
+          "mapsTo": "marksmanship-max-dps",
+          "coverage": "partial"
+        },
+        {
+          "id": "mocha-balanced-int-stam",
+          "name": "Mocha Balanced (Int / Stam)",
+          "source": "mocha",
+          "mapsTo": "marksmanship-utility",
+          "coverage": "partial"
+        },
+        {
+          "id": "mocha-fc",
+          "name": "Mocha FC",
+          "source": "mocha",
+          "mapsTo": null,
+          "coverage": "partial"
+        }
+      ]
+    },
+    "mage": {
+      "name": "Mage",
+      "source": {
+        "ftw": {
+          "url": "https://forevertwinking.com/guides/mage-19-gear",
+          "updated": "2026-12-03"
+        },
+        "mocha": {
+          "section": 6,
+          "url": "https://xpoff.com/threads/mochas-19-twink-forever-bis-all-classes-master-guide.103698/"
+        }
+      },
+      "factions": {
+        "alliance": [
+          "human",
+          "gnome",
+          "high-order-skyborne"
+        ],
+        "horde": [
+          "orc",
+          "undead",
+          "troll"
+        ]
+      },
+      "builds": [
+        {
+          "id": "arcane-max-dps",
+          "name": "Arcane Max DPS",
+          "source": "ftw",
+          "mapsTo": null,
+          "coverage": "full"
+        },
+        {
+          "id": "arcane-utility",
+          "name": "Arcane Utility",
+          "source": "ftw",
+          "mapsTo": null,
+          "coverage": "full"
+        },
+        {
+          "id": "fire-max-dps",
+          "name": "Fire Max DPS",
+          "source": "ftw",
+          "mapsTo": null,
+          "coverage": "full"
+        },
+        {
+          "id": "fire-utility",
+          "name": "Fire Utility",
+          "source": "ftw",
+          "mapsTo": null,
+          "coverage": "full"
+        },
+        {
+          "id": "frost-max-dps",
+          "name": "Frost Max DPS",
+          "source": "ftw",
+          "mapsTo": null,
+          "coverage": "full"
+        },
+        {
+          "id": "frost-utility",
+          "name": "Frost Utility",
+          "source": "ftw",
+          "mapsTo": null,
+          "coverage": "full"
+        },
+        {
+          "id": "flag-carrier",
+          "name": "Flag Carrier",
+          "source": "ftw",
+          "mapsTo": null,
+          "coverage": "full"
+        },
+        {
+          "id": "mocha-frost",
+          "name": "Mocha Frost",
+          "source": "mocha",
+          "mapsTo": "frost-utility",
+          "coverage": "partial"
+        },
+        {
+          "id": "mocha-fc",
+          "name": "Mocha FC",
+          "source": "mocha",
+          "mapsTo": "flag-carrier",
+          "coverage": "partial"
+        }
+      ]
+    },
+    "paladin": {
+      "name": "Paladin",
+      "source": {
+        "ftw": {
+          "url": "https://forevertwinking.com/guides/paladin-19-gear",
+          "updated": "2026-12-03"
+        },
+        "mocha": {
+          "section": 7,
+          "url": "https://xpoff.com/threads/mochas-19-twink-forever-bis-all-classes-master-guide.103698/"
+        }
+      },
+      "factions": {
+        "alliance": [
+          "human",
+          "dwarf"
+        ],
+        "horde": [
+          "undead"
+        ]
+      },
+      "builds": [
+        {
+          "id": "holy-max-hps",
+          "name": "Holy Max HPS",
+          "source": "ftw",
+          "mapsTo": null,
+          "coverage": "full"
+        },
+        {
+          "id": "holy-utility",
+          "name": "Holy Utility",
+          "source": "ftw",
+          "mapsTo": null,
+          "coverage": "full"
+        },
+        {
+          "id": "protection-utility",
+          "name": "Protection Utility",
+          "source": "ftw",
+          "mapsTo": null,
+          "coverage": "full"
+        },
+        {
+          "id": "prot-sp",
+          "name": "Prot SP",
+          "source": "ftw",
+          "mapsTo": null,
+          "coverage": "full"
+        },
+        {
+          "id": "flag-carrier",
+          "name": "Flag Carrier",
+          "source": "ftw",
+          "mapsTo": null,
+          "coverage": "full"
+        },
+        {
+          "id": "retribution-max-dps",
+          "name": "Retribution Max DPS",
+          "source": "ftw",
+          "mapsTo": null,
+          "coverage": "full"
+        },
+        {
+          "id": "retribution-utility",
+          "name": "Retribution Utility",
+          "source": "ftw",
+          "mapsTo": null,
+          "coverage": "full"
+        },
+        {
+          "id": "mocha-ret-spell-power",
+          "name": "Mocha Ret Spell Power",
+          "source": "mocha",
+          "mapsTo": "retribution-utility",
+          "coverage": "partial"
+        },
+        {
+          "id": "mocha-ret-strength-ap",
+          "name": "Mocha Ret Strength / AP",
+          "source": "mocha",
+          "mapsTo": "retribution-utility",
+          "coverage": "partial"
+        },
+        {
+          "id": "mocha-holy",
+          "name": "Mocha Holy",
+          "source": "mocha",
+          "mapsTo": "holy-max-hps",
+          "coverage": "partial"
+        },
+        {
+          "id": "mocha-ret-fc-holy-fc",
+          "name": "Mocha Ret FC / Holy FC",
+          "source": "mocha",
+          "mapsTo": "flag-carrier",
+          "coverage": "partial"
+        }
+      ]
+    },
+    "priest": {
+      "name": "Priest",
+      "source": {
+        "ftw": {
+          "url": "https://forevertwinking.com/guides/priest-19-gear",
+          "updated": "2026-12-03"
+        },
+        "mocha": {
+          "section": 8,
+          "url": "https://xpoff.com/threads/mochas-19-twink-forever-bis-all-classes-master-guide.103698/"
+        }
+      },
+      "factions": {
+        "alliance": [
+          "gnome",
+          "night-elf",
+          "human",
+          "dwarf"
+        ],
+        "horde": [
+          "undead",
+          "troll"
+        ]
+      },
+      "builds": [
+        {
+          "id": "discipline-max-hps",
+          "name": "Discipline Max HPS",
+          "source": "ftw",
+          "mapsTo": null,
+          "coverage": "full"
+        },
+        {
+          "id": "discipline-utility",
+          "name": "Discipline Utility",
+          "source": "ftw",
+          "mapsTo": null,
+          "coverage": "full"
+        },
+        {
+          "id": "holy-max-hps",
+          "name": "Holy Max HPS",
+          "source": "ftw",
+          "mapsTo": null,
+          "coverage": "full"
+        },
+        {
+          "id": "holy-utility",
+          "name": "Holy Utility",
+          "source": "ftw",
+          "mapsTo": null,
+          "coverage": "full"
+        },
+        {
+          "id": "shadow-max-dps",
+          "name": "Shadow Max DPS",
+          "source": "ftw",
+          "mapsTo": null,
+          "coverage": "full"
+        },
+        {
+          "id": "shadow-utility",
+          "name": "Shadow Utility",
+          "source": "ftw",
+          "mapsTo": null,
+          "coverage": "full"
+        },
+        {
+          "id": "mocha-healing-support",
+          "name": "Mocha Healing / Support",
+          "source": "mocha",
+          "mapsTo": null,
+          "coverage": "partial"
+        }
+      ]
+    },
+    "rogue": {
+      "name": "Rogue",
+      "source": {
+        "ftw": {
+          "url": "https://forevertwinking.com/guides/rogue-19-gear",
+          "updated": "2026-12-03"
+        },
+        "mocha": {
+          "section": 9,
+          "url": "https://xpoff.com/threads/mochas-19-twink-forever-bis-all-classes-master-guide.103698/"
+        }
+      },
+      "factions": {
+        "alliance": [
+          "gnome",
+          "night-elf",
+          "human",
+          "dwarf",
+          "high-order-skyborne"
+        ],
+        "horde": [
+          "undead",
+          "orc",
+          "troll",
+          "windshaper-skyborne"
+        ]
+      },
+      "builds": [
+        {
+          "id": "daggers-max-dps",
+          "name": "Daggers Max DPS",
+          "source": "ftw",
+          "mapsTo": null,
+          "coverage": "full"
+        },
+        {
+          "id": "daggers-utility",
+          "name": "Daggers Utility",
+          "source": "ftw",
+          "mapsTo": null,
+          "coverage": "full"
+        },
+        {
+          "id": "swords-max-dps",
+          "name": "Swords Max DPS",
+          "source": "ftw",
+          "mapsTo": null,
+          "coverage": "full"
+        },
+        {
+          "id": "sword-utility",
+          "name": "Sword Utility",
+          "source": "ftw",
+          "mapsTo": null,
+          "coverage": "full"
+        },
+        {
+          "id": "control",
+          "name": "Control",
+          "source": "ftw",
+          "mapsTo": null,
+          "coverage": "full"
+        },
+        {
+          "id": "max-avoidance",
+          "name": "Max Avoidance",
+          "source": "ftw",
+          "mapsTo": null,
+          "coverage": "sparse"
+        },
+        {
+          "id": "avoidance-utility",
+          "name": "Avoidance Utility",
+          "source": "ftw",
+          "mapsTo": null,
+          "coverage": "sparse"
+        },
+        {
+          "id": "mocha-balanced",
+          "name": "Mocha Balanced",
+          "source": "mocha",
+          "mapsTo": "sword-utility",
+          "coverage": "partial"
+        },
+        {
+          "id": "mocha-fc",
+          "name": "Mocha FC",
+          "source": "mocha",
+          "mapsTo": null,
+          "coverage": "partial"
+        }
+      ]
+    },
+    "shaman": {
+      "name": "Shaman",
+      "source": {
+        "ftw": {
+          "url": "https://forevertwinking.com/guides/shaman-19-gear",
+          "updated": "2026-12-03"
+        },
+        "mocha": {
+          "section": 10,
+          "url": "https://xpoff.com/threads/mochas-19-twink-forever-bis-all-classes-master-guide.103698/"
+        }
+      },
+      "factions": {
+        "alliance": [
+          "dwarf"
+        ],
+        "horde": [
+          "orc",
+          "tauren",
+          "troll",
+          "windshaper-skyborne"
+        ]
+      },
+      "builds": [
+        {
+          "id": "elemental-max-dps",
+          "name": "Elemental Max DPS",
+          "source": "ftw",
+          "mapsTo": null,
+          "coverage": "full"
+        },
+        {
+          "id": "elemental-utility",
+          "name": "Elemental Utility",
+          "source": "ftw",
+          "mapsTo": null,
+          "coverage": "full"
+        },
+        {
+          "id": "enhance-max-dps",
+          "name": "Enhance Max DPS",
+          "source": "ftw",
+          "mapsTo": null,
+          "coverage": "full"
+        },
+        {
+          "id": "enhance-utility",
+          "name": "Enhance Utility",
+          "source": "ftw",
+          "mapsTo": null,
+          "coverage": "full"
+        },
+        {
+          "id": "restoration-max-hps",
+          "name": "Restoration Max HPS",
+          "source": "ftw",
+          "mapsTo": null,
+          "coverage": "full"
+        },
+        {
+          "id": "restoration-utility",
+          "name": "Restoration Utility",
+          "source": "ftw",
+          "mapsTo": null,
+          "coverage": "full"
+        },
+        {
+          "id": "mocha-elemental",
+          "name": "Mocha Elemental",
+          "source": "mocha",
+          "mapsTo": "elemental-utility",
+          "coverage": "partial"
+        },
+        {
+          "id": "mocha-enhancement",
+          "name": "Mocha Enhancement",
+          "source": "mocha",
+          "mapsTo": "enhance-utility",
+          "coverage": "partial"
+        },
+        {
+          "id": "mocha-resto",
+          "name": "Mocha Resto",
+          "source": "mocha",
+          "mapsTo": "restoration-utility",
+          "coverage": "partial"
+        },
+        {
+          "id": "mocha-fc",
+          "name": "Mocha FC",
+          "source": "mocha",
+          "mapsTo": null,
+          "coverage": "partial"
+        }
+      ]
+    },
+    "warlock": {
+      "name": "Warlock",
+      "source": {
+        "ftw": {
+          "url": "https://forevertwinking.com/guides/warlock-19-gear",
+          "updated": "2026-12-03"
+        },
+        "mocha": {
+          "section": 11
+        }
+      },
+      "factions": {
+        "horde": [
+          "orc",
+          "undead",
+          "troll"
+        ],
+        "alliance": [
+          "human",
+          "gnome"
+        ]
+      },
+      "builds": [
+        {
+          "id": "affliction-max-dps",
+          "name": "Affliction Max DPS",
+          "source": "ftw",
+          "mapsTo": null,
+          "coverage": "full"
+        },
+        {
+          "id": "affliction-utility",
+          "name": "Affliction Utility",
+          "source": "ftw",
+          "mapsTo": null,
+          "coverage": "full"
+        },
+        {
+          "id": "destruction-max-dps",
+          "name": "Destruction Max DPS",
+          "source": "ftw",
+          "mapsTo": null,
+          "coverage": "full"
+        },
+        {
+          "id": "destruction-utility",
+          "name": "Destruction Utility",
+          "source": "ftw",
+          "mapsTo": null,
+          "coverage": "full"
+        },
+        {
+          "id": "mocha-affliction",
+          "name": "Mocha Affliction (durable pressure)",
+          "source": "mocha",
+          "mapsTo": "affliction-utility",
+          "coverage": "full"
+        }
+      ]
+    },
+    "warrior": {
+      "name": "Warrior",
+      "source": {
+        "ftw": {
+          "url": "https://forevertwinking.com/guides/warrior-19-gear",
+          "updated": "2026-12-03"
+        },
+        "mocha": {
+          "section": 12,
+          "url": "https://xpoff.com/threads/mochas-19-twink-forever-bis-all-classes-master-guide.103698/"
+        }
+      },
+      "factions": {
+        "alliance": [
+          "gnome",
+          "night-elf",
+          "human",
+          "dwarf",
+          "high-order-skyborne"
+        ],
+        "horde": [
+          "undead",
+          "orc",
+          "tauren",
+          "troll",
+          "windshaper-skyborne"
+        ]
+      },
+      "builds": [
+        {
+          "id": "2h-max-dps",
+          "name": "2H Max DPS",
+          "source": "ftw",
+          "mapsTo": null,
+          "coverage": "full"
+        },
+        {
+          "id": "utility",
+          "name": "Utility",
+          "source": "ftw",
+          "mapsTo": null,
+          "coverage": "full"
+        },
+        {
+          "id": "flag-carrier",
+          "name": "Flag Carrier",
+          "source": "ftw",
+          "mapsTo": null,
+          "coverage": "full"
+        },
+        {
+          "id": "mocha-combat",
+          "name": "Mocha Combat",
+          "source": "mocha",
+          "mapsTo": "utility",
+          "coverage": "partial"
+        },
+        {
+          "id": "mocha-fc",
+          "name": "Mocha FC",
+          "source": "mocha",
+          "mapsTo": "flag-carrier",
+          "coverage": "partial"
+        }
+      ]
+    }
+  },
+  "races": {
+    "gnome": {
+      "name": "Gnome",
+      "faction": "alliance"
+    },
+    "night-elf": {
+      "name": "Night Elf",
+      "faction": "alliance"
+    },
+    "human": {
+      "name": "Human",
+      "faction": "alliance"
+    },
+    "dwarf": {
+      "name": "Dwarf",
+      "faction": "alliance"
+    },
+    "high-order-skyborne": {
+      "name": "High Order Skyborne",
+      "faction": "alliance"
+    },
+    "undead": {
+      "name": "Undead",
+      "faction": "horde"
+    },
+    "orc": {
+      "name": "Orc",
+      "faction": "horde"
+    },
+    "troll": {
+      "name": "Troll",
+      "faction": "horde"
+    },
+    "windshaper-skyborne": {
+      "name": "Windshaper Skyborne",
+      "faction": "horde"
+    },
+    "tauren": {
+      "name": "Tauren",
+      "faction": "horde"
+    }
+  },
+  "raceClasses": {
+    "gnome": [
+      "mage",
+      "priest",
+      "rogue",
+      "warlock",
+      "warrior"
+    ],
+    "night-elf": [
+      "druid",
+      "hunter",
+      "priest",
+      "rogue",
+      "warrior"
+    ],
+    "human": [
+      "hunter",
+      "mage",
+      "paladin",
+      "priest",
+      "rogue",
+      "warlock",
+      "warrior"
+    ],
+    "dwarf": [
+      "hunter",
+      "paladin",
+      "priest",
+      "rogue",
+      "shaman",
+      "warrior"
+    ],
+    "high-order-skyborne": [
+      "druid",
+      "hunter",
+      "mage",
+      "rogue",
+      "warrior"
+    ],
+    "undead": [
+      "mage",
+      "paladin",
+      "priest",
+      "rogue",
+      "warlock",
+      "warrior"
+    ],
+    "orc": [
+      "hunter",
+      "mage",
+      "rogue",
+      "shaman",
+      "warlock",
+      "warrior"
+    ],
+    "troll": [
+      "hunter",
+      "mage",
+      "priest",
+      "rogue",
+      "shaman",
+      "warlock",
+      "warrior"
+    ],
+    "windshaper-skyborne": [
+      "druid",
+      "hunter",
+      "rogue",
+      "shaman",
+      "warrior"
+    ],
+    "tauren": [
+      "druid",
+      "hunter",
+      "shaman",
+      "warrior"
+    ]
+  }
+}

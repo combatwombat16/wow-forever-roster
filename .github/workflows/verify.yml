@@ -81,3 +81,10 @@ jobs:
 
       - name: Verify search and detail
         run: node .pi/scripts/verify_search_detail.mjs
+
+      # Phase 1 (Gulch -> twink): the planner data + pure-logic harness.
+      - name: Verify twink planner
+        run: node .pi/scripts/verify_twink.mjs
+
+      - name: Validate twink data
+        run: node tools/validate_twink_data.mjs

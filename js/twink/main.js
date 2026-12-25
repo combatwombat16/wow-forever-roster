@@ -1,0 +1,403 @@
+// twink.html — the Gulch planner wizard, ported to the roster repo.
+//
+// Steps: faction → race → class → build → plan. All derivation goes through
+// the canonical plan view (plan-view.js) over the ported pure modules
+// (choices.js, xp.js); all persistence goes through the local plan store
+// (store.js, key `wow_twink_plans`). Nothing here fetches outside the
+// site's own data/twink/ files — GitHub sync is Phase 2.
+
+import { buildPlanView, planProgress, planTitle } from './plan-view.js';
+import { normalizePlan, planStore } from './store.js';
+import { riskBadge } from './xp.js';
+
+const CLASS_FILES = ['druid', 'hunter', 'mage', 'paladin', 'priest', 'rogue', 'shaman', 'warlock', 'warrior'];
+const STEPS = ['faction', 'race', 'class', 'build', 'plan'];
+const PLAN_TABS = [
+  { id: 'overview', label: 'Overview' },
+  { id: 'gear', label: 'Gear' },
+  { id: 'quests', label: 'Quests & tasks' },
+  { id: 'reps', label: 'Reps & dungeons' },
+  { id: 'prof', label: 'Professions' },
+  { id: 'wsg', label: 'WSG & consumables' },
+  { id: 'prep', label: 'Preparation' },
+];
+
+let core = null;
+let consumables = null;
+let matchMaps = null;
+let classData = {};
+let step = 'faction';
+let planTab = 'overview';
+// The draft being edited. `id` is null until the first save; edits are
+// autosaved through the store once the identity is complete, mirroring the
+// source wizard's autosave without its multi-profile layer.
+let draft = {
+  id: null, faction: null, race: null, classId: null, buildId: null,
+  selections: {}, checks: {}, notes: '',
+};
+
+const $ = (sel, el = document) => el.querySelector(sel);
+const $$ = (sel, el = document) => [...el.querySelectorAll(sel)];
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+async function loadData() {
+  core = await (await fetch('data/twink/core.json')).json();
+  consumables = await (await fetch('data/twink/consumables.json')).json();
+  matchMaps = await (await fetch('data/twink/match-maps.json')).json();
+  for (const cls of CLASS_FILES) {
+    try { classData[cls] = await (await fetch(`data/twink/classes/${cls}.json`)).json(); }
+    catch { console.error('failed to load class', cls); }
+  }
+  $('#dataMeta').textContent = `Data snapshot ${core.version} · ${Object.keys(classData).length}/9 classes loaded`;
+  $('#footerVersion').textContent = core.version;
+}
+
+function getBuild() {
+  return draft.classId && draft.buildId ? classData[draft.classId]?.builds.find((b) => b.id === draft.buildId) : null;
+}
+
+function shared() {
+  return { core, consumables };
+}
+
+function currentView() {
+  const build = getBuild();
+  return build ? buildPlanView(build, draft.selections, draft.faction, shared()) : null;
+}
+
+// Persist the draft once it has a complete identity. Returns the saved plan
+// (with its store-assigned id) or null while the wizard is incomplete.
+function autosave() {
+  if (!draft.faction || !draft.race || !draft.classId || !draft.buildId) return null;
+  const saved = planStore.upsert({
+    id: draft.id,
+    faction: draft.faction,
+    race: draft.race,
+    classId: draft.classId,
+    buildId: draft.buildId,
+    selections: draft.selections,
+    checks: draft.checks,
+    notes: draft.notes,
+  });
+  if (saved) draft.id = saved.id;
+  return saved;
+}
+
+function mutate(fn) {
+  fn(draft);
+  autosave();
+  render();
+}
+
+function chooseAndAdvance(mutator, next) {
+  mutate(mutator);
+  if (next) showStep(next);
+}
+
+function showStep(name) {
+  if (name === 'race' && !draft.faction) name = 'faction';
+  if (name === 'class' && !draft.race) name = draft.faction ? 'race' : 'faction';
+  if (name === 'build' && !draft.classId) name = draft.race ? 'class' : (draft.faction ? 'race' : 'faction');
+  if (name === 'plan' && !draft.buildId) name = draft.classId ? 'build' : 'class';
+  step = name;
+  for (const s of STEPS) $('#step-' + s).hidden = s !== name;
+  $$('.steps button').forEach((b) => {
+    b.classList.toggle('active', b.dataset.step === name);
+    b.classList.toggle('done', STEPS.indexOf(b.dataset.step) < STEPS.indexOf(name));
+  });
+  render();
+}
+
+function render() {
+  renderSaved();
+  renderCrumbs();
+  ({ faction: renderFaction, race: renderRace, class: renderClass, build: renderBuild, plan: renderPlan }[step])();
+}
+
+function renderSaved() {
+  const box = $('#savedPlans');
+  const plans = planStore.list();
+  if (!plans.length) {
+    box.innerHTML = '<p class="meta">No saved plans yet — pick a faction to start one.</p>';
+    return;
+  }
+  box.innerHTML = `<p class="meta" style="width:100%;margin:0">Saved plans (local only):</p>` + plans.map((p) => `
+    <span class="plan-chip ${p.id === draft.id ? 'active' : ''}">
+      <button type="button" data-load="${esc(p.id)}">${esc(planTitle(p, core, classData))}</button>
+      <button type="button" data-delete="${esc(p.id)}" aria-label="Delete plan">✕</button>
+    </span>`).join('');
+  $$('[data-load]', box).forEach((b) => b.onclick = () => {
+    const saved = planStore.get(b.dataset.load);
+    if (!saved) return;
+    draft = { ...saved, selections: { ...saved.selections }, checks: { ...saved.checks } };
+    showStep('plan');
+  });
+  $$('[data-delete]', box).forEach((b) => b.onclick = () => {
+    if (!confirm('Delete this plan?')) return;
+    const wasDraft = draft.id === b.dataset.delete;
+    planStore.remove(b.dataset.delete);
+    if (wasDraft) {
+      draft = { id: null, faction: null, race: null, classId: null, buildId: null, selections: {}, checks: {}, notes: '' };
+      showStep('faction');
+    } else render();
+  });
+}
+
+function renderCrumbs() {
+  const el = $('#crumbs');
+  const parts = [];
+  const push = (label, stepName) => {
+    if (parts.length) parts.push('<span class="sep">›</span>');
+    parts.push(`<button type="button" data-crumb="${stepName}">${esc(label)}</button>`);
+  };
+  if (draft.faction) push(core.factions[draft.faction]?.name ?? draft.faction, 'faction');
+  if (draft.race) push(core.races[draft.race]?.name ?? draft.race, 'race');
+  if (draft.classId) push(classData[draft.classId]?.name ?? draft.classId, 'class');
+  const build = getBuild();
+  if (build) push(build.name, 'build');
+  if (!parts.length) push('Start: pick a faction', 'faction');
+  el.innerHTML = parts.join(' ');
+  $$('[data-crumb]', el).forEach((b) => b.onclick = () => showStep(b.dataset.crumb));
+}
+
+function cardButtons(items, currentKey, onPick) {
+  return `<div class="cards">` + items.map((item) => `
+    <button type="button" class="card ${item.key === currentKey ? 'active' : ''}" data-key="${esc(item.key)}">
+      <h3>${esc(item.title)}</h3>${item.sub ? `<p>${esc(item.sub)}</p>` : ''}
+    </button>`).join('') + `</div>`;
+}
+
+function wireCards(container, onPick) {
+  $$('.card', container).forEach((b) => b.onclick = () => onPick(b.dataset.key));
+}
+
+function renderFaction() {
+  const el = $('#step-faction');
+  el.innerHTML = `<h2>1 · Faction</h2>` + cardButtons(
+    Object.entries(core.factions).map(([id, f]) => ({ key: id, title: f.name })),
+    draft.faction,
+  );
+  wireCards(el, (key) => chooseAndAdvance((d) => {
+    if (d.faction !== key) { d.race = null; d.classId = null; d.buildId = null; d.selections = {}; d.checks = {}; }
+    d.faction = key;
+  }, 'race'));
+}
+
+function renderRace() {
+  const el = $('#step-race');
+  const races = Object.entries(core.races).filter(([, r]) => r.faction === draft.faction);
+  el.innerHTML = `<h2>2 · Race — ${esc(core.factions[draft.faction].name)}</h2>` + cardButtons(
+    races.map(([id, r]) => ({ key: id, title: r.name, sub: r.racials.join(' · ') })),
+    draft.race,
+  );
+  wireCards(el, (key) => chooseAndAdvance((d) => {
+    if (d.race !== key) { d.classId = null; d.buildId = null; d.selections = {}; d.checks = {}; }
+    d.race = key;
+  }, 'class'));
+}
+
+function renderClass() {
+  const el = $('#step-class');
+  const eligible = matchMaps.raceClasses[draft.race] ?? [];
+  el.innerHTML = `<h2>3 · Class — ${esc(core.races[draft.race].name)}</h2>` + cardButtons(
+    eligible.map((cls) => ({ key: cls, title: classData[cls]?.name ?? cls, sub: classData[cls]?.builds.length ? `${classData[cls].builds.length} builds` : '' })),
+    draft.classId,
+  );
+  wireCards(el, (key) => chooseAndAdvance((d) => {
+    if (d.classId !== key) { d.buildId = null; d.selections = {}; d.checks = {}; }
+    d.classId = key;
+  }, 'build'));
+}
+
+function renderBuild() {
+  const el = $('#step-build');
+  el.innerHTML = `<h2>4 · Build — ${esc(classData[draft.classId]?.name ?? draft.classId)}</h2>` + cardButtons(
+    (classData[draft.classId]?.builds ?? []).map((b) => ({
+      key: b.id,
+      title: b.name,
+      sub: `${b.source.toUpperCase()} · ${b.coverage}${b.mapsTo ? ` · maps to FTW ${b.mapsTo}` : ''}`,
+    })),
+    draft.buildId,
+  );
+  wireCards(el, (key) => chooseAndAdvance((d) => {
+    if (d.buildId !== key) { d.selections = {}; d.checks = {}; }
+    d.buildId = key;
+  }, 'plan'));
+}
+
+// ---------- plan step ----------
+
+function badge(risk) {
+  const b = riskBadge(risk);
+  return `<span class="badge badge-${b.tone}">${esc(b.label)}</span>`;
+}
+
+function riskNote(entity) {
+  return entity?.risk && entity.risk !== 'none' ? ` ${badge(entity.risk)}` : '';
+}
+
+function checkRow(task, labelHtml, extraHtml = '') {
+  const checked = draft.checks[task.key] === true;
+  return `<label class="${checked ? 'done' : ''}">
+    <input type="checkbox" data-check="${esc(task.key)}" ${checked ? 'checked' : ''}>
+    <span>${labelHtml}</span>${extraHtml}
+  </label>`;
+}
+
+function wireChecks(container) {
+  $$('[data-check]', container).forEach((input) => {
+    input.onchange = () => {
+      if (input.checked) draft.checks[input.dataset.check] = true;
+      else delete draft.checks[input.dataset.check];
+      autosave();
+      render();
+    };
+  });
+}
+
+function tasksOfKind(view, kind) {
+  return view.tasks.filter((t) => t.kind === kind);
+}
+
+function renderPlan() {
+  const el = $('#step-plan');
+  const view = currentView();
+  if (!view) {
+    el.innerHTML = '<p>Complete steps 1–4 first.</p>';
+    return;
+  }
+  const pct = planProgress(view, draft.checks);
+  const checked = (key) => draft.checks[key] === true;
+  const count = (keys) => keys.length ? `${keys.filter(checked).length}/${keys.length}` : '';
+
+  const gearRows = view.slots.map((slot) => {
+    const sel = slot.options.find((o) => o.id === slot.selected) ?? null;
+    return `<div class="gear-row">
+      <div class="slot-head">${esc(slot.slot)}${slot.enchant ? ` <span class="enchant">✦ ${esc(slot.enchant)}</span>` : ''}</div>
+      <div>
+        <select data-slot="${esc(slot.id)}" aria-label="${esc(slot.slot)}">
+          ${slot.options.map((o) => `<option value="${esc(o.id)}" ${o.id === slot.selected ? 'selected' : ''}>${esc(o.item)}${o.factions?.length ? ` (${o.factions.join('/')})` : ''}</option>`).join('')}
+        </select>
+        ${sel?.source ? `<div class="gear-meta">${esc(sel.source)}${sel.acquire?.mitigation ? ` · ${esc(sel.acquire.mitigation)}` : ''}${riskNote(sel.acquire ?? {})}</div>` : ''}
+      </div>
+    </div>`;
+  }).join('');
+
+  const panels = {
+    overview: `
+      <div class="panel"><h3>Playstyle</h3><p>${esc(view.playstyle)}</p><p class="meta">${esc(view.statPriority)}</p></div>
+      ${view.focusOn.length ? `<div class="panel"><h3>Focus on</h3><ul>${view.focusOn.map((f) => `<li>${esc(f)}</li>`).join('')}</ul></div>` : ''}
+      ${view.keyAbilities.length ? `<div class="panel"><h3>Key abilities</h3><ul>${view.keyAbilities.map((k) => `<li><strong>${esc(k.name)}</strong>${k.note ? ` — ${esc(k.note)}` : ''}</li>`).join('')}</ul></div>` : ''}
+      <div class="panel"><h3>Talents</h3><p>${esc(view.talents.summary)}</p><p class="meta">${esc(view.talents.requires)}</p>
+        ${Object.entries(view.talents.trees).map(([t, es]) => `<p><strong>${esc(t)}:</strong> ${es.map((e) => `${esc(e.name)} ${e.points}/${e.max ?? '?'}`).join(' · ')}</p>`).join('')}
+      </div>
+      <div class="panel"><h3>Global rules</h3><ul>${view.rules.map((r) => `<li><strong>${esc(r.title)}</strong> — ${esc(r.detail)}</li>`).join('')}</ul></div>`, 
+    gear: `
+      <div class="panel"><h3>Gear — choose per slot</h3><div class="gear-list">${gearRows}</div></div>
+      <div class="panel"><h3>Enchants</h3><div class="checks">
+        ${tasksOfKind(view, 'enchant').map((t) => checkRow(t, `<strong>${esc(t.slot)}</strong> — ${esc(t.text)}`)).join('') || '<p class="meta">No enchants listed.</p>'}
+      </div></div>`,
+    quests: `
+      <div class="panel"><h3>Quest gear route</h3><div class="checks">
+        ${tasksOfKind(view, 'quest').map((q) => checkRow(q,
+          `<strong>${esc(q.reward ?? q.rewards?.[0] ?? '')}</strong> ${esc(q.name)}${q.minLevel != null ? ` (Min ${q.minLevel})` : ''}${q.start ? ` — starts: ${esc(q.start)}` : ''}${q.zone ? ` (${esc(q.zone)})` : ''}${q.rewardNote ? ` · ${esc(q.rewardNote)}` : ''}`,
+          riskNote(q) + (q.mitigation ? `<details class="src"><summary>XP mitigation</summary><p>${esc(q.mitigation)}</p></details>` : ''))).join('') || '<p class="meta">No quest route in the captured source for this build.</p>'}
+      </div></div>
+      <div class="panel"><h3>Other tasks</h3><div class="checks">
+        ${tasksOfKind(view, 'task').map((t) => checkRow(t, esc(t.text) + (t.sub ? ` — <span class="meta">${esc(t.sub)}</span>` : ''), riskNote(t))).join('') || '<p class="meta">No other tasks.</p>'}
+      </div></div>`,
+    reps: `
+      <div class="panel"><h3>Reputations &amp; ranks</h3><div class="checks">
+        ${tasksOfKind(view, 'rep').map((r) => checkRow(r, `<strong>${esc(r.name || r.id.replace(/-/g, ' '))}</strong>${r.minRep ? ` — ${esc(r.minRep)}` : ''}${r.minRank ? ` — ${esc(r.minRank)}` : ''}${r.rewards?.length ? ` — ${r.rewards.map((id) => esc(id)).join(', ')}` : ''}${r.contact ? ` · ${esc(r.contact)}` : ''}${r.xpNote ? ` · ${esc(r.xpNote)}` : ''}`)).join('') || '<p class="meta">No build-specific reps; see WSG tab.</p>'}
+      </div></div>
+      <div class="panel"><h3>Dungeons</h3><div class="checks">
+        ${tasksOfKind(view, 'dungeon').map((d) => checkRow(d, `<strong>${esc(d.name || d.id.replace(/-/g, ' '))}</strong> — ${esc(d.purposes?.join('; ') ?? d.purpose ?? '')} · ${esc(d.xpRule ?? 'helper 13+')}`)).join('') || '<p class="meta">No build-specific dungeon notes.</p>'}
+      </div></div>`,
+    prof: `
+      <div class="panel"><h3>Crafts</h3><div class="checks">
+        ${tasksOfKind(view, 'craft').map((c) => checkRow(c, `<strong>${esc(c.name)}</strong> (${esc(c.id)})${c.requires ? ` — ${esc(c.requires)}` : ''}${c.alternateRequires ? ` · alternate: ${esc(c.alternateRequires)}` : ''}${c.bop ? ' · BoP' : ' · BoE'}`)).join('') || '<p class="meta">No build-specific crafts.</p>'}
+      </div></div>`,
+    wsg: `
+      ${view.wsg ? `<div class="panel"><h3>War &amp; Soul Games</h3><p>${esc(view.wsg.blurb)}</p>
+        <h3>Reputations</h3><ul>${view.wsg.reps.map((r) => `<li><strong>${esc(r.factionName)}</strong> (${esc(r.faction)}) — contact: ${esc(r.contact)}</li>`).join('')}</ul>
+        <h3>Vendor rewards</h3><ul>${view.wsg.rewards.map((r) => `<li><strong>${esc(r.item)}</strong> (${esc(r.faction)}) — ${esc(r.rep)}, ${esc(r.cost)}</li>`).join('')}</ul>
+      </div>` : ''}
+      <div class="panel"><h3>Consumables</h3><div class="checks">
+        ${tasksOfKind(view, 'consumable').map((c) => checkRow(c, `<strong>${esc(c.name)}</strong> — ${esc(c.detail)}${c.classRestriction ? ` (${c.classRestriction.join(', ')})` : ''}${c.factionRestriction ? ` (${c.factionRestriction})` : ''}`, riskNote(c))).join('')}
+      </div></div>`,
+    prep: `
+      <div class="panel"><h3>Preparation</h3><div class="checks">
+        ${tasksOfKind(view, 'prep').map((p) => checkRow(p, `<strong>${esc(p.title)}</strong> — ${esc(p.detail)}`, riskNote(p))).join('')}
+      </div></div>
+      <div class="panel"><h3>Notes</h3>
+        <textarea id="planNotes" rows="5" placeholder="Build-specific notes…">${esc(draft.notes)}</textarea>
+        <p class="meta">Progress autosaves locally.</p>
+      </div>`,
+  };
+
+  const tabKinds = {
+    overview: [], gear: ['enchant'], quests: ['quest', 'task'],
+    reps: ['rep', 'dungeon'], prof: ['craft'], wsg: ['consumable'], prep: ['prep'],
+  };
+  const tabCount = (tabId) => {
+    const keys = view.tasks.filter((t) => tabKinds[tabId].includes(t.kind)).map((t) => t.key);
+    return keys.length ? ` (${count(keys)})` : '';
+  };
+
+  el.innerHTML = `
+    <h2>${esc(core.races[draft.race]?.name ?? '')} ${esc(classData[draft.classId]?.name ?? '')} — ${esc(view.title)}</h2>
+    <div class="plan-facts">
+      <span class="fact"><strong>${esc(core.factions[draft.faction]?.short ?? draft.faction)}</strong></span>
+      <span class="fact">Source <strong>${esc(view.source ?? '')}</strong>${view.mapsTo ? ` (maps to FTW ${esc(view.mapsTo)})` : ''}</span>
+      <span class="fact">Coverage <strong>${esc(view.coverage ?? '')}</strong></span>
+      <span class="fact">Plan risk ${badge(view.risk)}</span>
+      <span class="fact">Progress <strong>${pct.done}/${pct.total} (${pct.pct}%)</strong></span>
+    </div>
+    <div class="progress"><div style="width:${pct.pct}%"></div></div>
+    <div class="plan-tabs">
+      ${PLAN_TABS.map((t) => `<button type="button" data-tab="${t.id}" class="${t.id === planTab ? 'active' : ''}">${esc(t.label)}${tabCount(t.id)}</button>`).join('')}
+    </div>
+    ${panels[planTab] ?? panels.overview}`;
+
+  $$('[data-tab]', el).forEach((b) => b.onclick = () => { planTab = b.dataset.tab; renderPlan(); });
+  $$('[data-slot]', el).forEach((select) => {
+    select.onchange = () => mutate((d) => { d.selections[select.dataset.slot] = select.value; });
+  });
+  wireChecks(el);
+  const notes = $('#planNotes');
+  if (notes) notes.onchange = () => { draft.notes = notes.value; autosave(); };
+}
+
+function exportPlan() {
+  if (!draft.buildId) { alert('Complete steps 1–4 first.'); return; }
+  const saved = autosave() ?? draft;
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([JSON.stringify(saved, null, 2)], { type: 'application/json' }));
+  a.download = `wow-twink-${saved.race}-${saved.classId}-${saved.buildId}.json`;
+  a.click();
+  URL.revokeObjectURL(a.href);
+}
+
+function importPlan(text) {
+  const parsed = JSON.parse(text);
+  const plan = normalizePlan(parsed);
+  if (!plan) { alert('Import failed: not a twink plan.'); return; }
+  const saved = planStore.upsert(plan);
+  if (!saved) { alert('Import failed.'); return; }
+  draft = { ...saved, selections: { ...saved.selections }, checks: { ...saved.checks } };
+  showStep('plan');
+}
+
+async function init() {
+  await loadData();
+  $$('.steps button').forEach((b) => b.onclick = () => showStep(b.dataset.step));
+  $('#exportPlan').onclick = exportPlan;
+  $('#importPlan').onclick = () => $('#importFile').click();
+  $('#importFile').onchange = async (e) => {
+    try { await importPlan(await e.target.files[0].text()); }
+    catch (err) { alert(`Import failed: ${err.message}`); }
+  };
+  showStep('faction');
+}
+
+init();

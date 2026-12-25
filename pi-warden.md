@@ -126,7 +126,8 @@ paths: index.html
 Persisted state lives under exactly two keys: `wow_forever_roster` (the character array) and
 `wow_gh_config` (`owner`, `repo`, `branch`, `token`). Storing the array under a new key,
 changing the shape of either value, or reading one without a fallback to the defaults is a
-violation.
+violation. The twink planner (Phase 1) adds one further local-only key, `wow_twink_plans`,
+for pre-sync plan drafts; it must never merge into the roster key or the GitHub config.
 
 # The page works with no GitHub configuration
 paths: index.html

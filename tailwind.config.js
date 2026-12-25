@@ -14,7 +14,7 @@
  * verify_stats.mjs checks that pair for drift and will fail the build here first.
  */
 module.exports = {
-  content: ['index.html', './js/**/*.js'],
+  content: ['index.html', './twink.html', './js/**/*.js'],
   theme: {
     extend: {
       colors: {

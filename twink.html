@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Twink Planner — WoW Forever Roster</title>
+<link rel="stylesheet" href="css/twink.css">
+</head>
+<body>
+<header class="topbar">
+  <div>
+    <h1>Twink Planner</h1>
+    <p class="meta">Level 19 PvP builds · plans save in this browser only (sync arrives with the roster in Phase 2)</p>
+  </div>
+  <nav>
+    <a href="index.html">← Roster</a>
+    <button id="exportPlan" type="button">Export plan</button>
+    <button id="importPlan" type="button">Import plan</button>
+    <input id="importFile" type="file" accept=".json,application/json" hidden>
+  </nav>
+</header>
+
+<main>
+  <section id="savedPlans" aria-label="Saved plans"></section>
+
+  <nav class="steps" aria-label="Planner steps">
+    <button type="button" data-step="faction">1 · Faction</button>
+    <button type="button" data-step="race">2 · Race</button>
+    <button type="button" data-step="class">3 · Class</button>
+    <button type="button" data-step="build">4 · Build</button>
+    <button type="button" data-step="plan">5 · Plan</button>
+  </nav>
+  <p id="crumbs" class="crumbs"></p>
+
+  <section class="step" id="step-faction"></section>
+  <section class="step" id="step-race" hidden></section>
+  <section class="step" id="step-class" hidden></section>
+  <section class="step" id="step-build" hidden></section>
+  <section class="step" id="step-plan" hidden></section>
+
+  <p id="dataMeta" class="meta"></p>
+  <p class="meta">Data snapshot <span id="footerVersion">…</span> · Source: Gulch planner (data/twink).</p>
+</main>
+
+<script type="module" src="js/twink/main.js"></script>
+</body>
+</html>

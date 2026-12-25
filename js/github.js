@@ -3,12 +3,10 @@
 // the sync-bnet.yml workflow_dispatch and the run polling that backs "Refresh from
 // Battle.net".
 //
-// Every call to api.github.com goes through ghApi(): it is the one place that attaches
-// the PAT, the one place that sets Accept/Content-Type, and it never sends the token
-// anywhere else (the URL is built from GH_API plus a literal path, and owner/repo/branch
-// come from the user's own settings, not from response data — and even those are shape-
-// checked with OWNER_REPO_RE before a URL is assembled, so a configured value can only
-// ever be a path segment rather than something that moves the endpoint).
+// The GitHub API choke point (ghApi, the PAT config, the owner/repo shape check,
+// the Contents text helpers) lives in js/github-client.js, shared with the twink
+// planner; this module is the roster adapter over it: status widgets, the PAT
+// settings modal, and the Contents API pull/push for data/characters.json.
 //
 // Roster writes are read-modify-write (commitRosterFile): the file is GET first, the change is
 // applied to THAT content, and the PUT carries THAT sha. A review action rebases onto whatever
@@ -19,16 +17,14 @@ import { STORAGE_KEY, getCharacters, normalizeRoster, setCharacters, renderAll }
 import { ROSTER_PATH, ensureRosterEnvelope, adoptUpstreamRoster, getBaselineRoster, rosterCharactersFrom,
   serializeRoster, setFetchedWrapper } from './data.js';
 import { showToast } from './util.js';
+import {
+  canonicalJson, decodeContentsText, ghApi, ghConfig, ghMessage, ghUserLogin, resetGhLoginCache,
+  setGhConfig,
+} from './github-client.js';
 
-export let ghConfig = JSON.parse(localStorage.getItem('wow_gh_config') || 'null') || {
-  owner: '',
-  repo: '',
-  branch: 'main',
-  token: ''
-};
+export { ghApi, ghConfig, ghHasPat, ghMessage, ghUserLogin, isOwnerRepoShape, OWNER_REPO_RE, resetGhLoginCache }
+  from './github-client.js';
 
-// The GitHub REST origin. Nothing in this module may fetch any other host with the PAT.
-export const GH_API = 'https://api.github.com';
 // The workflow the Refresh action dispatches (design §4). The file name is accepted where a
 // workflow_id is called for (the dispatch and the single-workflow lookup), but the run list
 // reports the numeric id, so syncWorkflowId() resolves it before anything is attributed.
@@ -41,113 +37,6 @@ export const REFRESH_POLL_TIMEOUT_MS = 180000;
 // little ahead of GitHub's clock must not filter the only run that matters out.
 export const REFRESH_CLOCK_SKEW_MS = 90000;
 
-// ---------- the one GitHub API helper ----------
-
-// The origin can never move: every URL is GH_API plus a path that starts with '/', so even a
-// hostile repo or branch value stays on api.github.com. This guard is the second belt — the path
-// is also restricted to path- and query-safe characters, so a value that tried to reach a
-// different endpoint by way of a fragment or a stray backslash is refused before fetch().
-const GH_PATH_RE = /^\/[A-Za-z0-9\-._~/?&=%]*$/;
-
-// ghApi(path, opts) -> {ok, status, data}. Never throws and never rejects: a review
-// commit needs to tell 409 (upstream moved) apart from 403 (PAT missing actions:write),
-// so the status code is returned rather than flattened into an exception. No response
-// body is trusted here — callers pick the fields they use, and every string they render
-// is escaped at the point of use.
-export async function ghApi(path, opts = {}) {
-  if (!GH_PATH_RE.test(path)) {
-    return { ok: false, status: 0, data: null, error: 'bad-path', message: 'Refusing to call an unexpected GitHub path.' };
-  }
-  if (!ghConfig.owner || !ghConfig.repo) {
-    return { ok: false, status: 0, data: null, error: 'no-repo' };
-  }
-  // Shape-checked here, at the one choke point, so no caller can reach fetch() with a value
-  // that changes which endpoint is called. Nothing is sent on a bad shape.
-  if (!isOwnerRepoShape(ghConfig.owner) || !isOwnerRepoShape(ghConfig.repo)) {
-    return { ok: false, status: 0, data: null, error: 'bad-repo',
-      message: 'The configured owner/repo is not a valid GitHub name — open ⚙️ Settings and set them again.' };
-  }
-  const headers = { 'Accept': 'application/vnd.github.v3+json' };
-  if (opts.body !== undefined) headers['Content-Type'] = 'application/json';
-  if (ghConfig.token) headers['Authorization'] = `token ${ghConfig.token}`;
-
-  let res;
-  try {
-    // `cache: 'no-store'` is load-bearing, not a performance footnote. GitHub answers an API GET
-    // with `Cache-Control: private, max-age=60`, and an HTTP cache is keyed on the full URL: the
-    // Contents read this module needs is `GET …/characters.json?ref=main`, while the write is
-    // `PUT …/characters.json`, so this browser's own commit does not evict its own read entry
-    // (RFC 9111 §4.4 invalidates the effective request URI of the PUT, which is a different key).
-    // Without opting out, the read that backs both the fresh-sha base and the drift comparison
-    // keeps returning the pre-commit copy for the rest of the max-age window, every later edit then
-    // compares that snapshot against a baseline that has already advanced, and the user is told
-    // "roster changed upstream — pull first" for a change this browser itself made. The same stale
-    // read would credit a run list that predates the dispatch and a login that is not the token's.
-    res = await fetch(`${GH_API}${path}`, {
-      method: opts.method || 'GET',
-      headers,
-      cache: 'no-store',
-      body: opts.body === undefined ? undefined : JSON.stringify(opts.body)
-    });
-  } catch (err) {
-    return { ok: false, status: 0, data: null, error: 'network', message: `Could not reach GitHub (${err && err.name ? err.name : 'network error'}).` };
-  }
-
-  let data = null;
-  try {
-    data = await res.json();
-  } catch (err) {
-    data = null;   // 204 No Content, or a non-JSON error page
-  }
-  const status = Number(res.status);
-  return { ok: status >= 200 && status < 300, status: Number.isFinite(status) ? status : 0, data };
-}
-
-// GitHub's own login and repository name shape (alphanumerics plus the . _ - a repository
-// name may carry), anchored, so a configured owner/repo can only ever be a path segment. The
-// origin was already immovable (every URL is GH_API plus a path), but `..` or `?` in a repo
-// name could steer the *endpoint* while still looking same-origin, so the value is checked
-// before a URL is assembled rather than classified afterwards.
-export const OWNER_REPO_RE = /^[A-Za-z0-9](?:[A-Za-z0-9._-]{0,98}[A-Za-z0-9])?$/;
-
-export function isOwnerRepoShape(value) {
-  return typeof value === 'string' && OWNER_REPO_RE.test(value);
-}
-
-// The shortest human-readable explanation GitHub gave, with a status fallback. Returned
-// as text: the caller renders it through the toast (textContent) or escapeHtml.
-export function ghMessage(res) {
-  const message = res && res.data && typeof res.data.message === 'string' ? res.data.message.trim() : '';
-  return message === '' ? (res && res.status ? `HTTP ${res.status}` : 'no response from GitHub') : message;
-}
-
-// A PAT plus a configured repo is what every write path needs; the review actions are not
-// even rendered without it, and each handler re-checks it as a belt for the disabled button.
-export function ghHasPat() {
-  return Boolean(ghConfig.owner && ghConfig.repo && ghConfig.token);
-}
-
-// ---------- reviewer identity (design §2 reviewedBy) ----------
-
-// The login of the PAT's owner. Cached in memory only — an audit field that names the
-// wrong person is worse than one that is missing, so it is never guessed from localStorage
-// and never derived from the roster.
-let cachedLogin = null;
-
-export function resetGhLoginCache() {
-  cachedLogin = null;
-}
-
-export async function ghUserLogin() {
-  if (cachedLogin !== null) return cachedLogin;
-  if (!ghConfig.token) return null;
-  const res = await ghApi('/user');
-  const login = res.ok && res.data && typeof res.data.login === 'string' ? res.data.login.trim() : '';
-  if (login === '') return null;
-  cachedLogin = login;
-  return cachedLogin;
-}
-
 // ---------- Phase 3d: the review commit ----------
 
 // ---------- reading the file back (the read side of read-modify-write) ----------
@@ -156,37 +45,16 @@ export async function ghUserLogin() {
 // decode pullFromGitHub has always used, factored out so the modify path reconciles against
 // exactly the bytes the browser loaded, and so a truncated or non-UTF-8 body produces null
 // ("unreadable") rather than a half-parsed roster.
-function contentsText(data) {
-  const encoded = data && typeof data.content === 'string' ? data.content : '';
-  if (encoded === '') return '';
-  try {
-    return decodeURIComponent(escape(atob(encoded.replace(/\s/g, ''))));
-  } catch (err) {
-    return '';
-  }
-}
-
 // The characters array the branch actually holds, or null when the response carries no
 // readable roster.
 function freshRosterFrom(res) {
-  const text = contentsText(res.data);
+  const text = decodeContentsText(res.data);
   if (text === '') return null;
   try {
     return rosterCharactersFrom(JSON.parse(text));
   } catch (err) {
     return null;
   }
-}
-
-// Keys sorted, so "the same roster" means the same JSON value rather than the same bytes: a
-// re-serialised row must not look like drift because one key moved or the indent changed.
-function canonicalJson(value) {
-  if (Array.isArray(value)) return `[${value.map(canonicalJson).join(',')}]`;
-  if (value && typeof value === 'object') {
-    return `{${Object.keys(value).sort()
-      .map(key => `${JSON.stringify(key)}:${canonicalJson(value[key])}`).join(',')}}`;
-  }
-  return JSON.stringify(value === undefined ? null : value);
 }
 
 export function rostersSemanticallyEqual(a, b) {
@@ -682,21 +550,17 @@ export function closeGhModal() {
 
 export function saveGhConfig(e) {
   e.preventDefault();
-  // A new token can be a different person. The review audit field is read back from GitHub and
-  // cached for the session, so the cache has to die with the token it belongs to.
-  resetGhLoginCache();
-  // And a new owner/repo can be a different repository, whose sync workflow has a different id.
-  resetSyncWorkflowCache();
-  ghConfig = {
+  setGhConfig({
     owner: document.getElementById('gh-owner').value.trim(),
     repo: document.getElementById('gh-repo').value.trim(),
     branch: document.getElementById('gh-branch').value.trim() || 'main',
-    token: document.getElementById('gh-token').value.trim()
-  };
-  localStorage.setItem('wow_gh_config', JSON.stringify(ghConfig));
-  updateRepoDisplay();
+    token: document.getElementById('gh-token').value.trim(),
+  });
   closeGhModal();
+  updateRepoDisplay();
+  resetGhLoginCache();
   pullFromGitHub();
+  showToast('GitHub settings saved.');
 }
 
 // Inline on*="…" handlers resolve against the global scope.
