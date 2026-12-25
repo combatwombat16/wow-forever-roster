@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "plans": {
+    "1798117239292": {
+      "version": 1,
+      "ownerRosterId": "1798117239292",
+      "title": "Affliction Utility",
+      "faction": "horde",
+      "race": "undead",
+      "classId": "warlock",
+      "buildId": "affliction-utility",
+      "selections": {
+        "head": "green-tinted-goggles",
+        "mainhand": "crescent-staff"
+      },
+      "checks": {},
+      "notes": "",
+      "plannerVersion": "2026-12-24",
+      "manualProgress": {
+        "done": 0,
+        "total": 75,
+        "pct": 0
+      },
+      "createdAt": "2026-12-25T18:10:20.399Z",
+      "updatedAt": "2026-12-25T18:14:27.364Z"
+    }
+  }
+}
