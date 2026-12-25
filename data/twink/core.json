@@ -1,0 +1,335 @@
+{
+ "version": "2026-12-24",
+ "sources": {
+  "ftw": {
+   "name": "ForeverTwinking",
+   "pattern": "https://forevertwinking.com/guides/<class>-19-gear",
+   "updated": "2026-12-03 (Hunter 2026-12-22)",
+   "note": "Per-class updated dates in SOURCES-NOTES.md; FTW /planner and simulator are separate projects."
+  },
+  "mocha": {
+   "name": "Mocha's 19 Twink Forever BIS All Classes Master Guide",
+   "url": "https://xpoff.com/threads/mochas-19-twink-forever-bis-all-classes-master-guide.103698/",
+   "patch": "1.60.1",
+   "updated": "2026-12-20",
+   "note": "Page 1 is the OP; pages 2-5 are replies/errata. The 'December 1 hotfix notes' heading is empty in the capture."
+  }
+ },
+ "factions": {
+  "alliance": {
+   "name": "Alliance",
+   "short": "A"
+  },
+  "horde": {
+   "name": "Horde",
+   "short": "H"
+  }
+ },
+ "races": {
+  "gnome": {
+   "name": "Gnome",
+   "faction": "alliance",
+   "racials": [
+    "Escape Artist — root/snare removal and brief immunity",
+    "Eureka! — reduced resource costs and increased damage",
+    "Expansive Mind — increased maximum Energy",
+    "Engineering Specialization — improved device reliability"
+   ]
+  },
+  "night-elf": {
+   "name": "Night Elf",
+   "faction": "alliance",
+   "racials": [
+    "Quickness — +2% movement speed (stacks with speed enchant), +1% dodge, +1 effective stealth level",
+    "Elune's Light — +10% critical strike chance for 15 seconds",
+    "Shadowmeld — LOS break; does not immediately clear combat"
+   ]
+  },
+  "human": {
+   "name": "Human",
+   "faction": "alliance",
+   "racials": [
+    "Perception — stealth buster",
+    "Will to Survive — stun removal",
+    "Ruthless — +1% spell and ability critical strike chance"
+   ]
+  },
+  "dwarf": {
+   "name": "Dwarf",
+   "faction": "alliance",
+   "racials": [
+    "Stoneform — bleed/poison/disease removal and immunity; 10% physical damage reduction for 8 seconds",
+    "Artisan's Precision — +1% hit",
+    "Big Game Hunter — +5% damage against Beasts"
+   ]
+  },
+  "high-order-skyborne": {
+   "name": "High Order Skyborne",
+   "faction": "alliance",
+   "racials": [
+    "Walk on Air — controllable glide for 10 seconds",
+    "Read Leyline — regeneration cooldown; empowered near a leyline",
+    "Wind Blessed — +2% haste",
+    "Elemental Insight — +5% damage against Elementals"
+   ]
+  },
+  "undead": {
+   "name": "Undead",
+   "faction": "horde",
+   "racials": [
+    "Will of the Forsaken — removes Fear, Charm, and Sleep",
+    "Cannibalize — restores Health and Mana when stealth (macro)",
+    "Touch of the Grave — health-drain proc"
+   ]
+  },
+  "orc": {
+   "name": "Orc",
+   "faction": "horde",
+   "racials": [
+    "Blood Fury — +10% Attack Power and Spell Power for 15 seconds",
+    "Hardiness — 20% shorter stuns",
+    "Shatter Curse — curse/Bane protection and reduced magic damage taken"
+   ]
+  },
+  "troll": {
+   "name": "Troll",
+   "faction": "horde",
+   "racials": [
+    "Berserking — +10% attack and casting speed for 15 seconds",
+    "Rapid Regeneration — 50% maximum Health over 6 seconds; channeled",
+    "Regeneration — increased regeneration, including partial regeneration in combat",
+    "Beast Slaying — +5% damage against Beasts"
+   ]
+  },
+  "windshaper-skyborne": {
+   "name": "Windshaper Skyborne",
+   "faction": "horde",
+   "racials": [
+    "Skysight — +15% movement speed for 30 seconds; empowered near an elemental convergence",
+    "Walk on Air — controllable glide for 10 seconds",
+    "Wind Blessed — +2% haste",
+    "Elemental Insight — +5% damage against Elementals"
+   ]
+  },
+  "tauren": {
+   "name": "Tauren",
+   "faction": "horde",
+   "racials": [
+    "Endurance — total Health increased by 5%",
+    "War Stomp — stuns up to 5 enemies within 8 yds for 2 sec",
+    "Plainsrunning — up to 60% movement speed while moving; reduced by damage or standing still",
+    "Cultivation — cultivate a nearby herb without Herbalism skill"
+   ],
+   "sourceNote": "FTW races page (updated 2026-12-23); Mocha §2 capture has no Tauren entry."
+  }
+ },
+ "xpRiskValues": [
+  "none",
+  "accept",
+  "turnin",
+  "kill",
+  "discovery",
+  "marks",
+  "consumable"
+ ],
+ "xpEvents": {
+  "quest-accept": {
+   "risk": "accept",
+   "mitigation": "Accept only while you still want the XP; the accept itself grants a small amount."
+  },
+  "quest-turnin": {
+   "risk": "turnin",
+   "mitigation": "Complete early, then hold the turn-in until XP room is confirmed."
+  },
+  "kill": {
+   "risk": "kill",
+   "mitigation": "Use a level-13 helper to pull and kill so the twink gains no XP."
+  },
+  "discovery": {
+   "risk": "discovery",
+   "mitigation": "Explore new zones before level 18-19."
+  },
+  "bg-marks": {
+   "risk": "marks",
+   "mitigation": "Turn in battleground mark quests only before hitting 19."
+  },
+  "consumable": {
+   "risk": "consumable",
+   "mitigation": "Planner policy: never use while at risk of passing 19."
+  }
+ },
+ "globalRules": [
+  {
+   "id": "min-level",
+   "title": "Do gear quests at the minimum possible level",
+   "detail": "Every quest in a plan lists its required level so XP is not wasted and 19 is not overshot.",
+   "xpEvent": "quest-turnin"
+  },
+  {
+   "id": "helper-13",
+   "title": "Dungeon helper rule (13+ levels above the highest-level enemy)",
+   "detail": "A helper 13+ levels above the highest-level enemy in the dungeon prevents kill XP for the party. Quest turn-ins and exploration still give XP.",
+   "xpEvent": "kill"
+  },
+  {
+   "id": "save-turnins",
+   "title": "Save dungeon quest turn-ins for planned leveling",
+   "detail": "Leave XP room on the bar for the remaining gear quests (e.g. Seal of Sylvanas, Gravestone Scepter).",
+   "xpEvent": "quest-turnin"
+  },
+  {
+   "id": "stay-19",
+   "title": "Once you hit 19, avoid ALL XP",
+   "detail": "There is no XP-off toggle. Watch the bar: quests, mob kills, and new-area discovery can level you.",
+   "xpEvent": "discovery"
+  },
+  {
+   "id": "bg-marks",
+   "title": "BG matches give no XP; BG mark quests DO give XP",
+   "detail": "Never turn in mark quests after hitting 19.",
+   "xpEvent": "bg-marks"
+  },
+  {
+   "id": "talents-15",
+   "title": "Talents: 10 points, or 15 with 5/5 Well Rested + 5/5 Talented",
+   "detail": "Adventure Legacy. Builds marked 15 points assume both legacy talents; check the 10-point fallback where a guide gives one.",
+   "xpEvent": null
+  },
+  {
+   "id": "explore-early",
+   "title": "Explore future travel and world PvP spots before 19",
+   "detail": "Discovery gives XP; do it while you still want the XP, including STV for fishing.",
+   "xpEvent": "discovery"
+  }
+ ],
+ "wsg": {
+  "blurb": "With bigger HP pools, don't expect burst alone to land kills. Call a target, line up CC on their healers, then commit damage together. Chain your CC instead of overlapping it, peel for your healer/FC, and don't break your team's CC.",
+  "reps": [
+   {
+    "faction": "alliance",
+    "factionName": "Silverwing Sentinels",
+    "contact": "Illiyana Moonblaze (Ashenvale)"
+   },
+   {
+    "faction": "horde",
+    "factionName": "Warsong Outriders",
+    "contact": "Kelm Hargunth (northern Barrens)"
+   }
+  ],
+  "rewards": [
+   {
+    "item": "Caretaker's Cape",
+    "faction": "alliance",
+    "rep": "Honored",
+    "cost": "~40s"
+   },
+   {
+    "item": "Battle Healer's Cloak",
+    "faction": "horde",
+    "rep": "Honored",
+    "cost": "~40s"
+   },
+   {
+    "item": "Sentinel's Medallion",
+    "faction": "alliance",
+    "rep": "Honored",
+    "cost": "~2g"
+   },
+   {
+    "item": "Scout's Medallion",
+    "faction": "horde",
+    "rep": "Honored",
+    "cost": "~2g"
+   },
+   {
+    "item": "Lorekeeper's Ring",
+    "faction": "alliance",
+    "rep": "Honored",
+    "cost": "~2g"
+   },
+   {
+    "item": "Advisor's Ring",
+    "faction": "horde",
+    "rep": "Honored",
+    "cost": "~2g"
+   },
+   {
+    "item": "Protector's Band",
+    "faction": "alliance",
+    "rep": "Honored",
+    "cost": "~2g"
+   },
+   {
+    "item": "Legionnaire's Band",
+    "faction": "horde",
+    "rep": "Honored",
+    "cost": "~2g"
+   },
+   {
+    "item": "Outrunner's Bow",
+    "faction": "alliance",
+    "rep": "Revered",
+    "cost": "~1g"
+   },
+   {
+    "item": "Outrider's Bow",
+    "faction": "horde",
+    "rep": "Revered",
+    "cost": "~1g"
+   }
+  ],
+  "insignia": [
+   {
+    "item": "Greater Insignia of the Alliance",
+    "faction": "alliance",
+    "rank": "Corporal (Rank 2)",
+    "vendor": "Master Sergeant Biggins"
+   },
+   {
+    "item": "Greater Insignia of the Horde",
+    "faction": "horde",
+    "rank": "Grunt (Rank 2)",
+    "vendor": "Brave Stonehide"
+   }
+  ],
+  "note": "PvP rank is separate from WSG reputation. Gold costs are approximate; reputation discounts affect the final price."
+ },
+ "preparation": [
+  {
+   "id": "fishing",
+   "title": "Fishing",
+   "detail": "Level Fishing before the STV event. Bring a rod and lures. Lucky Fishing Hat needs Keefer's Angelfish; Brownell's Blue Striped Racer gives the fishing boots.",
+   "xpEvent": "discovery"
+  },
+  {
+   "id": "craft-first",
+   "title": "Craft first",
+   "detail": "Level LW, Tailoring, or Blacksmithing for the pieces listed under your class. Make your BoP gear, then drop the temporary profession for Engineering 150.",
+   "xpEvent": null
+  },
+  {
+   "id": "dropping-professions",
+   "title": "Dropping professions",
+   "detail": "You can still equip your crafted LW gear after dropping LW (and BoP Tailoring gear stays equipped). Engineering is different: keep the required skill to wear goggles and use Engineering tools.",
+   "xpEvent": null
+  },
+  {
+   "id": "first-aid",
+   "title": "First Aid",
+   "detail": "Reach 225 for Heavy Runecloth Bandages (or just buy them on the AH).",
+   "xpEvent": null
+  },
+  {
+   "id": "engineering-keep",
+   "title": "Engineering — keep the skill",
+   "detail": "Minor Recombobulator (140, remove Polymorph; restore health/mana), Big Bronze Bomb (140, AoE + short stun), Explosive Sheep (150, chasing explosive).",
+   "xpEvent": null
+  },
+  {
+   "id": "hunters",
+   "title": "Hunters",
+   "detail": "Arrows and pet food. Potions, food, bandages, and weapon buffs are listed in consumables.",
+   "xpEvent": null
+  }
+ ]
+}

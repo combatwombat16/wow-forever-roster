@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Twink Planner — WoW Forever Roster</title>
+<meta name="description" content="Level-19 PvP twink builds for WoW: Forever, bound to roster characters with evidence-backed auto-satisfaction.">
+<meta name="theme-color" content="#0f172a">
+<link rel="stylesheet" href="css/twink.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to planner</a>
+<header class="topbar">
+  <div>
+    <h1>Twink Planner</h1>
+    <p class="meta">Level 19 PvP builds · drafts autosave in this browser; Save to roster publishes the plan to data/twink-plans.json</p>
+  </div>
+  <nav aria-label="Page">
+    <a href="index.html">← Roster</a>
+    <a href="#aboutPanel">About</a>
+    <button id="exportPlan" type="button">Export plan</button>
+    <button id="importPlan" type="button">Import plan</button>
+    <input id="importFile" type="file" accept=".json,application/json" hidden>
+  </nav>
+</header>
+
+<main id="main">
+  <section id="savedPlans" aria-label="Saved plans"></section>
+
+  <section id="syncPanel" class="panel sync-panel" aria-label="Roster sync">
+    <h3>Roster sync</h3>
+    <p class="meta">Bind this draft to a roster character, then Save to roster. Plans and notes are <strong>public</strong> repository data in <code>data/twink-plans.json</code> — no secrets or personal notes. A save commits to <code>main</code> without <code>[skip ci]</code>; Pages deploys it shortly after (deployment pending, not instant).</p>
+    <label>Character <select id="characterSelect" aria-label="Roster character"></select></label>
+    <div class="sync-actions">
+      <button id="saveToRoster" type="button">Save to roster</button>
+      <button id="pullLatest" type="button">Pull latest</button>
+      <button id="deleteFromRoster" type="button">Delete roster plan</button>
+    </div>
+    <p id="syncStatus" class="meta" role="status"></p>
+    <div id="remotePlans"></div>
+    <details class="src">
+      <summary>GitHub settings (shared PAT store)</summary>
+      <form id="ghSettingsForm">
+        <label>Owner <input id="ghTwinkOwner" type="text" autocomplete="off"></label>
+        <label>Repo <input id="ghTwinkRepo" type="text" autocomplete="off"></label>
+        <label>Branch <input id="ghTwinkBranch" type="text" value="main"></label>
+        <label>PAT <input id="ghTwinkToken" type="password" autocomplete="off"></label>
+        <button type="submit">Save GitHub settings</button>
+      </form>
+      <p class="meta">Stored under the same <code>wow_gh_config</code> key as the roster index; plan commits require branch <code>main</code>.</p>
+    </details>
+  </section>
+
+  <section id="legacyPanel" class="panel" aria-label="Legacy imports">
+    <h3>Legacy imports</h3>
+    <p class="meta">Old <code>gulch:</code> and <code>wow19hordelock</code> <code>localStorage</code> lives on the old site's origin and cannot be read from this page — export a JSON backup from the old app first, then import it here. Gulch exports use the header <strong>Import plan</strong> button; the tracker below imports the Horde warlock (Affliction Utility) checklist.</p>
+    <label>Tracker race (the tracker did not record one) <select id="legacyRace" aria-label="Legacy tracker race"><option value="">— pick a race —</option></select></label>
+    <label>Tracker export <input id="legacyFile" type="file" accept=".json,application/json"></label>
+    <p id="legacyStatus" class="meta" role="status"></p>
+  </section>
+
+  <nav class="steps" aria-label="Planner steps">
+    <button type="button" data-step="faction">1 · Faction</button>
+    <button type="button" data-step="race">2 · Race</button>
+    <button type="button" data-step="class">3 · Class</button>
+    <button type="button" data-step="build">4 · Build</button>
+    <button type="button" data-step="plan">5 · Plan</button>
+  </nav>
+  <p id="crumbs" class="crumbs"></p>
+
+  <section class="step" id="step-faction"></section>
+  <section class="step" id="step-race" hidden></section>
+  <section class="step" id="step-class" hidden></section>
+  <section class="step" id="step-build" hidden></section>
+  <section class="step" id="step-plan" hidden></section>
+
+  <section id="aboutPanel" class="panel" aria-label="About the twink planner">
+    <h2>About this planner</h2>
+    <div id="aboutBody"><p class="meta">Loading data versions…</p></div>
+    <h3>Evolution disclaimer</h3>
+    <p class="meta">WoW: Forever is a living server: guides describe the patch they were written for, and XP rules, quest rewards, availability and item values change between patches. Treat every build here as a starting point to verify in-game — especially XP-risk actions and never-pass-19 rules — not as a guarantee for the current patch. Saved plans keep the planner-data version they were made with, so a refresh never silently rewrites your progress.</p>
+    <p class="meta">Spotted something wrong? <a href="https://github.com/combatwombat16/wow-forever-roster/issues">Report a correction on GitHub</a> — include the class, build and source guide where you found the discrepancy.</p>
+  </section>
+
+  <p id="dataMeta" class="meta" role="status"></p>
+  <p class="meta">Data snapshot <span id="footerVersion">…</span> · Source: Gulch planner (data/twink).</p>
+</main>
+
+<script type="module" src="js/twink/main.js"></script>
+</body>
+</html>

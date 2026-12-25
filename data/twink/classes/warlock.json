@@ -1,0 +1,5071 @@
+{
+ "class": "warlock",
+ "name": "Warlock",
+ "source": {
+  "ftw": {
+   "url": "https://forevertwinking.com/guides/warlock-19-gear",
+   "updated": "2026-12-03"
+  },
+  "mocha": {
+   "section": 11
+  }
+ },
+ "factions": {
+  "horde": [
+   "orc",
+   "undead",
+   "troll"
+  ],
+  "alliance": [
+   "human",
+   "gnome"
+  ]
+ },
+ "builds": [
+  {
+   "id": "affliction-max-dps",
+   "name": "Affliction Max DPS",
+   "source": "ftw",
+   "coverage": "full",
+   "playstyle": "The most damage you can do from range with damage over time effects.",
+   "focusOn": [
+    "Keep your damage over time effects on your target."
+   ],
+   "keyAbilities": [
+    {
+     "name": "Corruption",
+     "note": "Improved Corruption is taken. Pandemic adds 100% to its critical strike damage bonus."
+    },
+    {
+     "name": "Bane of Agony",
+     "note": "Improved Bane of Agony adds 10% to its damage, and Pandemic applies here too."
+    },
+    {
+     "name": "Drain Life",
+     "note": "Pandemic applies here too."
+    },
+    {
+     "name": "Life Tap",
+     "note": "Improved Life Tap is taken."
+    }
+   ],
+   "statPriority": "Spell Power > Shadow Spell Damage > Crit (spell) > Stamina > Intellect > Spirit > Hit > everything else",
+   "talents": {
+    "points": 15,
+    "requires": "15 pts: 5/5 Well Rested + 5/5 Talented (Adventure Legacy); otherwise 10 pts",
+    "trees": {
+     "Affliction": [
+      {
+       "name": "Suppression",
+       "points": 5
+      },
+      {
+       "name": "Improved Corruption",
+       "points": 5
+      },
+      {
+       "name": "Amplify Curse",
+       "points": 1
+      },
+      {
+       "name": "Pandemic",
+       "points": 3
+      },
+      {
+       "name": "Improved Bane of Agony",
+       "points": 1
+      }
+     ]
+    },
+    "summary": "Suppression 5/5, Improved Corruption 5/5, Amplify Curse 1/1, Pandemic 3/3, Improved Bane of Agony 1/2"
+   },
+   "gear": [
+    {
+     "id": "head",
+     "slot": "Head",
+     "mode": "one",
+     "options": [
+      {
+       "id": "shadow-goggles",
+       "item": "Shadow Goggles",
+       "sources": [
+        "craft:ftw"
+       ],
+       "acquire": {
+        "kind": "craft",
+        "xpRisk": "none"
+       },
+       "enchant": "arcanum-of-focus",
+       "sourceNotes": {
+        "ftw": "FTW default head on Max DPS builds",
+        "mocha": "Mocha uses Lucky Fishing Hat / Green Tinted Goggles"
+       }
+      }
+     ]
+    },
+    {
+     "id": "neck",
+     "slot": "Neck",
+     "mode": "one",
+     "options": [
+      {
+       "id": "sorcerer-collar",
+       "item": "Sorcerer Collar",
+       "sources": [
+        "drop:ftw"
+       ],
+       "acquire": {
+        "kind": "drop",
+        "xpRisk": "kill",
+        "mitigation": "13+ helper or budget XP"
+       },
+       "enchant": "spell-power",
+       "sourceNotes": {
+        "ftw": "FTW default neck",
+        "mocha": "Mocha uses faction quest neck instead"
+       }
+      }
+     ]
+    },
+    {
+     "id": "shoulder",
+     "slot": "Shoulders",
+     "mode": "one",
+     "options": [
+      {
+       "id": "reinforced-woolen-shoulders",
+       "item": "Reinforced Woolen Shoulders",
+       "sources": [
+        "craft:ftw"
+       ],
+       "acquire": {
+        "kind": "craft",
+        "xpRisk": "none"
+       }
+      }
+     ]
+    },
+    {
+     "id": "back",
+     "slot": "Back",
+     "mode": "one",
+     "options": [
+      {
+       "id": "watchers-cape-of-shadow-wrath",
+       "item": "Watcher's Cape of Shadow Wrath",
+       "sources": [
+        "drop:ftw"
+       ],
+       "acquire": {
+        "kind": "drop",
+        "xpRisk": "kill"
+       },
+       "enchant": "greater-resistance"
+      }
+     ]
+    },
+    {
+     "id": "chest",
+     "slot": "Chest",
+     "mode": "one",
+     "options": [
+      {
+       "id": "ritual-shroud-of-shadow-wrath",
+       "item": "Ritual Shroud of Shadow Wrath",
+       "sources": [
+        "drop:ftw"
+       ],
+       "acquire": {
+        "kind": "drop",
+        "xpRisk": "kill"
+       },
+       "enchant": "major-intellect"
+      }
+     ]
+    },
+    {
+     "id": "wrist",
+     "slot": "Wrist",
+     "mode": "one",
+     "options": [
+      {
+       "id": "greenweave-bracers-of-shadow-wrath",
+       "item": "Greenweave Bracers of Shadow Wrath",
+       "sources": [
+        "drop:ftw"
+       ],
+       "acquire": {
+        "kind": "drop",
+        "xpRisk": "kill"
+       },
+       "enchant": "greater-spellpower"
+      }
+     ]
+    },
+    {
+     "id": "hands",
+     "slot": "Hands",
+     "mode": "one",
+     "options": [
+      {
+       "id": "shadow-gloves",
+       "item": "Shadow Gloves",
+       "sources": [
+        "craft:ftw"
+       ],
+       "acquire": {
+        "kind": "craft",
+        "xpRisk": "none"
+       },
+       "enchant": "shadow-power",
+       "sourceNotes": {
+        "ftw": "Tailoring 75, BoP",
+        "mocha": "Tailoring 75, BoP"
+       }
+      },
+      {
+       "id": "jutebraid-gloves",
+       "item": "Jutebraid Gloves",
+       "sources": [
+        "quest:ftw"
+       ],
+       "factions": [
+        "horde"
+       ],
+       "acquire": {
+        "kind": "quest",
+        "xpRisk": "turnin"
+       },
+       "enchant": "shadow-power",
+       "sourceNotes": {
+        "ftw": "Horde hands in Destruction Max DPS compare row"
+       }
+      }
+     ]
+    },
+    {
+     "id": "waist",
+     "slot": "Waist",
+     "mode": "one",
+     "options": [
+      {
+       "id": "shadow-sash",
+       "item": "Shadow Sash",
+       "sources": [
+        "craft:ftw"
+       ],
+       "acquire": {
+        "kind": "craft",
+        "xpRisk": "none"
+       },
+       "sourceNotes": {
+        "ftw": "Tailoring 85, BoP",
+        "mocha": "Tailoring 85, BoP"
+       }
+      }
+     ]
+    },
+    {
+     "id": "legs",
+     "slot": "Legs",
+     "mode": "one",
+     "options": [
+      {
+       "id": "silk-threaded-trousers",
+       "item": "Silk-threaded Trousers",
+       "sources": [
+        "drop:ftw"
+       ],
+       "acquire": {
+        "kind": "drop",
+        "xpRisk": "kill"
+       },
+       "enchant": "arcanum-of-focus"
+      }
+     ]
+    },
+    {
+     "id": "feet",
+     "slot": "Feet",
+     "mode": "one",
+     "options": [
+      {
+       "id": "greenweave-sandals-of-shadow-wrath",
+       "item": "Greenweave Sandals of Shadow Wrath",
+       "sources": [
+        "drop:ftw"
+       ],
+       "acquire": {
+        "kind": "drop",
+        "xpRisk": "kill"
+       },
+       "enchant": "greater-stamina"
+      }
+     ]
+    },
+    {
+     "id": "ring1",
+     "slot": "Ring 1",
+     "mode": "one",
+     "options": [
+      {
+       "id": "minor-channeling-ring",
+       "item": "Minor Channeling Ring",
+       "sources": [
+        "quest:ftw"
+       ],
+       "factions": [
+        "alliance"
+       ],
+       "acquire": {
+        "kind": "quest",
+        "xpRisk": "turnin"
+       }
+      },
+      {
+       "id": "advisors-ring",
+       "item": "Advisor's Ring",
+       "sources": [
+        "vendor:ftw"
+       ],
+       "factions": [
+        "horde"
+       ],
+       "acquire": {
+        "kind": "vendor",
+        "xpRisk": "none"
+       },
+       "sourceNotes": {
+        "ftw": "WSG quartermaster, Honored, ~2g",
+        "mocha": "Same WSG Honored reward"
+       }
+      }
+     ]
+    },
+    {
+     "id": "ring2",
+     "slot": "Ring 2",
+     "mode": "one",
+     "options": [
+      {
+       "id": "malignant-root",
+       "item": "Malignant Root",
+       "sources": [
+        "quest:ftw"
+       ],
+       "factions": [
+        "alliance"
+       ],
+       "acquire": {
+        "kind": "quest",
+        "xpRisk": "turnin"
+       }
+      },
+      {
+       "id": "seal-of-sylvanas",
+       "item": "Seal of Sylvanas",
+       "sources": [
+        "quest:ftw"
+       ],
+       "factions": [
+        "horde"
+       ],
+       "acquire": {
+        "kind": "quest",
+        "task": "Arugal Must Die",
+        "minLevel": 18,
+        "xpRisk": "turnin"
+       }
+      }
+     ]
+    },
+    {
+     "id": "trinket1",
+     "slot": "Trinket 1",
+     "mode": "one",
+     "options": [
+      {
+       "id": "lookies-spyglass",
+       "item": "Lookie's Spyglass",
+       "sources": [
+        "drop:ftw"
+       ],
+       "acquire": {
+        "kind": "drop",
+        "xpRisk": "kill",
+        "mitigation": "13+ helper or budget XP"
+       },
+       "sourceNotes": {
+        "ftw": "FTW BiS trinket",
+        "mocha": "Mocha prefers Minor Recombobulator; planner keeps both"
+       }
+      }
+     ]
+    },
+    {
+     "id": "trinket2",
+     "slot": "Trinket 2",
+     "mode": "one",
+     "options": [
+      {
+       "id": "greater-insignia-alliance",
+       "item": "Greater Insignia of Alliance",
+       "sources": [
+        "vendor:ftw"
+       ],
+       "factions": [
+        "alliance"
+       ],
+       "acquire": {
+        "kind": "vendor",
+        "xpRisk": "none"
+       },
+       "sourceNotes": {
+        "ftw": "PvP Rank 2 trinket",
+        "mocha": "PvP Rank 2 (Corporal / Grunt)"
+       }
+      },
+      {
+       "id": "greater-insignia-horde",
+       "item": "Greater Insignia of Horde",
+       "sources": [
+        "vendor:ftw"
+       ],
+       "factions": [
+        "horde"
+       ],
+       "acquire": {
+        "kind": "vendor",
+        "xpRisk": "none"
+       },
+       "sourceNotes": {
+        "ftw": "PvP Rank 2 trinket",
+        "mocha": "PvP Rank 2 (Corporal / Grunt)"
+       }
+      }
+     ]
+    },
+    {
+     "id": "mainhand",
+     "slot": "Main Hand",
+     "mode": "one",
+     "options": [
+      {
+       "id": "witching-stave",
+       "item": "Witching Stave",
+       "sources": [
+        "drop:ftw"
+       ],
+       "acquire": {
+        "kind": "drop",
+        "xpRisk": "kill",
+        "mitigation": "13+ helper or budget XP",
+        "locations": [
+         "Shadowfang Keep (most)",
+         "several other creatures"
+        ]
+       },
+       "enchant": "spellblasting",
+       "sourceNotes": {
+        "ftw": "FTW default staff; several creatures, mostly SFK, not SFK-only",
+        "mocha": "Alliance weapon only; Horde uses Crescent Staff"
+       }
+      }
+     ]
+    },
+    {
+     "id": "ranged",
+     "slot": "Ranged",
+     "mode": "one",
+     "options": [
+      {
+       "id": "gravestone-scepter",
+       "item": "Gravestone Scepter",
+       "sources": [
+        "quest:ftw"
+       ],
+       "acquire": {
+        "kind": "quest",
+        "task": "Blackfathom Villainy",
+        "minLevel": 18,
+        "xpRisk": "turnin"
+       },
+       "sourceNotes": {
+        "ftw": "Wand for all builds",
+        "mocha": "Min 18; questgiver inside BFD (H) / In Search of Thaelrid (A)"
+       }
+      }
+     ]
+    }
+   ],
+   "enchants": [
+    {
+     "id": "head-enchant",
+     "slot": "Head",
+     "text": "Arcanum of Focus",
+     "slug": "arcanum-of-focus"
+    },
+    {
+     "id": "neck-enchant",
+     "slot": "Neck",
+     "text": "+6 Spell Power",
+     "slug": "spell-power"
+    },
+    {
+     "id": "back-enchant",
+     "slot": "Back",
+     "text": "Greater Resistance (+5 All Resistances)",
+     "slug": "greater-resistance"
+    },
+    {
+     "id": "chest-enchant",
+     "slot": "Chest",
+     "text": "Greater Stats (+4 All Stats)",
+     "slug": "greater-stats"
+    },
+    {
+     "id": "wrist-enchant",
+     "slot": "Wrist",
+     "text": "Greater Spellpower (+16 SP)",
+     "slug": "greater-spellpower"
+    },
+    {
+     "id": "hands-enchant",
+     "slot": "Hands",
+     "text": "Shadow Power (+20 Shadow Damage)",
+     "slug": "shadow-power"
+    },
+    {
+     "id": "legs-enchant",
+     "slot": "Legs",
+     "text": "Arcanum of Focus",
+     "slug": "arcanum-of-focus"
+    },
+    {
+     "id": "feet-enchant",
+     "slot": "Feet",
+     "text": "Speed (+8% movement speed)",
+     "slug": "speed"
+    },
+    {
+     "id": "weapon-enchant",
+     "slot": "Weapon",
+     "text": "Spellblasting (+65 Spell Power)",
+     "slug": "spellblasting"
+    },
+    {
+     "id": "greater-stamina-enchant",
+     "slot": "(alternate)",
+     "text": "Greater Stamina",
+     "slug": "greater-stamina"
+    },
+    {
+     "id": "major-intellect-enchant",
+     "slot": "(alternate)",
+     "text": "Major Intellect",
+     "slug": "major-intellect"
+    }
+   ],
+   "quests": [
+    {
+     "id": "friend-of-the-library",
+     "name": "Friend of the Library",
+     "reward": "scholarly-pendant",
+     "minLevel": 1,
+     "zone": "Undercity",
+     "faction": "horde",
+     "start": "Owen Thadd, Undercity",
+     "xpRisk": "turnin",
+     "xpEvent": "quest-turnin",
+     "detail": "Scholarly Pendant (neck)."
+    },
+    {
+     "id": "malignant-root",
+     "name": "Rotheap Innards exchange",
+     "reward": "malignant-root",
+     "minLevel": 1,
+     "zone": "Wetlands",
+     "faction": "alliance",
+     "start": "Rethiel the Greenwarden",
+     "xpRisk": "turnin",
+     "xpEvent": "quest-turnin",
+     "detail": "Malignant Root (ring). Mocha §11 Alliance quest route."
+    },
+    {
+     "id": "leaders-of-the-fang",
+     "name": "Leaders of the Fang",
+     "reward": "crescent-staff",
+     "minLevel": 10,
+     "zone": "The Barrens",
+     "faction": "horde",
+     "start": "The Forgotten Pools",
+     "xpRisk": "turnin",
+     "xpEvent": "quest-turnin",
+     "detail": "Chain starts at The Forgotten Pools. Min 10 — cheapest XP at 10–11."
+    },
+    {
+     "id": "a-frightened-request",
+     "name": "A Frightened Request",
+     "reward": "tabithas-cuffs",
+     "minLevel": 15,
+     "zone": "Silverpine Forest",
+     "faction": "horde",
+     "start": "Tabitha Heartweaver, The Sepulcher",
+     "xpRisk": "turnin",
+     "xpEvent": "quest-turnin",
+     "detail": "Tabitha's Cuffs (wrist)."
+    },
+    {
+     "id": "remember-that-i-love-you",
+     "name": "Remember That I Love You",
+     "reward": "tarnished-locket",
+     "minLevel": 15,
+     "zone": "Loch Modan",
+     "faction": "alliance",
+     "start": "Remember That I Love You",
+     "xpRisk": "turnin",
+     "xpEvent": "quest-turnin",
+     "detail": "Tarnished Locket (neck). Mocha §11 Alliance quest route."
+    },
+    {
+     "id": "arugal-must-die",
+     "name": "Arugal Must Die",
+     "reward": "seal-of-sylvanas",
+     "minLevel": 18,
+     "zone": "Silverpine Forest",
+     "faction": "horde",
+     "start": "Dalar Dawnweaver, The Sepulcher",
+     "xpRisk": "turnin",
+     "xpEvent": "quest-turnin",
+     "detail": "Seal of Sylvanas (ring). Save XP room."
+    },
+    {
+     "id": "blackfathom-villainy",
+     "name": "Blackfathom Villainy",
+     "reward": "gravestone-scepter",
+     "minLevel": 18,
+     "zone": "Blackfathom Deeps",
+     "start": "Argent Guard Thaelrid, inside Blackfathom Deeps (H) / In Search of Thaelrid (A)",
+     "xpRisk": "turnin",
+     "xpEvent": "quest-turnin",
+     "detail": "Gravestone Scepter (ranged). Run BFD with a 13+ helper so kills are XP-free; only the turn-in XP applies.",
+     "mitigation": "13+ helper for kills"
+    }
+   ],
+   "reps": [
+    {
+     "id": "wsg-honored",
+     "rewards": [
+      "advisor's-ring",
+      "lorekeeper's-ring"
+     ],
+     "xpNote": "marks give XP; never after 19"
+    },
+    {
+     "id": "rank-2",
+     "rewards": [
+      "greater-insignia-of-the-horde",
+      "greater-insignia-of-the-alliance"
+     ],
+     "xpNote": "Rank is separate from WSG rep"
+    }
+   ],
+   "professions": {
+    "crafts": [
+     {
+      "item": "filigreed-shadow-gown",
+      "name": "Filigreed Shadow Gown",
+      "requires": "tailoring:75",
+      "bop": true
+     },
+     {
+      "item": "shadow-gloves",
+      "name": "Shadow Gloves",
+      "requires": "tailoring:75",
+      "bop": true
+     },
+     {
+      "item": "shadow-sash",
+      "name": "Shadow Sash",
+      "requires": "tailoring:85",
+      "bop": true
+     },
+     {
+      "item": "double-stitched-woolen-shoulders",
+      "name": "Double-Stitched Woolen Shoulders",
+      "requires": "tailoring:85",
+      "bop": false
+     }
+    ],
+    "notes": [
+     "Drop Alchemy; retrain Engineering → 150.",
+     "Engineering must be kept to wear goggles / use tools."
+    ]
+   },
+   "dungeons": [
+    {
+     "id": "bfd",
+     "purpose": "gravestone-scepter quest + drops",
+     "xpRule": "helper 13+"
+    },
+    {
+     "id": "wailing-caverns",
+     "purpose": "Watcher's Cape / Greenweave drops",
+     "xpRule": "helper 13+"
+    },
+    {
+     "id": "deadmines",
+     "purpose": "Lookie's Spyglass",
+     "xpRule": "helper 13+"
+    }
+   ],
+   "extraTasks": [
+    {
+     "id": "c1",
+     "section": "now",
+     "t": "Craft BoP Shadow set (Tailoring 150)",
+     "s": "Filigreed Shadow Gown (75) · Shadow Gloves (75) · Shadow Sash (85) — BoP stays equipped even if you drop Tailoring",
+     "tags": [
+      "craft",
+      "nocode"
+     ]
+    },
+    {
+     "id": "c2",
+     "section": "now",
+     "t": "Craft / buy Double-Stitched Woolen Shoulders (Tailoring 85, BoE)",
+     "s": "Sell later if you end up preferring Chestnut Mantle",
+     "tags": [
+      "craft",
+      "nocode"
+     ]
+    },
+    {
+     "id": "f1",
+     "section": "now",
+     "t": "Grind Fishing toward STV Fishing Extravaganza",
+     "s": "Lucky Fishing Hat needs Keefer's Angelfish — bring rod + lures. Do the event before any risky level-19 XP situations. Optional boots: Brownell's Blue Striped Racer.",
+     "tags": [
+      "nocode"
+     ],
+     "xpRisk": "discovery",
+     "xpEvent": "discovery"
+    },
+    {
+     "id": "l1",
+     "section": "now",
+     "t": "Level 10 → 19 with planned dungeon turn-ins only",
+     "s": "13+ helper rule keeps kill XP at zero; save XP room for the Min-18 quests",
+     "tags": [
+      "xp"
+     ],
+     "xpRisk": "turnin",
+     "xpEvent": "quest-turnin"
+    },
+    {
+     "id": "p1",
+     "section": "now",
+     "t": "Drop Alchemy, retrain Engineering",
+     "s": "No BiS alchemy gear for warlock; potions are cheap on the AH",
+     "tags": [
+      "nocode"
+     ]
+    },
+    {
+     "id": "p2",
+     "section": "now",
+     "t": "Level Engineering toward 150",
+     "s": "Targets: Minor Recombobulator 140 · Big Bronze Bomb 140 · Explosive Sheep 150 · Green Tinted Goggles 150. Crafting gives zero XP.",
+     "tags": [
+      "craft",
+      "nocode"
+     ]
+    },
+    {
+     "id": "r1",
+     "section": "rep",
+     "t": "Honored with Warsong Outriders → Advisor's Ring (~2g)",
+     "s": "Kelm Hargunth, northern Barrens / Brave Stonehide. Turn in WSG marks only while you still want the XP — NEVER after 19.",
+     "tags": [
+      "vendor",
+      "xp"
+     ],
+     "xpRisk": "marks",
+     "xpEvent": "bg-marks"
+    },
+    {
+     "id": "r1a",
+     "section": "rep",
+     "t": "Honored with Silverwing Sentinels → Lorekeeper's Ring (~2g)",
+     "s": "Illiyana Moonblaze (Ashenvale). Turn in WSG marks only while you still want the XP — NEVER after 19.",
+     "tags": [
+      "vendor",
+      "xp"
+     ],
+     "xpRisk": "marks",
+     "xpEvent": "bg-marks"
+    },
+    {
+     "id": "r2",
+     "section": "rep",
+     "t": "Grunt (PvP Rank 2) → Greater Insignia of the Horde",
+     "s": "Rank is separate from WSG rep",
+     "tags": [
+      "vendor"
+     ]
+    },
+    {
+     "id": "r2a",
+     "section": "rep",
+     "t": "Corporal (PvP Rank 2) → Greater Insignia of the Alliance",
+     "s": "Rank is separate from WSG rep",
+     "tags": [
+      "vendor"
+     ]
+    },
+    {
+     "id": "r3",
+     "section": "rep",
+     "t": "Optional WSG vendor pieces (Honored)",
+     "s": "Battle Healer's Cloak (~40s) · Scout's Medallion (~2g) · Legionnaire's Band (~2g) as optional PvP swap pieces",
+     "tags": [
+      "vendor"
+     ]
+    },
+    {
+     "id": "d1",
+     "section": "drops",
+     "t": "Feyscale Cloak — Wailing Caverns",
+     "s": "Use the 13+ helper rule or budget the XP",
+     "tags": [
+      "drop",
+      "xp"
+     ],
+     "xpRisk": "kill",
+     "xpEvent": "kill"
+    },
+    {
+     "id": "d2",
+     "section": "drops",
+     "t": "Ogre Loincloth — Rhahk'Zor, The Deadmines",
+     "s": "Dungeon kill XP — helper rule or budget it",
+     "tags": [
+      "drop",
+      "xp"
+     ],
+     "xpRisk": "kill",
+     "xpEvent": "kill"
+    },
+    {
+     "id": "d3",
+     "section": "drops",
+     "t": "Lookie's Spyglass — drop trinket",
+     "s": "Farm it even though you can craft the Recombobulator — you want BOTH options in bag",
+     "tags": [
+      "drop",
+      "xp"
+     ],
+     "xpRisk": "kill",
+     "xpEvent": "kill"
+    },
+    {
+     "id": "d4",
+     "section": "drops",
+     "t": "Rotmender's Treads — feet drop",
+     "tags": [
+      "drop",
+      "xp"
+     ],
+     "xpRisk": "kill",
+     "xpEvent": "kill"
+    },
+    {
+     "id": "d5",
+     "section": "drops",
+     "t": "Craft Minor Recombobulator (Engineering 140)",
+     "s": "BoP — nobody can sell you one; your own skill is the only way. No XP.",
+     "tags": [
+      "craft",
+      "nocode"
+     ]
+    },
+    {
+     "id": "pr1",
+     "section": "professions",
+     "t": "Tailoring 150 — craft entire Shadow set + Shoulders",
+     "s": "Keep until BoP crafted; crafted BoP gear survives dropping Tailoring",
+     "tags": [
+      "craft"
+     ]
+    },
+    {
+     "id": "pr3",
+     "section": "professions",
+     "t": "Engineering → 150",
+     "s": "⚠ Unlike Tailoring: you must KEEP the skill to wear goggles and use tools. Don't drop it later.",
+     "tags": [
+      "craft"
+     ]
+    },
+    {
+     "id": "pr4",
+     "section": "professions",
+     "t": "First Aid → 225 (or just buy Heavy Runecloth Bandages)",
+     "s": "Best bandages at 19",
+     "tags": [
+      "nocode"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "affliction-utility",
+   "name": "Affliction Utility",
+   "source": "ftw",
+   "coverage": "full",
+   "playstyle": "An all-rounder, spreading a lot of damage with instant cast spells from long range.",
+   "focusOn": [
+    "Spread your instant damage across targets from long range."
+   ],
+   "keyAbilities": [
+    {
+     "name": "Corruption",
+     "note": "Improved Corruption is taken."
+    },
+    {
+     "name": "Bane of Agony",
+     "note": "A damage over time curse to spread between targets."
+    },
+    {
+     "name": "Destructive Reach",
+     "note": "A talent this build takes in full."
+    },
+    {
+     "name": "Demonic Embrace",
+     "note": "Adds 15% to your total Stamina."
+    }
+   ],
+   "statPriority": "Spell Power >= Stamina > Shadow Spell Damage > Intellect > Crit (spell) > Spirit > Hit > everything else",
+   "talents": {
+    "points": 15,
+    "requires": "15 pts: 5/5 Well Rested + 5/5 Talented (Adventure Legacy); otherwise 10 pts",
+    "trees": {
+     "Affliction": [
+      {
+       "name": "Suppression",
+       "points": 4
+      },
+      {
+       "name": "Improved Corruption",
+       "points": 5
+      },
+      {
+       "name": "Grim Reach",
+       "points": 2
+      },
+      {
+       "name": "Amplify Curse",
+       "points": 1
+      },
+      {
+       "name": "Pandemic",
+       "points": 3
+      }
+     ]
+    },
+    "summary": "Suppression 4/5, Improved Corruption 5/5, Grim Reach 2/2, Amplify Curse 1/1, Pandemic 3/3"
+   },
+   "gear": [
+    {
+     "id": "head",
+     "slot": "Head",
+     "mode": "one",
+     "options": [
+      {
+       "id": "lucky-fishing-hat",
+       "item": "Lucky Fishing Hat",
+       "sources": [
+        "quest:ftw"
+       ],
+       "acquire": {
+        "kind": "quest",
+        "task": "STV Fishing Extravaganza — catch Keefer's Angelfish",
+        "xpRisk": "discovery"
+       },
+       "enchant": "lesser-arcane-amalgamation",
+       "defaultFor": [
+        "horde:affliction-utility",
+        "alliance:affliction-utility"
+       ]
+      },
+      {
+       "id": "green-tinted-goggles",
+       "item": "Green Tinted Goggles",
+       "sources": [
+        "craft:ftw"
+       ],
+       "acquire": {
+        "kind": "craft",
+        "xpRisk": "none"
+       },
+       "enchant": "lesser-arcanum-of-constitution",
+       "sourceNotes": {
+        "mocha": "Engineering 150 alternative head"
+       },
+       "effects": {
+        "hideTasks": [
+         "f1"
+        ],
+        "task": {
+         "id": "a_head_engi",
+         "section": "now",
+         "t": "Craft Green Tinted Goggles (Engineering 150)",
+         "s": "Self-crafted head alternative; no XP",
+         "tags": [
+          "craft",
+          "nocode"
+         ]
+        }
+       }
+      },
+      {
+       "id": "shadow-goggles",
+       "item": "Shadow Goggles",
+       "sources": [
+        "craft:ftw"
+       ],
+       "acquire": {
+        "kind": "craft",
+        "xpRisk": "none"
+       },
+       "enchant": "arcanum-of-focus",
+       "sourceNotes": {
+        "ftw": "FTW pairs it with Arcanum of Focus"
+       },
+       "effects": {
+        "hideTasks": [
+         "f1"
+        ],
+        "task": {
+         "id": "a_head",
+         "section": "now",
+         "t": "Craft Shadow Goggles (selected head)",
+         "s": "Craft or AH per FTW; FTW pairs it with Arcanum of Focus",
+         "tags": [
+          "craft",
+          "nocode"
+         ]
+        },
+        "enchant": {
+         "Head": "Arcanum of Focus (FTW)"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "neck",
+     "slot": "Neck",
+     "mode": "one",
+     "options": [
+      {
+       "id": "tarnished-locket",
+       "item": "Tarnished Locket",
+       "sources": [
+        "quest:ftw"
+       ],
+       "factions": [
+        "alliance"
+       ],
+       "acquire": {
+        "kind": "quest",
+        "task": "Remember That I Love You",
+        "minLevel": 15,
+        "xpRisk": "turnin"
+       },
+       "enchant": "spell-power",
+       "sourceNotes": {
+        "mocha": "Alliance neck, Min 15"
+       }
+      },
+      {
+       "id": "scholarly-pendant",
+       "item": "Scholarly Pendant",
+       "sources": [
+        "quest:ftw"
+       ],
+       "factions": [
+        "horde"
+       ],
+       "acquire": {
+        "kind": "quest",
+        "task": "Friend of the Library",
+        "minLevel": 1,
+        "xpRisk": "turnin"
+       },
+       "enchant": "spell-power",
+       "sourceNotes": {
+        "mocha": "Horde neck, Min 1 (Owen Thadd, Undercity)"
+       }
+      },
+      {
+       "id": "sorcerer-collar",
+       "item": "Sorcerer Collar",
+       "sources": [
+        "drop:ftw"
+       ],
+       "acquire": {
+        "kind": "drop",
+        "xpRisk": "kill"
+       },
+       "enchant": "spell-power",
+       "sourceNotes": {
+        "ftw": "FTW neck option; hide the quest neck"
+       },
+       "effects": {
+        "hideTasks": [
+         "quest:friend-of-the-library",
+         "quest:remember-that-i-love-you"
+        ],
+        "task": {
+         "id": "a_neck",
+         "section": "drops",
+         "t": "Sorcerer Collar — selected neck",
+         "s": "Drop per FTW; the quest neck is hidden while this is selected",
+         "tags": [
+          "drop",
+          "xp"
+         ]
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "shoulder",
+     "slot": "Shoulders",
+     "mode": "one",
+     "options": [
+      {
+       "id": "double-stitched-woolen-shoulders",
+       "item": "Double-Stitched Woolen Shoulders",
+       "sources": [
+        "craft:ftw"
+       ],
+       "factions": [
+        "alliance"
+       ],
+       "acquire": {
+        "kind": "craft",
+        "xpRisk": "none"
+       },
+       "sourceNotes": {
+        "ftw": "Alliance shoulder",
+        "mocha": "Tailoring 85, BoE"
+       }
+      },
+      {
+       "id": "chestnut-mantle",
+       "item": "Chestnut Mantle",
+       "sources": [
+        "quest:ftw"
+       ],
+       "factions": [
+        "horde"
+       ],
+       "acquire": {
+        "kind": "quest",
+        "xpRisk": "turnin"
+       },
+       "sourceNotes": {
+        "ftw": "Horde alt",
+        "mocha": "Mocha lists Double-Stitched for both; FTW compare gives Chestnut Mantle for Horde"
+       },
+       "effects": {
+        "hideTasks": [
+         "c2"
+        ],
+        "task": {
+         "id": "q6",
+         "section": "l18",
+         "t": "Chestnut Mantle — selected shoulders",
+         "s": "Use instead of crafted Double-Stitched Woolen Shoulders; verify source on FTW",
+         "tags": [
+          "quest",
+          "xp"
+         ]
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "back",
+     "slot": "Back",
+     "mode": "one",
+     "options": [
+      {
+       "id": "feyscale-cloak",
+       "item": "Feyscale Cloak",
+       "sources": [
+        "drop:ftw"
+       ],
+       "acquire": {
+        "kind": "drop",
+        "xpRisk": "kill",
+        "mitigation": "13+ helper or budget XP"
+       },
+       "enchant": "greater-resistance",
+       "sourceNotes": {
+        "ftw": "Wailing Caverns",
+        "mocha": "Wailing Caverns"
+       }
+      },
+      {
+       "id": "watchers-cape-of-shadow-wrath",
+       "item": "Watcher's Cape of Shadow Wrath",
+       "sources": [
+        "drop:ftw"
+       ],
+       "acquire": {
+        "kind": "drop",
+        "xpRisk": "kill"
+       },
+       "enchant": "greater-resistance",
+       "sourceNotes": {
+        "ftw": "Drop WD/AH"
+       },
+       "effects": {
+        "hideTasks": [
+         "d1"
+        ],
+        "task": {
+         "id": "a_back",
+         "section": "drops",
+         "t": "Watcher's Cape of Shadow Wrath — selected back",
+         "s": "Drop WD/AH per FTW; Greater Resistance either way",
+         "tags": [
+          "drop",
+          "xp"
+         ]
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "chest",
+     "slot": "Chest",
+     "mode": "one",
+     "options": [
+      {
+       "id": "filigreed-shadow-gown",
+       "item": "Filigreed Shadow Gown",
+       "sources": [
+        "craft:ftw"
+       ],
+       "acquire": {
+        "kind": "craft",
+        "xpRisk": "none"
+       },
+       "enchant": "greater-stats",
+       "sourceNotes": {
+        "ftw": "Horde chest",
+        "mocha": "Tailoring 75, BoP"
+       }
+      },
+      {
+       "id": "ritual-shroud-of-shadow-wrath",
+       "item": "Ritual Shroud of Shadow Wrath",
+       "sources": [
+        "drop:ftw"
+       ],
+       "acquire": {
+        "kind": "drop",
+        "xpRisk": "kill"
+       },
+       "enchant": "major-intellect",
+       "sourceNotes": {
+        "ftw": "Drop WD/AH; Major Intellect"
+       },
+       "effects": {
+        "task": {
+         "id": "a_chest",
+         "section": "drops",
+         "t": "Ritual Shroud of Shadow Wrath — selected chest",
+         "s": "Drop WD/AH per FTW; Tailoring tasks adjusted",
+         "tags": [
+          "drop",
+          "xp"
+         ]
+        },
+        "overrides": {
+         "c1": {
+          "t": "Craft BoP Shadow Gloves and Shadow Sash (Tailoring 150)",
+          "s": "Ritual Shroud replaces the Filigreed Shadow Gown; Gloves (75) and Sash (85) still needed",
+          "tags": [
+           "craft",
+           "nocode"
+          ]
+         },
+         "pr1": {
+          "t": "Tailoring 150 — craft required Shadow pieces",
+          "s": "Ritual Shroud replaces the Filigreed Shadow Gown; crafted BoP gear survives dropping Tailoring",
+          "tags": [
+           "craft"
+          ]
+         }
+        },
+        "enchant": {
+         "Chest": "Major Intellect (FTW)"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "wrist",
+     "slot": "Wrist",
+     "mode": "one",
+     "options": [
+      {
+       "id": "greenweave-bracers-of-stamina",
+       "item": "Greenweave Bracers of Stamina",
+       "sources": [
+        "drop:ftw"
+       ],
+       "factions": [
+        "alliance"
+       ],
+       "acquire": {
+        "kind": "drop",
+        "xpRisk": "kill"
+       },
+       "enchant": "greater-spellpower",
+       "sourceNotes": {
+        "ftw": "Alliance wrist in compare table"
+       }
+      },
+      {
+       "id": "tabithas-cuffs",
+       "item": "Tabitha's Cuffs",
+       "sources": [
+        "quest:ftw"
+       ],
+       "factions": [
+        "horde"
+       ],
+       "acquire": {
+        "kind": "quest",
+        "task": "A Frightened Request",
+        "minLevel": 15,
+        "xpRisk": "turnin"
+       },
+       "enchant": "greater-spellpower",
+       "sourceNotes": {
+        "mocha": "Horde wrist, Min 15 (The Sepulcher, Silverpine)"
+       }
+      },
+      {
+       "id": "greenweave-bracers-of-shadow-wrath",
+       "item": "Greenweave Bracers of Shadow Wrath",
+       "sources": [
+        "drop:ftw"
+       ],
+       "acquire": {
+        "kind": "drop",
+        "xpRisk": "kill"
+       },
+       "enchant": "greater-spellpower",
+       "sourceNotes": {
+        "ftw": "Horde option in README tracker; drop WD/AH"
+       },
+       "effects": {
+        "hideTasks": [
+         "quest:a-frightened-request"
+        ],
+        "task": {
+         "id": "a_wrist",
+         "section": "drops",
+         "t": "Greenweave Bracers of Shadow Wrath — selected wrist",
+         "s": "Drop WD/AH per FTW; Tabitha's Cuffs quest hidden while selected",
+         "tags": [
+          "drop",
+          "xp"
+         ]
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "hands",
+     "slot": "Hands",
+     "mode": "one",
+     "options": [
+      {
+       "id": "shadow-gloves",
+       "item": "Shadow Gloves",
+       "sources": [
+        "craft:ftw"
+       ],
+       "acquire": {
+        "kind": "craft",
+        "xpRisk": "none"
+       },
+       "enchant": "shadow-power",
+       "sourceNotes": {
+        "ftw": "Tailoring 75, BoP",
+        "mocha": "Tailoring 75, BoP"
+       }
+      }
+     ]
+    },
+    {
+     "id": "waist",
+     "slot": "Waist",
+     "mode": "one",
+     "options": [
+      {
+       "id": "shadow-sash",
+       "item": "Shadow Sash",
+       "sources": [
+        "craft:ftw"
+       ],
+       "acquire": {
+        "kind": "craft",
+        "xpRisk": "none"
+       },
+       "sourceNotes": {
+        "ftw": "Tailoring 85, BoP",
+        "mocha": "Tailoring 85, BoP"
+       }
+      }
+     ]
+    },
+    {
+     "id": "legs",
+     "slot": "Legs",
+     "mode": "one",
+     "options": [
+      {
+       "id": "ogre-loincloth",
+       "item": "Ogre Loincloth",
+       "sources": [
+        "drop:ftw"
+       ],
+       "acquire": {
+        "kind": "drop",
+        "xpRisk": "kill",
+        "mitigation": "Rhahk'Zor, Deadmines — 13+ helper or budget XP"
+       },
+       "enchant": "lesser-arcane-amalgamation",
+       "sourceNotes": {
+        "ftw": "Rhahk'Zor, Deadmines",
+        "mocha": "Rhahk'Zor, Deadmines"
+       }
+      },
+      {
+       "id": "silk-threaded-trousers",
+       "item": "Silk-threaded Trousers",
+       "sources": [
+        "drop:ftw"
+       ],
+       "acquire": {
+        "kind": "drop",
+        "xpRisk": "kill"
+       },
+       "enchant": "arcanum-of-focus",
+       "sourceNotes": {
+        "ftw": "Drop/AH; Arcanum of Focus"
+       },
+       "effects": {
+        "hideTasks": [
+         "d2"
+        ],
+        "task": {
+         "id": "a_legs",
+         "section": "drops",
+         "t": "Silk-threaded Trousers — selected legs",
+         "s": "Drop/AH per FTW; FTW pairs it with Arcanum of Focus",
+         "tags": [
+          "drop",
+          "xp"
+         ]
+        },
+        "enchant": {
+         "Legs": "Arcanum of Focus (FTW)"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "feet",
+     "slot": "Feet",
+     "mode": "one",
+     "options": [
+      {
+       "id": "rotmenders-treads",
+       "item": "Rotmender's Treads",
+       "sources": [
+        "drop:ftw"
+       ],
+       "acquire": {
+        "kind": "drop",
+        "xpRisk": "kill"
+       },
+       "enchant": "speed",
+       "sourceNotes": {
+        "ftw": "Compare table says Minor Speed; Mocha says Speed (+8%)",
+        "mocha": "Speed (+8% movement speed)"
+       }
+      },
+      {
+       "id": "greenweave-sandals-of-shadow-wrath",
+       "item": "Greenweave Sandals of Shadow Wrath",
+       "sources": [
+        "drop:ftw"
+       ],
+       "acquire": {
+        "kind": "drop",
+        "xpRisk": "kill"
+       },
+       "enchant": "greater-stamina",
+       "sourceNotes": {
+        "ftw": "Drop WD/AH; Greater Stamina"
+       },
+       "effects": {
+        "hideTasks": [
+         "d4"
+        ],
+        "task": {
+         "id": "a_feet",
+         "section": "drops",
+         "t": "Greenweave Sandals of Shadow Wrath — selected feet",
+         "s": "Drop WD/AH per FTW; FTW pairs it with Greater Stamina",
+         "tags": [
+          "drop",
+          "xp"
+         ]
+        },
+        "enchant": {
+         "Feet": "Greater Stamina (FTW)"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "ring1",
+     "slot": "Ring 1",
+     "mode": "one",
+     "options": [
+      {
+       "id": "minor-channeling-ring",
+       "item": "Minor Channeling Ring",
+       "sources": [
+        "quest:ftw"
+       ],
+       "factions": [
+        "alliance"
+       ],
+       "acquire": {
+        "kind": "quest",
+        "xpRisk": "turnin"
+       },
+       "sourceNotes": {
+        "ftw": "Quest ring (compare table)"
+       }
+      },
+      {
+       "id": "advisors-ring",
+       "item": "Advisor's Ring",
+       "sources": [
+        "vendor:ftw"
+       ],
+       "factions": [
+        "horde"
+       ],
+       "acquire": {
+        "kind": "vendor",
+        "xpRisk": "none"
+       },
+       "sourceNotes": {
+        "ftw": "WSG quartermaster, Honored, ~2g",
+        "mocha": "Same WSG Honored reward"
+       }
+      },
+      {
+       "id": "lorekeepers-ring",
+       "item": "Lorekeeper's Ring",
+       "sources": [
+        "vendor:ftw"
+       ],
+       "factions": [
+        "alliance"
+       ],
+       "acquire": {
+        "kind": "vendor",
+        "xpRisk": "none"
+       },
+       "sourceNotes": {
+        "ftw": "WSG quartermaster, Honored, ~2g",
+        "mocha": "Same WSG Honored reward"
+       }
+      }
+     ]
+    },
+    {
+     "id": "ring2",
+     "slot": "Ring 2",
+     "mode": "one",
+     "options": [
+      {
+       "id": "malignant-root",
+       "item": "Malignant Root",
+       "sources": [
+        "quest:ftw"
+       ],
+       "factions": [
+        "alliance"
+       ],
+       "acquire": {
+        "kind": "quest",
+        "xpRisk": "turnin"
+       },
+       "sourceNotes": {
+        "mocha": "Min 1, Rotheap Innards exchange"
+       }
+      },
+      {
+       "id": "seal-of-sylvanas",
+       "item": "Seal of Sylvanas",
+       "sources": [
+        "quest:ftw"
+       ],
+       "factions": [
+        "horde"
+       ],
+       "acquire": {
+        "kind": "quest",
+        "task": "Arugal Must Die",
+        "minLevel": 18,
+        "xpRisk": "turnin"
+       },
+       "sourceNotes": {
+        "mocha": "Min 18, The Sepulcher"
+       }
+      },
+      {
+       "id": "sludge-stained-band",
+       "item": "Sludge-Stained Band",
+       "sources": [
+        "drop:ftw"
+       ],
+       "factions": [
+        "horde"
+       ],
+       "acquire": {
+        "kind": "drop",
+        "xpRisk": "kill"
+       },
+       "sourceNotes": {
+        "ftw": "Horde drop/AH"
+       },
+       "effects": {
+        "hideTasks": [
+         "quest:arugal-must-die"
+        ],
+        "task": {
+         "id": "a_ring",
+         "section": "drops",
+         "t": "Sludge-Stained Band — selected Ring 2",
+         "s": "Drop/AH per FTW; Seal of Sylvanas quest hidden while selected",
+         "tags": [
+          "drop",
+          "xp"
+         ]
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "trinket1",
+     "slot": "Trinket 1",
+     "mode": "one",
+     "options": [
+      {
+       "id": "lookies-spyglass",
+       "item": "Lookie's Spyglass",
+       "sources": [
+        "drop:ftw"
+       ],
+       "acquire": {
+        "kind": "drop",
+        "xpRisk": "kill",
+        "mitigation": "13+ helper or budget XP"
+       },
+       "sourceNotes": {
+        "ftw": "FTW BiS trinket",
+        "mocha": "Mocha prefers Minor Recombobulator; planner keeps both"
+       }
+      },
+      {
+       "id": "minor-recombobulator",
+       "item": "Minor Recombobulator",
+       "sources": [
+        "craft:ftw"
+       ],
+       "acquire": {
+        "kind": "craft",
+        "xpRisk": "none"
+       },
+       "sourceNotes": {
+        "mocha": "Mocha BiS trinket: removes Polymorph, restores health/mana. Engineering 140, BoP."
+       }
+      }
+     ]
+    },
+    {
+     "id": "trinket2",
+     "slot": "Trinket 2",
+     "mode": "one",
+     "options": [
+      {
+       "id": "greater-insignia-alliance",
+       "item": "Greater Insignia of Alliance",
+       "sources": [
+        "vendor:ftw"
+       ],
+       "factions": [
+        "alliance"
+       ],
+       "acquire": {
+        "kind": "vendor",
+        "xpRisk": "none"
+       },
+       "sourceNotes": {
+        "ftw": "PvP Rank 2 trinket",
+        "mocha": "PvP Rank 2 (Corporal / Grunt)"
+       }
+      },
+      {
+       "id": "greater-insignia-horde",
+       "item": "Greater Insignia of Horde",
+       "sources": [
+        "vendor:ftw"
+       ],
+       "factions": [
+        "horde"
+       ],
+       "acquire": {
+        "kind": "vendor",
+        "xpRisk": "none"
+       },
+       "sourceNotes": {
+        "ftw": "PvP Rank 2 trinket",
+        "mocha": "PvP Rank 2 (Corporal / Grunt)"
+       }
+      }
+     ]
+    },
+    {
+     "id": "mainhand",
+     "slot": "Main Hand",
+     "mode": "one",
+     "options": [
+      {
+       "id": "witching-stave",
+       "item": "Witching Stave",
+       "sources": [
+        "drop:ftw"
+       ],
+       "acquire": {
+        "kind": "drop",
+        "xpRisk": "kill",
+        "mitigation": "13+ helper or budget XP",
+        "locations": [
+         "Shadowfang Keep (most)",
+         "several other creatures"
+        ]
+       },
+       "enchant": "spellblasting",
+       "sourceNotes": {
+        "ftw": "FTW default staff; several creatures, mostly SFK, not SFK-only",
+        "mocha": "Alliance weapon only; Horde uses Crescent Staff"
+       }
+      },
+      {
+       "id": "crescent-staff",
+       "item": "Crescent Staff",
+       "sources": [
+        "quest:ftw"
+       ],
+       "factions": [
+        "horde"
+       ],
+       "acquire": {
+        "kind": "quest",
+        "task": "Leaders of the Fang chain",
+        "minLevel": 10,
+        "xpRisk": "turnin"
+       },
+       "enchant": "spellblasting",
+       "sourceNotes": {
+        "ftw": "Horde Affliction option",
+        "mocha": "Horde weapon; Min 10, cheapest XP at 10-11"
+       }
+      }
+     ]
+    },
+    {
+     "id": "ranged",
+     "slot": "Ranged",
+     "mode": "one",
+     "options": [
+      {
+       "id": "gravestone-scepter",
+       "item": "Gravestone Scepter",
+       "sources": [
+        "quest:ftw"
+       ],
+       "acquire": {
+        "kind": "quest",
+        "task": "Blackfathom Villainy",
+        "minLevel": 18,
+        "xpRisk": "turnin"
+       },
+       "sourceNotes": {
+        "ftw": "Wand for all builds",
+        "mocha": "Min 18; questgiver inside BFD (H) / In Search of Thaelrid (A)"
+       }
+      }
+     ]
+    }
+   ],
+   "enchants": [
+    {
+     "id": "head-enchant",
+     "slot": "Head",
+     "text": "Lesser Arcane Amalgamation",
+     "slug": "lesser-arcane-amalgamation"
+    },
+    {
+     "id": "neck-enchant",
+     "slot": "Neck",
+     "text": "+6 Spell Power",
+     "slug": "spell-power"
+    },
+    {
+     "id": "back-enchant",
+     "slot": "Back",
+     "text": "Greater Resistance (+5 All Resistances)",
+     "slug": "greater-resistance"
+    },
+    {
+     "id": "chest-enchant",
+     "slot": "Chest",
+     "text": "Greater Stats (+4 All Stats)",
+     "slug": "greater-stats"
+    },
+    {
+     "id": "wrist-enchant",
+     "slot": "Wrist",
+     "text": "Greater Spellpower (+16 SP)",
+     "slug": "greater-spellpower"
+    },
+    {
+     "id": "hands-enchant",
+     "slot": "Hands",
+     "text": "Shadow Power (+20 Shadow Damage)",
+     "slug": "shadow-power"
+    },
+    {
+     "id": "legs-enchant",
+     "slot": "Legs",
+     "text": "Lesser Arcane Amalgamation",
+     "slug": "lesser-arcane-amalgamation"
+    },
+    {
+     "id": "feet-enchant",
+     "slot": "Feet",
+     "text": "Speed (+8% movement speed)",
+     "slug": "speed"
+    },
+    {
+     "id": "weapon-enchant",
+     "slot": "Weapon",
+     "text": "Spellblasting (+65 Spell Power)",
+     "slug": "spellblasting"
+    },
+    {
+     "id": "lesser-arcanum-of-constitution-enchant",
+     "slot": "(alternate)",
+     "text": "Lesser Arcanum of Constitution (+150 HP)",
+     "slug": "lesser-arcanum-of-constitution"
+    },
+    {
+     "id": "greater-stamina-enchant",
+     "slot": "(alternate)",
+     "text": "Greater Stamina",
+     "slug": "greater-stamina"
+    },
+    {
+     "id": "major-intellect-enchant",
+     "slot": "(alternate)",
+     "text": "Major Intellect",
+     "slug": "major-intellect"
+    },
+    {
+     "id": "arcanum-of-focus-enchant",
+     "slot": "(alternate)",
+     "text": "Arcanum of Focus",
+     "slug": "arcanum-of-focus"
+    }
+   ],
+   "quests": [
+    {
+     "id": "friend-of-the-library",
+     "name": "Friend of the Library",
+     "reward": "scholarly-pendant",
+     "minLevel": 1,
+     "zone": "Undercity",
+     "faction": "horde",
+     "start": "Owen Thadd, Undercity",
+     "xpRisk": "turnin",
+     "xpEvent": "quest-turnin",
+     "detail": "Scholarly Pendant (neck)."
+    },
+    {
+     "id": "malignant-root",
+     "name": "Rotheap Innards exchange",
+     "reward": "malignant-root",
+     "minLevel": 1,
+     "zone": "Wetlands",
+     "faction": "alliance",
+     "start": "Rethiel the Greenwarden",
+     "xpRisk": "turnin",
+     "xpEvent": "quest-turnin",
+     "detail": "Malignant Root (ring). Mocha §11 Alliance quest route."
+    },
+    {
+     "id": "leaders-of-the-fang",
+     "name": "Leaders of the Fang",
+     "reward": "crescent-staff",
+     "minLevel": 10,
+     "zone": "The Barrens",
+     "faction": "horde",
+     "start": "The Forgotten Pools",
+     "xpRisk": "turnin",
+     "xpEvent": "quest-turnin",
+     "detail": "Chain starts at The Forgotten Pools. Min 10 — cheapest XP at 10–11."
+    },
+    {
+     "id": "a-frightened-request",
+     "name": "A Frightened Request",
+     "reward": "tabithas-cuffs",
+     "minLevel": 15,
+     "zone": "Silverpine Forest",
+     "faction": "horde",
+     "start": "Tabitha Heartweaver, The Sepulcher",
+     "xpRisk": "turnin",
+     "xpEvent": "quest-turnin",
+     "detail": "Tabitha's Cuffs (wrist)."
+    },
+    {
+     "id": "remember-that-i-love-you",
+     "name": "Remember That I Love You",
+     "reward": "tarnished-locket",
+     "minLevel": 15,
+     "zone": "Loch Modan",
+     "faction": "alliance",
+     "start": "Remember That I Love You",
+     "xpRisk": "turnin",
+     "xpEvent": "quest-turnin",
+     "detail": "Tarnished Locket (neck). Mocha §11 Alliance quest route."
+    },
+    {
+     "id": "arugal-must-die",
+     "name": "Arugal Must Die",
+     "reward": "seal-of-sylvanas",
+     "minLevel": 18,
+     "zone": "Silverpine Forest",
+     "faction": "horde",
+     "start": "Dalar Dawnweaver, The Sepulcher",
+     "xpRisk": "turnin",
+     "xpEvent": "quest-turnin",
+     "detail": "Seal of Sylvanas (ring). Save XP room."
+    },
+    {
+     "id": "blackfathom-villainy",
+     "name": "Blackfathom Villainy",
+     "reward": "gravestone-scepter",
+     "minLevel": 18,
+     "zone": "Blackfathom Deeps",
+     "start": "Argent Guard Thaelrid, inside Blackfathom Deeps (H) / In Search of Thaelrid (A)",
+     "xpRisk": "turnin",
+     "xpEvent": "quest-turnin",
+     "detail": "Gravestone Scepter (ranged). Run BFD with a 13+ helper so kills are XP-free; only the turn-in XP applies.",
+     "mitigation": "13+ helper for kills"
+    }
+   ],
+   "reps": [
+    {
+     "id": "wsg-honored",
+     "rewards": [
+      "advisor's-ring",
+      "lorekeeper's-ring"
+     ],
+     "xpNote": "marks give XP; never after 19"
+    },
+    {
+     "id": "rank-2",
+     "rewards": [
+      "greater-insignia-of-the-horde",
+      "greater-insignia-of-the-alliance"
+     ],
+     "xpNote": "Rank is separate from WSG rep"
+    }
+   ],
+   "professions": {
+    "crafts": [
+     {
+      "item": "filigreed-shadow-gown",
+      "name": "Filigreed Shadow Gown",
+      "requires": "tailoring:75",
+      "bop": true
+     },
+     {
+      "item": "shadow-gloves",
+      "name": "Shadow Gloves",
+      "requires": "tailoring:75",
+      "bop": true
+     },
+     {
+      "item": "shadow-sash",
+      "name": "Shadow Sash",
+      "requires": "tailoring:85",
+      "bop": true
+     },
+     {
+      "item": "double-stitched-woolen-shoulders",
+      "name": "Double-Stitched Woolen Shoulders",
+      "requires": "tailoring:85",
+      "bop": false
+     }
+    ],
+    "notes": [
+     "Drop Alchemy; retrain Engineering → 150.",
+     "Engineering must be kept to wear goggles / use tools."
+    ]
+   },
+   "dungeons": [
+    {
+     "id": "bfd",
+     "purpose": "gravestone-scepter quest + drops",
+     "xpRule": "helper 13+"
+    },
+    {
+     "id": "wailing-caverns",
+     "purpose": "Feyscale Cloak",
+     "xpRule": "helper 13+"
+    },
+    {
+     "id": "deadmines",
+     "purpose": "Ogre Loincloth, Lookie's Spyglass",
+     "xpRule": "helper 13+"
+    }
+   ],
+   "extraTasks": [
+    {
+     "id": "c1",
+     "section": "now",
+     "t": "Craft BoP Shadow set (Tailoring 150)",
+     "s": "Filigreed Shadow Gown (75) · Shadow Gloves (75) · Shadow Sash (85) — BoP stays equipped even if you drop Tailoring",
+     "tags": [
+      "craft",
+      "nocode"
+     ]
+    },
+    {
+     "id": "c2",
+     "section": "now",
+     "t": "Craft / buy Double-Stitched Woolen Shoulders (Tailoring 85, BoE)",
+     "s": "Sell later if you end up preferring Chestnut Mantle",
+     "tags": [
+      "craft",
+      "nocode"
+     ]
+    },
+    {
+     "id": "f1",
+     "section": "now",
+     "t": "Grind Fishing toward STV Fishing Extravaganza",
+     "s": "Lucky Fishing Hat needs Keefer's Angelfish — bring rod + lures. Do the event before any risky level-19 XP situations. Optional boots: Brownell's Blue Striped Racer.",
+     "tags": [
+      "nocode"
+     ],
+     "xpRisk": "discovery",
+     "xpEvent": "discovery"
+    },
+    {
+     "id": "l1",
+     "section": "now",
+     "t": "Level 10 → 19 with planned dungeon turn-ins only",
+     "s": "13+ helper rule keeps kill XP at zero; save XP room for the Min-18 quests",
+     "tags": [
+      "xp"
+     ],
+     "xpRisk": "turnin",
+     "xpEvent": "quest-turnin"
+    },
+    {
+     "id": "p1",
+     "section": "now",
+     "t": "Drop Alchemy, retrain Engineering",
+     "s": "No BiS alchemy gear for warlock; potions are cheap on the AH",
+     "tags": [
+      "nocode"
+     ]
+    },
+    {
+     "id": "p2",
+     "section": "now",
+     "t": "Level Engineering toward 150",
+     "s": "Targets: Minor Recombobulator 140 · Big Bronze Bomb 140 · Explosive Sheep 150 · Green Tinted Goggles 150. Crafting gives zero XP.",
+     "tags": [
+      "craft",
+      "nocode"
+     ]
+    },
+    {
+     "id": "r1",
+     "section": "rep",
+     "t": "Honored with Warsong Outriders → Advisor's Ring (~2g)",
+     "s": "Kelm Hargunth, northern Barrens / Brave Stonehide. Turn in WSG marks only while you still want the XP — NEVER after 19.",
+     "tags": [
+      "vendor",
+      "xp"
+     ],
+     "xpRisk": "marks",
+     "xpEvent": "bg-marks"
+    },
+    {
+     "id": "r1a",
+     "section": "rep",
+     "t": "Honored with Silverwing Sentinels → Lorekeeper's Ring (~2g)",
+     "s": "Illiyana Moonblaze (Ashenvale). Turn in WSG marks only while you still want the XP — NEVER after 19.",
+     "tags": [
+      "vendor",
+      "xp"
+     ],
+     "xpRisk": "marks",
+     "xpEvent": "bg-marks"
+    },
+    {
+     "id": "r2",
+     "section": "rep",
+     "t": "Grunt (PvP Rank 2) → Greater Insignia of the Horde",
+     "s": "Rank is separate from WSG rep",
+     "tags": [
+      "vendor"
+     ]
+    },
+    {
+     "id": "r2a",
+     "section": "rep",
+     "t": "Corporal (PvP Rank 2) → Greater Insignia of the Alliance",
+     "s": "Rank is separate from WSG rep",
+     "tags": [
+      "vendor"
+     ]
+    },
+    {
+     "id": "r3",
+     "section": "rep",
+     "t": "Optional WSG vendor pieces (Honored)",
+     "s": "Battle Healer's Cloak (~40s) · Scout's Medallion (~2g) · Legionnaire's Band (~2g) as optional PvP swap pieces",
+     "tags": [
+      "vendor"
+     ]
+    },
+    {
+     "id": "d1",
+     "section": "drops",
+     "t": "Feyscale Cloak — Wailing Caverns",
+     "s": "Use the 13+ helper rule or budget the XP",
+     "tags": [
+      "drop",
+      "xp"
+     ],
+     "xpRisk": "kill",
+     "xpEvent": "kill"
+    },
+    {
+     "id": "d2",
+     "section": "drops",
+     "t": "Ogre Loincloth — Rhahk'Zor, The Deadmines",
+     "s": "Dungeon kill XP — helper rule or budget it",
+     "tags": [
+      "drop",
+      "xp"
+     ],
+     "xpRisk": "kill",
+     "xpEvent": "kill"
+    },
+    {
+     "id": "d3",
+     "section": "drops",
+     "t": "Lookie's Spyglass — drop trinket",
+     "s": "Farm it even though you can craft the Recombobulator — you want BOTH options in bag",
+     "tags": [
+      "drop",
+      "xp"
+     ],
+     "xpRisk": "kill",
+     "xpEvent": "kill"
+    },
+    {
+     "id": "d4",
+     "section": "drops",
+     "t": "Rotmender's Treads — feet drop",
+     "tags": [
+      "drop",
+      "xp"
+     ],
+     "xpRisk": "kill",
+     "xpEvent": "kill"
+    },
+    {
+     "id": "d5",
+     "section": "drops",
+     "t": "Craft Minor Recombobulator (Engineering 140)",
+     "s": "BoP — nobody can sell you one; your own skill is the only way. No XP.",
+     "tags": [
+      "craft",
+      "nocode"
+     ]
+    },
+    {
+     "id": "pr1",
+     "section": "professions",
+     "t": "Tailoring 150 — craft entire Shadow set + Shoulders",
+     "s": "Keep until BoP crafted; crafted BoP gear survives dropping Tailoring",
+     "tags": [
+      "craft"
+     ]
+    },
+    {
+     "id": "pr3",
+     "section": "professions",
+     "t": "Engineering → 150",
+     "s": "⚠ Unlike Tailoring: you must KEEP the skill to wear goggles and use tools. Don't drop it later.",
+     "tags": [
+      "craft"
+     ]
+    },
+    {
+     "id": "pr4",
+     "section": "professions",
+     "t": "First Aid → 225 (or just buy Heavy Runecloth Bandages)",
+     "s": "Best bandages at 19",
+     "tags": [
+      "nocode"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "destruction-max-dps",
+   "name": "Destruction Max DPS",
+   "source": "ftw",
+   "coverage": "full",
+   "playstyle": "The most damage you can do with Shadow Bolt and Immolate. It's a stand and bang build.",
+   "keyAbilities": [
+    {
+     "name": "Shadow Bolt",
+     "note": "Your main spell. Bane cuts its casting time by 0.5 seconds."
+    },
+    {
+     "name": "Immolate",
+     "note": "Bane cuts its casting time too, and Aftermath adds 30% to its initial damage."
+    },
+    {
+     "name": "Shadowburn",
+     "note": "An instant spell on a 15 second cooldown."
+    },
+    {
+     "name": "Ruin",
+     "note": "Adds 80% to the critical strike damage bonus of your Destruction spells."
+    }
+   ],
+   "statPriority": "Hit > Spell Power > Shadow Spell Damage > Fire Spell Damage > Crit (spell) > Stamina > Intellect > Spirit > everything else",
+   "talents": {
+    "points": 15,
+    "requires": "15 pts: 5/5 Well Rested + 5/5 Talented (Adventure Legacy); otherwise 10 pts",
+    "trees": {
+     "Destruction": [
+      {
+       "name": "Improved Shadow Bolt",
+       "points": 5
+      },
+      {
+       "name": "Bane",
+       "points": 5
+      },
+      {
+       "name": "Ruin",
+       "points": 4
+      },
+      {
+       "name": "Shadowburn",
+       "points": 1
+      }
+     ]
+    },
+    "summary": "Improved Shadow Bolt 5/5, Bane 5/5, Ruin 4/5, Shadowburn 1/1"
+   },
+   "gear": [
+    {
+     "id": "head",
+     "slot": "Head",
+     "mode": "one",
+     "options": [
+      {
+       "id": "shadow-goggles",
+       "item": "Shadow Goggles",
+       "sources": [
+        "craft:ftw"
+       ],
+       "acquire": {
+        "kind": "craft",
+        "xpRisk": "none"
+       },
+       "enchant": "arcanum-of-focus",
+       "sourceNotes": {
+        "ftw": "FTW default head on Max DPS builds",
+        "mocha": "Mocha uses Lucky Fishing Hat / Green Tinted Goggles"
+       }
+      }
+     ]
+    },
+    {
+     "id": "neck",
+     "slot": "Neck",
+     "mode": "one",
+     "options": [
+      {
+       "id": "sorcerer-collar",
+       "item": "Sorcerer Collar",
+       "sources": [
+        "drop:ftw"
+       ],
+       "acquire": {
+        "kind": "drop",
+        "xpRisk": "kill",
+        "mitigation": "13+ helper or budget XP"
+       },
+       "enchant": "spell-power",
+       "sourceNotes": {
+        "ftw": "FTW default neck",
+        "mocha": "Mocha uses faction quest neck instead"
+       }
+      }
+     ]
+    },
+    {
+     "id": "shoulder",
+     "slot": "Shoulders",
+     "mode": "one",
+     "options": [
+      {
+       "id": "reinforced-woolen-shoulders",
+       "item": "Reinforced Woolen Shoulders",
+       "sources": [
+        "craft:ftw"
+       ],
+       "acquire": {
+        "kind": "craft",
+        "xpRisk": "none"
+       }
+      }
+     ]
+    },
+    {
+     "id": "back",
+     "slot": "Back",
+     "mode": "one",
+     "options": [
+      {
+       "id": "watchers-cape-of-shadow-wrath",
+       "item": "Watcher's Cape of Shadow Wrath",
+       "sources": [
+        "drop:ftw"
+       ],
+       "acquire": {
+        "kind": "drop",
+        "xpRisk": "kill"
+       },
+       "enchant": "greater-resistance"
+      }
+     ]
+    },
+    {
+     "id": "chest",
+     "slot": "Chest",
+     "mode": "one",
+     "options": [
+      {
+       "id": "ritual-shroud-of-shadow-wrath",
+       "item": "Ritual Shroud of Shadow Wrath",
+       "sources": [
+        "drop:ftw"
+       ],
+       "acquire": {
+        "kind": "drop",
+        "xpRisk": "kill"
+       },
+       "enchant": "major-intellect"
+      }
+     ]
+    },
+    {
+     "id": "wrist",
+     "slot": "Wrist",
+     "mode": "one",
+     "options": [
+      {
+       "id": "greenweave-bracers-of-shadow-wrath",
+       "item": "Greenweave Bracers of Shadow Wrath",
+       "sources": [
+        "drop:ftw"
+       ],
+       "acquire": {
+        "kind": "drop",
+        "xpRisk": "kill"
+       },
+       "enchant": "greater-spellpower"
+      }
+     ]
+    },
+    {
+     "id": "hands",
+     "slot": "Hands",
+     "mode": "one",
+     "options": [
+      {
+       "id": "shadow-gloves",
+       "item": "Shadow Gloves",
+       "sources": [
+        "craft:ftw"
+       ],
+       "acquire": {
+        "kind": "craft",
+        "xpRisk": "none"
+       },
+       "enchant": "shadow-power",
+       "sourceNotes": {
+        "ftw": "Tailoring 75, BoP",
+        "mocha": "Tailoring 75, BoP"
+       }
+      },
+      {
+       "id": "jutebraid-gloves",
+       "item": "Jutebraid Gloves",
+       "sources": [
+        "quest:ftw"
+       ],
+       "factions": [
+        "horde"
+       ],
+       "acquire": {
+        "kind": "quest",
+        "xpRisk": "turnin"
+       },
+       "enchant": "shadow-power",
+       "sourceNotes": {
+        "ftw": "Horde hands in Destruction Max DPS compare row"
+       }
+      }
+     ]
+    },
+    {
+     "id": "waist",
+     "slot": "Waist",
+     "mode": "one",
+     "options": [
+      {
+       "id": "shadow-sash",
+       "item": "Shadow Sash",
+       "sources": [
+        "craft:ftw"
+       ],
+       "acquire": {
+        "kind": "craft",
+        "xpRisk": "none"
+       },
+       "sourceNotes": {
+        "ftw": "Tailoring 85, BoP",
+        "mocha": "Tailoring 85, BoP"
+       }
+      }
+     ]
+    },
+    {
+     "id": "legs",
+     "slot": "Legs",
+     "mode": "one",
+     "options": [
+      {
+       "id": "silk-threaded-trousers",
+       "item": "Silk-threaded Trousers",
+       "sources": [
+        "drop:ftw"
+       ],
+       "acquire": {
+        "kind": "drop",
+        "xpRisk": "kill"
+       },
+       "enchant": "arcanum-of-focus"
+      }
+     ]
+    },
+    {
+     "id": "feet",
+     "slot": "Feet",
+     "mode": "one",
+     "options": [
+      {
+       "id": "greenweave-sandals-of-shadow-wrath",
+       "item": "Greenweave Sandals of Shadow Wrath",
+       "sources": [
+        "drop:ftw"
+       ],
+       "acquire": {
+        "kind": "drop",
+        "xpRisk": "kill"
+       },
+       "enchant": "greater-stamina"
+      }
+     ]
+    },
+    {
+     "id": "ring1",
+     "slot": "Ring 1",
+     "mode": "one",
+     "options": [
+      {
+       "id": "minor-channeling-ring",
+       "item": "Minor Channeling Ring",
+       "sources": [
+        "quest:ftw"
+       ],
+       "factions": [
+        "alliance"
+       ],
+       "acquire": {
+        "kind": "quest",
+        "xpRisk": "turnin"
+       }
+      },
+      {
+       "id": "advisors-ring",
+       "item": "Advisor's Ring",
+       "sources": [
+        "vendor:ftw"
+       ],
+       "factions": [
+        "horde"
+       ],
+       "acquire": {
+        "kind": "vendor",
+        "xpRisk": "none"
+       },
+       "sourceNotes": {
+        "ftw": "WSG quartermaster, Honored, ~2g",
+        "mocha": "Same WSG Honored reward"
+       }
+      }
+     ]
+    },
+    {
+     "id": "ring2",
+     "slot": "Ring 2",
+     "mode": "one",
+     "options": [
+      {
+       "id": "malignant-root",
+       "item": "Malignant Root",
+       "sources": [
+        "quest:ftw"
+       ],
+       "factions": [
+        "alliance"
+       ],
+       "acquire": {
+        "kind": "quest",
+        "xpRisk": "turnin"
+       }
+      },
+      {
+       "id": "seal-of-sylvanas",
+       "item": "Seal of Sylvanas",
+       "sources": [
+        "quest:ftw"
+       ],
+       "factions": [
+        "horde"
+       ],
+       "acquire": {
+        "kind": "quest",
+        "task": "Arugal Must Die",
+        "minLevel": 18,
+        "xpRisk": "turnin"
+       }
+      }
+     ]
+    },
+    {
+     "id": "trinket1",
+     "slot": "Trinket 1",
+     "mode": "one",
+     "options": [
+      {
+       "id": "lookies-spyglass",
+       "item": "Lookie's Spyglass",
+       "sources": [
+        "drop:ftw"
+       ],
+       "acquire": {
+        "kind": "drop",
+        "xpRisk": "kill",
+        "mitigation": "13+ helper or budget XP"
+       },
+       "sourceNotes": {
+        "ftw": "FTW BiS trinket",
+        "mocha": "Mocha prefers Minor Recombobulator; planner keeps both"
+       }
+      }
+     ]
+    },
+    {
+     "id": "trinket2",
+     "slot": "Trinket 2",
+     "mode": "one",
+     "options": [
+      {
+       "id": "greater-insignia-alliance",
+       "item": "Greater Insignia of Alliance",
+       "sources": [
+        "vendor:ftw"
+       ],
+       "factions": [
+        "alliance"
+       ],
+       "acquire": {
+        "kind": "vendor",
+        "xpRisk": "none"
+       },
+       "sourceNotes": {
+        "ftw": "PvP Rank 2 trinket",
+        "mocha": "PvP Rank 2 (Corporal / Grunt)"
+       }
+      },
+      {
+       "id": "greater-insignia-horde",
+       "item": "Greater Insignia of Horde",
+       "sources": [
+        "vendor:ftw"
+       ],
+       "factions": [
+        "horde"
+       ],
+       "acquire": {
+        "kind": "vendor",
+        "xpRisk": "none"
+       },
+       "sourceNotes": {
+        "ftw": "PvP Rank 2 trinket",
+        "mocha": "PvP Rank 2 (Corporal / Grunt)"
+       }
+      }
+     ]
+    },
+    {
+     "id": "mainhand",
+     "slot": "Main Hand",
+     "mode": "one",
+     "options": [
+      {
+       "id": "witching-stave",
+       "item": "Witching Stave",
+       "sources": [
+        "drop:ftw"
+       ],
+       "acquire": {
+        "kind": "drop",
+        "xpRisk": "kill",
+        "mitigation": "13+ helper or budget XP",
+        "locations": [
+         "Shadowfang Keep (most)",
+         "several other creatures"
+        ]
+       },
+       "enchant": "spellblasting",
+       "sourceNotes": {
+        "ftw": "FTW default staff; several creatures, mostly SFK, not SFK-only",
+        "mocha": "Alliance weapon only; Horde uses Crescent Staff"
+       }
+      }
+     ]
+    },
+    {
+     "id": "ranged",
+     "slot": "Ranged",
+     "mode": "one",
+     "options": [
+      {
+       "id": "gravestone-scepter",
+       "item": "Gravestone Scepter",
+       "sources": [
+        "quest:ftw"
+       ],
+       "acquire": {
+        "kind": "quest",
+        "task": "Blackfathom Villainy",
+        "minLevel": 18,
+        "xpRisk": "turnin"
+       },
+       "sourceNotes": {
+        "ftw": "Wand for all builds",
+        "mocha": "Min 18; questgiver inside BFD (H) / In Search of Thaelrid (A)"
+       }
+      }
+     ]
+    }
+   ],
+   "enchants": [
+    {
+     "id": "head-enchant",
+     "slot": "Head",
+     "text": "Arcanum of Focus",
+     "slug": "arcanum-of-focus"
+    },
+    {
+     "id": "neck-enchant",
+     "slot": "Neck",
+     "text": "+6 Spell Power",
+     "slug": "spell-power"
+    },
+    {
+     "id": "back-enchant",
+     "slot": "Back",
+     "text": "Greater Resistance (+5 All Resistances)",
+     "slug": "greater-resistance"
+    },
+    {
+     "id": "chest-enchant",
+     "slot": "Chest",
+     "text": "Greater Stats (+4 All Stats)",
+     "slug": "greater-stats"
+    },
+    {
+     "id": "wrist-enchant",
+     "slot": "Wrist",
+     "text": "Greater Spellpower (+16 SP)",
+     "slug": "greater-spellpower"
+    },
+    {
+     "id": "hands-enchant",
+     "slot": "Hands",
+     "text": "Shadow Power (+20 Shadow Damage)",
+     "slug": "shadow-power"
+    },
+    {
+     "id": "legs-enchant",
+     "slot": "Legs",
+     "text": "Arcanum of Focus",
+     "slug": "arcanum-of-focus"
+    },
+    {
+     "id": "feet-enchant",
+     "slot": "Feet",
+     "text": "Speed (+8% movement speed)",
+     "slug": "speed"
+    },
+    {
+     "id": "weapon-enchant",
+     "slot": "Weapon",
+     "text": "Spellblasting (+65 Spell Power)",
+     "slug": "spellblasting"
+    },
+    {
+     "id": "greater-stamina-enchant",
+     "slot": "(alternate)",
+     "text": "Greater Stamina",
+     "slug": "greater-stamina"
+    },
+    {
+     "id": "major-intellect-enchant",
+     "slot": "(alternate)",
+     "text": "Major Intellect",
+     "slug": "major-intellect"
+    }
+   ],
+   "quests": [
+    {
+     "id": "friend-of-the-library",
+     "name": "Friend of the Library",
+     "reward": "scholarly-pendant",
+     "minLevel": 1,
+     "zone": "Undercity",
+     "faction": "horde",
+     "start": "Owen Thadd, Undercity",
+     "xpRisk": "turnin",
+     "xpEvent": "quest-turnin",
+     "detail": "Scholarly Pendant (neck)."
+    },
+    {
+     "id": "malignant-root",
+     "name": "Rotheap Innards exchange",
+     "reward": "malignant-root",
+     "minLevel": 1,
+     "zone": "Wetlands",
+     "faction": "alliance",
+     "start": "Rethiel the Greenwarden",
+     "xpRisk": "turnin",
+     "xpEvent": "quest-turnin",
+     "detail": "Malignant Root (ring). Mocha §11 Alliance quest route."
+    },
+    {
+     "id": "leaders-of-the-fang",
+     "name": "Leaders of the Fang",
+     "reward": "crescent-staff",
+     "minLevel": 10,
+     "zone": "The Barrens",
+     "faction": "horde",
+     "start": "The Forgotten Pools",
+     "xpRisk": "turnin",
+     "xpEvent": "quest-turnin",
+     "detail": "Chain starts at The Forgotten Pools. Min 10 — cheapest XP at 10–11."
+    },
+    {
+     "id": "a-frightened-request",
+     "name": "A Frightened Request",
+     "reward": "tabithas-cuffs",
+     "minLevel": 15,
+     "zone": "Silverpine Forest",
+     "faction": "horde",
+     "start": "Tabitha Heartweaver, The Sepulcher",
+     "xpRisk": "turnin",
+     "xpEvent": "quest-turnin",
+     "detail": "Tabitha's Cuffs (wrist)."
+    },
+    {
+     "id": "remember-that-i-love-you",
+     "name": "Remember That I Love You",
+     "reward": "tarnished-locket",
+     "minLevel": 15,
+     "zone": "Loch Modan",
+     "faction": "alliance",
+     "start": "Remember That I Love You",
+     "xpRisk": "turnin",
+     "xpEvent": "quest-turnin",
+     "detail": "Tarnished Locket (neck). Mocha §11 Alliance quest route."
+    },
+    {
+     "id": "arugal-must-die",
+     "name": "Arugal Must Die",
+     "reward": "seal-of-sylvanas",
+     "minLevel": 18,
+     "zone": "Silverpine Forest",
+     "faction": "horde",
+     "start": "Dalar Dawnweaver, The Sepulcher",
+     "xpRisk": "turnin",
+     "xpEvent": "quest-turnin",
+     "detail": "Seal of Sylvanas (ring). Save XP room."
+    },
+    {
+     "id": "blackfathom-villainy",
+     "name": "Blackfathom Villainy",
+     "reward": "gravestone-scepter",
+     "minLevel": 18,
+     "zone": "Blackfathom Deeps",
+     "start": "Argent Guard Thaelrid, inside Blackfathom Deeps (H) / In Search of Thaelrid (A)",
+     "xpRisk": "turnin",
+     "xpEvent": "quest-turnin",
+     "detail": "Gravestone Scepter (ranged). Run BFD with a 13+ helper so kills are XP-free; only the turn-in XP applies.",
+     "mitigation": "13+ helper for kills"
+    }
+   ],
+   "reps": [
+    {
+     "id": "wsg-honored",
+     "rewards": [
+      "advisor's-ring",
+      "lorekeeper's-ring"
+     ],
+     "xpNote": "marks give XP; never after 19"
+    }
+   ],
+   "professions": {
+    "crafts": [
+     {
+      "item": "filigreed-shadow-gown",
+      "name": "Filigreed Shadow Gown",
+      "requires": "tailoring:75",
+      "bop": true
+     },
+     {
+      "item": "shadow-gloves",
+      "name": "Shadow Gloves",
+      "requires": "tailoring:75",
+      "bop": true
+     },
+     {
+      "item": "shadow-sash",
+      "name": "Shadow Sash",
+      "requires": "tailoring:85",
+      "bop": true
+     },
+     {
+      "item": "double-stitched-woolen-shoulders",
+      "name": "Double-Stitched Woolen Shoulders",
+      "requires": "tailoring:85",
+      "bop": false
+     }
+    ],
+    "notes": [
+     "Drop Alchemy; retrain Engineering → 150.",
+     "Engineering must be kept to wear goggles / use tools."
+    ]
+   },
+   "dungeons": [
+    {
+     "id": "bfd",
+     "purpose": "gravestone-scepter quest",
+     "xpRule": "helper 13+"
+    }
+   ],
+   "extraTasks": [
+    {
+     "id": "c1",
+     "section": "now",
+     "t": "Craft BoP Shadow set (Tailoring 150)",
+     "s": "Filigreed Shadow Gown (75) · Shadow Gloves (75) · Shadow Sash (85) — BoP stays equipped even if you drop Tailoring",
+     "tags": [
+      "craft",
+      "nocode"
+     ]
+    },
+    {
+     "id": "c2",
+     "section": "now",
+     "t": "Craft / buy Double-Stitched Woolen Shoulders (Tailoring 85, BoE)",
+     "s": "Sell later if you end up preferring Chestnut Mantle",
+     "tags": [
+      "craft",
+      "nocode"
+     ]
+    },
+    {
+     "id": "f1",
+     "section": "now",
+     "t": "Grind Fishing toward STV Fishing Extravaganza",
+     "s": "Lucky Fishing Hat needs Keefer's Angelfish — bring rod + lures. Do the event before any risky level-19 XP situations. Optional boots: Brownell's Blue Striped Racer.",
+     "tags": [
+      "nocode"
+     ],
+     "xpRisk": "discovery",
+     "xpEvent": "discovery"
+    },
+    {
+     "id": "l1",
+     "section": "now",
+     "t": "Level 10 → 19 with planned dungeon turn-ins only",
+     "s": "13+ helper rule keeps kill XP at zero; save XP room for the Min-18 quests",
+     "tags": [
+      "xp"
+     ],
+     "xpRisk": "turnin",
+     "xpEvent": "quest-turnin"
+    },
+    {
+     "id": "p1",
+     "section": "now",
+     "t": "Drop Alchemy, retrain Engineering",
+     "s": "No BiS alchemy gear for warlock; potions are cheap on the AH",
+     "tags": [
+      "nocode"
+     ]
+    },
+    {
+     "id": "p2",
+     "section": "now",
+     "t": "Level Engineering toward 150",
+     "s": "Targets: Minor Recombobulator 140 · Big Bronze Bomb 140 · Explosive Sheep 150 · Green Tinted Goggles 150. Crafting gives zero XP.",
+     "tags": [
+      "craft",
+      "nocode"
+     ]
+    },
+    {
+     "id": "r1",
+     "section": "rep",
+     "t": "Honored with Warsong Outriders → Advisor's Ring (~2g)",
+     "s": "Kelm Hargunth, northern Barrens / Brave Stonehide. Turn in WSG marks only while you still want the XP — NEVER after 19.",
+     "tags": [
+      "vendor",
+      "xp"
+     ],
+     "xpRisk": "marks",
+     "xpEvent": "bg-marks"
+    },
+    {
+     "id": "r1a",
+     "section": "rep",
+     "t": "Honored with Silverwing Sentinels → Lorekeeper's Ring (~2g)",
+     "s": "Illiyana Moonblaze (Ashenvale). Turn in WSG marks only while you still want the XP — NEVER after 19.",
+     "tags": [
+      "vendor",
+      "xp"
+     ],
+     "xpRisk": "marks",
+     "xpEvent": "bg-marks"
+    },
+    {
+     "id": "r2",
+     "section": "rep",
+     "t": "Grunt (PvP Rank 2) → Greater Insignia of the Horde",
+     "s": "Rank is separate from WSG rep",
+     "tags": [
+      "vendor"
+     ]
+    },
+    {
+     "id": "r2a",
+     "section": "rep",
+     "t": "Corporal (PvP Rank 2) → Greater Insignia of the Alliance",
+     "s": "Rank is separate from WSG rep",
+     "tags": [
+      "vendor"
+     ]
+    },
+    {
+     "id": "r3",
+     "section": "rep",
+     "t": "Optional WSG vendor pieces (Honored)",
+     "s": "Battle Healer's Cloak (~40s) · Scout's Medallion (~2g) · Legionnaire's Band (~2g) as optional PvP swap pieces",
+     "tags": [
+      "vendor"
+     ]
+    },
+    {
+     "id": "d1",
+     "section": "drops",
+     "t": "Feyscale Cloak — Wailing Caverns",
+     "s": "Use the 13+ helper rule or budget the XP",
+     "tags": [
+      "drop",
+      "xp"
+     ],
+     "xpRisk": "kill",
+     "xpEvent": "kill"
+    },
+    {
+     "id": "d2",
+     "section": "drops",
+     "t": "Ogre Loincloth — Rhahk'Zor, The Deadmines",
+     "s": "Dungeon kill XP — helper rule or budget it",
+     "tags": [
+      "drop",
+      "xp"
+     ],
+     "xpRisk": "kill",
+     "xpEvent": "kill"
+    },
+    {
+     "id": "d3",
+     "section": "drops",
+     "t": "Lookie's Spyglass — drop trinket",
+     "s": "Farm it even though you can craft the Recombobulator — you want BOTH options in bag",
+     "tags": [
+      "drop",
+      "xp"
+     ],
+     "xpRisk": "kill",
+     "xpEvent": "kill"
+    },
+    {
+     "id": "d4",
+     "section": "drops",
+     "t": "Rotmender's Treads — feet drop",
+     "tags": [
+      "drop",
+      "xp"
+     ],
+     "xpRisk": "kill",
+     "xpEvent": "kill"
+    },
+    {
+     "id": "d5",
+     "section": "drops",
+     "t": "Craft Minor Recombobulator (Engineering 140)",
+     "s": "BoP — nobody can sell you one; your own skill is the only way. No XP.",
+     "tags": [
+      "craft",
+      "nocode"
+     ]
+    },
+    {
+     "id": "pr1",
+     "section": "professions",
+     "t": "Tailoring 150 — craft entire Shadow set + Shoulders",
+     "s": "Keep until BoP crafted; crafted BoP gear survives dropping Tailoring",
+     "tags": [
+      "craft"
+     ]
+    },
+    {
+     "id": "pr3",
+     "section": "professions",
+     "t": "Engineering → 150",
+     "s": "⚠ Unlike Tailoring: you must KEEP the skill to wear goggles and use tools. Don't drop it later.",
+     "tags": [
+      "craft"
+     ]
+    },
+    {
+     "id": "pr4",
+     "section": "professions",
+     "t": "First Aid → 225 (or just buy Heavy Runecloth Bandages)",
+     "s": "Best bandages at 19",
+     "tags": [
+      "nocode"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "destruction-utility",
+   "name": "Destruction Utility",
+   "source": "ftw",
+   "coverage": "full",
+   "playstyle": "High damage when chain casting Shadow Bolt, with less emphasis on keeping Immolate's damage over time rolling.",
+   "focusOn": [
+    "Chain cast Shadow Bolt.",
+    "Keeping Immolate rolling comes second."
+   ],
+   "keyAbilities": [
+    {
+     "name": "Shadow Bolt",
+     "note": "Chain cast it. Bane cuts its casting time by 0.5 seconds, and Improved Shadow Bolt is taken."
+    },
+    {
+     "name": "Immolate",
+     "note": "A lower priority here."
+    },
+    {
+     "name": "Shadowburn",
+     "note": "An instant spell on a 15 second cooldown."
+    },
+    {
+     "name": "Ruin",
+     "note": "Adds 80% to the critical strike damage bonus of your Destruction spells."
+    }
+   ],
+   "statPriority": "Hit > Spell Power > Shadow Spell Damage > Stamina > Crit (spell) > Fire Spell Damage > Intellect > Spirit > everything else",
+   "talents": {
+    "points": 15,
+    "requires": "15 pts: 5/5 Well Rested + 5/5 Talented (Adventure Legacy); otherwise 10 pts",
+    "trees": {
+     "Destruction": [
+      {
+       "name": "Destructive Reach",
+       "points": 2
+      },
+      {
+       "name": "Improved Shadow Bolt",
+       "points": 3
+      },
+      {
+       "name": "Bane",
+       "points": 5
+      },
+      {
+       "name": "Ruin",
+       "points": 4
+      },
+      {
+       "name": "Shadowburn",
+       "points": 1
+      }
+     ]
+    },
+    "summary": "Destructive Reach 2/2, Improved Shadow Bolt 3/5, Bane 5/5, Ruin 4/5, Shadowburn 1/1"
+   },
+   "gear": [
+    {
+     "id": "head",
+     "slot": "Head",
+     "mode": "one",
+     "options": [
+      {
+       "id": "lucky-fishing-hat",
+       "item": "Lucky Fishing Hat",
+       "sources": [
+        "quest:ftw"
+       ],
+       "acquire": {
+        "kind": "quest",
+        "task": "STV Fishing Extravaganza — catch Keefer's Angelfish",
+        "xpRisk": "discovery"
+       },
+       "enchant": "arcanum-of-focus"
+      }
+     ]
+    },
+    {
+     "id": "neck",
+     "slot": "Neck",
+     "mode": "one",
+     "options": [
+      {
+       "id": "tarnished-locket",
+       "item": "Tarnished Locket",
+       "sources": [
+        "quest:ftw"
+       ],
+       "factions": [
+        "alliance"
+       ],
+       "acquire": {
+        "kind": "quest",
+        "task": "Remember That I Love You",
+        "minLevel": 15,
+        "xpRisk": "turnin"
+       },
+       "enchant": "spell-power"
+      },
+      {
+       "id": "scholarly-pendant",
+       "item": "Scholarly Pendant",
+       "sources": [
+        "quest:ftw"
+       ],
+       "factions": [
+        "horde"
+       ],
+       "acquire": {
+        "kind": "quest",
+        "task": "Friend of the Library",
+        "minLevel": 1,
+        "xpRisk": "turnin"
+       },
+       "enchant": "spell-power"
+      }
+     ]
+    },
+    {
+     "id": "shoulder",
+     "slot": "Shoulders",
+     "mode": "one",
+     "options": [
+      {
+       "id": "double-stitched-woolen-shoulders",
+       "item": "Double-Stitched Woolen Shoulders",
+       "sources": [
+        "craft:ftw"
+       ],
+       "factions": [
+        "alliance"
+       ],
+       "acquire": {
+        "kind": "craft",
+        "xpRisk": "none"
+       },
+       "sourceNotes": {
+        "ftw": "Alliance shoulder",
+        "mocha": "Tailoring 85, BoE"
+       }
+      },
+      {
+       "id": "chestnut-mantle",
+       "item": "Chestnut Mantle",
+       "sources": [
+        "quest:ftw"
+       ],
+       "factions": [
+        "horde"
+       ],
+       "acquire": {
+        "kind": "quest",
+        "xpRisk": "turnin"
+       },
+       "sourceNotes": {
+        "ftw": "Horde alt",
+        "mocha": "Mocha lists Double-Stitched for both; FTW compare gives Chestnut Mantle for Horde"
+       },
+       "effects": {
+        "hideTasks": [
+         "c2"
+        ],
+        "task": {
+         "id": "q6",
+         "section": "l18",
+         "t": "Chestnut Mantle — selected shoulders",
+         "s": "Use instead of crafted Double-Stitched Woolen Shoulders; verify source on FTW",
+         "tags": [
+          "quest",
+          "xp"
+         ]
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "back",
+     "slot": "Back",
+     "mode": "one",
+     "options": [
+      {
+       "id": "feyscale-cloak",
+       "item": "Feyscale Cloak",
+       "sources": [
+        "drop:ftw"
+       ],
+       "acquire": {
+        "kind": "drop",
+        "xpRisk": "kill"
+       },
+       "enchant": "greater-resistance"
+      }
+     ]
+    },
+    {
+     "id": "chest",
+     "slot": "Chest",
+     "mode": "one",
+     "options": [
+      {
+       "id": "filigreed-shadow-gown",
+       "item": "Filigreed Shadow Gown",
+       "sources": [
+        "craft:ftw"
+       ],
+       "acquire": {
+        "kind": "craft",
+        "xpRisk": "none"
+       },
+       "enchant": "greater-stats",
+       "sourceNotes": {
+        "ftw": "Alliance: Major Stamina; Horde: Greater Stats (compare table)"
+       }
+      }
+     ]
+    },
+    {
+     "id": "wrist",
+     "slot": "Wrist",
+     "mode": "one",
+     "options": [
+      {
+       "id": "greenweave-bracers-of-shadow-wrath",
+       "item": "Greenweave Bracers of Shadow Wrath",
+       "sources": [
+        "drop:ftw"
+       ],
+       "acquire": {
+        "kind": "drop",
+        "xpRisk": "kill"
+       },
+       "enchant": "greater-spellpower"
+      }
+     ]
+    },
+    {
+     "id": "hands",
+     "slot": "Hands",
+     "mode": "one",
+     "options": [
+      {
+       "id": "shadow-gloves",
+       "item": "Shadow Gloves",
+       "sources": [
+        "craft:ftw"
+       ],
+       "acquire": {
+        "kind": "craft",
+        "xpRisk": "none"
+       },
+       "enchant": "shadow-power",
+       "sourceNotes": {
+        "ftw": "Tailoring 75, BoP",
+        "mocha": "Tailoring 75, BoP"
+       }
+      }
+     ]
+    },
+    {
+     "id": "waist",
+     "slot": "Waist",
+     "mode": "one",
+     "options": [
+      {
+       "id": "shadow-sash",
+       "item": "Shadow Sash",
+       "sources": [
+        "craft:ftw"
+       ],
+       "acquire": {
+        "kind": "craft",
+        "xpRisk": "none"
+       },
+       "sourceNotes": {
+        "ftw": "Tailoring 85, BoP",
+        "mocha": "Tailoring 85, BoP"
+       }
+      }
+     ]
+    },
+    {
+     "id": "legs",
+     "slot": "Legs",
+     "mode": "one",
+     "options": [
+      {
+       "id": "ogre-loincloth",
+       "item": "Ogre Loincloth",
+       "sources": [
+        "drop:ftw"
+       ],
+       "acquire": {
+        "kind": "drop",
+        "xpRisk": "kill",
+        "mitigation": "Rhahk'Zor, Deadmines"
+       },
+       "enchant": "arcanum-of-focus"
+      }
+     ]
+    },
+    {
+     "id": "feet",
+     "slot": "Feet",
+     "mode": "one",
+     "options": [
+      {
+       "id": "shadow-boots",
+       "item": "Shadow Boots",
+       "sources": [
+        "craft:ftw"
+       ],
+       "acquire": {
+        "kind": "craft",
+        "xpRisk": "none"
+       },
+       "enchant": "minor-speed",
+       "sourceNotes": {
+        "ftw": "Destruction feet in compare table"
+       }
+      }
+     ]
+    },
+    {
+     "id": "ring1",
+     "slot": "Ring 1",
+     "mode": "one",
+     "options": [
+      {
+       "id": "minor-channeling-ring",
+       "item": "Minor Channeling Ring",
+       "sources": [
+        "quest:ftw"
+       ],
+       "factions": [
+        "alliance"
+       ],
+       "acquire": {
+        "kind": "quest",
+        "xpRisk": "turnin"
+       },
+       "sourceNotes": {
+        "ftw": "Quest ring (compare table)"
+       }
+      },
+      {
+       "id": "advisors-ring",
+       "item": "Advisor's Ring",
+       "sources": [
+        "vendor:ftw"
+       ],
+       "factions": [
+        "horde"
+       ],
+       "acquire": {
+        "kind": "vendor",
+        "xpRisk": "none"
+       },
+       "sourceNotes": {
+        "ftw": "WSG quartermaster, Honored, ~2g",
+        "mocha": "Same WSG Honored reward"
+       }
+      },
+      {
+       "id": "lorekeepers-ring",
+       "item": "Lorekeeper's Ring",
+       "sources": [
+        "vendor:ftw"
+       ],
+       "factions": [
+        "alliance"
+       ],
+       "acquire": {
+        "kind": "vendor",
+        "xpRisk": "none"
+       },
+       "sourceNotes": {
+        "ftw": "WSG quartermaster, Honored, ~2g",
+        "mocha": "Same WSG Honored reward"
+       }
+      }
+     ]
+    },
+    {
+     "id": "ring2",
+     "slot": "Ring 2",
+     "mode": "one",
+     "options": [
+      {
+       "id": "malignant-root",
+       "item": "Malignant Root",
+       "sources": [
+        "quest:ftw"
+       ],
+       "factions": [
+        "alliance"
+       ],
+       "acquire": {
+        "kind": "quest",
+        "xpRisk": "turnin"
+       }
+      },
+      {
+       "id": "seal-of-sylvanas",
+       "item": "Seal of Sylvanas",
+       "sources": [
+        "quest:ftw"
+       ],
+       "factions": [
+        "horde"
+       ],
+       "acquire": {
+        "kind": "quest",
+        "task": "Arugal Must Die",
+        "minLevel": 18,
+        "xpRisk": "turnin"
+       }
+      }
+     ]
+    },
+    {
+     "id": "trinket1",
+     "slot": "Trinket 1",
+     "mode": "one",
+     "options": [
+      {
+       "id": "lookies-spyglass",
+       "item": "Lookie's Spyglass",
+       "sources": [
+        "drop:ftw"
+       ],
+       "acquire": {
+        "kind": "drop",
+        "xpRisk": "kill",
+        "mitigation": "13+ helper or budget XP"
+       },
+       "sourceNotes": {
+        "ftw": "FTW BiS trinket",
+        "mocha": "Mocha prefers Minor Recombobulator; planner keeps both"
+       }
+      },
+      {
+       "id": "minor-recombobulator",
+       "item": "Minor Recombobulator",
+       "sources": [
+        "craft:ftw"
+       ],
+       "acquire": {
+        "kind": "craft",
+        "xpRisk": "none"
+       },
+       "sourceNotes": {
+        "mocha": "Mocha BiS trinket: removes Polymorph, restores health/mana. Engineering 140, BoP."
+       }
+      }
+     ]
+    },
+    {
+     "id": "trinket2",
+     "slot": "Trinket 2",
+     "mode": "one",
+     "options": [
+      {
+       "id": "greater-insignia-alliance",
+       "item": "Greater Insignia of Alliance",
+       "sources": [
+        "vendor:ftw"
+       ],
+       "factions": [
+        "alliance"
+       ],
+       "acquire": {
+        "kind": "vendor",
+        "xpRisk": "none"
+       },
+       "sourceNotes": {
+        "ftw": "PvP Rank 2 trinket",
+        "mocha": "PvP Rank 2 (Corporal / Grunt)"
+       }
+      },
+      {
+       "id": "greater-insignia-horde",
+       "item": "Greater Insignia of Horde",
+       "sources": [
+        "vendor:ftw"
+       ],
+       "factions": [
+        "horde"
+       ],
+       "acquire": {
+        "kind": "vendor",
+        "xpRisk": "none"
+       },
+       "sourceNotes": {
+        "ftw": "PvP Rank 2 trinket",
+        "mocha": "PvP Rank 2 (Corporal / Grunt)"
+       }
+      }
+     ]
+    },
+    {
+     "id": "mainhand",
+     "slot": "Main Hand",
+     "mode": "one",
+     "options": [
+      {
+       "id": "witching-stave",
+       "item": "Witching Stave",
+       "sources": [
+        "drop:ftw"
+       ],
+       "acquire": {
+        "kind": "drop",
+        "xpRisk": "kill",
+        "mitigation": "13+ helper or budget XP",
+        "locations": [
+         "Shadowfang Keep (most)",
+         "several other creatures"
+        ]
+       },
+       "enchant": "spellblasting",
+       "sourceNotes": {
+        "ftw": "FTW default staff; several creatures, mostly SFK, not SFK-only",
+        "mocha": "Alliance weapon only; Horde uses Crescent Staff"
+       }
+      },
+      {
+       "id": "crescent-staff",
+       "item": "Crescent Staff",
+       "sources": [
+        "quest:ftw"
+       ],
+       "factions": [
+        "horde"
+       ],
+       "acquire": {
+        "kind": "quest",
+        "task": "Leaders of the Fang chain",
+        "minLevel": 10,
+        "xpRisk": "turnin"
+       },
+       "enchant": "spellblasting",
+       "sourceNotes": {
+        "ftw": "Horde Affliction option",
+        "mocha": "Horde weapon; Min 10, cheapest XP at 10-11"
+       }
+      }
+     ]
+    },
+    {
+     "id": "ranged",
+     "slot": "Ranged",
+     "mode": "one",
+     "options": [
+      {
+       "id": "gravestone-scepter",
+       "item": "Gravestone Scepter",
+       "sources": [
+        "quest:ftw"
+       ],
+       "acquire": {
+        "kind": "quest",
+        "task": "Blackfathom Villainy",
+        "minLevel": 18,
+        "xpRisk": "turnin"
+       },
+       "sourceNotes": {
+        "ftw": "Wand for all builds",
+        "mocha": "Min 18; questgiver inside BFD (H) / In Search of Thaelrid (A)"
+       }
+      }
+     ]
+    }
+   ],
+   "enchants": [
+    {
+     "id": "head-enchant",
+     "slot": "Head",
+     "text": "Arcanum of Focus",
+     "slug": "arcanum-of-focus"
+    },
+    {
+     "id": "neck-enchant",
+     "slot": "Neck",
+     "text": "+6 Spell Power",
+     "slug": "spell-power"
+    },
+    {
+     "id": "back-enchant",
+     "slot": "Back",
+     "text": "Greater Resistance (+5 All Resistances)",
+     "slug": "greater-resistance"
+    },
+    {
+     "id": "chest-enchant",
+     "slot": "Chest",
+     "text": "Greater Stats (+4 All Stats)",
+     "slug": "greater-stats"
+    },
+    {
+     "id": "wrist-enchant",
+     "slot": "Wrist",
+     "text": "Greater Spellpower (+16 SP)",
+     "slug": "greater-spellpower"
+    },
+    {
+     "id": "hands-enchant",
+     "slot": "Hands",
+     "text": "Shadow Power (+20 Shadow Damage)",
+     "slug": "shadow-power"
+    },
+    {
+     "id": "legs-enchant",
+     "slot": "Legs",
+     "text": "Arcanum of Focus",
+     "slug": "arcanum-of-focus"
+    },
+    {
+     "id": "feet-enchant",
+     "slot": "Feet",
+     "text": "Speed (+8% movement speed)",
+     "slug": "speed"
+    },
+    {
+     "id": "weapon-enchant",
+     "slot": "Weapon",
+     "text": "Spellblasting (+65 Spell Power)",
+     "slug": "spellblasting"
+    },
+    {
+     "id": "minor-speed-enchant",
+     "slot": "(alternate)",
+     "text": "Minor Speed",
+     "slug": "minor-speed"
+    }
+   ],
+   "quests": [
+    {
+     "id": "friend-of-the-library",
+     "name": "Friend of the Library",
+     "reward": "scholarly-pendant",
+     "minLevel": 1,
+     "zone": "Undercity",
+     "faction": "horde",
+     "start": "Owen Thadd, Undercity",
+     "xpRisk": "turnin",
+     "xpEvent": "quest-turnin",
+     "detail": "Scholarly Pendant (neck)."
+    },
+    {
+     "id": "malignant-root",
+     "name": "Rotheap Innards exchange",
+     "reward": "malignant-root",
+     "minLevel": 1,
+     "zone": "Wetlands",
+     "faction": "alliance",
+     "start": "Rethiel the Greenwarden",
+     "xpRisk": "turnin",
+     "xpEvent": "quest-turnin",
+     "detail": "Malignant Root (ring). Mocha §11 Alliance quest route."
+    },
+    {
+     "id": "leaders-of-the-fang",
+     "name": "Leaders of the Fang",
+     "reward": "crescent-staff",
+     "minLevel": 10,
+     "zone": "The Barrens",
+     "faction": "horde",
+     "start": "The Forgotten Pools",
+     "xpRisk": "turnin",
+     "xpEvent": "quest-turnin",
+     "detail": "Chain starts at The Forgotten Pools. Min 10 — cheapest XP at 10–11."
+    },
+    {
+     "id": "a-frightened-request",
+     "name": "A Frightened Request",
+     "reward": "tabithas-cuffs",
+     "minLevel": 15,
+     "zone": "Silverpine Forest",
+     "faction": "horde",
+     "start": "Tabitha Heartweaver, The Sepulcher",
+     "xpRisk": "turnin",
+     "xpEvent": "quest-turnin",
+     "detail": "Tabitha's Cuffs (wrist)."
+    },
+    {
+     "id": "remember-that-i-love-you",
+     "name": "Remember That I Love You",
+     "reward": "tarnished-locket",
+     "minLevel": 15,
+     "zone": "Loch Modan",
+     "faction": "alliance",
+     "start": "Remember That I Love You",
+     "xpRisk": "turnin",
+     "xpEvent": "quest-turnin",
+     "detail": "Tarnished Locket (neck). Mocha §11 Alliance quest route."
+    },
+    {
+     "id": "arugal-must-die",
+     "name": "Arugal Must Die",
+     "reward": "seal-of-sylvanas",
+     "minLevel": 18,
+     "zone": "Silverpine Forest",
+     "faction": "horde",
+     "start": "Dalar Dawnweaver, The Sepulcher",
+     "xpRisk": "turnin",
+     "xpEvent": "quest-turnin",
+     "detail": "Seal of Sylvanas (ring). Save XP room."
+    },
+    {
+     "id": "blackfathom-villainy",
+     "name": "Blackfathom Villainy",
+     "reward": "gravestone-scepter",
+     "minLevel": 18,
+     "zone": "Blackfathom Deeps",
+     "start": "Argent Guard Thaelrid, inside Blackfathom Deeps (H) / In Search of Thaelrid (A)",
+     "xpRisk": "turnin",
+     "xpEvent": "quest-turnin",
+     "detail": "Gravestone Scepter (ranged). Run BFD with a 13+ helper so kills are XP-free; only the turn-in XP applies.",
+     "mitigation": "13+ helper for kills"
+    }
+   ],
+   "reps": [
+    {
+     "id": "wsg-honored",
+     "rewards": [
+      "advisor's-ring",
+      "lorekeeper's-ring"
+     ],
+     "xpNote": "marks give XP; never after 19"
+    }
+   ],
+   "professions": {
+    "crafts": [
+     {
+      "item": "filigreed-shadow-gown",
+      "name": "Filigreed Shadow Gown",
+      "requires": "tailoring:75",
+      "bop": true
+     },
+     {
+      "item": "shadow-gloves",
+      "name": "Shadow Gloves",
+      "requires": "tailoring:75",
+      "bop": true
+     },
+     {
+      "item": "shadow-sash",
+      "name": "Shadow Sash",
+      "requires": "tailoring:85",
+      "bop": true
+     },
+     {
+      "item": "double-stitched-woolen-shoulders",
+      "name": "Double-Stitched Woolen Shoulders",
+      "requires": "tailoring:85",
+      "bop": false
+     }
+    ],
+    "notes": [
+     "Drop Alchemy; retrain Engineering → 150.",
+     "Engineering must be kept to wear goggles / use tools."
+    ]
+   },
+   "dungeons": [
+    {
+     "id": "bfd",
+     "purpose": "gravestone-scepter quest",
+     "xpRule": "helper 13+"
+    }
+   ],
+   "extraTasks": [
+    {
+     "id": "c1",
+     "section": "now",
+     "t": "Craft BoP Shadow set (Tailoring 150)",
+     "s": "Filigreed Shadow Gown (75) · Shadow Gloves (75) · Shadow Sash (85) — BoP stays equipped even if you drop Tailoring",
+     "tags": [
+      "craft",
+      "nocode"
+     ]
+    },
+    {
+     "id": "c2",
+     "section": "now",
+     "t": "Craft / buy Double-Stitched Woolen Shoulders (Tailoring 85, BoE)",
+     "s": "Sell later if you end up preferring Chestnut Mantle",
+     "tags": [
+      "craft",
+      "nocode"
+     ]
+    },
+    {
+     "id": "f1",
+     "section": "now",
+     "t": "Grind Fishing toward STV Fishing Extravaganza",
+     "s": "Lucky Fishing Hat needs Keefer's Angelfish — bring rod + lures. Do the event before any risky level-19 XP situations. Optional boots: Brownell's Blue Striped Racer.",
+     "tags": [
+      "nocode"
+     ],
+     "xpRisk": "discovery",
+     "xpEvent": "discovery"
+    },
+    {
+     "id": "l1",
+     "section": "now",
+     "t": "Level 10 → 19 with planned dungeon turn-ins only",
+     "s": "13+ helper rule keeps kill XP at zero; save XP room for the Min-18 quests",
+     "tags": [
+      "xp"
+     ],
+     "xpRisk": "turnin",
+     "xpEvent": "quest-turnin"
+    },
+    {
+     "id": "p1",
+     "section": "now",
+     "t": "Drop Alchemy, retrain Engineering",
+     "s": "No BiS alchemy gear for warlock; potions are cheap on the AH",
+     "tags": [
+      "nocode"
+     ]
+    },
+    {
+     "id": "p2",
+     "section": "now",
+     "t": "Level Engineering toward 150",
+     "s": "Targets: Minor Recombobulator 140 · Big Bronze Bomb 140 · Explosive Sheep 150 · Green Tinted Goggles 150. Crafting gives zero XP.",
+     "tags": [
+      "craft",
+      "nocode"
+     ]
+    },
+    {
+     "id": "r1",
+     "section": "rep",
+     "t": "Honored with Warsong Outriders → Advisor's Ring (~2g)",
+     "s": "Kelm Hargunth, northern Barrens / Brave Stonehide. Turn in WSG marks only while you still want the XP — NEVER after 19.",
+     "tags": [
+      "vendor",
+      "xp"
+     ],
+     "xpRisk": "marks",
+     "xpEvent": "bg-marks"
+    },
+    {
+     "id": "r1a",
+     "section": "rep",
+     "t": "Honored with Silverwing Sentinels → Lorekeeper's Ring (~2g)",
+     "s": "Illiyana Moonblaze (Ashenvale). Turn in WSG marks only while you still want the XP — NEVER after 19.",
+     "tags": [
+      "vendor",
+      "xp"
+     ],
+     "xpRisk": "marks",
+     "xpEvent": "bg-marks"
+    },
+    {
+     "id": "r2",
+     "section": "rep",
+     "t": "Grunt (PvP Rank 2) → Greater Insignia of the Horde",
+     "s": "Rank is separate from WSG rep",
+     "tags": [
+      "vendor"
+     ]
+    },
+    {
+     "id": "r2a",
+     "section": "rep",
+     "t": "Corporal (PvP Rank 2) → Greater Insignia of the Alliance",
+     "s": "Rank is separate from WSG rep",
+     "tags": [
+      "vendor"
+     ]
+    },
+    {
+     "id": "r3",
+     "section": "rep",
+     "t": "Optional WSG vendor pieces (Honored)",
+     "s": "Battle Healer's Cloak (~40s) · Scout's Medallion (~2g) · Legionnaire's Band (~2g) as optional PvP swap pieces",
+     "tags": [
+      "vendor"
+     ]
+    },
+    {
+     "id": "d1",
+     "section": "drops",
+     "t": "Feyscale Cloak — Wailing Caverns",
+     "s": "Use the 13+ helper rule or budget the XP",
+     "tags": [
+      "drop",
+      "xp"
+     ],
+     "xpRisk": "kill",
+     "xpEvent": "kill"
+    },
+    {
+     "id": "d2",
+     "section": "drops",
+     "t": "Ogre Loincloth — Rhahk'Zor, The Deadmines",
+     "s": "Dungeon kill XP — helper rule or budget it",
+     "tags": [
+      "drop",
+      "xp"
+     ],
+     "xpRisk": "kill",
+     "xpEvent": "kill"
+    },
+    {
+     "id": "d3",
+     "section": "drops",
+     "t": "Lookie's Spyglass — drop trinket",
+     "s": "Farm it even though you can craft the Recombobulator — you want BOTH options in bag",
+     "tags": [
+      "drop",
+      "xp"
+     ],
+     "xpRisk": "kill",
+     "xpEvent": "kill"
+    },
+    {
+     "id": "d4",
+     "section": "drops",
+     "t": "Rotmender's Treads — feet drop",
+     "tags": [
+      "drop",
+      "xp"
+     ],
+     "xpRisk": "kill",
+     "xpEvent": "kill"
+    },
+    {
+     "id": "d5",
+     "section": "drops",
+     "t": "Craft Minor Recombobulator (Engineering 140)",
+     "s": "BoP — nobody can sell you one; your own skill is the only way. No XP.",
+     "tags": [
+      "craft",
+      "nocode"
+     ]
+    },
+    {
+     "id": "pr1",
+     "section": "professions",
+     "t": "Tailoring 150 — craft entire Shadow set + Shoulders",
+     "s": "Keep until BoP crafted; crafted BoP gear survives dropping Tailoring",
+     "tags": [
+      "craft"
+     ]
+    },
+    {
+     "id": "pr3",
+     "section": "professions",
+     "t": "Engineering → 150",
+     "s": "⚠ Unlike Tailoring: you must KEEP the skill to wear goggles and use tools. Don't drop it later.",
+     "tags": [
+      "craft"
+     ]
+    },
+    {
+     "id": "pr4",
+     "section": "professions",
+     "t": "First Aid → 225 (or just buy Heavy Runecloth Bandages)",
+     "s": "Best bandages at 19",
+     "tags": [
+      "nocode"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mocha-affliction",
+   "name": "Mocha Affliction (durable pressure)",
+   "source": "mocha",
+   "mapsTo": "affliction-utility",
+   "coverage": "full",
+   "playstyle": "Affliction: durable pressure. Spread DoTs and keep pressure on healers; Drain Soul tethers; Fear spam pulls targets out while they rot.",
+   "keyAbilities": [
+    {
+     "name": "Corruption",
+     "note": "Improved Corruption 5/5."
+    },
+    {
+     "name": "Drain Soul",
+     "note": "Damage tether."
+    },
+    {
+     "name": "Fear",
+     "note": "Spam to remove targets from the fight."
+    },
+    {
+     "name": "Life Tap + Voidwalker",
+     "note": "Sustain."
+    }
+   ],
+   "statPriority": "Spell Power >= Stamina > Shadow Spell Damage > Intellect > Spell Crit > Spirit > Hit (Mocha affliction priority)",
+   "talents": {
+    "points": 15,
+    "requires": "15 pts: 5/5 Well Rested + 5/5 Talented; 10-pt fallback also given",
+    "trees": {
+     "Affliction": [
+      {
+       "name": "Improved Corruption",
+       "points": 5
+      },
+      {
+       "name": "Grim Reach",
+       "points": 2
+      },
+      {
+       "name": "Improved Life Tap",
+       "points": 2
+      },
+      {
+       "name": "Suppression",
+       "points": 1
+      }
+     ],
+     "Demonology": [
+      {
+       "name": "Demonic Embrace",
+       "points": 5
+      }
+     ]
+    },
+    "summary": "15 pts: Improved Corruption 5/5, Demonic Embrace 5/5, Grim Reach 2/2, Improved Life Tap 2/2, Suppression 1/5 · 10 pts: Improved Corruption 5/5, Demonic Embrace 5/5 · damage alt 15: Improved Corruption 5/5, Suppression 3/5, Improved Life Tap 2/2, Grim Reach 2/2, Improved Bane of Agony 2/2, Demonic Embrace 1/5"
+   },
+   "gear": [
+    {
+     "id": "head",
+     "slot": "Head",
+     "mode": "one",
+     "options": [
+      {
+       "id": "lucky-fishing-hat",
+       "item": "Lucky Fishing Hat",
+       "sources": [
+        "quest:ftw"
+       ],
+       "acquire": {
+        "kind": "quest",
+        "task": "STV Fishing Extravaganza — catch Keefer's Angelfish",
+        "xpRisk": "discovery"
+       },
+       "enchant": "lesser-arcane-amalgamation",
+       "defaultFor": [
+        "horde:mocha-affliction",
+        "alliance:mocha-affliction"
+       ]
+      },
+      {
+       "id": "green-tinted-goggles",
+       "item": "Green Tinted Goggles",
+       "sources": [
+        "craft:ftw"
+       ],
+       "acquire": {
+        "kind": "craft",
+        "xpRisk": "none"
+       },
+       "enchant": "lesser-arcanum-of-constitution",
+       "sourceNotes": {
+        "mocha": "Engineering 150"
+       }
+      }
+     ]
+    },
+    {
+     "id": "neck",
+     "slot": "Neck",
+     "mode": "one",
+     "options": [
+      {
+       "id": "tarnished-locket",
+       "item": "Tarnished Locket",
+       "sources": [
+        "quest:ftw"
+       ],
+       "factions": [
+        "alliance"
+       ],
+       "acquire": {
+        "kind": "quest",
+        "task": "Remember That I Love You",
+        "minLevel": 15,
+        "xpRisk": "turnin"
+       },
+       "enchant": "spell-power"
+      },
+      {
+       "id": "scholarly-pendant",
+       "item": "Scholarly Pendant",
+       "sources": [
+        "quest:ftw"
+       ],
+       "factions": [
+        "horde"
+       ],
+       "acquire": {
+        "kind": "quest",
+        "task": "Friend of the Library",
+        "minLevel": 1,
+        "xpRisk": "turnin"
+       },
+       "enchant": "spell-power"
+      }
+     ]
+    },
+    {
+     "id": "shoulder",
+     "slot": "Shoulders",
+     "mode": "one",
+     "options": [
+      {
+       "id": "double-stitched-woolen-shoulders",
+       "item": "Double-Stitched Woolen Shoulders",
+       "sources": [
+        "craft:ftw"
+       ],
+       "acquire": {
+        "kind": "craft",
+        "xpRisk": "none"
+       },
+       "sourceNotes": {
+        "mocha": "Tailoring 85, BoE"
+       }
+      }
+     ]
+    },
+    {
+     "id": "back",
+     "slot": "Back",
+     "mode": "one",
+     "options": [
+      {
+       "id": "feyscale-cloak",
+       "item": "Feyscale Cloak",
+       "sources": [
+        "drop:ftw"
+       ],
+       "acquire": {
+        "kind": "drop",
+        "xpRisk": "kill"
+       },
+       "enchant": "greater-resistance"
+      }
+     ]
+    },
+    {
+     "id": "chest",
+     "slot": "Chest",
+     "mode": "one",
+     "options": [
+      {
+       "id": "filigreed-shadow-gown",
+       "item": "Filigreed Shadow Gown",
+       "sources": [
+        "craft:ftw"
+       ],
+       "acquire": {
+        "kind": "craft",
+        "xpRisk": "none"
+       },
+       "enchant": "greater-stats",
+       "sourceNotes": {
+        "mocha": "Tailoring 75, BoP"
+       }
+      }
+     ]
+    },
+    {
+     "id": "wrist",
+     "slot": "Wrist",
+     "mode": "one",
+     "options": [
+      {
+       "id": "greenweave-bracers-of-shadow-wrath",
+       "item": "Greenweave Bracers of Shadow Wrath",
+       "sources": [
+        "drop:ftw"
+       ],
+       "factions": [
+        "alliance"
+       ],
+       "acquire": {
+        "kind": "drop",
+        "xpRisk": "kill"
+       },
+       "enchant": "greater-spellpower"
+      },
+      {
+       "id": "tabithas-cuffs",
+       "item": "Tabitha's Cuffs",
+       "sources": [
+        "quest:ftw"
+       ],
+       "factions": [
+        "horde"
+       ],
+       "acquire": {
+        "kind": "quest",
+        "task": "A Frightened Request",
+        "minLevel": 15,
+        "xpRisk": "turnin"
+       },
+       "enchant": "greater-spellpower"
+      }
+     ]
+    },
+    {
+     "id": "hands",
+     "slot": "Hands",
+     "mode": "one",
+     "options": [
+      {
+       "id": "shadow-gloves",
+       "item": "Shadow Gloves",
+       "sources": [
+        "craft:ftw"
+       ],
+       "acquire": {
+        "kind": "craft",
+        "xpRisk": "none"
+       },
+       "enchant": "shadow-power",
+       "sourceNotes": {
+        "ftw": "Tailoring 75, BoP",
+        "mocha": "Tailoring 75, BoP"
+       }
+      }
+     ]
+    },
+    {
+     "id": "waist",
+     "slot": "Waist",
+     "mode": "one",
+     "options": [
+      {
+       "id": "shadow-sash",
+       "item": "Shadow Sash",
+       "sources": [
+        "craft:ftw"
+       ],
+       "acquire": {
+        "kind": "craft",
+        "xpRisk": "none"
+       },
+       "sourceNotes": {
+        "ftw": "Tailoring 85, BoP",
+        "mocha": "Tailoring 85, BoP"
+       }
+      }
+     ]
+    },
+    {
+     "id": "legs",
+     "slot": "Legs",
+     "mode": "one",
+     "options": [
+      {
+       "id": "ogre-loincloth",
+       "item": "Ogre Loincloth",
+       "sources": [
+        "drop:ftw"
+       ],
+       "acquire": {
+        "kind": "drop",
+        "xpRisk": "kill",
+        "mitigation": "Rhahk'Zor, Deadmines"
+       },
+       "enchant": "lesser-arcanum-of-constitution"
+      }
+     ]
+    },
+    {
+     "id": "feet",
+     "slot": "Feet",
+     "mode": "one",
+     "options": [
+      {
+       "id": "rotmenders-treads",
+       "item": "Rotmender's Treads",
+       "sources": [
+        "drop:ftw"
+       ],
+       "acquire": {
+        "kind": "drop",
+        "xpRisk": "kill"
+       },
+       "enchant": "speed"
+      }
+     ]
+    },
+    {
+     "id": "ring1",
+     "slot": "Ring 1",
+     "mode": "one",
+     "options": [
+      {
+       "id": "malignant-root",
+       "item": "Malignant Root",
+       "sources": [
+        "quest:ftw"
+       ],
+       "factions": [
+        "alliance"
+       ],
+       "acquire": {
+        "kind": "quest",
+        "xpRisk": "turnin"
+       }
+      },
+      {
+       "id": "seal-of-sylvanas",
+       "item": "Seal of Sylvanas",
+       "sources": [
+        "quest:ftw"
+       ],
+       "factions": [
+        "horde"
+       ],
+       "acquire": {
+        "kind": "quest",
+        "task": "Arugal Must Die",
+        "minLevel": 18,
+        "xpRisk": "turnin"
+       }
+      }
+     ]
+    },
+    {
+     "id": "ring2",
+     "slot": "Ring 2",
+     "mode": "one",
+     "options": [
+      {
+       "id": "lorekeepers-ring",
+       "item": "Lorekeeper's Ring",
+       "sources": [
+        "vendor:ftw"
+       ],
+       "factions": [
+        "alliance"
+       ],
+       "acquire": {
+        "kind": "vendor",
+        "xpRisk": "none"
+       },
+       "sourceNotes": {
+        "ftw": "WSG quartermaster, Honored, ~2g",
+        "mocha": "Same WSG Honored reward"
+       }
+      },
+      {
+       "id": "advisors-ring",
+       "item": "Advisor's Ring",
+       "sources": [
+        "vendor:ftw"
+       ],
+       "factions": [
+        "horde"
+       ],
+       "acquire": {
+        "kind": "vendor",
+        "xpRisk": "none"
+       },
+       "sourceNotes": {
+        "ftw": "WSG quartermaster, Honored, ~2g",
+        "mocha": "Same WSG Honored reward"
+       }
+      }
+     ]
+    },
+    {
+     "id": "trinket1",
+     "slot": "Trinket 1",
+     "mode": "one",
+     "options": [
+      {
+       "id": "minor-recombobulator",
+       "item": "Minor Recombobulator",
+       "sources": [
+        "craft:ftw"
+       ],
+       "acquire": {
+        "kind": "craft",
+        "xpRisk": "none"
+       },
+       "sourceNotes": {
+        "mocha": "Mocha BiS trinket: removes Polymorph, restores health/mana. Engineering 140, BoP."
+       }
+      },
+      {
+       "id": "lookies-spyglass",
+       "item": "Lookie's Spyglass",
+       "sources": [
+        "drop:ftw"
+       ],
+       "acquire": {
+        "kind": "drop",
+        "xpRisk": "kill",
+        "mitigation": "13+ helper or budget XP"
+       },
+       "sourceNotes": {
+        "ftw": "FTW BiS trinket",
+        "mocha": "Mocha prefers Minor Recombobulator; planner keeps both"
+       }
+      }
+     ]
+    },
+    {
+     "id": "trinket2",
+     "slot": "Trinket 2",
+     "mode": "one",
+     "options": [
+      {
+       "id": "greater-insignia-alliance",
+       "item": "Greater Insignia of Alliance",
+       "sources": [
+        "vendor:ftw"
+       ],
+       "factions": [
+        "alliance"
+       ],
+       "acquire": {
+        "kind": "vendor",
+        "xpRisk": "none"
+       },
+       "sourceNotes": {
+        "ftw": "PvP Rank 2 trinket",
+        "mocha": "PvP Rank 2 (Corporal / Grunt)"
+       }
+      },
+      {
+       "id": "greater-insignia-horde",
+       "item": "Greater Insignia of Horde",
+       "sources": [
+        "vendor:ftw"
+       ],
+       "factions": [
+        "horde"
+       ],
+       "acquire": {
+        "kind": "vendor",
+        "xpRisk": "none"
+       },
+       "sourceNotes": {
+        "ftw": "PvP Rank 2 trinket",
+        "mocha": "PvP Rank 2 (Corporal / Grunt)"
+       }
+      }
+     ]
+    },
+    {
+     "id": "mainhand",
+     "slot": "Main Hand",
+     "mode": "one",
+     "options": [
+      {
+       "id": "witching-stave",
+       "item": "Witching Stave",
+       "sources": [
+        "drop:ftw"
+       ],
+       "factions": [
+        "alliance"
+       ],
+       "acquire": {
+        "kind": "drop",
+        "xpRisk": "kill"
+       },
+       "enchant": "spellblasting"
+      },
+      {
+       "id": "crescent-staff",
+       "item": "Crescent Staff",
+       "sources": [
+        "quest:ftw"
+       ],
+       "factions": [
+        "horde"
+       ],
+       "acquire": {
+        "kind": "quest",
+        "task": "Leaders of the Fang chain",
+        "minLevel": 10,
+        "xpRisk": "turnin"
+       },
+       "enchant": "spellblasting",
+       "sourceNotes": {
+        "ftw": "Horde Affliction option",
+        "mocha": "Horde weapon; Min 10, cheapest XP at 10-11"
+       }
+      }
+     ]
+    },
+    {
+     "id": "ranged",
+     "slot": "Ranged",
+     "mode": "one",
+     "options": [
+      {
+       "id": "gravestone-scepter",
+       "item": "Gravestone Scepter",
+       "sources": [
+        "quest:ftw"
+       ],
+       "acquire": {
+        "kind": "quest",
+        "task": "Blackfathom Villainy",
+        "minLevel": 18,
+        "xpRisk": "turnin"
+       },
+       "sourceNotes": {
+        "ftw": "Wand for all builds",
+        "mocha": "Min 18; questgiver inside BFD (H) / In Search of Thaelrid (A)"
+       }
+      }
+     ]
+    }
+   ],
+   "enchants": [
+    {
+     "id": "head-enchant",
+     "slot": "Head",
+     "text": "Lesser Arcane Amalgamation",
+     "slug": "lesser-arcane-amalgamation"
+    },
+    {
+     "id": "neck-enchant",
+     "slot": "Neck",
+     "text": "+6 Spell Power",
+     "slug": "spell-power"
+    },
+    {
+     "id": "back-enchant",
+     "slot": "Back",
+     "text": "Greater Resistance (+5 All Resistances)",
+     "slug": "greater-resistance"
+    },
+    {
+     "id": "chest-enchant",
+     "slot": "Chest",
+     "text": "Greater Stats (+4 All Stats)",
+     "slug": "greater-stats"
+    },
+    {
+     "id": "wrist-enchant",
+     "slot": "Wrist",
+     "text": "Greater Spellpower (+16 SP)",
+     "slug": "greater-spellpower"
+    },
+    {
+     "id": "hands-enchant",
+     "slot": "Hands",
+     "text": "Shadow Power (+20 Shadow Damage)",
+     "slug": "shadow-power"
+    },
+    {
+     "id": "legs-enchant",
+     "slot": "Legs",
+     "text": "Lesser Arcane Amalgamation",
+     "slug": "lesser-arcane-amalgamation"
+    },
+    {
+     "id": "feet-enchant",
+     "slot": "Feet",
+     "text": "Speed (+8% movement speed)",
+     "slug": "speed"
+    },
+    {
+     "id": "weapon-enchant",
+     "slot": "Weapon",
+     "text": "Spellblasting (+65 Spell Power)",
+     "slug": "spellblasting"
+    },
+    {
+     "id": "lesser-arcanum-of-constitution-enchant",
+     "slot": "(alternate)",
+     "text": "Lesser Arcanum of Constitution (+150 HP)",
+     "slug": "lesser-arcanum-of-constitution"
+    }
+   ],
+   "quests": [
+    {
+     "id": "friend-of-the-library",
+     "name": "Friend of the Library",
+     "reward": "scholarly-pendant",
+     "minLevel": 1,
+     "zone": "Undercity",
+     "faction": "horde",
+     "start": "Owen Thadd, Undercity",
+     "xpRisk": "turnin",
+     "xpEvent": "quest-turnin",
+     "detail": "Scholarly Pendant (neck)."
+    },
+    {
+     "id": "malignant-root",
+     "name": "Rotheap Innards exchange",
+     "reward": "malignant-root",
+     "minLevel": 1,
+     "zone": "Wetlands",
+     "faction": "alliance",
+     "start": "Rethiel the Greenwarden",
+     "xpRisk": "turnin",
+     "xpEvent": "quest-turnin",
+     "detail": "Malignant Root (ring). Mocha §11 Alliance quest route."
+    },
+    {
+     "id": "leaders-of-the-fang",
+     "name": "Leaders of the Fang",
+     "reward": "crescent-staff",
+     "minLevel": 10,
+     "zone": "The Barrens",
+     "faction": "horde",
+     "start": "The Forgotten Pools",
+     "xpRisk": "turnin",
+     "xpEvent": "quest-turnin",
+     "detail": "Chain starts at The Forgotten Pools. Min 10 — cheapest XP at 10–11."
+    },
+    {
+     "id": "a-frightened-request",
+     "name": "A Frightened Request",
+     "reward": "tabithas-cuffs",
+     "minLevel": 15,
+     "zone": "Silverpine Forest",
+     "faction": "horde",
+     "start": "Tabitha Heartweaver, The Sepulcher",
+     "xpRisk": "turnin",
+     "xpEvent": "quest-turnin",
+     "detail": "Tabitha's Cuffs (wrist)."
+    },
+    {
+     "id": "remember-that-i-love-you",
+     "name": "Remember That I Love You",
+     "reward": "tarnished-locket",
+     "minLevel": 15,
+     "zone": "Loch Modan",
+     "faction": "alliance",
+     "start": "Remember That I Love You",
+     "xpRisk": "turnin",
+     "xpEvent": "quest-turnin",
+     "detail": "Tarnished Locket (neck). Mocha §11 Alliance quest route."
+    },
+    {
+     "id": "arugal-must-die",
+     "name": "Arugal Must Die",
+     "reward": "seal-of-sylvanas",
+     "minLevel": 18,
+     "zone": "Silverpine Forest",
+     "faction": "horde",
+     "start": "Dalar Dawnweaver, The Sepulcher",
+     "xpRisk": "turnin",
+     "xpEvent": "quest-turnin",
+     "detail": "Seal of Sylvanas (ring). Save XP room."
+    },
+    {
+     "id": "blackfathom-villainy",
+     "name": "Blackfathom Villainy",
+     "reward": "gravestone-scepter",
+     "minLevel": 18,
+     "zone": "Blackfathom Deeps",
+     "start": "Argent Guard Thaelrid, inside Blackfathom Deeps (H) / In Search of Thaelrid (A)",
+     "xpRisk": "turnin",
+     "xpEvent": "quest-turnin",
+     "detail": "Gravestone Scepter (ranged). Run BFD with a 13+ helper so kills are XP-free; only the turn-in XP applies.",
+     "mitigation": "13+ helper for kills"
+    }
+   ],
+   "reps": [
+    {
+     "id": "wsg-honored",
+     "rewards": [
+      "advisor's-ring",
+      "lorekeeper's-ring"
+     ],
+     "xpNote": "marks give XP; never after 19"
+    }
+   ],
+   "professions": {
+    "crafts": [
+     {
+      "item": "filigreed-shadow-gown",
+      "name": "Filigreed Shadow Gown",
+      "requires": "tailoring:75",
+      "bop": true
+     },
+     {
+      "item": "shadow-gloves",
+      "name": "Shadow Gloves",
+      "requires": "tailoring:75",
+      "bop": true
+     },
+     {
+      "item": "shadow-sash",
+      "name": "Shadow Sash",
+      "requires": "tailoring:85",
+      "bop": true
+     },
+     {
+      "item": "double-stitched-woolen-shoulders",
+      "name": "Double-Stitched Woolen Shoulders",
+      "requires": "tailoring:85",
+      "bop": false
+     }
+    ],
+    "notes": [
+     "Drop Alchemy; retrain Engineering → 150.",
+     "Engineering must be kept to wear goggles / use tools."
+    ]
+   },
+   "dungeons": [
+    {
+     "id": "bfd",
+     "purpose": "gravestone-scepter quest",
+     "xpRule": "helper 13+"
+    }
+   ],
+   "extraTasks": [
+    {
+     "id": "c1",
+     "section": "now",
+     "t": "Craft BoP Shadow set (Tailoring 150)",
+     "s": "Filigreed Shadow Gown (75) · Shadow Gloves (75) · Shadow Sash (85) — BoP stays equipped even if you drop Tailoring",
+     "tags": [
+      "craft",
+      "nocode"
+     ]
+    },
+    {
+     "id": "c2",
+     "section": "now",
+     "t": "Craft / buy Double-Stitched Woolen Shoulders (Tailoring 85, BoE)",
+     "s": "Sell later if you end up preferring Chestnut Mantle",
+     "tags": [
+      "craft",
+      "nocode"
+     ]
+    },
+    {
+     "id": "f1",
+     "section": "now",
+     "t": "Grind Fishing toward STV Fishing Extravaganza",
+     "s": "Lucky Fishing Hat needs Keefer's Angelfish — bring rod + lures. Do the event before any risky level-19 XP situations. Optional boots: Brownell's Blue Striped Racer.",
+     "tags": [
+      "nocode"
+     ],
+     "xpRisk": "discovery",
+     "xpEvent": "discovery"
+    },
+    {
+     "id": "l1",
+     "section": "now",
+     "t": "Level 10 → 19 with planned dungeon turn-ins only",
+     "s": "13+ helper rule keeps kill XP at zero; save XP room for the Min-18 quests",
+     "tags": [
+      "xp"
+     ],
+     "xpRisk": "turnin",
+     "xpEvent": "quest-turnin"
+    },
+    {
+     "id": "p1",
+     "section": "now",
+     "t": "Drop Alchemy, retrain Engineering",
+     "s": "No BiS alchemy gear for warlock; potions are cheap on the AH",
+     "tags": [
+      "nocode"
+     ]
+    },
+    {
+     "id": "p2",
+     "section": "now",
+     "t": "Level Engineering toward 150",
+     "s": "Targets: Minor Recombobulator 140 · Big Bronze Bomb 140 · Explosive Sheep 150 · Green Tinted Goggles 150. Crafting gives zero XP.",
+     "tags": [
+      "craft",
+      "nocode"
+     ]
+    },
+    {
+     "id": "r1",
+     "section": "rep",
+     "t": "Honored with Warsong Outriders → Advisor's Ring (~2g)",
+     "s": "Kelm Hargunth, northern Barrens / Brave Stonehide. Turn in WSG marks only while you still want the XP — NEVER after 19.",
+     "tags": [
+      "vendor",
+      "xp"
+     ],
+     "xpRisk": "marks",
+     "xpEvent": "bg-marks"
+    },
+    {
+     "id": "r1a",
+     "section": "rep",
+     "t": "Honored with Silverwing Sentinels → Lorekeeper's Ring (~2g)",
+     "s": "Illiyana Moonblaze (Ashenvale). Turn in WSG marks only while you still want the XP — NEVER after 19.",
+     "tags": [
+      "vendor",
+      "xp"
+     ],
+     "xpRisk": "marks",
+     "xpEvent": "bg-marks"
+    },
+    {
+     "id": "r2",
+     "section": "rep",
+     "t": "Grunt (PvP Rank 2) → Greater Insignia of the Horde",
+     "s": "Rank is separate from WSG rep",
+     "tags": [
+      "vendor"
+     ]
+    },
+    {
+     "id": "r2a",
+     "section": "rep",
+     "t": "Corporal (PvP Rank 2) → Greater Insignia of the Alliance",
+     "s": "Rank is separate from WSG rep",
+     "tags": [
+      "vendor"
+     ]
+    },
+    {
+     "id": "r3",
+     "section": "rep",
+     "t": "Optional WSG vendor pieces (Honored)",
+     "s": "Battle Healer's Cloak (~40s) · Scout's Medallion (~2g) · Legionnaire's Band (~2g) as optional PvP swap pieces",
+     "tags": [
+      "vendor"
+     ]
+    },
+    {
+     "id": "d1",
+     "section": "drops",
+     "t": "Feyscale Cloak — Wailing Caverns",
+     "s": "Use the 13+ helper rule or budget the XP",
+     "tags": [
+      "drop",
+      "xp"
+     ],
+     "xpRisk": "kill",
+     "xpEvent": "kill"
+    },
+    {
+     "id": "d2",
+     "section": "drops",
+     "t": "Ogre Loincloth — Rhahk'Zor, The Deadmines",
+     "s": "Dungeon kill XP — helper rule or budget it",
+     "tags": [
+      "drop",
+      "xp"
+     ],
+     "xpRisk": "kill",
+     "xpEvent": "kill"
+    },
+    {
+     "id": "d3",
+     "section": "drops",
+     "t": "Lookie's Spyglass — drop trinket",
+     "s": "Farm it even though you can craft the Recombobulator — you want BOTH options in bag",
+     "tags": [
+      "drop",
+      "xp"
+     ],
+     "xpRisk": "kill",
+     "xpEvent": "kill"
+    },
+    {
+     "id": "d4",
+     "section": "drops",
+     "t": "Rotmender's Treads — feet drop",
+     "tags": [
+      "drop",
+      "xp"
+     ],
+     "xpRisk": "kill",
+     "xpEvent": "kill"
+    },
+    {
+     "id": "d5",
+     "section": "drops",
+     "t": "Craft Minor Recombobulator (Engineering 140)",
+     "s": "BoP — nobody can sell you one; your own skill is the only way. No XP.",
+     "tags": [
+      "craft",
+      "nocode"
+     ]
+    },
+    {
+     "id": "pr1",
+     "section": "professions",
+     "t": "Tailoring 150 — craft entire Shadow set + Shoulders",
+     "s": "Keep until BoP crafted; crafted BoP gear survives dropping Tailoring",
+     "tags": [
+      "craft"
+     ]
+    },
+    {
+     "id": "pr3",
+     "section": "professions",
+     "t": "Engineering → 150",
+     "s": "⚠ Unlike Tailoring: you must KEEP the skill to wear goggles and use tools. Don't drop it later.",
+     "tags": [
+      "craft"
+     ]
+    },
+    {
+     "id": "pr4",
+     "section": "professions",
+     "t": "First Aid → 225 (or just buy Heavy Runecloth Bandages)",
+     "s": "Best bandages at 19",
+     "tags": [
+      "nocode"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -24,7 +24,15 @@ console.log('\n[1] module extraction + static structure');
 // inline handlers (setGuildFilterIndex, applyGuildScope, clearGuildScopeOverride) that only exist
 // as strings in index.html, and a handler written in a module nobody scans is a handler nobody
 // checks is global.
-const MODULES = ['util.js', 'state.js', 'data.js', 'github.js', 'roster.js', 'party.js',
+// Phase 4: roster.js and detail.js now import the planner modules (the
+// read-only twink-plans.js, and js/twink/* for the modal's live auto
+// split), so the flattening must include them, in dependency order, or
+// the behavioural harness evaluates render paths that reference
+// undefined helpers. twink/main.js stays out: it is the planner page's
+// own entry, not index code.
+const MODULES = ['util.js', 'state.js', 'data.js', 'github-client.js', 'github.js', 'twink/xp.js',
+  'twink/choices.js', 'twink/plan-view.js', 'twink/match.js', 'twink/plans-repo.js',
+  'twink/plan-data.js', 'twink/roster-data.js', 'twink-plans.js', 'roster.js', 'party.js',
   'professions.js', 'stats.js', 'editchar.js', 'detail.js', 'search.js', 'guildfilter.js',
   'main.js'];
 const moduleSrc = {};
@@ -36,9 +44,20 @@ ok(MODULES.every(f => moduleSrc[f].length > 0),
   `all ${MODULES.length} js modules present (missing: ${MODULES.filter(f => !moduleSrc[f]).join(',') || 'none'})`);
 ok(/<script type="module" src="js\/main\.js"><\/script>/.test(html), 'module entry script located');
 ok(!/<script>[\s\S]*?<\/script>/.test(html), 'no inline app <script> logic remains in index.html');
+// SIDECAR_FRESH_HOURS is deliberately defined in both data.js and
+// js/twink/match.js (verify_twink pins the two equal); in a single
+// flattened scope a second const declaration would throw, so duplicate
+// top-level const/let declarations after the first are dropped.
+const declaredTopLevel = new Set();
 const stripModuleSyntax = (s) => s
   .replace(/^\s*import\s[^;]*;\s*$/gm, '')
-  .replace(/^export\s+(?=(let|const|var|function|class|async)\b)/gm, '');
+  .replace(/^export\s+\{[^}]*\}(?:\s+from\s+['"][^'"]*['"])?;?\s*$/gm, '')
+  .replace(/^export\s+(?=(let|const|var|function|class|async)\b)/gm, '')
+  .replace(/^(const|let)\s+([A-Za-z_$][\w$]*)\s*=.*$/gm, (line, kind, name) => {
+    if (declaredTopLevel.has(name)) return '';
+    declaredTopLevel.add(name);
+    return line;
+  });
 const src = MODULES.map(f => stripModuleSyntax(moduleSrc[f])).join('\n');
 fs.writeFileSync('/tmp/app_extract.js', src);
 
@@ -458,7 +477,10 @@ ok([...reg7.values()].map(el => el.innerHTML).join('').split('<img src=x').lengt
 
 // ---------- 8. Phase 3d: interactive write paths ----------
 console.log('\n[8] Phase 3d review actions + on-demand refresh (static wiring)');
-const githubSrc = moduleSrc['github.js'];
+// ghApi and the PAT choke point live in github-client.js (Phase 1); the
+// roster adapter is github.js. The ghApi-specific assertions below cover
+// both together.
+const githubSrc = moduleSrc['github-client.js'] + '\n' + moduleSrc['github.js'];
 
 // every handler the modal renders is published, because inline on*="…" resolves against window
 const reviewHandlers = ['confirmMatch', 'selectCandidate', 'confirmSelectedCandidate', 'toggleMismatchForm',

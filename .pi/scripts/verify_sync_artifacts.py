@@ -476,6 +476,70 @@ def check_icon_map(label, path, expected_names, expected_source, floor=9):
     return text
 
 
+TWINK_PLANS_MAX_BYTES = 262144
+TWINK_PLANS_RECORD_KEYS = {
+    "version", "ownerRosterId", "title", "faction", "race", "classId", "buildId",
+    "selections", "checks", "notes", "plannerVersion", "manualProgress",
+    "createdAt", "updatedAt", "deleted", "deletedAt",
+}
+TWINK_PLANS_ROSTER_ID_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9_-]{0,63}$")
+# Narrow named-token shapes only (mirrors js/twink/plans-repo.js SECRET_PATTERNS);
+# prose and long item names must not trip this.
+TWINK_PLANS_SECRET_RE = re.compile(
+    r"(?:ghp|gho|ghu|ghs|ghr)_[A-Za-z0-9]{16,}|github_pat_[A-Za-z0-9_]{20,}"
+    r"|AKIA[0-9A-Z]{16}|xox[baprs]-[A-Za-z0-9-]{10,}|sk-[A-Za-z0-9_-]{20,}"
+    r"|AIza[0-9A-Za-z_-]{35}|BEGIN [A-Z ]*PRIVATE KEY")
+
+
+def check_twink_plans():
+    """The shared twink-plan registry (Phase 2): envelope, safe keys, record
+    shape, byte ceiling, no URLs, no credential-shaped strings. Deep enum/manualProgress validation lives in
+    tools/validate_twink_plans.mjs (run by verify.yml); this gate only pins
+    the artifact-level contract the Pages bundle ships."""
+    path = ROOT / "data" / "twink-plans.json"
+    text = read(path)
+    check(text is not None, "twink plans: data/twink-plans.json exists")
+    if text is None:
+        return
+    try:
+        doc = json.loads(text)
+    except ValueError as exc:
+        check(False, f"twink plans: parses as JSON: {exc}")
+        return
+    check(isinstance(doc, dict) and set(doc) == {"schemaVersion", "plans"},
+          "twink plans: top-level keys are exactly schemaVersion/plans")
+    if not isinstance(doc, dict):
+        return
+    check(doc.get("schemaVersion") == 1, "twink plans: schemaVersion is 1")
+    plans = doc.get("plans")
+    check(isinstance(plans, dict), "twink plans: plans is an object keyed by roster id")
+    if isinstance(plans, dict):
+        for rid, record in plans.items():
+            check(TWINK_PLANS_ROSTER_ID_RE.match(str(rid)) is not None
+                  and str(rid) not in {"__proto__", "constructor", "prototype"},
+                  f"twink plans: roster-id key {str(rid)[:40]!r} is a safe registry key")
+            check(isinstance(record, dict) and set(record) <= TWINK_PLANS_RECORD_KEYS
+                  and record.get("version") == 1,
+                  f"twink plans: record {str(rid)[:40]!r} uses only known keys at version 1")
+            if isinstance(record, dict) and record.get("deleted") is not True:
+                check(record.get("ownerRosterId") == rid
+                      and record.get("faction") in {"alliance", "horde"},
+                      f"twink plans: record {str(rid)[:40]!r} is owned by its key with a known faction")
+                checks = record.get("checks")
+                check(isinstance(checks, dict) and all(v is True for v in checks.values())
+                      if isinstance(checks, dict) else False,
+                      f"twink plans: record {str(rid)[:40]!r} carries manual (true-only) checks")
+    check(not duplicate_json_keys(text), "twink plans: no duplicated JSON key at any depth")
+    check(not re.findall(r"https?://", text), "twink plans: records carry no URLs")
+    # M12 safeguard (T2.4): plans/notes are public Pages data. Mirror of the
+    # SECRET_PATTERNS scan in js/twink/plans-repo.js — the gate pins the
+    # shipped artifact even if a commit bypassed the client.
+    check(not TWINK_PLANS_SECRET_RE.search(text),
+          "twink plans: no credential-shaped strings (public data, M12)")
+    check(len(text.encode("utf-8")) <= TWINK_PLANS_MAX_BYTES,
+          f"twink plans: is under the {TWINK_PLANS_MAX_BYTES}-byte ceiling (found {len(text.encode('utf-8'))}B)")
+
+
 def workflow_steps(text):
     """[(name, block_text)] in file order, for the steps list of the last job.
 
@@ -1249,6 +1313,7 @@ def main():
                                       roster_class_words | CLASS_VOCAB,
                                       "roster class columns + pi-warden CLASS_COLORS",
                                       floor=9)          # §5: playable-class/index returns 9
+    check_twink_plans()
     profession_icons_text = check_icon_map("profession icon map", PROFESSION_ICONS,
                                            roster_prof_words, "roster prof1/prof2 columns",
                                            floor=9)     # the roster alone names 9 distinct professions
@@ -1412,6 +1477,12 @@ def main():
               "workflow schedules nightly at 06:00")
         check("workflow_dispatch:" in trigger_section, "workflow allows manual dispatch")
         check("pull_request" not in trigger_section, "workflow has no pull_request trigger")
+        # Phase 2 (T2.4): the nightly stages an explicit allow-list of sync
+        # artifacts only. It must never stage twink* paths — plans are written
+        # by the planner's own Contents-API commit, not by the sync.
+        staged = [ln for ln in wf.splitlines() if re.match(r"^\s*git add", ln)]
+        check(bool(staged) and not any("twink" in ln for ln in staged),
+              "nightly sync stages no twink* paths (plans are committed by the planner only)")
         check(not re.search(r"^\s*push:", trigger_section, flags=re.M), "workflow has no push trigger")
         check("lookup_name" in trigger_section and "force" in trigger_section,
               "workflow exposes lookup_name and force inputs")
@@ -1523,7 +1594,9 @@ def main():
     # guess at the shape of a write call: a key with a slash or a .json suffix means some module keeps
     # a copy of a committed artifact in localStorage.
     storage_keys = set()
-    for js_module in sorted((ROOT / "js").glob("*.js")):
+    # Recursive: js/twink/*.js (the planner's own store.js) writes localStorage
+    # too, and the persistence-boundary rule applies to nested modules.
+    for js_module in sorted((ROOT / "js").rglob("*.js")):
         text = read(js_module) or ""
         for verb in ("setItem", "getItem", "removeItem"):
             # Parsed rather than regexed: the key is the first quoted argument, and there is no
@@ -1887,11 +1960,18 @@ def main():
         # nothing wider, so a future `cp -r assets _site/assets` (or any other asset tree)
         # still trips this check.
         copied = [ln.strip() for ln in pages.splitlines() if re.match(r"^\s*cp ", ln)]
+        # Phase 1 (Gulch -> twink): the bundle gains twink.html, js/twink/*.js and the
+        # data/twink/ tree (depth-1 JSON + classes/*.json). The allow-list names those
+        # exact shapes and nothing wider — a recursive `cp -r data/twink` would publish
+        # the tree by accident rather than by decision, so it is not permitted here.
         check(bool(copied)
-              and all(re.search(r"(index\.html|css/\*\.css|js/\*\.js|data/\*\.json"
+              and all(re.search(r"(index\.html|twink\.html|css/\*\.css|js/\*\.js"
+                                r"|js/twink/\*\.js|data/\*\.json"
+                                r"|data/twink/\*\.json|data/twink/classes/\*\.json"
                                 r"|assets/silhouettes/\*\.svg"
                                 r"|-r data/character-data _site/data)", ln) for ln in copied),
-              f"the bundle copies only index.html, css/, js/, data/, data/character-data/ and "
+              f"the bundle copies only index.html, twink.html, css/, js/, js/twink/, data/, "
+              f"data/twink/, data/twink/classes/, data/character-data/ and "
               f"assets/silhouettes/*.svg ({copied})")
         # Schema v3, and the one failure mode the allow-list above cannot catch on its own:
         # ``cp data/*.json _site/data/`` is a DEPTH-1 glob. It copies the manifest and stops — a
@@ -1903,6 +1983,10 @@ def main():
         check(any(re.search(r"cp\s+-r\s+data/character-data\s+_site/data", ln) for ln in copied),
               f"pages.yml copies the per-character detail directory (the depth-1 data/*.json glob "
               f"cannot reach it) ({copied})")
+        check(any(re.search(r"cp\s+data/twink/\*\.json\s+_site/data/twink", ln) for ln in copied)
+              and any(re.search(r"cp\s+data/twink/classes/\*\.json\s+_site/data/twink/classes", ln) for ln in copied),
+              f"pages.yml copies the twink planner data (core/consumables/match-maps + classes/) "
+              f"({copied})")
         # The listing that publishes the bundle has to stay meaningful under the split: it is the only
         # place a reader of the deploy log can see WHICH detail files shipped, which is what an
         # orphan-or-missing report is argued from.

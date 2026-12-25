@@ -23,18 +23,23 @@ of stubbing it.
 untracked or uncommitted changes are forbidden. These destroy work that has no backup. If a
 clean tree is needed, create a worktree instead or ask the user.
 
-# The whole app is one static file
-paths: index.html
-`index.html` carries the markup, the `<style>` block and the single trailing `<script>`;
-there is no build step, bundler, `package.json` or test runner in this repo. Do not add ES
-module `import`/`export`, TypeScript, or a framework that would need compilation, and do not
-split the app into source files unless the user asks for that change explicitly.
+# The app is modular ES modules, bootstrapped by js/main.js
+paths: index.html, js/
+`index.html` carries only markup; behaviour lives in `js/*.js` ES modules imported by
+`js/main.js` in a deliberate order (panels register render hooks and publish inline handlers
+on `window`). There is still no build step, bundler, `package.json`, TypeScript or framework;
+the only build is the Tailwind CLI in `pages.yml` compiling `tailwind.config.js` into
+`css/tailwind.css`. Do not import index-only panels into other pages, and do not add a page
+that imports `js/main.js`. A second page (migration `twink.html`) keeps its code in
+`js/twink/` and its styling in `css/twink.css` — never merge planner global selectors
+(`body`, `.card`, `.panel`, …) into `css/app.css`.
 
-# Third-party assets are limited to Tailwind Play CDN and Google Fonts
-paths: index.html
-The `<head>` loads only `cdn.tailwindcss.com`, the Cinzel/Inter stylesheet and `preconnect`
-links. Adding another CDN script, stylesheet or runtime dependency is a violation unless the
-user asked for that dependency.
+# Third-party assets are compiled Tailwind and Google Fonts only
+paths: index.html, twink.html
+The `<head>` loads only the locally compiled `css/tailwind.css` / `css/app.css` (and
+`css/twink.css` on `twink.html`), the Cinzel/Inter stylesheet and `preconnect` links. No CDN
+script or stylesheet, and no new runtime dependency, unless the user asked for that dependency.
+Every page must use relative URLs: Pages serves under a repository subpath.
 
 # Inline event handlers depend on global functions
 paths: index.html
@@ -121,7 +126,8 @@ paths: index.html
 Persisted state lives under exactly two keys: `wow_forever_roster` (the character array) and
 `wow_gh_config` (`owner`, `repo`, `branch`, `token`). Storing the array under a new key,
 changing the shape of either value, or reading one without a fallback to the defaults is a
-violation.
+violation. The twink planner (Phase 1) adds one further local-only key, `wow_twink_plans`,
+for pre-sync plan drafts; it must never merge into the roster key or the GitHub config.
 
 # The page works with no GitHub configuration
 paths: index.html
@@ -154,3 +160,16 @@ Every change ships with a check that actually ran: parse `characters.json` with 
 and confirm the invariants above, and cross-check that every `getElementById` target and every
 `on*="fn("` handler in `index.html` resolves. Claiming a change works without running a check,
 or checking only that the file was written, is a violation.
+
+# Twink planner: one public registry, one PAT store, evidence is not completion
+paths: twink.html, js/twink/, data/twink/, data/twink-plans.json
+`data/twink-plans.json` is the single user-authored plan registry (schema v1, keyed by roster
+id, manual checks only); plan commits go through a fresh-SHA Contents API read-modify-write
+and must NOT use `[skip ci]`, or Pages will never deploy them. The nightly sync never reads
+or writes twink paths. Plan notes are public repository data: no secrets or sensitive notes.
+Planner writes reuse the `wow_gh_config` PAT store and the page-neutral GitHub client; never
+create a second credential store. Auto-satisfaction is derived at render time and never
+stored: equipped is not owned, a known recipe is not crafted, and auto state never changes a
+selection or an XP-risk warning. Nested `js/twink/` and `data/twink/` files are covered by
+`verify_sync_artifacts.py` recursively and by `verify_twink.mjs`; a new published path needs
+its `pages.yml` copy and a positive bundle assertion in the same change.

@@ -31,6 +31,10 @@ import { LIFECYCLE, characters, deriveLifecycleState, isLifecycleEditable, regis
 import { byRosterId, ensureTalentTrees, formatSyncedAt, isSidecarFresh, loadCharacterDetail, reloadSidecars, talentTreeFor, talentTreesLoading, talentTreesStaticNamespace } from './data.js';
 import { commitValidationOnFresh, dispatchAndAwaitSync, ghHasPat, ghUserLogin, openGhModal, updateRosterInMemory } from './github.js';
 import { getAccountChip, getLifecycleBadge } from './roster.js';
+import { getLoadedTwinkPlans, twinkBuildLabel, twinkManualPct, twinkManualProgress, twinkPlanFor, twinkPlanHref, twinkPlanWarnings } from './twink-plans.js';
+import { loadTwinkClassFile, loadTwinkPlanData } from './twink/plan-data.js';
+import { buildPlanView } from './twink/plan-view.js';
+import { buildCharacterBundle, matchPlan } from './twink/match.js';
 // The two vocabularies the roster is frozen to (pi-warden). Importing them is the whole point of
 // the F3 guard: the tie below must not invent its own copy of the legal race/class/profession
 // lists, and neither module imports this one, so the edge is acyclic.
@@ -157,7 +161,11 @@ function emptyState(text) {
   return `<div class="text-[11px] text-slate-500 italic p-3 text-center bg-slate-900/40 rounded border border-slate-800">${escapeHtml(text)}</div>`;
 }
 
+// null/undefined/''/booleans are "absent", not zero: Number(null) is 0, which would make every
+// `=== null` guard below print a phantom value ("Item Level 0" for gear whose ilvl synced as null).
 function numberOr(value) {
+  if (typeof value !== 'number' && typeof value !== 'string') return null;
+  if (typeof value === 'string' && value.trim() === '') return null;
   const n = Number(value);
   return Number.isFinite(n) ? n : null;
 }
@@ -699,7 +707,7 @@ function namedThing(value) {
 // One gear tooltip: quality-coloured name, ilvl, slot, class/subclass, enchant strings and the
 // stat lines the equipment endpoint carries. Gem/socket lines are absent by design — this API has
 // no gem data (Phase 0), and an item with no stats renders only what it does have.
-function itemTooltipHtml(item) {
+export function itemTooltipHtml(item) {
   if (!item || typeof item !== 'object') return '';
   const name = scalarText(item.name);
   if (name === '') return '';
@@ -1694,6 +1702,12 @@ let actionRunning = false;
 // when the request lands; it carries the id because a slow response for a row that has been closed
 // (or swapped for the next one) must never render as the row now on screen.
 let openDetail = null;
+// The live auto split for the open row's twink plan, {id, result, plannerVersion}
+// once refreshTwinkPlanAuto lands, or null. Read-only enrichment: it never
+// writes checks, and a stale token (a newer open) never paints it.
+let twinkAuto = null;
+let twinkAutoToken = 0;
+let twinkAutoPending = false;
 // Which loadOpenDetail call is the current one. Two reads for the same row can overlap (a refresh's
 // cache-busted re-read while the open's original read is still in flight), and last-set-wins would
 // let the older response — the gear from before the run — overwrite the newer one in the memo.
@@ -1718,6 +1732,10 @@ function resetDetailView() {
   // The detail read belongs to one open: keeping the previous row's record would show its gear
   // under the next row's name for as long as that request takes.
   openDetail = null;
+  twinkAuto = null;
+  twinkAutoPending = false;
+  twinkAutoToken += 1; // invalidate any in-flight auto-split refresh for the previous row
+
   activeTab = DEFAULT_DETAIL_TAB;
   activeSpecIndex = null;
   // P5.A: the section sub-selections are per-open too — a Combat choice on one character is not
@@ -2523,6 +2541,99 @@ function identityIconHtml(url, label) {
     : ''}</span>`;
 }
 
+// ---------- Phase 4: the read-only twink plan section ----------
+//
+// Built from the committed registry (twink-plans.js, read-only) plus, once
+// the heavy detail file has arrived, a live auto split computed by the
+// planner's own matcher (refreshTwinkPlanAuto). Manual progress is what
+// the registry stores; auto/combined are derived at render time and never
+// written back. With no plan there is no section at all — an empty
+// placeholder would imply a plan the registry does not hold.
+// opts (loaded/auto/detailLoaded) is a harness seam: the live path reads
+// the module state, the tests inject fixtures.
+export function twinkPlanSectionHtml(character, sidecar, opts = {}) {
+  if (!character || typeof character !== 'object') return '';
+  const record = twinkPlanFor(opts.loaded ?? getLoadedTwinkPlans(), character.id);
+  if (!record) return '';
+  const href = twinkPlanHref(character.id);
+  if (href === '') return '';
+  const manual = twinkManualProgress(record);
+  const warnings = twinkPlanWarnings(record, { character, sidecar });
+  const autoState = opts.auto ?? twinkAuto;
+  const detailLoaded = opts.detailLoaded ?? (openDetail !== null && openDetail.id === openId);
+  let autoLine = '';
+  if (autoState && autoState.id === String(character.id) && autoState.result) {
+    if (autoState.result.available) {
+      const p = autoState.result.progress;
+      autoLine = `Auto ${p.auto.done}/${p.auto.total} (${p.auto.pct}%) · combined ${p.combined.done}/${p.combined.total} (${p.combined.pct}%) · gear equipped ${p.gear.equippedSlots}/${p.gear.totalSlots}`;
+      (autoState.result.warnings ?? []).forEach((w) => warnings.push({ code: w.code, message: w.message }));
+      if (autoState.plannerVersion && record.plannerVersion && autoState.plannerVersion !== record.plannerVersion) {
+        warnings.push({ code: 'planner-version', message: `Saved with planner data ${record.plannerVersion}; current planner data is ${autoState.plannerVersion}.` });
+      }
+    } else {
+      autoLine = `Evidence unavailable (${autoState.result.reason || 'detail-unavailable'}) — manual progress only.`;
+    }
+  } else if (!detailLoaded) {
+    autoLine = 'Evidence unavailable — no synced detail file yet. Manual progress only.';
+  } else {
+    autoLine = 'Evidence loading…';
+  }
+  const stamp = (value) => formatSyncedAt(value) || (typeof value === 'string' && value !== '' ? value : '');
+  const updated = stamp(record.updatedAt);
+  const created = stamp(record.createdAt);
+  const identity = [record.race, record.classId, record.buildId].filter((v) => typeof v === 'string' && v !== '').join(' · ');
+  return section('Twink plan', `<div class="space-y-1.5">
+    <div class="text-[12px] text-slate-100 font-semibold">${escapeHtml(twinkBuildLabel(record))}</div>
+    ${identity !== '' ? `<div class="text-[11px] text-slate-400">${escapeHtml(identity)}${record.faction ? ` · ${escapeHtml(record.faction)}` : ''}</div>` : ''}
+    <div class="text-[11px] text-slate-300">Manual ${manual.done}/${manual.total} (${twinkManualPct(record)}%)</div>
+    ${autoLine !== '' ? `<div class="text-[11px] text-slate-300">${escapeHtml(autoLine)}</div>` : ''}
+    ${updated !== '' ? `<div class="text-[9px] text-slate-500">Updated ${escapeHtml(updated)}${created !== '' && created !== updated ? ` · created ${escapeHtml(created)}` : ''}${record.plannerVersion ? ` · planner data ${escapeHtml(record.plannerVersion)}` : ''}</div>` : ''}
+    ${warnings.length ? `<div class="rounded border border-amber-800/60 bg-amber-950/30 px-2 py-1.5 space-y-0.5">${warnings.map((w) => `<div class="text-[11px] text-slate-200">⚠ ${escapeHtml(w.message)}</div>`).join('')}</div>` : ''}
+    <div class="pt-1"><a href="${escapeHtml(href)}" class="text-[10px] font-bold uppercase tracking-wider text-amber-300 hover:text-amber-200">🎯 Open planner</a></div>
+  </div>`);
+}
+
+// Compute the live auto split for the open row's plan from its merged
+// detail record. Fire-and-forget from loadOpenDetail; the token guard
+// drops a result for a row that has since closed or been replaced. A
+// failed planner-data load degrades to "unavailable", never to a throw
+// out of a render path.
+async function refreshTwinkPlanAuto(id, token) {
+  const record = twinkPlanFor(getLoadedTwinkPlans(), id);
+  if (!record) return;
+  if (openDetail === null || openDetail.id !== id) return;
+  const sidecar = openDetail.record;
+  twinkAutoPending = true;
+  try {
+    const data = await loadTwinkPlanData();
+    const classFile = await loadTwinkClassFile(record.classId);
+    const build = Array.isArray(classFile?.builds) ? classFile.builds.find((b) => b && b.id === record.buildId) ?? null : null;
+    if (!build) {
+      twinkAuto = { id: String(id), result: { available: false, reason: 'unknown-build' } };
+    } else {
+      const view = buildPlanView(build, record.selections ?? {}, record.faction, { core: data.core, consumables: data.consumables });
+      if (!view) {
+        twinkAuto = { id: String(id), result: { available: false, reason: 'no-view' } };
+      } else {
+        // Manifest/sidecar rows carry no `id` field (the manifest is keyed
+        // by id); stamp it so bundle.rosterId is the roster id, matching
+        // js/twink/main.js refreshEvidence.
+        const bundle = buildCharacterBundle({ manifestRow: { ...(sidecar ?? {}), id }, detail: sidecar, detailLoaded: true, fetchedAt: sidecar?.fetchedAt ?? null });
+        twinkAuto = {
+          id: String(id),
+          result: matchPlan(view, bundle, { maps: data.matchMaps, identity: data.itemIdentity, core: data.core, checks: record.checks ?? {}, raceId: record.race }),
+          plannerVersion: data.core?.version ?? null,
+        };
+      }
+    }
+  } catch {
+    twinkAuto = { id: String(id), result: { available: false, reason: 'load-failed' } };
+  } finally {
+    twinkAutoPending = false;
+  }
+  if (token === twinkAutoToken && openId === String(id)) renderDetail();
+}
+
 // The whole modal body for one row. Exported for the verification harness: it is pure over
 // (roster row, sidecar row, map entry, badge markup), so the escaping and the section-omission
 // rules can be asserted without a click. One value is not an argument: the account chip is read
@@ -2642,7 +2753,7 @@ export function detailHtml(character, sidecar, mapEntry, lifecycle, badgeHtml = 
   // (see sectionSubTabbedHtml); a hidden one renders the plain stacked view it had before
   // Phase 5, so the modal keeps exactly the nested-tablist shape its readers count.
   const visibleTab = detailActiveTab();
-  return `<div class="shrink-0">${header}${mismatchFlag}${body}</div>
+  return `<div class="shrink-0">${header}${mismatchFlag}${body}${twinkPlanSectionHtml(character, sidecar)}</div>
     ${tabBarHtml()}
     ${tabPanel('gear', gearTabHtml(sidecar, character))}
     ${tabPanel('talents', talentsTabHtml(sidecar))}
@@ -2730,11 +2841,17 @@ function loadOpenDetail(opts = {}) {
       // something in front to fall back from.
       const had = openDetail !== null && openDetail.id === id;
       openDetail = null;
+      twinkAuto = null;
+      twinkAutoPending = false;
       if (had) renderDetail();
       return record;
     }
     openDetail = { id, record };
     renderDetail();
+    // Live auto split for the twink section, from this merged record.
+    // A cache-busted refresh re-runs this too, so a post-sync modal shows
+    // recomputed evidence instead of the pre-sync split.
+    refreshTwinkPlanAuto(id, ++twinkAutoToken);
     return record;
   });
 }
@@ -2824,6 +2941,13 @@ export function renderDetail() {
   content.innerHTML = detailHtml(character, sidecar, mapEntry, lifecycle, badge);
   const after = document.getElementById(panelId);
   if (after && scrollTop > 0) after.scrollTop = scrollTop;
+  // The plans registry may land after this open (the index boot loads it
+  // after the roster): the detail read alone cannot trigger the auto
+  // split, so re-arm it here when a plan is known but no split is yet.
+  if (openDetail && openDetail.id === openId && twinkAuto === null && !twinkAutoPending
+      && twinkPlanFor(getLoadedTwinkPlans(), openId)) {
+    refreshTwinkPlanAuto(openId, twinkAutoToken);
+  }
 }
 
 // Backdrop click closes; clicks inside the panel do not (the target is the backdrop itself).

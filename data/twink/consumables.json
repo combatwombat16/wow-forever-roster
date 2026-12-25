@@ -1,0 +1,29 @@
+{
+  "version": "2026-12-24",
+  "source": "Mocha §14 Consumables (+ FTW mentions); planner never-pass-19 policy is separate from source text",
+  "items": [
+    { "id": "frog-leg-stew", "name": "Frog Leg Stew", "detail": "Restores 1054 health over 27 sec. Must remain seated while eating. The best food available at 19; buy from the AH.", "xpRisk": "none" },
+    { "id": "discombobulator-ray", "name": "Discombobulator Ray", "detail": "20-yard range · reduces damage by 40 and movement by 20% for 12 sec · 1-min CD, 5 charges. Buy finished rays; Engineering 160 to craft, no Engineering requirement to use.", "xpRisk": "none" },
+    { "id": "lesser-frenzy-potion", "name": "Lesser Frenzy Potion", "detail": "Lvl 15 · +18 AP for 30 sec.", "xpRisk": "none", "classRestriction": ["warrior", "rogue", "hunter", "druid", "shaman", "paladin"] },
+    { "id": "shadow-protection-potion", "name": "Shadow Protection Potion", "detail": "Lvl 17 · absorbs 675–1125 Shadow damage for up to 2 min.", "xpRisk": "none" },
+    { "id": "minor-magic-resistance-potion", "name": "Minor Magic Resistance Potion", "detail": "Lvl 12 · +25 magic resistances for 3 min.", "xpRisk": "none" },
+    { "id": "elixir-of-minor-fortitude", "name": "Elixir of Minor Fortitude", "detail": "Lvl 2 · +27 maximum HP for 1 hour.", "xpRisk": "none" },
+    { "id": "magic-dust", "name": "Magic Dust", "detail": "Lvl 10 · Sleep; damage breaks it. Limited drops from Dust Devils in Westfall; can be traded.", "xpRisk": "none" },
+    { "id": "strong-anti-venom", "name": "Strong Anti-Venom", "detail": "Removes poisons up to level 35. Useful against higher-rank poisons on twinks.", "xpRisk": "none" },
+    { "id": "healing-potion", "name": "Healing Potion", "detail": "Lvl 12 · Emergency healing.", "xpRisk": "none" },
+    { "id": "lesser-mana-potion", "name": "Lesser Mana Potion", "detail": "Lvl 14 · Mana recovery.", "xpRisk": "none" },
+    { "id": "swiftness-potion", "name": "Swiftness Potion", "detail": "Lvl 5 · Movement burst.", "xpRisk": "none" },
+    { "id": "rumsey-rum-black-label", "name": "Rumsey Rum Black Label", "detail": "No level requirement · +15 Stamina (225 HP before modifiers).", "xpRisk": "none" },
+    { "id": "curiously-tasty-omelet", "name": "Curiously Tasty Omelet", "detail": "Lvl 15 · +5 Stamina.", "sourceNote": "Mocha §14 source text: 'Adds kill XP, use after gearing.'", "plannerPolicy": "Planner policy (never-pass-19): avoid entirely — kill XP can push you past 19. This is a planner rule, not a claim that the guide calls it safe.", "xpRisk": "consumable", "xpEvent": "consumable" },
+    { "id": "elixir-of-lesser-agility", "name": "Elixir of Lesser Agility", "detail": "Lvl 18 · +8 Agility.", "xpRisk": "none" },
+    { "id": "elixir-of-minor-strength", "name": "Elixir of Minor Strength", "detail": "No level requirement · +4 Strength.", "xpRisk": "none" },
+    { "id": "elixir-of-lesser-defense", "name": "Elixir of Lesser Defense", "detail": "Lvl 16 · +150 Armor.", "xpRisk": "none" },
+    { "id": "lesser-spellblasting-potion", "name": "Lesser Spellblasting Potion", "detail": "Lvl 15 · +11 spell damage for 30 sec.", "xpRisk": "none" },
+    { "id": "heavy-sharpening-stone", "name": "Heavy Sharpening Stone", "detail": "Lvl 15 · +4 sharp weapon damage, 30 min. One stone or oil per weapon.", "xpRisk": "none" },
+    { "id": "heavy-weightstone", "name": "Heavy Weightstone", "detail": "Lvl 15 · +4 blunt weapon damage, 30 min. One stone or oil per weapon.", "xpRisk": "none" },
+    { "id": "minor-wizard-oil", "name": "Minor Wizard Oil", "detail": "Lvl 5 · +8 spell damage/healing, 30 min. One stone or oil per weapon. Rogue poisons and Shaman weapon imbues stack with it; permanent enchants stay too.", "xpRisk": "none" },
+    { "id": "thistle-tea", "name": "Thistle Tea", "detail": "Lvl 5 · +100 Energy.", "xpRisk": "none", "classRestriction": ["rogue"] },
+    { "id": "heavy-runecloth-bandage", "name": "Heavy Runecloth Bandage", "detail": "First Aid 225 to use; buy finished bandages.", "xpRisk": "none" },
+    { "id": "really-sticky-glue", "name": "Really Sticky Glue", "detail": "Root · 10 finite quest charges from A Solvent Spirit (Min 5), Durotar. Save for important peels / returns.", "xpRisk": "none", "factionRestriction": ["horde"], "xpEvent": "quest-turnin", "note": "Accepting/turning in the quest gives XP; the glue itself does not." }
+  ]
+}

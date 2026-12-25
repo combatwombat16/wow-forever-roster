@@ -106,11 +106,19 @@ jobs:
       # must fail loudly for the wrong reason rather than break the deploy here.
       - name: Assemble static bundle
         run: |
-          mkdir -p _site/css _site/js _site/data _site/assets/silhouettes
+          mkdir -p _site/css _site/js _site/js/twink _site/data _site/data/twink _site/data/twink/classes _site/assets/silhouettes
           cp index.html _site/index.html
+          cp twink.html _site/
           cp css/*.css _site/css/
           cp js/*.js _site/js/
+          cp js/twink/*.js _site/js/twink/
           cp data/*.json _site/data/
+          # Phase 1 (Gulch -> twink): the planner's data tree. Depth-1 JSON
+          # (core, consumables, match-maps) and the classes/ subdirectory
+          # need separate copies — the data/*.json glob above walks past
+          # the twink/ directory the same way it walks past character-data/.
+          cp data/twink/*.json _site/data/twink/
+          cp data/twink/classes/*.json _site/data/twink/classes/
           # Schema v3: the per-character detail files live in a SUBDIRECTORY (data/character-data/
           # <id>.json) and the glob above is DEPTH-1 — it copies the manifest and walks past the
           # directory, because a directory is not a *.json. Copy it explicitly or the deploy ships a

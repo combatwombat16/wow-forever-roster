@@ -2,25 +2,27 @@
 Flowmasters wow forever roster site
 https://combatwombat16.github.io/wow-forever-roster/
 
-A static guild roster for WoW: Forever: one page, no framework and no bundler. It
-lists the guild's characters with their track, role, race/class and professions, a
-5-man party simulator, a profession matrix and race/class distribution bars — and,
-where a character has opted in on Battle.net, its level, item level, guild, gear and
-sync freshness. Everything is plain HTML, ES modules and Tailwind utility classes;
-GitHub Pages serves the repository's static files.
+A static guild roster for WoW: Forever: two pages, no framework and no bundler.
+`index.html` lists the guild's characters with their track, role, race/class and
+professions, a 5-man party simulator, a profession matrix and race/class
+distribution bars — and, where a character has opted in on Battle.net, its level,
+item level, guild, gear and sync freshness. `twink.html` is the level-19 PvP
+twink planner (see below). Everything is plain HTML, ES modules and Tailwind
+utility classes; GitHub Pages serves the repository's static files.
 
 ## Layout at a glance
 
 | Path | What it is |
 |---|---|
-| `index.html` | The whole page: markup shell plus one `<script type="module" src="js/main.js">`. No inline app code. |
-| `js/` | The app as ES modules. `main.js` bootstraps; `state.js` holds the single source of truth (characters + track filter + search query) and the `renderAll()` dispatcher; `data.js` loads the JSON files and joins them by roster id; `github.js` owns the PAT settings, the Contents API pull/commit and the refresh dispatch; `roster.js` paints the grid (status dot, Lv/iLvl/guild chips, lifecycle badge); `detail.js` is the character modal plus the review actions; `guildfilter.js` owns the guild chip row, the include-a-guild input and their handlers (it holds no state — the buckets and the scope live in `state.js`); `search.js`, `editchar.js`, `party.js`, `professions.js`, `stats.js` are the remaining panels; `util.js` holds the single HTML escaper and the class-colour maps. |
-| `css/` | `app.css` is hand-written (borders, fonts, gradients). `tailwind.css` is **generated** by the deploy workflow from `tailwind.config.js`; a compiled copy is committed so local preview needs no build. Do not hand-edit it. |
-| `data/` | `guild-config.json` (the one hand-maintained setting: which guild this roster tracks), `characters.json` (the roster, schema v2), `character-data.json` (the Battle.net **manifest**, schema v3: one row per roster id with the list-view fields — level, item level, guild, active spec, race, class, icon, status — plus a `detail` pointer for every resolved character), `character-data/<id>.json` (one **detail** file per resolved character: gear tooltip fields, combat stats, talents, professions, reputations, progress, avatar render), `battle-net-map.json` (roster id → Battle.net resolution, schema v2), `talent-trees.json` (spec talent-tree geometry, pinned to the static namespace). `guild-config.json` is the one file a human owns and the sync never writes. All sidecars are optional: any missing or unreadable file just means less decoration, never a broken page. `class-icons.json` and `profession-icons.json` (static Blizzard icon maps, pinned to the static namespace). |
-| `tools/` | The Python side: `bnet/` is the sync + probe package (stdlib only, run as `python3 -m bnet sync`), `tests/` its offline unit tests, `migrate_v2.py` the one-shot roster migration and `migrate_v3.py` the one-shot sidecar split (`--dry-run` / `--check`). |
-| `.github/workflows/` | `sync-bnet.yml` (nightly + manual Battle.net sync — the only workflow holding credentials) and `pages.yml` (Tailwind build + Pages deploy — zero secrets). |
+| `index.html` | The roster page: markup shell plus one `<script type="module" src="js/main.js">`. No inline app code. |
+| `twink.html` | The level-19 twink planner: wizard (faction → race → class → build → plan) bound to roster characters, with evidence-backed auto-satisfaction. Loads `js/twink/main.js` and `css/twink.css` only — no index-only panels. Deep links: `twink.html#char=<rosterId>`, `#build=<class>/<build>`, `&race=`, `&tab=`. |
+| `js/` | The app as ES modules. `main.js` bootstraps; `state.js` holds the single source of truth (characters + track filter + search query) and the `renderAll()` dispatcher; `data.js` loads the JSON files and joins them by roster id; `github.js` owns the PAT settings, the Contents API pull/commit and the refresh dispatch; `roster.js` paints the grid (status dot, Lv/iLvl/guild chips, lifecycle badge, twink-build tag); `detail.js` is the character modal plus the review actions; `guildfilter.js` owns the guild chip row, the include-a-guild input and their handlers (it holds no state — the buckets and the scope live in `state.js`); `search.js`, `editchar.js`, `party.js`, `professions.js`, `stats.js` are the remaining panels; `util.js` holds the single HTML escaper and the class-colour maps. `js/twink/` is the planner (pure `xp`/`choices`/`plan-view`/`match`/`progress`/`legacy`, `store` for local drafts, `plans-repo` for the shared registry, `roster-data`/`character-data` adapters, `main.js` for the page); `js/twink-plans.js` is the read-only registry loader the index uses for card tags/modal/search. `js/github-client.js` is the page-neutral PAT/Contents client both pages share. |
+| `css/` | `app.css` is hand-written (borders, fonts, gradients). `tailwind.css` is **generated** by the deploy workflow from `tailwind.config.js`; a compiled copy is committed so local preview needs no build. Do not hand-edit it. `twink.css` is hand-written, loaded only by `twink.html`, and keeps the planner's selectors out of the roster's global CSS. |
+| `data/` | `guild-config.json` (the one hand-maintained setting: which guild this roster tracks), `characters.json` (the roster, schema v2), `character-data.json` (the Battle.net **manifest**, schema v3: one row per roster id with the list-view fields — level, item level, guild, active spec, race, class, icon, status — plus a `detail` pointer for every resolved character), `character-data/<id>.json` (one **detail** file per resolved character: gear tooltip fields, combat stats, talents, professions, reputations, progress, avatar render), `battle-net-map.json` (roster id → Battle.net resolution, schema v2), `talent-trees.json` (spec talent-tree geometry, pinned to the static namespace). `guild-config.json` is the one file a human owns and the sync never writes. All sidecars are optional: any missing or unreadable file just means less decoration, never a broken page. `class-icons.json` and `profession-icons.json` (static Blizzard icon maps, pinned to the static namespace). Plus the planner tree: `twink/` (runtime JSON only — `core.json`, `consumables.json`, `match-maps.json`, `item-identity.json`, `classes/*.json`; no schema docs) and `twink-plans.json` (the single public plan registry, schema v1, keyed by roster id). The nightly sync never reads or writes `twink*` paths. |
+| `tools/` | The Python side: `bnet/` is the sync + probe package (stdlib only, run as `python3 -m bnet sync`), `tests/` its offline unit tests, `migrate_v2.py` the one-shot roster migration and `migrate_v3.py` the one-shot sidecar split (`--dry-run` / `--check`). `validate_twink_data.mjs` and `validate_twink_plans.mjs` are the planner-data and registry validators. |
+| `.github/workflows/` | `sync-bnet.yml` (nightly + manual Battle.net sync — the only workflow holding credentials) and `pages.yml` (Tailwind build + Pages deploy — zero secrets). `verify.yml` runs the offline gates on PRs and pushes to `main` with no secrets at all. |
 | `.pi/scripts/` | Deterministic verification scripts (see below). Machine-owned `data/` files are inputs to them, never fixtures: a gate that needs a shape (two spec groups, a sidecar with no render) builds it, because `data/` is rewritten nightly by a job nobody reviews. |
-| `docs/` | `bnet-api-notes.md` (the probed Battle.net contract), `refactor-design.md` (the design as built, with implementation deltas), `bnet-probe-raw.json` (captured probe payloads). |
+| `docs/` | `bnet-api-notes.md` (the probed Battle.net contract), `tasks/refactor-design.md` (the design as built, with implementation deltas), `bnet-probe-raw.json` (captured probe payloads), `tasks/twink-planner-tasks.md` (the planner migration plan and phase outcomes). |
 
 All page-internal paths are relative, because the site is served under a subpath.
 
@@ -132,12 +134,62 @@ in the heavy tabs. A missing detail file is never a blank page and never a stuck
    editable only while a row is a draft, and validating a row locks it until it is explicitly
    re-opened. The site never calls the Blizzard API and never holds a Blizzard credential.
 
+## The twink planner (`twink.html`)
+
+Level-19 PvP builds for all nine classes, ported from the archived Gulch planner
+(`wow-pvp-twink`, frozen as port source). The **⚔ Twink Planner** button in the roster
+header opens `twink.html` (a plain relative link — the index still fetches no planner
+data because of it). Pick faction → race → class → build and get
+the full plan: gear per slot, quests (grouped by minimum level), enchants, reps,
+dungeons, professions, WSG and preparation, with XP-risk badges throughout. The
+never-pass-19 policy is enforced in the UI: XP-risk actions are labelled, never
+auto-cleared, and evidence never bypasses an XP warning.
+
+- **Binding and evidence.** Bind a draft to a roster character — from the sync-panel
+  picker or a `#char=` deep link — and the planner auto-fills the faction, race and
+  class steps from that character's actual roster identity and jumps to the build
+  step (an identity change drops the previous build's selections/checks, exactly as
+  the manual steps do; a conflicting/unresolved identity is never guessed, and the
+  binding warnings still apply). The planner then
+  matches synced Battle.net data against the plan: equipped gear (`equipped`),
+  exactly-mapped enchants, WSG reputation tiers and PvP rank can auto-satisfy
+  checklist rows; profession skill/recipe knowledge is shown as informational
+  chips only. Quests, crafts, dungeons, consumables and preparation stay manual.
+  Manual progress is stored; auto/combined progress is derived at render time.
+  Stale data (>36h), identity conflicts, level >19 (reference plans) and
+  planner-version drift all warn instead of silently matching.
+- **Persistence.** Drafts autosave to `localStorage` (`wow_twink_plans`).
+  **Save to roster** writes one record into the single public registry
+  `data/twink-plans.json` via one fresh-SHA Contents API PUT (see PAT below).
+  **Pull latest** re-reads the registry; conflicts refuse the write and leave
+  the local draft untouched. The roster index reads only that registry file —
+  no planner data is fetched on the index.
+- **Privacy.** Plans and notes are **public** repository data on a public Pages
+  deployment. Never put secrets or personal notes in a plan; the save path
+  scans notes for credential-shaped strings and refuses them before any PUT.
+  Plan commits deliberately omit `[skip ci]`, so a `main` push deploys them —
+  a save reports "committed, deployment pending", not instant visibility.
+- **Legacy imports.** Gulch JSON exports import through the header button;
+  `wow19hordelock` tracker exports import through the Legacy imports panel
+  (Horde warlock, race picked by hand). Old `localStorage` lives on the old
+  site's origin and cannot be read cross-origin — export a JSON backup first.
+- **Data refresh.** Extract in the source repo, validate there, copy only
+  `data/twink/{core,consumables,item-identity}.json` plus
+  `data/twink/classes/*.json` here (`match-maps.json` is authored here, not
+  copied), then run `tools/validate_twink_data.mjs` and
+  `node .pi/scripts/verify_twink.mjs`. `warlock.json` is hand-authored and
+  is never overwritten by extraction. See the extractor runbook in the source
+  repo's `tools/extract/README.md`.
+
 ## Your GitHub PAT
 
 Anything read-only needs no token. Committing from the browser and refreshing data do:
 
 - **Contents: read & write** — pull the roster from your branch, and commit roster edits and
-  review actions (confirm a match, pick a candidate, report a mismatch, re-open a row).
+  review actions (confirm a match, pick a candidate, report a mismatch, re-open a row), plus
+  twink-plan saves: the planner writes only `data/twink-plans.json`, on `main` only, with a
+  fresh SHA read immediately before the PUT. Plan saves need **no Actions permission** —
+  that is a nightly-sync-only capability.
 - **Actions: read and write** — the "Refresh from Battle.net" button, which starts the sync
   workflow for one character and waits for it to finish.
 
@@ -163,8 +215,14 @@ python3 .pi/scripts/verify_sync_artifacts.py     # artifact schemas, hosts, secr
 node    .pi/scripts/verify_stats.mjs             # module structure, ids, handlers, escaping, rendered stats
 node    .pi/scripts/verify_writes.mjs            # browser write paths under a DOM stub
 node    .pi/scripts/verify_search_detail.mjs     # search + detail modal behaviour under a DOM stub
+node    .pi/scripts/verify_twink.mjs             # twink planner: data, matcher, registry, page wiring
+node    tools/validate_twink_data.mjs            # data/twink/ contract
+node    tools/validate_twink_plans.mjs           # data/twink-plans.json registry schema
 python3 .pi/scripts/verify_bnet_probe.py         # the probed API contract still matches the notes
 python3 -m unittest discover -s tools -p "test_*" # sync package unit tests
+# .github/workflows/verify.yml runs all of the above (except the probe) on
+# PRs and pushes to main, with no secrets; .pi/scripts/verify_twink_live.mjs
+# is a deliberate headless-Chromium live check, not part of that gate.
 ```
 
 `verify_sync_artifacts.py` is the gate the nightly runs before it commits. It re-derives the schema v3
@@ -176,4 +234,4 @@ per-surface byte budgets — 128 KiB map, 128 KiB manifest, 96 KiB per detail fi
 directory. It also refuses a workflow file that stages the detail directory without `-A` (deletions
 would not be committed) or deploys it without a recursive copy.
 
-Task-by-task status, phases and open items live in `armory-tasks.md`.
+Task-by-task status, phases and open items live in [`docs/tasks/armory-tasks.md`](docs/tasks/armory-tasks.md) and, for the planner, [`docs/tasks/twink-planner-tasks.md`](docs/tasks/twink-planner-tasks.md).
