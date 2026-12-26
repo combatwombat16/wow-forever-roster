@@ -24,17 +24,21 @@
         "task:pr3": true,
         "task:a_head_engi": true,
         "task:q6": true,
-        "prep:dropping-professions": true
+        "prep:dropping-professions": true,
+        "task:p1": true,
+        "task:c1": true,
+        "craft:shadow-gloves": true,
+        "craft:shadow-sash": true
       },
       "notes": "",
       "plannerVersion": "2026-12-24",
       "manualProgress": {
-        "done": 10,
+        "done": 14,
         "total": 75,
-        "pct": 13
+        "pct": 19
       },
       "createdAt": "2026-12-26T05:07:32.739Z",
-      "updatedAt": "2026-12-26T22:00:19.042Z"
+      "updatedAt": "2026-12-26T23:15:06.507Z"
     }
   }
 }
