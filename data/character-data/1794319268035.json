@@ -1124,7 +1124,7 @@
         {
           "rank": 5,
           "talentId": 135257,
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135328.jpg",
+          "iconUrl": null,
           "spellId": 13960,
           "spellName": "Hack and Slash",
           "description": "Gives your melee weapon attacks a benefit depending on the weapon.\r\n\r\n    Axe/Sword: Your successful\r\n    melee attacks have a 5% chance\r\n    to trigger an extra attack on the \r\n    target.\r\n\r\n    Dagger/Fist: Increases your\r\n    critical strike chance by 5%.\r\n\r\n    Mace: Your attacks ignore 15% of\r\n    your target's armor.",

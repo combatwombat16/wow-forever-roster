@@ -777,7 +777,7 @@
       "effective": 591
     },
     "dodge": {
-      "value": 4.8031,
+      "value": 4.8831,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -811,8 +811,8 @@
       "effective": 124
     },
     "defense": {
-      "base": 238,
-      "effective": 238
+      "base": 240,
+      "effective": 240
     },
     "fireResistance": {
       "base": 0,
@@ -1069,7 +1069,7 @@
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135735.jpg",
           "spellId": 400574,
           "spellName": "Arcane Blast",
-          "description": "Blasts the target with energy, dealing 108 to 119 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application.",
+          "description": "Blasts the target with energy, dealing 109 to 119 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application.",
           "castTime": "1.5 sec cast"
         },
         {
@@ -1087,7 +1087,7 @@
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/236222.jpg",
           "spellId": 1326079,
           "spellName": "Arcane Wrath",
-          "description": "Launches a projectile of pure Arcane energy at the enemy target, causing 290 to 311 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana.",
+          "description": "Launches a projectile of pure Arcane energy at the enemy target, causing 310 to 358 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana.",
           "castTime": "3.5 sec cast"
         },
         {
@@ -1184,12 +1184,12 @@
             "tierName": "Skinning",
             "knownRecipes": [
               {
-                "id": 52644,
-                "name": "Camp Chair"
-              },
-              {
                 "id": 5746,
                 "name": "Skinning"
+              },
+              {
+                "id": 52644,
+                "name": "Camp Chair"
               }
             ]
           }
@@ -1201,54 +1201,54 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136248.jpg",
         "tiers": [
           {
-            "skillPoints": 244,
+            "skillPoints": 245,
             "maxSkillPoints": 300,
             "tierId": 2946,
             "tierName": "Mining",
             "knownRecipes": [
               {
-                "id": 1599,
-                "name": "Smelt Silver"
-              },
-              {
-                "id": 3324,
-                "name": "Smelt Copper"
-              },
-              {
                 "id": 1846,
                 "name": "Smelt Gold"
-              },
-              {
-                "id": 5487,
-                "name": "Mining"
               },
               {
                 "id": 1847,
                 "name": "Smelt Iron"
               },
               {
+                "id": 1848,
+                "name": "Smelt Tin"
+              },
+              {
                 "id": 1570,
                 "name": "Mining"
+              },
+              {
+                "id": 5487,
+                "name": "Mining"
+              },
+              {
+                "id": 1599,
+                "name": "Smelt Silver"
               },
               {
                 "id": 1600,
                 "name": "Smelt Bronze"
               },
               {
-                "id": 1848,
-                "name": "Smelt Tin"
-              },
-              {
                 "id": 2037,
                 "name": "Smelt Steel"
               },
               {
-                "id": 52643,
-                "name": "Lodestone"
+                "id": 3324,
+                "name": "Smelt Copper"
               },
               {
                 "id": 5387,
                 "name": "Smelt Mithril"
+              },
+              {
+                "id": 52643,
+                "name": "Lodestone"
               }
             ]
           }
@@ -1268,12 +1268,44 @@
             "tierName": "Cooking",
             "knownRecipes": [
               {
-                "id": 58469,
-                "name": "Plain Ol' Paletusk"
+                "id": 2499,
+                "name": "Barbecued Buzzard Wing"
               },
               {
-                "id": 4391,
-                "name": "Rainbow Fin Albacore"
+                "id": 8616,
+                "name": "Crispy Bat Wing"
+              },
+              {
+                "id": 1904,
+                "name": "Soothing Turtle Bisque"
+              },
+              {
+                "id": 11873,
+                "name": "Mithril Headed Trout"
+              },
+              {
+                "id": 13344,
+                "name": "Smoked Sagefish"
+              },
+              {
+                "id": 1535,
+                "name": "Charred Wolf Meat"
+              },
+              {
+                "id": 1536,
+                "name": "Spiced Wolf Meat"
+              },
+              {
+                "id": 1537,
+                "name": "Roasted Boar Meat"
+              },
+              {
+                "id": 1538,
+                "name": "Coyote Steak"
+              },
+              {
+                "id": 1543,
+                "name": "Crab Cake"
               },
               {
                 "id": 1545,
@@ -1284,104 +1316,72 @@
                 "name": "Scorpid Surprise"
               },
               {
-                "id": 4354,
-                "name": "Slitherskin Mackerel"
-              },
-              {
-                "id": 1904,
-                "name": "Soothing Turtle Bisque"
-              },
-              {
-                "id": 4786,
-                "name": "Herb Baked Egg"
-              },
-              {
-                "id": 4392,
-                "name": "Rockscale Cod"
-              },
-              {
-                "id": 52640,
-                "name": "Basic Campfire"
-              },
-              {
-                "id": 2499,
-                "name": "Barbecued Buzzard Wing"
+                "id": 13375,
+                "name": "Sagefish Delight"
               },
               {
                 "id": 10244,
                 "name": "Spotted Yellowtail"
               },
               {
-                "id": 1536,
-                "name": "Spiced Wolf Meat"
-              },
-              {
-                "id": 13375,
-                "name": "Sagefish Delight"
+                "id": 10245,
+                "name": "Filet of Redgill"
               },
               {
                 "id": 4353,
                 "name": "Brilliant Smallfish"
               },
               {
-                "id": 3964,
-                "name": "Boiled Clams"
-              },
-              {
-                "id": 8616,
-                "name": "Crispy Bat Wing"
-              },
-              {
-                "id": 1535,
-                "name": "Charred Wolf Meat"
-              },
-              {
-                "id": 11873,
-                "name": "Mithril Headed Trout"
-              },
-              {
-                "id": 1543,
-                "name": "Crab Cake"
-              },
-              {
-                "id": 13344,
-                "name": "Smoked Sagefish"
-              },
-              {
-                "id": 58468,
-                "name": "Briny Seafood Stew"
-              },
-              {
-                "id": 1538,
-                "name": "Coyote Steak"
-              },
-              {
-                "id": 54474,
-                "name": "Royal Tea"
-              },
-              {
-                "id": 4359,
-                "name": "Bristle Whisker Catfish"
-              },
-              {
-                "id": 3963,
-                "name": "Goblin Deviled Clams"
-              },
-              {
-                "id": 54502,
-                "name": "Twice-Spiced Raptor Slice"
+                "id": 4354,
+                "name": "Slitherskin Mackerel"
               },
               {
                 "id": 4355,
                 "name": "Longjaw Mud Snapper"
               },
               {
-                "id": 1537,
-                "name": "Roasted Boar Meat"
+                "id": 4359,
+                "name": "Bristle Whisker Catfish"
               },
               {
-                "id": 10245,
-                "name": "Filet of Redgill"
+                "id": 4391,
+                "name": "Rainbow Fin Albacore"
+              },
+              {
+                "id": 4392,
+                "name": "Rockscale Cod"
+              },
+              {
+                "id": 3963,
+                "name": "Goblin Deviled Clams"
+              },
+              {
+                "id": 3964,
+                "name": "Boiled Clams"
+              },
+              {
+                "id": 4786,
+                "name": "Herb Baked Egg"
+              },
+              {
+                "id": 52640,
+                "name": "Basic Campfire"
+              },
+              {
+                "id": 54502,
+                "name": "Twice-Spiced Raptor Slice"
+              },
+              {
+                "id": 54474,
+                "name": "Royal Tea"
+              },
+              {
+                "id": 58468,
+                "name": "Briny Seafood Stew"
+              },
+              {
+                "id": 58469,
+                "name": "Plain Ol' Paletusk"
               }
             ]
           }
@@ -1399,12 +1399,12 @@
             "tierName": "Fishing",
             "knownRecipes": [
               {
-                "id": 52639,
-                "name": "Fish Bowl"
-              },
-              {
                 "id": 4346,
                 "name": "Fishing"
+              },
+              {
+                "id": 52639,
+                "name": "Fish Bowl"
               }
             ]
           }
@@ -1422,68 +1422,68 @@
             "tierName": "First Aid",
             "knownRecipes": [
               {
-                "id": 10488,
-                "name": "Runecloth Bandage"
-              },
-              {
                 "id": 4414,
                 "name": "Silk Bandage"
-              },
-              {
-                "id": 54192,
-                "name": "Lesser Healing Potion"
-              },
-              {
-                "id": 1841,
-                "name": "Heavy Wool Bandage"
-              },
-              {
-                "id": 1839,
-                "name": "Heavy Linen Bandage"
-              },
-              {
-                "id": 54194,
-                "name": "Greater Healing Potion"
-              },
-              {
-                "id": 5767,
-                "name": "Mageweave Bandage"
-              },
-              {
-                "id": 54193,
-                "name": "Healing Potion"
-              },
-              {
-                "id": 4417,
-                "name": "Anti-Venom"
-              },
-              {
-                "id": 55743,
-                "name": "Woolen Tourniquet"
-              },
-              {
-                "id": 1840,
-                "name": "Wool Bandage"
-              },
-              {
-                "id": 52641,
-                "name": "First Aid Kit"
-              },
-              {
-                "id": 1838,
-                "name": "Linen Bandage"
-              },
-              {
-                "id": 54191,
-                "name": "Minor Healing Potion"
               },
               {
                 "id": 4415,
                 "name": "Heavy Silk Bandage"
               },
               {
+                "id": 4417,
+                "name": "Anti-Venom"
+              },
+              {
+                "id": 1838,
+                "name": "Linen Bandage"
+              },
+              {
+                "id": 1839,
+                "name": "Heavy Linen Bandage"
+              },
+              {
+                "id": 1840,
+                "name": "Wool Bandage"
+              },
+              {
+                "id": 1841,
+                "name": "Heavy Wool Bandage"
+              },
+              {
+                "id": 10488,
+                "name": "Runecloth Bandage"
+              },
+              {
+                "id": 5767,
+                "name": "Mageweave Bandage"
+              },
+              {
                 "id": 5768,
                 "name": "Heavy Mageweave Bandage"
+              },
+              {
+                "id": 52641,
+                "name": "First Aid Kit"
+              },
+              {
+                "id": 54191,
+                "name": "Minor Healing Potion"
+              },
+              {
+                "id": 54192,
+                "name": "Lesser Healing Potion"
+              },
+              {
+                "id": 54193,
+                "name": "Healing Potion"
+              },
+              {
+                "id": 54194,
+                "name": "Greater Healing Potion"
+              },
+              {
+                "id": 55743,
+                "name": "Woolen Tourniquet"
               },
               {
                 "id": 55747,

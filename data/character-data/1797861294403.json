@@ -1057,7 +1057,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136249.jpg",
         "tiers": [
           {
-            "skillPoints": 233,
+            "skillPoints": 234,
             "maxSkillPoints": 300,
             "tierId": 2948,
             "tierName": "Tailoring",
@@ -1614,8 +1614,8 @@
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 6623,
-        "value": 3623,
+        "raw": 6792,
+        "value": 3792,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1658,8 +1658,8 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 8877,
-        "value": 5877,
+        "raw": 8971,
+        "value": 5971,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1669,8 +1669,8 @@
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 7500,
-        "value": 4500,
+        "raw": 7575,
+        "value": 4575,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1724,8 +1724,8 @@
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 17771,
-        "value": 8771,
+        "raw": 17827,
+        "value": 8827,
         "max": 12000,
         "tier": 5,
         "name": "Honored"

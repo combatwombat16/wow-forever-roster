@@ -732,24 +732,24 @@
     },
     {
       "slot": "Off Hand",
-      "name": "Dustwallow Dirk",
+      "name": "Greatflank Flayer",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135311.jpg",
-      "itemId": 279474,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135346.jpg",
+      "itemId": 281587,
       "quality": "RARE",
       "itemClass": {
         "id": 2,
         "name": "Weapon"
       },
       "itemSubclass": {
-        "id": 15,
-        "name": "Dagger"
+        "id": 7,
+        "name": "Sword"
       },
       "enchants": [],
       "stats": [
         {
-          "value": 6,
-          "displayString": "+6 Agility",
+          "value": 5,
+          "displayString": "+5 Strength",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -759,13 +759,24 @@
           }
         },
         {
-          "value": 10,
-          "displayString": "+10 Stamina",
+          "value": 11,
+          "displayString": "+11 Stamina",
           "isEquipBonus": false,
           "color": {
             "r": 255,
             "g": 255,
             "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 3,
+          "displayString": "+3 Defense",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
             "a": 1.0
           }
         }
@@ -839,7 +850,7 @@
   },
   "achievementPoints": 0,
   "stats": {
-    "health": 4951,
+    "health": 5067,
     "power": 100,
     "powerType": {
       "id": 1,
@@ -851,23 +862,23 @@
       "ratingNormalized": 0
     },
     "strength": {
-      "base": 118,
-      "effective": 221
+      "base": 120,
+      "effective": 228
     },
     "agility": {
-      "base": 71,
-      "effective": 128
+      "base": 72,
+      "effective": 123
     },
     "intellect": {
-      "base": 24,
-      "effective": 24
+      "base": 25,
+      "effective": 25
     },
     "stamina": {
-      "base": 106,
-      "effective": 234
+      "base": 108,
+      "effective": 237
     },
     "meleeCrit": {
-      "value": 14.1496,
+      "value": 13.748301,
       "ratingBonus": 2.5,
       "ratingNormalized": 35
     },
@@ -896,15 +907,15 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "attackPower": 669,
-    "mainHandDamageMin": 179.68573,
-    "mainHandDamageMax": 235.68573,
+    "attackPower": 686,
+    "mainHandDamageMin": 182.6,
+    "mainHandDamageMax": 238.6,
     "mainHandSpeed": 2.4,
-    "mainHandDps": 86.53572,
-    "offHandDamageMin": 77.64732,
-    "offHandDamageMax": 101.39732,
-    "offHandSpeed": 1.7,
-    "offHandDps": 52.66019,
+    "mainHandDps": 87.75,
+    "offHandDamageMin": 109.81251,
+    "offHandDamageMax": 144.1875,
+    "offHandSpeed": 2.3,
+    "offHandDps": 55.217392,
     "spellPower": 0,
     "spellPenetration": 0,
     "spellCrit": {
@@ -916,25 +927,25 @@
     "manaRegenCombat": 0.0,
     "armor": {
       "base": 100,
-      "effective": 3103
+      "effective": 3093
     },
     "dodge": {
-      "value": 6.569599,
+      "value": 6.2483,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "parry": {
-      "value": 9.76,
+      "value": 9.84,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "block": {
-      "value": 4.76,
+      "value": 4.84,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 7.8696,
+      "value": 7.3083,
       "ratingBonus": 2.5,
       "ratingNormalized": 35
     },
@@ -949,12 +960,12 @@
       "ratingNormalized": 0
     },
     "spirit": {
-      "base": 45,
-      "effective": 54
+      "base": 46,
+      "effective": 55
     },
     "defense": {
-      "base": 279,
-      "effective": 279
+      "base": 283,
+      "effective": 286
     },
     "fireResistance": {
       "base": 8,
@@ -977,9 +988,9 @@
       "effective": 0
     },
     "movementSpeed": 100.0,
-    "rangedAttackPower": 369,
-    "rangedDamageMin": 92.714294,
-    "rangedDamageMax": 128.7143,
+    "rangedAttackPower": 360,
+    "rangedDamageMin": 91.42857,
+    "rangedDamageMax": 127.42857,
     "expertise": 0.0,
     "offHandExpertise": 0.0,
     "armorPenetration": 0.0,
@@ -1009,7 +1020,7 @@
     {
       "specId": 256,
       "specName": "Fury",
-      "spentPoints": 5,
+      "spentPoints": 7,
       "talents": [
         {
           "rank": 5,
@@ -1018,6 +1029,15 @@
           "spellId": 12320,
           "spellName": "Cruelty",
           "description": "Improves your chance to get a critical strike with melee attacks by 5%.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 2,
+          "talentId": 135468,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136097.jpg",
+          "spellId": 12322,
+          "spellName": "Unbridled Wrath",
+          "description": "Gives you a 24% chance to generate 1 additional Rage when you deal melee damage with a weapon.",
           "castTime": "Passive"
         }
       ]
@@ -1219,7 +1239,7 @@
     {
       "specId": 256,
       "specName": "Fury",
-      "spentPoints": 35,
+      "spentPoints": 36,
       "talents": [
         {
           "rank": 5,
@@ -1258,12 +1278,12 @@
           "castTime": "Passive"
         },
         {
-          "rank": 2,
+          "rank": 3,
           "talentId": 135462,
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136224.jpg",
           "spellId": 12317,
           "spellName": "Enrage",
-          "description": "Gives you a 30% chance to deal 4% increased Physical damage after being the victim of any damaging attack, and a 100% chance to deal 10% increased Physical damage after being the victim of a Critical Strike. Lasts 12 sec.",
+          "description": "Gives you a 30% chance to deal 6% increased Physical damage after being the victim of any damaging attack, and a 100% chance to deal 15% increased Physical damage after being the victim of a Critical Strike. Lasts 12 sec.",
           "castTime": "Passive"
         },
         {
@@ -1365,7 +1385,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136248.jpg",
         "tiers": [
           {
-            "skillPoints": 289,
+            "skillPoints": 290,
             "maxSkillPoints": 300,
             "tierId": 2946,
             "tierName": "Mining",
@@ -2061,6 +2081,10 @@
                 "name": "Healing Potion"
               },
               {
+                "id": 54196,
+                "name": "Major Healing Potion"
+              },
+              {
                 "id": 55743,
                 "name": "Woolen Tourniquet"
               },
@@ -2226,8 +2250,8 @@
       "factionId": 529,
       "factionName": "Argent Dawn",
       "standing": {
-        "raw": 550,
-        "value": 550,
+        "raw": 675,
+        "value": 675,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -2292,11 +2316,11 @@
       "factionId": 2747,
       "factionName": "Barkskin Burrow",
       "standing": {
-        "raw": -3200,
-        "value": 2800,
+        "raw": -400,
+        "value": 2600,
         "max": 3000,
-        "tier": 1,
-        "name": "Hostile"
+        "tier": 2,
+        "name": "Unfriendly"
       }
     },
     {

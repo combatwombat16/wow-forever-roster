@@ -737,8 +737,8 @@
   ],
   "achievementPoints": 0,
   "stats": {
-    "health": 1950,
-    "power": 1365,
+    "health": 1998,
+    "power": 1395,
     "powerType": {
       "id": 0,
       "name": "Mana"
@@ -753,19 +753,19 @@
       "effective": 50
     },
     "agility": {
-      "base": 73,
-      "effective": 152
+      "base": 75,
+      "effective": 154
     },
     "intellect": {
       "base": 40,
       "effective": 40
     },
     "stamina": {
-      "base": 61,
-      "effective": 108
+      "base": 62,
+      "effective": 109
     },
     "meleeCrit": {
-      "value": 4.5192,
+      "value": 4.3894,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -794,19 +794,19 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "attackPower": 305,
-    "mainHandDamageMin": 132.7143,
-    "mainHandDamageMax": 164.7143,
+    "attackPower": 309,
+    "mainHandDamageMin": 133.62857,
+    "mainHandDamageMax": 165.62857,
     "mainHandSpeed": 3.2,
-    "mainHandDps": 46.473217,
-    "offHandDamageMin": 22.285715,
-    "offHandDamageMax": 22.285715,
+    "mainHandDps": 46.758926,
+    "offHandDamageMin": 22.57143,
+    "offHandDamageMax": 22.57143,
     "offHandSpeed": 2.0,
-    "offHandDps": 11.142858,
+    "offHandDps": 11.285715,
     "spellPower": 0,
     "spellPenetration": 0,
     "spellCrit": {
-      "value": 4.62,
+      "value": 4.6,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -814,10 +814,10 @@
     "manaRegenCombat": 0.0,
     "armor": {
       "base": 20,
-      "effective": 947
+      "effective": 951
     },
     "dodge": {
-      "value": 8.303201,
+      "value": 8.1234,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -832,7 +832,7 @@
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 4.8392,
+      "value": 4.6693997,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -847,12 +847,12 @@
       "ratingNormalized": 0
     },
     "spirit": {
-      "base": 50,
-      "effective": 72
+      "base": 51,
+      "effective": 73
     },
     "defense": {
-      "base": 154,
-      "effective": 154
+      "base": 159,
+      "effective": 159
     },
     "fireResistance": {
       "base": 2,
@@ -875,9 +875,9 @@
       "effective": 2
     },
     "movementSpeed": 100.0,
-    "rangedAttackPower": 407,
-    "rangedDamageMin": 100.95715,
-    "rangedDamageMax": 120.95715,
+    "rangedAttackPower": 413,
+    "rangedDamageMin": 101.9,
+    "rangedDamageMax": 121.9,
     "expertise": 0.0,
     "offHandExpertise": 0.0,
     "armorPenetration": 0.0,
@@ -907,7 +907,7 @@
     {
       "specId": 50,
       "specName": "Beast Mastery",
-      "spentPoints": 29,
+      "spentPoints": 30,
       "talents": [
         {
           "rank": 5,
@@ -955,12 +955,12 @@
           "castTime": "Passive"
         },
         {
-          "rank": 4,
+          "rank": 5,
           "talentId": 134431,
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132091.jpg",
           "spellId": 19616,
           "spellName": "Unleashed Fury",
-          "description": "Increases the damage done by your pets and hawks by 12%.",
+          "description": "Increases the damage done by your pets and hawks by 15%.",
           "castTime": "Passive"
         },
         {
@@ -987,7 +987,7 @@
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132158.jpg",
           "spellId": 1293241,
           "spellName": "Summon Hawk",
-          "description": "Command a hawk to dive-bomb your targeted enemy, dealing 60 Physical damage and continuing its assault for 18 sec. Only 2 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot.",
+          "description": "Command a hawk to dive-bomb your targeted enemy, dealing 64 Physical damage and continuing its assault for 18 sec. Only 2 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot.",
           "castTime": "Instant"
         },
         {
@@ -1114,7 +1114,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134366.jpg",
         "tiers": [
           {
-            "skillPoints": 221,
+            "skillPoints": 225,
             "maxSkillPoints": 225,
             "tierId": 2947,
             "tierName": "Skinning",
@@ -1228,8 +1228,8 @@
       "factionId": 577,
       "factionName": "Everlook",
       "standing": {
-        "raw": 2482,
-        "value": 2482,
+        "raw": 2607,
+        "value": 2607,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1239,8 +1239,8 @@
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 10282,
-        "value": 1282,
+        "raw": 10307,
+        "value": 1307,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -1250,8 +1250,8 @@
       "factionId": 87,
       "factionName": "Bloodsail Buccaneers",
       "standing": {
-        "raw": -8375,
-        "value": 33625,
+        "raw": -9375,
+        "value": 32625,
         "max": 36000,
         "tier": 0,
         "name": "Hated"
@@ -1261,8 +1261,8 @@
       "factionId": 470,
       "factionName": "Ratchet",
       "standing": {
-        "raw": 4366,
-        "value": 1366,
+        "raw": 4491,
+        "value": 1491,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1272,8 +1272,8 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 14862,
-        "value": 5862,
+        "raw": 14887,
+        "value": 5887,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -1283,8 +1283,8 @@
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 11906,
-        "value": 2906,
+        "raw": 12006,
+        "value": 3006,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -1294,8 +1294,8 @@
       "factionId": 21,
       "factionName": "Booty Bay",
       "standing": {
-        "raw": 2729,
-        "value": 2729,
+        "raw": 2979,
+        "value": 2979,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1327,8 +1327,8 @@
       "factionId": 369,
       "factionName": "Gadgetzan",
       "standing": {
-        "raw": 2482,
-        "value": 2482,
+        "raw": 2607,
+        "value": 2607,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1338,8 +1338,8 @@
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 7186,
-        "value": 4186,
+        "raw": 7211,
+        "value": 4211,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1360,8 +1360,8 @@
       "factionId": 2827,
       "factionName": "Powderfuse",
       "standing": {
-        "raw": 2432,
-        "value": 2432,
+        "raw": 2557,
+        "value": 2557,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"

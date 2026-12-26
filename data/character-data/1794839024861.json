@@ -773,8 +773,8 @@
   },
   "achievementPoints": 0,
   "stats": {
-    "health": 1577,
-    "power": 1084,
+    "health": 2286,
+    "power": 1684,
     "powerType": {
       "id": 0,
       "name": "Mana"
@@ -786,22 +786,22 @@
     },
     "strength": {
       "base": 60,
-      "effective": 54
+      "effective": 99
     },
     "agility": {
       "base": 31,
-      "effective": 40
+      "effective": 64
     },
     "intellect": {
       "base": 49,
-      "effective": 34
+      "effective": 74
     },
     "stamina": {
       "base": 60,
-      "effective": 88
+      "effective": 133
     },
     "meleeCrit": {
-      "value": 4.6080003,
+      "value": 6.448801,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -830,11 +830,11 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "attackPower": 178,
-    "mainHandDamageMin": 13.378572,
-    "mainHandDamageMax": 18.378572,
+    "attackPower": 268,
+    "mainHandDamageMin": 68.942856,
+    "mainHandDamageMax": 88.942856,
     "mainHandSpeed": 2.4,
-    "mainHandDps": 6.6160717,
+    "mainHandDps": 32.892857,
     "offHandDamageMin": 0.0,
     "offHandDamageMax": 0.0,
     "offHandSpeed": 2.0,
@@ -842,18 +842,18 @@
     "spellPower": 48,
     "spellPenetration": 0,
     "spellCrit": {
-      "value": 3.2961998,
+      "value": 4.4682,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "manaRegen": 47.0,
+    "manaRegen": 85.0,
     "manaRegenCombat": 0.0,
     "armor": {
-      "base": 28,
-      "effective": 385
+      "base": 88,
+      "effective": 1587
     },
     "dodge": {
-      "value": 4.5680003,
+      "value": 6.408801,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -868,7 +868,7 @@
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 0.48800027,
+      "value": 2.3288007,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -884,15 +884,15 @@
     },
     "spirit": {
       "base": 63,
-      "effective": 38
+      "effective": 86
     },
     "defense": {
       "base": 175,
       "effective": 175
     },
     "fireResistance": {
-      "base": 2,
-      "effective": 2
+      "base": 7,
+      "effective": 7
     },
     "shadowResistance": {
       "base": 0,
@@ -912,8 +912,8 @@
     },
     "movementSpeed": 100.0,
     "rangedAttackPower": 18,
-    "rangedDamageMin": 1.0214286,
-    "rangedDamageMax": 1.0214286,
+    "rangedDamageMin": 4.0857143,
+    "rangedDamageMax": 4.0857143,
     "expertise": 0.0,
     "offHandExpertise": 0.0,
     "armorPenetration": 0.0,
@@ -1548,17 +1548,6 @@
       "standing": {
         "raw": 300,
         "value": 300,
-        "max": 3000,
-        "tier": 3,
-        "name": "Neutral"
-      }
-    },
-    {
-      "factionId": 529,
-      "factionName": "Argent Dawn",
-      "standing": {
-        "raw": 200,
-        "value": 200,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"

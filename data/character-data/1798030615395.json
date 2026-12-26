@@ -398,10 +398,10 @@
     },
     {
       "slot": "Ring 1",
-      "name": "Horn Ring",
+      "name": "Sacred Band",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133344.jpg",
-      "itemId": 17692,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133354.jpg",
+      "itemId": 6669,
       "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
@@ -414,19 +414,19 @@
       "enchants": [],
       "stats": [
         {
-          "value": 3,
-          "displayString": "+3 Stamina",
-          "isEquipBonus": false,
+          "value": 2,
+          "displayString": "+2 Spell Power",
+          "isEquipBonus": true,
           "color": {
-            "r": 255,
+            "r": 0,
             "g": 255,
-            "b": 255,
+            "b": 0,
             "a": 1.0
           }
         },
         {
-          "value": 2,
-          "displayString": "+2 Spirit",
+          "value": 4,
+          "displayString": "+4 Spirit",
           "isEquipBonus": true,
           "color": {
             "r": 0,
@@ -535,7 +535,7 @@
         "name": "Axe"
       },
       "enchants": [
-        "Flametongue 3"
+        "Windfury 1"
       ],
       "stats": [
         {
@@ -600,8 +600,8 @@
   },
   "achievementPoints": 0,
   "stats": {
-    "health": 1279,
-    "power": 1236,
+    "health": 1270,
+    "power": 1285,
     "powerType": {
       "id": 0,
       "name": "Mana"
@@ -612,23 +612,23 @@
       "ratingNormalized": 0
     },
     "strength": {
-      "base": 50,
-      "effective": 68
+      "base": 51,
+      "effective": 69
     },
     "agility": {
-      "base": 29,
-      "effective": 29
+      "base": 30,
+      "effective": 30
     },
     "intellect": {
-      "base": 43,
-      "effective": 59
+      "base": 44,
+      "effective": 60
     },
     "stamina": {
-      "base": 51,
-      "effective": 83
+      "base": 52,
+      "effective": 81
     },
     "meleeCrit": {
-      "value": 4.1993,
+      "value": 4.024,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -657,30 +657,30 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "attackPower": 196,
-    "mainHandDamageMin": 105.200005,
-    "mainHandDamageMax": 135.20001,
+    "attackPower": 200,
+    "mainHandDamageMin": 106.14286,
+    "mainHandDamageMax": 136.14285,
     "mainHandSpeed": 3.3,
-    "mainHandDps": 36.424248,
-    "offHandDamageMin": 14.500001,
-    "offHandDamageMax": 14.500001,
+    "mainHandDps": 36.709957,
+    "offHandDamageMin": 14.785715,
+    "offHandDamageMax": 14.785715,
     "offHandSpeed": 2.0,
-    "offHandDps": 7.2500005,
-    "spellPower": 24,
+    "offHandDps": 7.3928576,
+    "spellPower": 26,
     "spellPenetration": 0,
     "spellCrit": {
-      "value": 4.483,
+      "value": 4.4300003,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "manaRegen": 80.0,
+    "manaRegen": 82.0,
     "manaRegenCombat": 1.0,
     "armor": {
       "base": 0,
-      "effective": 504
+      "effective": 506
     },
     "dodge": {
-      "value": 4.1993,
+      "value": 3.9840002,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -690,7 +690,7 @@
       "ratingNormalized": 0
     },
     "block": {
-      "value": 4.84,
+      "value": 4.6800003,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -710,12 +710,12 @@
       "ratingNormalized": 0
     },
     "spirit": {
-      "base": 55,
-      "effective": 77
+      "base": 56,
+      "effective": 80
     },
     "defense": {
-      "base": 141,
-      "effective": 141
+      "base": 142,
+      "effective": 142
     },
     "fireResistance": {
       "base": 0,
@@ -744,7 +744,7 @@
     "expertise": 0.0,
     "offHandExpertise": 0.0,
     "armorPenetration": 0.0,
-    "spellHealing": 43,
+    "spellHealing": 45,
     "meleeHit": {
       "value": 0.0,
       "ratingBonus": 0.0,
@@ -770,7 +770,7 @@
     {
       "specId": 375,
       "specName": "Elemental Combat",
-      "spentPoints": 20,
+      "spentPoints": 21,
       "talents": [
         {
           "rank": 4,
@@ -842,6 +842,15 @@
           "spellId": 1222988,
           "spellName": "Earthbound",
           "description": "Your Earthbind Totem Immobilizes nearby targets for 5 sec when cast.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 1,
+          "talentId": 134221,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136014.jpg",
+          "spellId": 16120,
+          "spellName": "Call of Thunder",
+          "description": "Increases the critical strike chance of your Lightning Bolt and Chain Lightning spells by 5% and reduces their Mana cost by 50%.",
           "castTime": "Passive"
         }
       ]
@@ -962,7 +971,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136246.jpg",
         "tiers": [
           {
-            "skillPoints": 175,
+            "skillPoints": 176,
             "maxSkillPoints": 225,
             "tierId": 2944,
             "tierName": "Herbalism",
@@ -1049,11 +1058,15 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135966.jpg",
         "tiers": [
           {
-            "skillPoints": 143,
+            "skillPoints": 150,
             "maxSkillPoints": 150,
             "tierId": 2942,
             "tierName": "First Aid",
             "knownRecipes": [
+              {
+                "id": 4414,
+                "name": "Silk Bandage"
+              },
               {
                 "id": 4417,
                 "name": "Anti-Venom"
@@ -1120,8 +1133,8 @@
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 7686,
-        "value": 4686,
+        "raw": 8056,
+        "value": 5056,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1142,8 +1155,8 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 13385,
-        "value": 4385,
+        "raw": 13477,
+        "value": 4477,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -1153,8 +1166,8 @@
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 10121,
-        "value": 1121,
+        "raw": 10213,
+        "value": 1213,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -1197,8 +1210,8 @@
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 3251,
-        "value": 251,
+        "raw": 3343,
+        "value": 343,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
