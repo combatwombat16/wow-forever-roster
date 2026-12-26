@@ -772,7 +772,13 @@
       "prof2": "None",
       "guild": "Flowmasters",
       "race": "Orc",
-      "class": "Rogue"
+      "class": "Rogue",
+      "validation": {
+        "state": "validated",
+        "confirmedSlug": "shanku-ndback",
+        "reviewedBy": "combatwombat16",
+        "reviewedAt": "2026-12-26T05:07:09Z"
+      }
     }
   ]
 }
