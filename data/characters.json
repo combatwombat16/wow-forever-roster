@@ -771,12 +771,6 @@
       "prof1": "Herbalism",
       "prof2": "None",
       "guild": "Flowmasters",
-      "validation": {
-        "state": "validated",
-        "confirmedSlug": "shanku-ndback",
-        "reviewedBy": "combatwombat16",
-        "reviewedAt": "2026-12-26T05:06:52Z"
-      },
       "race": "Orc",
       "class": "Rogue"
     }
