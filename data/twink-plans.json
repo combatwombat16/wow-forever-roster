@@ -9,17 +9,32 @@
       "race": "undead",
       "classId": "warlock",
       "buildId": "affliction-utility",
-      "selections": {},
-      "checks": {},
+      "selections": {
+        "head": "green-tinted-goggles",
+        "neck": "scholarly-pendant",
+        "mainhand": "crescent-staff"
+      },
+      "checks": {
+        "craft:double-stitched-woolen-shoulders": true,
+        "craft:filigreed-shadow-gown": true,
+        "task:pr1": true,
+        "prep:craft-first": true,
+        "prep:engineering-keep": true,
+        "task:p2": true,
+        "task:pr3": true,
+        "task:a_head_engi": true,
+        "task:q6": true,
+        "prep:dropping-professions": true
+      },
       "notes": "",
       "plannerVersion": "2026-12-24",
       "manualProgress": {
-        "done": 0,
+        "done": 10,
         "total": 75,
-        "pct": 0
+        "pct": 13
       },
-      "createdAt": "2026-12-25T21:17:45.492Z",
-      "updatedAt": "2026-12-25T21:17:45.492Z"
+      "createdAt": "2026-12-26T05:07:32.739Z",
+      "updatedAt": "2026-12-26T17:09:08.413Z"
     }
   }
 }
