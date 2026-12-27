@@ -28,17 +28,19 @@
         "task:p1": true,
         "task:c1": true,
         "craft:shadow-gloves": true,
-        "craft:shadow-sash": true
+        "craft:shadow-sash": true,
+        "quest:a-frightened-request": true,
+        "quest:leaders-of-the-fang": true
       },
       "notes": "",
       "plannerVersion": "2026-12-24",
       "manualProgress": {
-        "done": 14,
+        "done": 16,
         "total": 75,
-        "pct": 19
+        "pct": 21
       },
       "createdAt": "2026-12-26T05:07:32.739Z",
-      "updatedAt": "2026-12-26T23:15:06.507Z"
+      "updatedAt": "2026-12-27T06:32:30.799Z"
     }
   }
 }
