@@ -30,17 +30,33 @@
         "craft:shadow-gloves": true,
         "craft:shadow-sash": true,
         "quest:a-frightened-request": true,
-        "quest:leaders-of-the-fang": true
+        "quest:leaders-of-the-fang": true,
+        "enchant:head-enchant": true,
+        "enchant:neck-enchant": true,
+        "enchant:chest-enchant": true,
+        "enchant:wrist-enchant": true,
+        "enchant:legs-enchant": true,
+        "enchant:feet-enchant": true,
+        "enchant:lesser-arcanum-of-constitution-enchant": true,
+        "quest:friend-of-the-library": true,
+        "quest:blackfathom-villainy": true,
+        "task:d4": true,
+        "task:d5": true,
+        "prep:first-aid": true,
+        "task:d2": true,
+        "enchant:greater-stamina-enchant": true,
+        "enchant:major-intellect-enchant": true,
+        "enchant:arcanum-of-focus-enchant": true
       },
       "notes": "",
       "plannerVersion": "2026-12-24",
       "manualProgress": {
-        "done": 16,
+        "done": 32,
         "total": 75,
-        "pct": 21
+        "pct": 43
       },
-      "createdAt": "2026-12-26T05:07:32.739Z",
-      "updatedAt": "2026-12-28T02:20:27.954Z"
+      "createdAt": "2026-12-28T19:34:35.974Z",
+      "updatedAt": "2026-12-28T19:37:07.991Z"
     }
   }
 }
