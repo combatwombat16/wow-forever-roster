@@ -253,11 +253,11 @@
     },
     {
       "slot": "Feet",
-      "name": "Buckled Boots",
+      "name": "Warsong Boots",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132537.jpg",
-      "itemId": 5311,
-      "quality": "UNCOMMON",
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132539.jpg",
+      "itemId": 16977,
+      "quality": "RARE",
       "itemClass": {
         "id": 4,
         "name": "Armor"
@@ -269,8 +269,8 @@
       "enchants": [],
       "stats": [
         {
-          "value": 2,
-          "displayString": "+2 Intellect",
+          "value": 8,
+          "displayString": "+8 Agility",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -280,24 +280,13 @@
           }
         },
         {
-          "value": 4,
-          "displayString": "+4 Stamina",
+          "value": 6,
+          "displayString": "+6 Stamina",
           "isEquipBonus": false,
           "color": {
             "r": 255,
             "g": 255,
             "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 1,
-          "displayString": "+1 Spell Power",
-          "isEquipBonus": true,
-          "color": {
-            "r": 0,
-            "g": 255,
-            "b": 0,
             "a": 1.0
           }
         }
@@ -368,10 +357,10 @@
     },
     {
       "slot": "Hands",
-      "name": "Rigid Gloves of Intellect",
+      "name": "Oilrag Handwraps",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132958.jpg",
-      "itemId": 15115,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132946.jpg",
+      "itemId": 16741,
       "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
@@ -384,13 +373,35 @@
       "enchants": [],
       "stats": [
         {
-          "value": 5,
-          "displayString": "+5 Intellect",
+          "value": 2,
+          "displayString": "+2 Intellect",
           "isEquipBonus": false,
           "color": {
             "r": 255,
             "g": 255,
             "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 2,
+          "displayString": "+2 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 9,
+          "displayString": "+9 Spell Power",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
             "a": 1.0
           }
         }
@@ -594,14 +605,14 @@
   ],
   "progress": {
     "pvp": {
-      "honorableKills": 2,
+      "honorableKills": 13,
       "pvpRank": 0
     }
   },
   "achievementPoints": 0,
   "stats": {
-    "health": 1270,
-    "power": 1285,
+    "health": 1330,
+    "power": 1210,
     "powerType": {
       "id": 0,
       "name": "Mana"
@@ -617,18 +628,18 @@
     },
     "agility": {
       "base": 30,
-      "effective": 30
+      "effective": 38
     },
     "intellect": {
       "base": 44,
-      "effective": 60
+      "effective": 55
     },
     "stamina": {
       "base": 52,
-      "effective": 81
+      "effective": 85
     },
     "meleeCrit": {
-      "value": 4.024,
+      "value": 4.7184,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -666,10 +677,10 @@
     "offHandDamageMax": 14.785715,
     "offHandSpeed": 2.0,
     "offHandDps": 7.3928576,
-    "spellPower": 26,
+    "spellPower": 34,
     "spellPenetration": 0,
     "spellCrit": {
-      "value": 4.4300003,
+      "value": 4.2525,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -677,10 +688,10 @@
     "manaRegenCombat": 1.0,
     "armor": {
       "base": 0,
-      "effective": 506
+      "effective": 544
     },
     "dodge": {
-      "value": 3.9840002,
+      "value": 4.6784,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -695,7 +706,7 @@
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 0.0,
+      "value": 0.038400188,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -744,7 +755,7 @@
     "expertise": 0.0,
     "offHandExpertise": 0.0,
     "armorPenetration": 0.0,
-    "spellHealing": 45,
+    "spellHealing": 53,
     "meleeHit": {
       "value": 0.0,
       "ratingBonus": 0.0,
@@ -864,7 +875,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136240.jpg",
         "tiers": [
           {
-            "skillPoints": 174,
+            "skillPoints": 187,
             "maxSkillPoints": 225,
             "tierId": 2937,
             "tierName": "Alchemy",
@@ -954,6 +965,10 @@
                 "name": "Sulfuric Acid"
               },
               {
+                "id": 54663,
+                "name": "Frenzy Potion"
+              },
+              {
                 "id": 54210,
                 "name": "Minor Arcane Elixir"
               },
@@ -971,7 +986,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136246.jpg",
         "tiers": [
           {
-            "skillPoints": 176,
+            "skillPoints": 177,
             "maxSkillPoints": 225,
             "tierId": 2944,
             "tierName": "Herbalism",
@@ -1004,7 +1019,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133971.jpg",
         "tiers": [
           {
-            "skillPoints": 16,
+            "skillPoints": 26,
             "maxSkillPoints": 75,
             "tierId": 2939,
             "tierName": "Cooking",
@@ -1133,8 +1148,8 @@
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 8056,
-        "value": 5056,
+        "raw": 8237,
+        "value": 5237,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1155,8 +1170,8 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 13477,
-        "value": 4477,
+        "raw": 13815,
+        "value": 4815,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -1166,8 +1181,8 @@
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 10213,
-        "value": 1213,
+        "raw": 10307,
+        "value": 1307,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -1179,6 +1194,17 @@
       "standing": {
         "raw": 2512,
         "value": 2512,
+        "max": 3000,
+        "tier": 3,
+        "name": "Neutral"
+      }
+    },
+    {
+      "factionId": 2587,
+      "factionName": "Durotar Supply and Logistics",
+      "standing": {
+        "raw": 2000,
+        "value": 2000,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1210,8 +1236,8 @@
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 3343,
-        "value": 343,
+        "raw": 3437,
+        "value": 437,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"

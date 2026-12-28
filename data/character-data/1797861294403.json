@@ -113,10 +113,10 @@
     },
     {
       "slot": "Shoulders",
-      "name": "Bloodwoven Pads of the Eagle",
+      "name": "Abjurer's Mantle of the Sorcerer",
       "ilvl": null,
       "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135033.jpg",
-      "itemId": 14266,
+      "itemId": 9941,
       "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
@@ -129,8 +129,8 @@
       "enchants": [],
       "stats": [
         {
-          "value": 10,
-          "displayString": "+10 Intellect",
+          "value": 11,
+          "displayString": "+11 Intellect",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -140,13 +140,24 @@
           }
         },
         {
-          "value": 10,
-          "displayString": "+10 Stamina",
+          "value": 6,
+          "displayString": "+6 Stamina",
           "isEquipBonus": false,
           "color": {
             "r": 255,
             "g": 255,
             "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 6,
+          "displayString": "+6 Spell Power",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
             "a": 1.0
           }
         }
@@ -172,11 +183,11 @@
     },
     {
       "slot": "Chest",
-      "name": "Lunar Raiment of the Sorcerer",
+      "name": "Robes of Insight",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132678.jpg",
-      "itemId": 14254,
-      "quality": "UNCOMMON",
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132667.jpg",
+      "itemId": 940,
+      "quality": "EPIC",
       "itemClass": {
         "id": 4,
         "name": "Armor"
@@ -185,11 +196,13 @@
         "id": 1,
         "name": "Cloth"
       },
-      "enchants": [],
+      "enchants": [
+        "Enchanted: Intellect +4"
+      ],
       "stats": [
         {
-          "value": 15,
-          "displayString": "+15 Intellect",
+          "value": 24,
+          "displayString": "+24 Intellect",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -199,19 +212,19 @@
           }
         },
         {
-          "value": 8,
-          "displayString": "+8 Stamina",
-          "isEquipBonus": false,
+          "value": 11,
+          "displayString": "+11 Spell Damage",
+          "isEquipBonus": true,
           "color": {
-            "r": 255,
+            "r": 0,
             "g": 255,
-            "b": 255,
+            "b": 0,
             "a": 1.0
           }
         },
         {
-          "value": 7,
-          "displayString": "+7 Spell Power",
+          "value": 33,
+          "displayString": "+33 Spell Healing",
           "isEquipBonus": true,
           "color": {
             "r": 0,
@@ -289,7 +302,9 @@
         "id": 1,
         "name": "Cloth"
       },
-      "enchants": [],
+      "enchants": [
+        "Enchanted: Spell Power +5 and Armor +32"
+      ],
       "stats": [
         {
           "value": 15,
@@ -328,10 +343,10 @@
     },
     {
       "slot": "Feet",
-      "name": "Gaea's Slippers of the Eagle",
+      "name": "Duskwoven Sandals of the Sorcerer",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132541.jpg",
-      "itemId": 14269,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132543.jpg",
+      "itemId": 10058,
       "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
@@ -341,11 +356,13 @@
         "id": 1,
         "name": "Cloth"
       },
-      "enchants": [],
+      "enchants": [
+        "Enchanted: Spell Power +5 and Armor +32"
+      ],
       "stats": [
         {
-          "value": 10,
-          "displayString": "+10 Intellect",
+          "value": 12,
+          "displayString": "+12 Intellect",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -355,13 +372,24 @@
           }
         },
         {
-          "value": 10,
-          "displayString": "+10 Stamina",
+          "value": 7,
+          "displayString": "+7 Stamina",
           "isEquipBonus": false,
           "color": {
             "r": 255,
             "g": 255,
             "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 6,
+          "displayString": "+6 Spell Power",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
             "a": 1.0
           }
         }
@@ -434,7 +462,9 @@
         "id": 1,
         "name": "Cloth"
       },
-      "enchants": [],
+      "enchants": [
+        "Enchanted: Spell Power +5 and Armor +32"
+      ],
       "stats": [
         {
           "value": 11,
@@ -473,10 +503,10 @@
     },
     {
       "slot": "Ring 1",
-      "name": "Jet Loop of the Eagle",
+      "name": "Onyx Ring of the Sorcerer",
       "ilvl": null,
       "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133343.jpg",
-      "itemId": 11998,
+      "itemId": 12001,
       "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
@@ -489,8 +519,8 @@
       "enchants": [],
       "stats": [
         {
-          "value": 7,
-          "displayString": "+7 Intellect",
+          "value": 9,
+          "displayString": "+9 Intellect",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -500,13 +530,24 @@
           }
         },
         {
-          "value": 7,
-          "displayString": "+7 Stamina",
+          "value": 5,
+          "displayString": "+5 Stamina",
           "isEquipBonus": false,
           "color": {
             "r": 255,
             "g": 255,
             "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 4,
+          "displayString": "+4 Spell Power",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
             "a": 1.0
           }
         }
@@ -607,10 +648,10 @@
     },
     {
       "slot": "Back",
-      "name": "Cabalist Cloak of the Eagle",
+      "name": "Righteous Cloak of the Sorcerer",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133770.jpg",
-      "itemId": 7533,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133758.jpg",
+      "itemId": 10071,
       "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
@@ -623,8 +664,8 @@
       "enchants": [],
       "stats": [
         {
-          "value": 7,
-          "displayString": "+7 Intellect",
+          "value": 9,
+          "displayString": "+9 Intellect",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -634,13 +675,24 @@
           }
         },
         {
-          "value": 7,
-          "displayString": "+7 Stamina",
+          "value": 5,
+          "displayString": "+5 Stamina",
           "isEquipBonus": false,
           "color": {
             "r": 255,
             "g": 255,
             "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 4,
+          "displayString": "+4 Spell Power",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
             "a": 1.0
           }
         }
@@ -748,8 +800,8 @@
   },
   "achievementPoints": 0,
   "stats": {
-    "health": 2418,
-    "power": 3987,
+    "health": 2175,
+    "power": 4338,
     "powerType": {
       "id": 0,
       "name": "Mana"
@@ -760,20 +812,20 @@
       "ratingNormalized": 0
     },
     "strength": {
-      "base": 25,
-      "effective": 25
+      "base": 26,
+      "effective": 26
     },
     "agility": {
       "base": 28,
       "effective": 28
     },
     "intellect": {
-      "base": 87,
-      "effective": 222
+      "base": 89,
+      "effective": 244
     },
     "stamina": {
-      "base": 37,
-      "effective": 130
+      "base": 38,
+      "effective": 112
     },
     "meleeCrit": {
       "value": 1.0,
@@ -790,7 +842,7 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "bonusArmor": 0,
+    "bonusArmor": 96,
     "lifesteal": {
       "value": 0.0,
       "ratingBonus": 0.0,
@@ -805,30 +857,30 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "attackPower": 15,
-    "mainHandDamageMin": 73.64286,
-    "mainHandDamageMax": 108.64286,
+    "attackPower": 16,
+    "mainHandDamageMin": 73.88571,
+    "mainHandDamageMax": 108.88571,
     "mainHandSpeed": 3.4,
-    "mainHandDps": 26.806723,
-    "offHandDamageMin": 1.5714287,
-    "offHandDamageMax": 1.5714287,
+    "mainHandDps": 26.878149,
+    "offHandDamageMin": 1.6428572,
+    "offHandDamageMax": 1.6428572,
     "offHandSpeed": 2.0,
-    "offHandDps": 0.7857143,
-    "spellPower": 84,
+    "offHandDps": 0.8214286,
+    "spellPower": 123,
     "spellPenetration": 0,
     "spellCrit": {
-      "value": 6.5502005,
+      "value": 6.934,
       "ratingBonus": 1.0,
       "ratingNormalized": 14
     },
-    "manaRegen": 100.0,
+    "manaRegen": 101.0,
     "manaRegenCombat": 0.0,
     "armor": {
-      "base": 0,
-      "effective": 441
+      "base": 96,
+      "effective": 558
     },
     "dodge": {
-      "value": 4.6400003,
+      "value": 4.6000004,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -843,7 +895,7 @@
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 5.8400006,
+      "value": 5.72,
       "ratingBonus": 1.0,
       "ratingNormalized": 14
     },
@@ -858,12 +910,12 @@
       "ratingNormalized": 0
     },
     "spirit": {
-      "base": 91,
-      "effective": 111
+      "base": 93,
+      "effective": 113
     },
     "defense": {
-      "base": 214,
-      "effective": 214
+      "base": 218,
+      "effective": 218
     },
     "fireResistance": {
       "base": 0,
@@ -892,7 +944,7 @@
     "expertise": 0.0,
     "offHandExpertise": 0.0,
     "armorPenetration": 0.0,
-    "spellHealing": 90,
+    "spellHealing": 151,
     "meleeHit": {
       "value": 0.0,
       "ratingBonus": 0.0,
@@ -918,7 +970,7 @@
     {
       "specId": 6,
       "specName": "Frost",
-      "spentPoints": 35,
+      "spentPoints": 36,
       "talents": [
         {
           "rank": 5,
@@ -1029,12 +1081,12 @@
           "castTime": "Passive"
         },
         {
-          "rank": 3,
+          "rank": 4,
           "talentId": 135293,
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135836.jpg",
           "spellId": 11180,
           "spellName": "Winter's Chill",
-          "description": "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a 60% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times. Frostbolt's chance is reduced for ranks with shorter base cast times.",
+          "description": "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a 80% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times. Frostbolt's chance is reduced for ranks with shorter base cast times.",
           "castTime": "Passive"
         },
         {
@@ -1043,7 +1095,7 @@
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135988.jpg",
           "spellId": 11426,
           "spellName": "Ice Barrier",
-          "description": "Shield yourself, absorbing 539 damage and increasing your Frost damage by 15% for 1 min. While shielded, your Frost damage is increased by an additional 5% and you do not lose casting time when you take damage.",
+          "description": "Shield yourself, absorbing 546 damage and increasing your Frost damage by 15% for 1 min. While shielded, your Frost damage is increased by an additional 5% and you do not lose casting time when you take damage.",
           "castTime": "Instant"
         }
       ]
@@ -1506,6 +1558,10 @@
                 "name": "Elixir of Minor Defense"
               },
               {
+                "id": 54662,
+                "name": "Lesser Frenzy Potion"
+              },
+              {
                 "id": 54210,
                 "name": "Minor Arcane Elixir"
               },
@@ -1603,8 +1659,8 @@
       "factionId": 577,
       "factionName": "Everlook",
       "standing": {
-        "raw": 3980,
-        "value": 980,
+        "raw": 4080,
+        "value": 1080,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1614,8 +1670,8 @@
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 6792,
-        "value": 3792,
+        "raw": 7136,
+        "value": 4136,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1636,8 +1692,8 @@
       "factionId": 87,
       "factionName": "Bloodsail Buccaneers",
       "standing": {
-        "raw": -17425,
-        "value": 24575,
+        "raw": -17925,
+        "value": 24075,
         "max": 36000,
         "tier": 0,
         "name": "Hated"
@@ -1647,8 +1703,8 @@
       "factionId": 470,
       "factionName": "Ratchet",
       "standing": {
-        "raw": 4865,
-        "value": 1865,
+        "raw": 5015,
+        "value": 2015,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1658,19 +1714,19 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 8971,
-        "value": 5971,
-        "max": 6000,
-        "tier": 4,
-        "name": "Friendly"
+        "raw": 9646,
+        "value": 646,
+        "max": 12000,
+        "tier": 5,
+        "name": "Honored"
       }
     },
     {
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 7575,
-        "value": 4575,
+        "raw": 7918,
+        "value": 4918,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1680,8 +1736,8 @@
       "factionId": 21,
       "factionName": "Booty Bay",
       "standing": {
-        "raw": 5252,
-        "value": 2252,
+        "raw": 5402,
+        "value": 2402,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1702,8 +1758,8 @@
       "factionId": 369,
       "factionName": "Gadgetzan",
       "standing": {
-        "raw": 4915,
-        "value": 1915,
+        "raw": 5015,
+        "value": 2015,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1724,8 +1780,8 @@
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 17827,
-        "value": 8827,
+        "raw": 18171,
+        "value": 9171,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -1757,8 +1813,8 @@
       "factionId": 2827,
       "factionName": "Powderfuse",
       "standing": {
-        "raw": 4367,
-        "value": 1367,
+        "raw": 4467,
+        "value": 1467,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"

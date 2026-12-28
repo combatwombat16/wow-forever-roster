@@ -9,11 +9,11 @@
   "gear": [
     {
       "slot": "Head",
-      "name": "Spirit Hunter Headdress",
+      "name": "War Handler's Gaze",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133119.jpg",
-      "itemId": 6720,
-      "quality": "UNCOMMON",
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133098.jpg",
+      "itemId": 275002,
+      "quality": "RARE",
       "itemClass": {
         "id": 4,
         "name": "Armor"
@@ -26,7 +26,7 @@
       "stats": [
         {
           "value": 10,
-          "displayString": "+10 Agility",
+          "displayString": "+10 Intellect",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -36,13 +36,24 @@
           }
         },
         {
-          "value": 9,
-          "displayString": "+9 Spirit",
-          "isEquipBonus": true,
+          "value": 11,
+          "displayString": "+11 Agility",
+          "isEquipBonus": false,
           "color": {
-            "r": 0,
+            "r": 255,
             "g": 255,
-            "b": 0,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 17,
+          "displayString": "+17 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
             "a": 1.0
           }
         }
@@ -50,10 +61,10 @@
     },
     {
       "slot": "Neck",
-      "name": "Cerulean Talisman of the Tiger",
+      "name": "Souvenir Ogre Tooth",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133288.jpg",
-      "itemId": 12019,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/4632778.jpg",
+      "itemId": 277981,
       "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
@@ -77,8 +88,8 @@
           }
         },
         {
-          "value": 5,
-          "displayString": "+5 Strength",
+          "value": 8,
+          "displayString": "+8 Stamina",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -91,95 +102,40 @@
     },
     {
       "slot": "Shoulders",
-      "name": "Rugged Spaulders",
+      "name": "Resistance Breaker Spaulder",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135039.jpg",
-      "itemId": 5254,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135038.jpg",
+      "itemId": 274996,
       "quality": "RARE",
       "itemClass": {
         "id": 4,
         "name": "Armor"
       },
       "itemSubclass": {
-        "id": 2,
-        "name": "Leather"
+        "id": 3,
+        "name": "Mail"
       },
       "enchants": [],
       "stats": [
         {
-          "value": null,
-          "displayString": "+2 to All Resistances",
+          "value": 10,
+          "displayString": "+10 Agility",
           "isEquipBonus": false,
           "color": {
-            "r": 0,
+            "r": 255,
             "g": 255,
-            "b": 0,
+            "b": 255,
             "a": 1.0
           }
         },
         {
-          "value": 2,
-          "displayString": "+2 Fire Resistance",
+          "value": 15,
+          "displayString": "+15 Stamina",
           "isEquipBonus": false,
           "color": {
-            "r": 0,
+            "r": 255,
             "g": 255,
-            "b": 0,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 2,
-          "displayString": "+2 Frost Resistance",
-          "isEquipBonus": false,
-          "color": {
-            "r": 0,
-            "g": 255,
-            "b": 0,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 2,
-          "displayString": "+2 Shadow Resistance",
-          "isEquipBonus": false,
-          "color": {
-            "r": 0,
-            "g": 255,
-            "b": 0,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 2,
-          "displayString": "+2 Nature Resistance",
-          "isEquipBonus": false,
-          "color": {
-            "r": 0,
-            "g": 255,
-            "b": 0,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 2,
-          "displayString": "+2 Arcane Resistance",
-          "isEquipBonus": false,
-          "color": {
-            "r": 0,
-            "g": 255,
-            "b": 0,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 20,
-          "displayString": "+20 Bonus Armor",
-          "isEquipBonus": true,
-          "color": {
-            "r": 0,
-            "g": 255,
-            "b": 0,
+            "b": 255,
             "a": 1.0
           }
         }
@@ -636,35 +592,24 @@
     },
     {
       "slot": "Main Hand",
-      "name": "Headhunting Spear",
+      "name": "Vanquisher's Sword",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135128.jpg",
-      "itemId": 1522,
-      "quality": "UNCOMMON",
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135345.jpg",
+      "itemId": 10823,
+      "quality": "RARE",
       "itemClass": {
         "id": 2,
         "name": "Weapon"
       },
       "itemSubclass": {
-        "id": 6,
-        "name": "Polearm"
+        "id": 7,
+        "name": "Sword"
       },
       "enchants": [],
       "stats": [
         {
-          "value": 11,
-          "displayString": "+11 Agility",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 6,
-          "displayString": "+6 Spirit",
+          "value": 22,
+          "displayString": "+22 Attack Power",
           "isEquipBonus": true,
           "color": {
             "r": 0,
@@ -676,12 +621,30 @@
       ]
     },
     {
-      "slot": "Ranged",
-      "name": "Fallenroot Longbow",
+      "slot": "Off Hand",
+      "name": "Glutton's Cleaver",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135491.jpg",
-      "itemId": 273843,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132417.jpg",
+      "itemId": 10772,
       "quality": "RARE",
+      "itemClass": {
+        "id": 2,
+        "name": "Weapon"
+      },
+      "itemSubclass": {
+        "id": 0,
+        "name": "Axe"
+      },
+      "enchants": [],
+      "stats": []
+    },
+    {
+      "slot": "Ranged",
+      "name": "Master Hunter's Bow",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135499.jpg",
+      "itemId": 17686,
+      "quality": "UNCOMMON",
       "itemClass": {
         "id": 2,
         "name": "Weapon"
@@ -693,19 +656,8 @@
       "enchants": [],
       "stats": [
         {
-          "value": 2,
-          "displayString": "+2 Agility",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 4,
-          "displayString": "+4 Stamina",
+          "value": 6,
+          "displayString": "+6 Agility",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -718,10 +670,10 @@
     },
     {
       "slot": "Ammo",
-      "name": "Razor Arrow",
+      "name": "Jagged Arrow",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132382.jpg",
-      "itemId": 3030,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135661.jpg",
+      "itemId": 11285,
       "quality": "COMMON",
       "itemClass": {
         "id": 6,
@@ -737,8 +689,8 @@
   ],
   "achievementPoints": 0,
   "stats": {
-    "health": 1998,
-    "power": 1395,
+    "health": 2760,
+    "power": 1725,
     "powerType": {
       "id": 0,
       "name": "Mana"
@@ -749,23 +701,23 @@
       "ratingNormalized": 0
     },
     "strength": {
-      "base": 42,
-      "effective": 50
+      "base": 45,
+      "effective": 48
     },
     "agility": {
-      "base": 75,
-      "effective": 154
+      "base": 82,
+      "effective": 165
     },
     "intellect": {
-      "base": 40,
-      "effective": 40
+      "base": 43,
+      "effective": 53
     },
     "stamina": {
-      "base": 62,
-      "effective": 109
+      "base": 68,
+      "effective": 151
     },
     "meleeCrit": {
-      "value": 4.3894,
+      "value": 5.3635,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -779,7 +731,7 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "bonusArmor": 20,
+    "bonusArmor": 0,
     "lifesteal": {
       "value": 0.0,
       "ratingBonus": 0.0,
@@ -794,35 +746,35 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "attackPower": 309,
-    "mainHandDamageMin": 133.62857,
-    "mainHandDamageMax": 165.62857,
-    "mainHandSpeed": 3.2,
-    "mainHandDps": 46.758926,
-    "offHandDamageMin": 22.57143,
-    "offHandDamageMax": 22.57143,
+    "attackPower": 348,
+    "mainHandDamageMin": 100.685715,
+    "mainHandDamageMax": 140.68571,
+    "mainHandSpeed": 2.2,
+    "mainHandDps": 54.857143,
+    "offHandDamageMin": 44.857147,
+    "offHandDamageMax": 62.357147,
     "offHandSpeed": 2.0,
-    "offHandDps": 11.285715,
+    "offHandDps": 26.803574,
     "spellPower": 0,
     "spellPenetration": 0,
     "spellCrit": {
-      "value": 4.6,
+      "value": 7.819,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "manaRegen": 76.0,
+    "manaRegen": 70.0,
     "manaRegenCombat": 0.0,
     "armor": {
-      "base": 20,
-      "effective": 951
+      "base": 0,
+      "effective": 1112
     },
     "dodge": {
-      "value": 8.1234,
+      "value": 7.4235,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "parry": {
-      "value": 3.5600002,
+      "value": 3.2,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -832,12 +784,12 @@
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 4.6693997,
+      "value": 7.5235,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "rangedHaste": {
-      "value": 10.000002,
+      "value": 13.0,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -847,37 +799,37 @@
       "ratingNormalized": 0
     },
     "spirit": {
-      "base": 51,
-      "effective": 73
+      "base": 55,
+      "effective": 62
     },
     "defense": {
-      "base": 159,
-      "effective": 159
+      "base": 170,
+      "effective": 170
     },
     "fireResistance": {
-      "base": 2,
-      "effective": 2
+      "base": 0,
+      "effective": 0
     },
     "shadowResistance": {
-      "base": 2,
-      "effective": 2
+      "base": 0,
+      "effective": 0
     },
     "natureResistance": {
-      "base": 2,
-      "effective": 2
+      "base": 0,
+      "effective": 0
     },
     "arcaneResistance": {
-      "base": 2,
-      "effective": 2
+      "base": 0,
+      "effective": 0
     },
     "frostResistance": {
-      "base": 2,
-      "effective": 2
+      "base": 0,
+      "effective": 0
     },
     "movementSpeed": 100.0,
-    "rangedAttackPower": 413,
-    "rangedDamageMin": 101.9,
-    "rangedDamageMax": 121.9,
+    "rangedAttackPower": 465,
+    "rangedDamageMin": 142.7143,
+    "rangedDamageMax": 171.7143,
     "expertise": 0.0,
     "offHandExpertise": 0.0,
     "armorPenetration": 0.0,
@@ -907,7 +859,7 @@
     {
       "specId": 50,
       "specName": "Beast Mastery",
-      "spentPoints": 30,
+      "spentPoints": 31,
       "talents": [
         {
           "rank": 5,
@@ -987,7 +939,7 @@
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132158.jpg",
           "spellId": 1293241,
           "spellName": "Summon Hawk",
-          "description": "Command a hawk to dive-bomb your targeted enemy, dealing 64 Physical damage and continuing its assault for 18 sec. Only 2 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot.",
+          "description": "Command a hawk to dive-bomb your targeted enemy, dealing 65 Physical damage and continuing its assault for 18 sec. Only 2 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot.",
           "castTime": "Instant"
         },
         {
@@ -1006,6 +958,31 @@
           "spellId": 19621,
           "spellName": "Frenzy",
           "description": "Gives your pet a 80% chance to gain a 30% attack speed increase for 8 sec after dealing a critical strike.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 1,
+          "talentId": 134423,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132127.jpg",
+          "spellId": 19574,
+          "spellName": "Bestial Wrath",
+          "description": "Send your pet into a rage causing 50% additional damage for 18 sec.  While enraged, the beast does not feel pity or remorse or fear and it cannot be stopped unless killed.",
+          "castTime": "Instant"
+        }
+      ]
+    },
+    {
+      "specId": 163,
+      "specName": "Marksmanship",
+      "spentPoints": 3,
+      "talents": [
+        {
+          "rank": 3,
+          "talentId": 134476,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132312.jpg",
+          "spellId": 19426,
+          "spellName": "Lethal Attacks",
+          "description": "Increases your critical strike chance with all attacks by 3%.",
           "castTime": "Passive"
         }
       ]
@@ -1228,8 +1205,8 @@
       "factionId": 577,
       "factionName": "Everlook",
       "standing": {
-        "raw": 2607,
-        "value": 2607,
+        "raw": 2657,
+        "value": 2657,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1239,8 +1216,8 @@
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 10307,
-        "value": 1307,
+        "raw": 10653,
+        "value": 1653,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -1250,8 +1227,8 @@
       "factionId": 87,
       "factionName": "Bloodsail Buccaneers",
       "standing": {
-        "raw": -9375,
-        "value": 32625,
+        "raw": -9875,
+        "value": 32125,
         "max": 36000,
         "tier": 0,
         "name": "Hated"
@@ -1261,8 +1238,8 @@
       "factionId": 470,
       "factionName": "Ratchet",
       "standing": {
-        "raw": 4491,
-        "value": 1491,
+        "raw": 4541,
+        "value": 1541,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1272,8 +1249,8 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 14887,
-        "value": 5887,
+        "raw": 15522,
+        "value": 6522,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -1283,8 +1260,8 @@
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 12006,
-        "value": 3006,
+        "raw": 12240,
+        "value": 3240,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -1294,11 +1271,11 @@
       "factionId": 21,
       "factionName": "Booty Bay",
       "standing": {
-        "raw": 2979,
-        "value": 2979,
-        "max": 3000,
-        "tier": 3,
-        "name": "Neutral"
+        "raw": 3079,
+        "value": 79,
+        "max": 6000,
+        "tier": 4,
+        "name": "Friendly"
       }
     },
     {
@@ -1327,8 +1304,8 @@
       "factionId": 369,
       "factionName": "Gadgetzan",
       "standing": {
-        "raw": 2607,
-        "value": 2607,
+        "raw": 2657,
+        "value": 2657,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1338,19 +1315,30 @@
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 7211,
-        "value": 4211,
+        "raw": 7632,
+        "value": 4632,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
       }
     },
     {
+      "factionId": 2782,
+      "factionName": "Bolder'ok Clan",
+      "standing": {
+        "raw": 2001,
+        "value": 2001,
+        "max": 3000,
+        "tier": 3,
+        "name": "Neutral"
+      }
+    },
+    {
       "factionId": 2787,
       "factionName": "Earthen Ring",
       "standing": {
-        "raw": 900,
-        "value": 900,
+        "raw": 1200,
+        "value": 1200,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1360,8 +1348,8 @@
       "factionId": 2827,
       "factionName": "Powderfuse",
       "standing": {
-        "raw": 2557,
-        "value": 2557,
+        "raw": 2607,
+        "value": 2607,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"

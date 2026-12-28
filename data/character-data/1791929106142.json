@@ -570,47 +570,6 @@
     },
     {
       "slot": "Trinket 1",
-      "name": "Hyjal Postal Clasp",
-      "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/959837.jpg",
-      "itemId": 260308,
-      "quality": "UNCOMMON",
-      "itemClass": {
-        "id": 4,
-        "name": "Armor"
-      },
-      "itemSubclass": {
-        "id": 0,
-        "name": "Miscellaneous"
-      },
-      "enchants": [],
-      "stats": [
-        {
-          "value": 10,
-          "displayString": "+10 Frost Resistance",
-          "isEquipBonus": false,
-          "color": {
-            "r": 0,
-            "g": 255,
-            "b": 0,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 10,
-          "displayString": "+10 Nature Resistance",
-          "isEquipBonus": false,
-          "color": {
-            "r": 0,
-            "g": 255,
-            "b": 0,
-            "a": 1.0
-          }
-        }
-      ]
-    },
-    {
-      "slot": "Trinket 2",
       "name": "Blessed Prayer Beads",
       "ilvl": null,
       "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133298.jpg",
@@ -652,6 +611,36 @@
           "value": 7,
           "displayString": "+7 Shadow Resistance",
           "isEquipBonus": false,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "slot": "Trinket 2",
+      "name": "Theka's Last Breath",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134457.jpg",
+      "itemId": 274641,
+      "quality": "RARE",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 0,
+        "name": "Miscellaneous"
+      },
+      "enchants": [],
+      "stats": [
+        {
+          "value": 6,
+          "displayString": "+6 Mana Regeneration per 5 sec",
+          "isEquipBonus": true,
           "color": {
             "r": 0,
             "g": 255,
@@ -942,8 +931,8 @@
       "ratingBonus": 1.0,
       "ratingNormalized": 14
     },
-    "manaRegen": 176.0,
-    "manaRegenCombat": 92.0,
+    "manaRegen": 182.0,
+    "manaRegenCombat": 98.0,
     "armor": {
       "base": 0,
       "effective": 568
@@ -995,18 +984,18 @@
       "effective": 10
     },
     "natureResistance": {
-      "base": 13,
-      "effective": 13
+      "base": 3,
+      "effective": 3
     },
     "arcaneResistance": {
       "base": 8,
       "effective": 8
     },
     "frostResistance": {
-      "base": 13,
-      "effective": 13
+      "base": 3,
+      "effective": 3
     },
-    "movementSpeed": 104.99999,
+    "movementSpeed": 100.0,
     "rangedAttackPower": 0,
     "rangedDamageMin": 73.700005,
     "rangedDamageMax": 138.6,
@@ -1395,7 +1384,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136249.jpg",
         "tiers": [
           {
-            "skillPoints": 282,
+            "skillPoints": 283,
             "maxSkillPoints": 300,
             "tierId": 2948,
             "tierName": "Tailoring",
@@ -2116,8 +2105,8 @@
       "factionId": 577,
       "factionName": "Everlook",
       "standing": {
-        "raw": 8582,
-        "value": 5582,
+        "raw": 8607,
+        "value": 5607,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -2138,8 +2127,8 @@
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 14153,
-        "value": 5153,
+        "raw": 14178,
+        "value": 5178,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -2171,8 +2160,8 @@
       "factionId": 470,
       "factionName": "Ratchet",
       "standing": {
-        "raw": 10081,
-        "value": 1081,
+        "raw": 10106,
+        "value": 1106,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -2182,8 +2171,8 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 16711,
-        "value": 7711,
+        "raw": 16736,
+        "value": 7736,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -2193,8 +2182,8 @@
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 13022,
-        "value": 4022,
+        "raw": 13047,
+        "value": 4047,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -2204,8 +2193,8 @@
       "factionId": 21,
       "factionName": "Booty Bay",
       "standing": {
-        "raw": 10352,
-        "value": 1352,
+        "raw": 10377,
+        "value": 1377,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -2215,8 +2204,8 @@
       "factionId": 529,
       "factionName": "Argent Dawn",
       "standing": {
-        "raw": 5106,
-        "value": 2106,
+        "raw": 6521,
+        "value": 3521,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -2226,8 +2215,8 @@
       "factionId": 369,
       "factionName": "Gadgetzan",
       "standing": {
-        "raw": 9837,
-        "value": 837,
+        "raw": 9862,
+        "value": 862,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -2248,8 +2237,8 @@
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 22692,
-        "value": 1692,
+        "raw": 22792,
+        "value": 1792,
         "max": 21000,
         "tier": 6,
         "name": "Revered"
@@ -2303,8 +2292,8 @@
       "factionId": 2827,
       "factionName": "Powderfuse",
       "standing": {
-        "raw": 9264,
-        "value": 264,
+        "raw": 9289,
+        "value": 289,
         "max": 12000,
         "tier": 5,
         "name": "Honored"

@@ -592,10 +592,10 @@
     },
     {
       "slot": "Trinket 1",
-      "name": "Carrot on a Stick",
+      "name": "Hyjal Postal Clasp",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134010.jpg",
-      "itemId": 11122,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/959837.jpg",
+      "itemId": 260308,
       "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
@@ -606,15 +606,38 @@
         "name": "Miscellaneous"
       },
       "enchants": [],
-      "stats": []
+      "stats": [
+        {
+          "value": 10,
+          "displayString": "+10 Frost Resistance",
+          "isEquipBonus": false,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 10,
+          "displayString": "+10 Nature Resistance",
+          "isEquipBonus": false,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        }
+      ]
     },
     {
       "slot": "Trinket 2",
-      "name": "Diamond Flask",
+      "name": "Carrot on a Stick",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132788.jpg",
-      "itemId": 20130,
-      "quality": "RARE",
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134010.jpg",
+      "itemId": 11122,
+      "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
         "name": "Armor"
@@ -680,98 +703,24 @@
     },
     {
       "slot": "Main Hand",
-      "name": "Fiendish Machete",
+      "name": "Nat Pagle's Extreme Angler FC-5000",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135316.jpg",
-      "itemId": 18310,
-      "quality": "RARE",
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132931.jpg",
+      "itemId": 19022,
+      "quality": "UNCOMMON",
       "itemClass": {
         "id": 2,
         "name": "Weapon"
       },
       "itemSubclass": {
-        "id": 7,
-        "name": "Sword"
+        "id": 20,
+        "name": "Fishing Pole"
       },
       "enchants": [],
       "stats": [
         {
-          "value": 5,
-          "displayString": "+5 Agility",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 18,
-          "displayString": "+18 Attack Power",
-          "isEquipBonus": true,
-          "color": {
-            "r": 0,
-            "g": 255,
-            "b": 0,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 18,
-          "displayString": "+18 Attack Power Vs Elementals",
-          "isEquipBonus": true,
-          "color": {
-            "r": 0,
-            "g": 255,
-            "b": 0,
-            "a": 1.0
-          }
-        }
-      ]
-    },
-    {
-      "slot": "Off Hand",
-      "name": "Greatflank Flayer",
-      "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135346.jpg",
-      "itemId": 281587,
-      "quality": "RARE",
-      "itemClass": {
-        "id": 2,
-        "name": "Weapon"
-      },
-      "itemSubclass": {
-        "id": 7,
-        "name": "Sword"
-      },
-      "enchants": [],
-      "stats": [
-        {
-          "value": 5,
-          "displayString": "+5 Strength",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 11,
-          "displayString": "+11 Stamina",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 3,
-          "displayString": "+3 Defense",
+          "value": 25,
+          "displayString": "+25 Fishing Skill",
           "isEquipBonus": true,
           "color": {
             "r": 0,
@@ -850,7 +799,7 @@
   },
   "achievementPoints": 0,
   "stats": {
-    "health": 5067,
+    "health": 4997,
     "power": 100,
     "powerType": {
       "id": 1,
@@ -862,23 +811,23 @@
       "ratingNormalized": 0
     },
     "strength": {
-      "base": 120,
-      "effective": 228
+      "base": 123,
+      "effective": 226
     },
     "agility": {
-      "base": 72,
-      "effective": 123
+      "base": 74,
+      "effective": 120
     },
     "intellect": {
       "base": 25,
       "effective": 25
     },
     "stamina": {
-      "base": 108,
-      "effective": 237
+      "base": 110,
+      "effective": 228
     },
     "meleeCrit": {
-      "value": 13.748301,
+      "value": 5.14,
       "ratingBonus": 2.5,
       "ratingNormalized": 35
     },
@@ -907,15 +856,15 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "attackPower": 686,
-    "mainHandDamageMin": 182.6,
-    "mainHandDamageMax": 238.6,
-    "mainHandSpeed": 2.4,
-    "mainHandDps": 87.75,
-    "offHandDamageMin": 109.81251,
-    "offHandDamageMax": 144.1875,
-    "offHandSpeed": 2.3,
-    "offHandDps": 55.217392,
+    "attackPower": 667,
+    "mainHandDamageMin": 235.92859,
+    "mainHandDamageMax": 282.9286,
+    "mainHandSpeed": 3.0,
+    "mainHandDps": 86.4762,
+    "offHandDamageMin": 48.14286,
+    "offHandDamageMax": 48.14286,
+    "offHandSpeed": 2.0,
+    "offHandDps": 24.07143,
     "spellPower": 0,
     "spellPenetration": 0,
     "spellCrit": {
@@ -927,25 +876,25 @@
     "manaRegenCombat": 0.0,
     "armor": {
       "base": 100,
-      "effective": 3093
+      "effective": 3087
     },
     "dodge": {
-      "value": 6.2483,
+      "value": 5.7599998,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "parry": {
-      "value": 9.84,
+      "value": 9.639999,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "block": {
-      "value": 4.84,
+      "value": 4.64,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 7.3083,
+      "value": 6.8599997,
       "ratingBonus": 2.5,
       "ratingNormalized": 35
     },
@@ -964,7 +913,7 @@
       "effective": 55
     },
     "defense": {
-      "base": 283,
+      "base": 286,
       "effective": 286
     },
     "fireResistance": {
@@ -976,21 +925,21 @@
       "effective": 0
     },
     "natureResistance": {
-      "base": 0,
-      "effective": 0
+      "base": 10,
+      "effective": 10
     },
     "arcaneResistance": {
       "base": 0,
       "effective": 0
     },
     "frostResistance": {
-      "base": 0,
-      "effective": 0
+      "base": 10,
+      "effective": 10
     },
-    "movementSpeed": 100.0,
-    "rangedAttackPower": 360,
-    "rangedDamageMin": 91.42857,
-    "rangedDamageMax": 127.42857,
+    "movementSpeed": 104.99999,
+    "rangedAttackPower": 337,
+    "rangedDamageMin": 88.14286,
+    "rangedDamageMax": 124.14286,
     "expertise": 0.0,
     "offHandExpertise": 0.0,
     "armorPenetration": 0.0,
@@ -1001,7 +950,7 @@
       "ratingNormalized": 35
     },
     "offHandHit": {
-      "value": 13.5,
+      "value": -6.5,
       "ratingBonus": 3.5,
       "ratingNormalized": 35
     },
@@ -1239,7 +1188,7 @@
     {
       "specId": 256,
       "specName": "Fury",
-      "spentPoints": 36,
+      "spentPoints": 37,
       "talents": [
         {
           "rank": 5,
@@ -1278,12 +1227,12 @@
           "castTime": "Passive"
         },
         {
-          "rank": 3,
+          "rank": 4,
           "talentId": 135462,
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136224.jpg",
           "spellId": 12317,
           "spellName": "Enrage",
-          "description": "Gives you a 30% chance to deal 6% increased Physical damage after being the victim of any damaging attack, and a 100% chance to deal 15% increased Physical damage after being the victim of a Critical Strike. Lasts 12 sec.",
+          "description": "Gives you a 30% chance to deal 8% increased Physical damage after being the victim of any damaging attack, and a 100% chance to deal 20% increased Physical damage after being the victim of a Critical Strike. Lasts 12 sec.",
           "castTime": "Passive"
         },
         {
@@ -1385,7 +1334,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136248.jpg",
         "tiers": [
           {
-            "skillPoints": 290,
+            "skillPoints": 297,
             "maxSkillPoints": 300,
             "tierId": 2946,
             "tierName": "Mining",
@@ -1869,7 +1818,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133971.jpg",
         "tiers": [
           {
-            "skillPoints": 208,
+            "skillPoints": 210,
             "maxSkillPoints": 225,
             "tierId": 2939,
             "tierName": "Cooking",
@@ -1996,7 +1945,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136245.jpg",
         "tiers": [
           {
-            "skillPoints": 141,
+            "skillPoints": 183,
             "maxSkillPoints": 225,
             "tierId": 2943,
             "tierName": "Fishing",
@@ -2019,7 +1968,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135966.jpg",
         "tiers": [
           {
-            "skillPoints": 290,
+            "skillPoints": 300,
             "maxSkillPoints": 300,
             "tierId": 2942,
             "tierName": "First Aid",
@@ -2055,6 +2004,10 @@
               {
                 "id": 10488,
                 "name": "Runecloth Bandage"
+              },
+              {
+                "id": 10489,
+                "name": "Heavy Runecloth Bandage"
               },
               {
                 "id": 5767,
@@ -2107,8 +2060,8 @@
       "factionId": 577,
       "factionName": "Everlook",
       "standing": {
-        "raw": 6064,
-        "value": 3064,
+        "raw": 6214,
+        "value": 3214,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -2129,8 +2082,8 @@
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 19662,
-        "value": 10662,
+        "raw": 19711,
+        "value": 10711,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -2162,8 +2115,8 @@
       "factionId": 470,
       "factionName": "Ratchet",
       "standing": {
-        "raw": 8020,
-        "value": 5020,
+        "raw": 8120,
+        "value": 5120,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -2173,8 +2126,8 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 15380,
-        "value": 6380,
+        "raw": 15428,
+        "value": 6428,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -2184,8 +2137,8 @@
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 10743,
-        "value": 1743,
+        "raw": 10792,
+        "value": 1792,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -2195,8 +2148,8 @@
       "factionId": 21,
       "factionName": "Booty Bay",
       "standing": {
-        "raw": 7014,
-        "value": 4014,
+        "raw": 7114,
+        "value": 4114,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -2250,8 +2203,8 @@
       "factionId": 529,
       "factionName": "Argent Dawn",
       "standing": {
-        "raw": 675,
-        "value": 675,
+        "raw": 785,
+        "value": 785,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -2261,8 +2214,8 @@
       "factionId": 369,
       "factionName": "Gadgetzan",
       "standing": {
-        "raw": 6701,
-        "value": 3701,
+        "raw": 6801,
+        "value": 3801,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -2283,8 +2236,8 @@
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 10071,
-        "value": 1071,
+        "raw": 10266,
+        "value": 1266,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -2338,8 +2291,8 @@
       "factionId": 2827,
       "factionName": "Powderfuse",
       "standing": {
-        "raw": 7009,
-        "value": 4009,
+        "raw": 7109,
+        "value": 4109,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"

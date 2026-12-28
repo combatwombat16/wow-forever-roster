@@ -468,20 +468,56 @@
             "tierName": "Enchanting",
             "knownRecipes": [
               {
+                "id": 4402,
+                "name": "Enchant Boots - Minor Stamina"
+              },
+              {
                 "id": 7425,
                 "name": "Enchant Bracer - Lesser Stamina"
+              },
+              {
+                "id": 7496,
+                "name": "Enchant Chest - Intellect"
+              },
+              {
+                "id": 7500,
+                "name": "Enchant Bracer - Lesser Intellect"
+              },
+              {
+                "id": 7501,
+                "name": "Enchant Chest - Minor Stats"
+              },
+              {
+                "id": 7502,
+                "name": "Runed Golden Rod"
+              },
+              {
+                "id": 4352,
+                "name": "Enchant Chest - Lesser Stamina"
               },
               {
                 "id": 4362,
                 "name": "Enchant Cloak - Minor Protection"
               },
               {
+                "id": 4364,
+                "name": "Enchant Bracer - Minor Agility"
+              },
+              {
                 "id": 4370,
                 "name": "Runed Silver Rod"
               },
               {
+                "id": 4399,
+                "name": "Enchant Chest - Stamina"
+              },
+              {
                 "id": 7316,
                 "name": "Disenchant"
+              },
+              {
+                "id": 7356,
+                "name": "Enchant Shield - Minor Stamina"
               },
               {
                 "id": 4289,

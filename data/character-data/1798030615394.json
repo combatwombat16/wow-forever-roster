@@ -8,6 +8,36 @@
   },
   "gear": [
     {
+      "slot": "Shoulders",
+      "name": "Ivycloth Mantle of Shadow Wrath",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135044.jpg",
+      "itemId": 9796,
+      "quality": "UNCOMMON",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 1,
+        "name": "Cloth"
+      },
+      "enchants": [],
+      "stats": [
+        {
+          "value": 10,
+          "displayString": "+10 Shadow Damage",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
       "slot": "Shirt",
       "name": "Deckhand's Shirt",
       "ilvl": null,
@@ -27,10 +57,10 @@
     },
     {
       "slot": "Chest",
-      "name": "Willow Robe of Magic",
+      "name": "Greenweave Robe of the Elder",
       "ilvl": null,
       "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132656.jpg",
-      "itemId": 6538,
+      "itemId": 9773,
       "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
@@ -46,7 +76,29 @@
       "stats": [
         {
           "value": 7,
-          "displayString": "+7 Spell Power",
+          "displayString": "+7 Intellect",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 4,
+          "displayString": "+4 Spell Power",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 4,
+          "displayString": "+4 Spirit",
           "isEquipBonus": true,
           "color": {
             "r": 0,
@@ -89,10 +141,10 @@
     },
     {
       "slot": "Legs",
-      "name": "Colorful Kilt",
+      "name": "Greenweave Leggings of the Elder",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134582.jpg",
-      "itemId": 10048,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134590.jpg",
+      "itemId": 9772,
       "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
@@ -107,8 +159,19 @@
       ],
       "stats": [
         {
-          "value": 5,
-          "displayString": "+5 Spell Power",
+          "value": 7,
+          "displayString": "+7 Intellect",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 4,
+          "displayString": "+4 Spell Power",
           "isEquipBonus": true,
           "color": {
             "r": 0,
@@ -118,8 +181,8 @@
           }
         },
         {
-          "value": 5,
-          "displayString": "+5 Spirit",
+          "value": 4,
+          "displayString": "+4 Spirit",
           "isEquipBonus": true,
           "color": {
             "r": 0,
@@ -362,24 +425,26 @@
     },
     {
       "slot": "Main Hand",
-      "name": "Hook Dagger of Magic",
+      "name": "Staff of the Shade",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135637.jpg",
-      "itemId": 3184,
-      "quality": "UNCOMMON",
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135162.jpg",
+      "itemId": 2549,
+      "quality": "RARE",
       "itemClass": {
         "id": 2,
         "name": "Weapon"
       },
       "itemSubclass": {
-        "id": 15,
-        "name": "Dagger"
+        "id": 10,
+        "name": "Staff"
       },
-      "enchants": [],
+      "enchants": [
+        "Enchanted: Intellect +5"
+      ],
       "stats": [
         {
-          "value": 3,
-          "displayString": "+3 Intellect",
+          "value": 15,
+          "displayString": "+15 Stamina",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -389,38 +454,8 @@
           }
         },
         {
-          "value": 14,
-          "displayString": "+14 Spell Power",
-          "isEquipBonus": true,
-          "color": {
-            "r": 0,
-            "g": 255,
-            "b": 0,
-            "a": 1.0
-          }
-        }
-      ]
-    },
-    {
-      "slot": "Off Hand",
-      "name": "Simple Branch of Shadow Wrath",
-      "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135139.jpg",
-      "itemId": 15933,
-      "quality": "UNCOMMON",
-      "itemClass": {
-        "id": 4,
-        "name": "Armor"
-      },
-      "itemSubclass": {
-        "id": 0,
-        "name": "Miscellaneous"
-      },
-      "enchants": [],
-      "stats": [
-        {
-          "value": 3,
-          "displayString": "+3 Shadow Damage",
+          "value": 37,
+          "displayString": "+37 Shadow Damage",
           "isEquipBonus": true,
           "color": {
             "r": 0,
@@ -464,8 +499,8 @@
   ],
   "achievementPoints": 0,
   "stats": {
-    "health": 553,
-    "power": 1079,
+    "health": 826,
+    "power": 1267,
     "powerType": {
       "id": 0,
       "name": "Mana"
@@ -476,23 +511,23 @@
       "ratingNormalized": 0
     },
     "strength": {
-      "base": 26,
-      "effective": 26
+      "base": 27,
+      "effective": 27
     },
     "agility": {
-      "base": 26,
-      "effective": 26
+      "base": 27,
+      "effective": 27
     },
     "intellect": {
-      "base": 44,
-      "effective": 53
+      "base": 47,
+      "effective": 72
     },
     "stamina": {
-      "base": 34,
-      "effective": 40
+      "base": 35,
+      "effective": 56
     },
     "meleeCrit": {
-      "value": 1.44,
+      "value": 0.49360004,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -521,30 +556,30 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "attackPower": 16,
-    "mainHandDamageMin": 8.714286,
-    "mainHandDamageMax": 14.714286,
-    "mainHandSpeed": 1.5,
-    "mainHandDps": 7.809524,
-    "offHandDamageMin": 0.0,
-    "offHandDamageMax": 0.0,
+    "attackPower": 17,
+    "mainHandDamageMin": 37.157143,
+    "mainHandDamageMax": 55.157143,
+    "mainHandSpeed": 2.6,
+    "mainHandDps": 17.752748,
+    "offHandDamageMin": 1.7142859,
+    "offHandDamageMax": 1.7142859,
     "offHandSpeed": 2.0,
-    "offHandDps": 0.0,
-    "spellPower": 47,
+    "offHandDps": 0.8571429,
+    "spellPower": 29,
     "spellPenetration": 0,
     "spellCrit": {
-      "value": 4.3129,
+      "value": 4.9112,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "manaRegen": 73.0,
+    "manaRegen": 77.0,
     "manaRegenCombat": 0.0,
     "armor": {
       "base": 48,
-      "effective": 256
+      "effective": 303
     },
     "dodge": {
-      "value": 4.24,
+      "value": 4.4536,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -559,7 +594,7 @@
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 4.2,
+      "value": 4.0936003,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -574,12 +609,12 @@
       "ratingNormalized": 0
     },
     "spirit": {
-      "base": 52,
-      "effective": 68
+      "base": 55,
+      "effective": 74
     },
     "defense": {
-      "base": 101,
-      "effective": 101
+      "base": 116,
+      "effective": 116
     },
     "fireResistance": {
       "base": 0,
@@ -608,95 +643,95 @@
     "expertise": 0.0,
     "offHandExpertise": 0.0,
     "armorPenetration": 0.0,
-    "spellHealing": 47,
+    "spellHealing": 29,
     "meleeHit": {
-      "value": 0.0,
+      "value": 2.0,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "offHandHit": {
-      "value": 0.0,
+      "value": 2.0,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "rangedHit": {
-      "value": 0.0,
+      "value": 2.0,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "spellHit": {
-      "value": 0.0,
+      "value": 2.0,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     }
   },
   "talents": [
     {
-      "specId": 354,
-      "specName": "Demonology",
-      "spentPoints": 18,
+      "specId": 355,
+      "specName": "Affliction",
+      "spentPoints": 19,
       "talents": [
         {
+          "rank": 2,
+          "talentId": 135452,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136126.jpg",
+          "spellId": 18182,
+          "spellName": "Improved Life Tap",
+          "description": "Increases the amount of Mana awarded by your Life Tap spell by 20%.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 2,
+          "talentId": 135456,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136230.jpg",
+          "spellId": 18174,
+          "spellName": "Suppression",
+          "description": "Improves your chance to hit by 2% and reduces all threat you generate by 8%.",
+          "castTime": "Passive"
+        },
+        {
           "rank": 5,
-          "talentId": 135437,
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136206.jpg",
-          "spellId": 18769,
-          "spellName": "Unholy Power",
-          "description": "Increases all damage done by your Imp, Voidwalker, Succubus, Incubus, and Felhunter pets by 10%.",
+          "talentId": 135455,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136118.jpg",
+          "spellId": 17810,
+          "spellName": "Improved Corruption",
+          "description": "Reduces the casting time of your Corruption spell by 2 sec and increases the damage it deals by 10%.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 2,
+          "talentId": 135454,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136127.jpg",
+          "spellId": 18218,
+          "spellName": "Grim Reach",
+          "description": "Increases the range of your Affliction spells by 20%.",
           "castTime": "Passive"
         },
         {
           "rank": 3,
-          "talentId": 135434,
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136150.jpg",
-          "spellId": 18731,
-          "spellName": "Fel Vitality",
-          "description": "Increases the maximum health and Mana of your Imp, Voidwalker, Succubus, Incubus, and Felhunter by 15%, and increases your maximum Mana by 15%.",
+          "talentId": 135451,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136163.jpg",
+          "spellId": 403511,
+          "spellName": "Improved Drains",
+          "description": "Increases Health drained, damage done, or Mana drained by your Drain Life, Drain Soul, and Drain Mana spells by 20%.",
           "castTime": "Passive"
         },
         {
           "rank": 2,
-          "talentId": 135430,
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/237564.jpg",
-          "spellId": 1225214,
-          "spellName": "Demonic Energies",
-          "description": "You heal your pet for 15% of all spell damage you deal. When you gain Mana from Life Tap, your summoned demon gains 100% of the Mana you gain.",
+          "talentId": 135450,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136139.jpg",
+          "spellId": 18827,
+          "spellName": "Improved Bane of Agony",
+          "description": "Increases the damage done by your Bane of Agony by 10%.",
           "castTime": "Passive"
         },
         {
           "rank": 3,
-          "talentId": 135432,
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/4352493.jpg",
-          "spellId": 18754,
-          "spellName": "Improved Sayaad",
-          "description": "Increases the effect of your Succubus' and Incubus' Lash of Pain and Soothing Kiss spells by 30%, and increases the duration of your Succubus' and Incubus' Seduction and Lesser Invisibility spells by 30%.",
-          "castTime": "Passive"
-        },
-        {
-          "rank": 2,
-          "talentId": 135429,
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136164.jpg",
-          "spellId": 18709,
-          "spellName": "Master Summoner",
-          "description": "Reduces the casting time of your Imp, Voidwalker, Succubus, Incubus, and Felhunter Summoning spells by 4 sec and the Mana cost by 40%.",
-          "castTime": "Passive"
-        },
-        {
-          "rank": 1,
-          "talentId": 135426,
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136082.jpg",
-          "spellId": 18708,
-          "spellName": "Fel Domination",
-          "description": "Your next Imp, Voidwalker, Succubus, Incubus, or Felhunter Summon spell has its casting time reduced by 5.5 sec and its Mana cost reduced by 50%.",
-          "castTime": "Instant"
-        },
-        {
-          "rank": 2,
-          "talentId": 135427,
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/4226151.jpg",
-          "spellId": 1293695,
-          "spellName": "Demonic Brand",
-          "description": "Your Searing Pain generates 33% less threat and brands the target for 10 sec. Your pet's next 4 attacks against the target deal 14 to 17 Fire or Shadow damage based on the pet. If Shadow damage is dealt, it has high threat.",
+          "talentId": 135449,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136157.jpg",
+          "spellId": 17783,
+          "spellName": "Fel Concentration",
+          "description": "Gives your Drain Life, Drain Mana, Drain Soul, and Wrack spells a 70% chance to not lose casting time when you take damage.",
           "castTime": "Passive"
         }
       ]
@@ -932,8 +967,8 @@
       "factionId": 577,
       "factionName": "Everlook",
       "standing": {
-        "raw": 1494,
-        "value": 1494,
+        "raw": 1857,
+        "value": 1857,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -943,8 +978,8 @@
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 1935,
-        "value": 1935,
+        "raw": 2976,
+        "value": 2976,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -954,19 +989,19 @@
       "factionId": 470,
       "factionName": "Ratchet",
       "standing": {
-        "raw": 2489,
-        "value": 2489,
-        "max": 3000,
-        "tier": 3,
-        "name": "Neutral"
+        "raw": 3214,
+        "value": 214,
+        "max": 6000,
+        "tier": 4,
+        "name": "Friendly"
       }
     },
     {
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 4616,
-        "value": 1616,
+        "raw": 5368,
+        "value": 2368,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -976,8 +1011,8 @@
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 3296,
-        "value": 296,
+        "raw": 3767,
+        "value": 767,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -987,8 +1022,8 @@
       "factionId": 21,
       "factionName": "Booty Bay",
       "standing": {
-        "raw": 1494,
-        "value": 1494,
+        "raw": 1857,
+        "value": 1857,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1009,8 +1044,8 @@
       "factionId": 369,
       "factionName": "Gadgetzan",
       "standing": {
-        "raw": 1494,
-        "value": 1494,
+        "raw": 1857,
+        "value": 1857,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1020,8 +1055,8 @@
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 10411,
-        "value": 1411,
+        "raw": 10920,
+        "value": 1920,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -1031,8 +1066,8 @@
       "factionId": 2827,
       "factionName": "Powderfuse",
       "standing": {
-        "raw": 1494,
-        "value": 1494,
+        "raw": 1857,
+        "value": 1857,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
