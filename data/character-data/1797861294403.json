@@ -800,8 +800,8 @@
   },
   "achievementPoints": 0,
   "stats": {
-    "health": 2175,
-    "power": 4338,
+    "health": 2213,
+    "power": 4389,
     "powerType": {
       "id": 0,
       "name": "Mana"
@@ -820,8 +820,8 @@
       "effective": 28
     },
     "intellect": {
-      "base": 89,
-      "effective": 244
+      "base": 91,
+      "effective": 246
     },
     "stamina": {
       "base": 38,
@@ -869,18 +869,18 @@
     "spellPower": 123,
     "spellPenetration": 0,
     "spellCrit": {
-      "value": 6.934,
+      "value": 6.8826,
       "ratingBonus": 1.0,
       "ratingNormalized": 14
     },
-    "manaRegen": 101.0,
+    "manaRegen": 103.0,
     "manaRegenCombat": 0.0,
     "armor": {
       "base": 96,
       "effective": 558
     },
     "dodge": {
-      "value": 4.6000004,
+      "value": 4.6400003,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -910,12 +910,12 @@
       "ratingNormalized": 0
     },
     "spirit": {
-      "base": 93,
-      "effective": 113
+      "base": 95,
+      "effective": 115
     },
     "defense": {
-      "base": 218,
-      "effective": 218
+      "base": 224,
+      "effective": 224
     },
     "fireResistance": {
       "base": 0,
@@ -970,7 +970,7 @@
     {
       "specId": 6,
       "specName": "Frost",
-      "spentPoints": 36,
+      "spentPoints": 37,
       "talents": [
         {
           "rank": 5,
@@ -1081,12 +1081,12 @@
           "castTime": "Passive"
         },
         {
-          "rank": 4,
+          "rank": 5,
           "talentId": 135293,
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135836.jpg",
           "spellId": 11180,
           "spellName": "Winter's Chill",
-          "description": "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a 80% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times. Frostbolt's chance is reduced for ranks with shorter base cast times.",
+          "description": "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a 100% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times. Frostbolt's chance is reduced for ranks with shorter base cast times.",
           "castTime": "Passive"
         },
         {
@@ -1095,7 +1095,7 @@
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135988.jpg",
           "spellId": 11426,
           "spellName": "Ice Barrier",
-          "description": "Shield yourself, absorbing 546 damage and increasing your Frost damage by 15% for 1 min. While shielded, your Frost damage is increased by an additional 5% and you do not lose casting time when you take damage.",
+          "description": "Shield yourself, absorbing 550 damage and increasing your Frost damage by 15% for 1 min. While shielded, your Frost damage is increased by an additional 5% and you do not lose casting time when you take damage.",
           "castTime": "Instant"
         }
       ]
@@ -1659,8 +1659,8 @@
       "factionId": 577,
       "factionName": "Everlook",
       "standing": {
-        "raw": 4080,
-        "value": 1080,
+        "raw": 4845,
+        "value": 1845,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1670,8 +1670,8 @@
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 7136,
-        "value": 4136,
+        "raw": 7497,
+        "value": 4497,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1692,8 +1692,8 @@
       "factionId": 87,
       "factionName": "Bloodsail Buccaneers",
       "standing": {
-        "raw": -17925,
-        "value": 24075,
+        "raw": -18025,
+        "value": 23975,
         "max": 36000,
         "tier": 0,
         "name": "Hated"
@@ -1703,8 +1703,8 @@
       "factionId": 470,
       "factionName": "Ratchet",
       "standing": {
-        "raw": 5015,
-        "value": 2015,
+        "raw": 5780,
+        "value": 2780,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1714,8 +1714,8 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 9646,
-        "value": 646,
+        "raw": 10007,
+        "value": 1007,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -1725,8 +1725,8 @@
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 7918,
-        "value": 4918,
+        "raw": 8055,
+        "value": 5055,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1736,8 +1736,8 @@
       "factionId": 21,
       "factionName": "Booty Bay",
       "standing": {
-        "raw": 5402,
-        "value": 2402,
+        "raw": 6177,
+        "value": 3177,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1758,8 +1758,8 @@
       "factionId": 369,
       "factionName": "Gadgetzan",
       "standing": {
-        "raw": 5015,
-        "value": 2015,
+        "raw": 6137,
+        "value": 3137,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1780,8 +1780,8 @@
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 18171,
-        "value": 9171,
+        "raw": 18416,
+        "value": 9416,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -1813,8 +1813,8 @@
       "factionId": 2827,
       "factionName": "Powderfuse",
       "standing": {
-        "raw": 4467,
-        "value": 1467,
+        "raw": 5630,
+        "value": 2630,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"

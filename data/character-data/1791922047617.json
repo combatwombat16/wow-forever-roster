@@ -717,7 +717,7 @@
       "effective": 151
     },
     "meleeCrit": {
-      "value": 5.3635,
+      "value": 6.0435,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -769,12 +769,12 @@
       "effective": 1112
     },
     "dodge": {
-      "value": 7.4235,
+      "value": 7.5435,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "parry": {
-      "value": 3.2,
+      "value": 3.32,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -784,7 +784,7 @@
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 7.5235,
+      "value": 7.5635,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -803,8 +803,8 @@
       "effective": 62
     },
     "defense": {
-      "base": 170,
-      "effective": 170
+      "base": 173,
+      "effective": 173
     },
     "fireResistance": {
       "base": 0,
@@ -1205,8 +1205,8 @@
       "factionId": 577,
       "factionName": "Everlook",
       "standing": {
-        "raw": 2657,
-        "value": 2657,
+        "raw": 2669,
+        "value": 2669,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1238,8 +1238,8 @@
       "factionId": 470,
       "factionName": "Ratchet",
       "standing": {
-        "raw": 4541,
-        "value": 1541,
+        "raw": 4554,
+        "value": 1554,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1271,8 +1271,8 @@
       "factionId": 21,
       "factionName": "Booty Bay",
       "standing": {
-        "raw": 3079,
-        "value": 79,
+        "raw": 3092,
+        "value": 92,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1304,8 +1304,8 @@
       "factionId": 369,
       "factionName": "Gadgetzan",
       "standing": {
-        "raw": 2657,
-        "value": 2657,
+        "raw": 2669,
+        "value": 2669,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1326,8 +1326,8 @@
       "factionId": 2782,
       "factionName": "Bolder'ok Clan",
       "standing": {
-        "raw": 2001,
-        "value": 2001,
+        "raw": 2211,
+        "value": 2211,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1348,8 +1348,8 @@
       "factionId": 2827,
       "factionName": "Powderfuse",
       "standing": {
-        "raw": 2607,
-        "value": 2607,
+        "raw": 2632,
+        "value": 2632,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"

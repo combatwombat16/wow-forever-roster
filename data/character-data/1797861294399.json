@@ -202,10 +202,10 @@
     },
     {
       "slot": "Legs",
-      "name": "Rough Bronze Leggings",
+      "name": "Green Iron Leggings",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134583.jpg",
-      "itemId": 2865,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134585.jpg",
+      "itemId": 3842,
       "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
@@ -218,8 +218,8 @@
       "enchants": [],
       "stats": [
         {
-          "value": 5,
-          "displayString": "+5 Stamina",
+          "value": 8,
+          "displayString": "+8 Strength",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -229,13 +229,13 @@
           }
         },
         {
-          "value": 4,
-          "displayString": "+4 Spirit",
-          "isEquipBonus": true,
+          "value": 8,
+          "displayString": "+8 Stamina",
+          "isEquipBonus": false,
           "color": {
-            "r": 0,
+            "r": 255,
             "g": 255,
-            "b": 0,
+            "b": 255,
             "a": 1.0
           }
         }
@@ -574,7 +574,7 @@
   },
   "achievementPoints": 0,
   "stats": {
-    "health": 1419,
+    "health": 1501,
     "power": 100,
     "powerType": {
       "id": 1,
@@ -586,23 +586,23 @@
       "ratingNormalized": 0
     },
     "strength": {
-      "base": 53,
-      "effective": 103
+      "base": 54,
+      "effective": 112
     },
     "agility": {
-      "base": 37,
-      "effective": 42
+      "base": 38,
+      "effective": 43
     },
     "intellect": {
       "base": 21,
       "effective": 26
     },
     "stamina": {
-      "base": 51,
-      "effective": 95
+      "base": 52,
+      "effective": 99
     },
     "meleeCrit": {
-      "value": 4.6262,
+      "value": 4.6741,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -631,15 +631,15 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "attackPower": 267,
-    "mainHandDamageMin": 106.214294,
-    "mainHandDamageMax": 131.2143,
+    "attackPower": 288,
+    "mainHandDamageMin": 110.714294,
+    "mainHandDamageMax": 135.7143,
     "mainHandSpeed": 3.0,
-    "mainHandDps": 39.57143,
-    "offHandDamageMin": 19.57143,
-    "offHandDamageMax": 19.57143,
+    "mainHandDps": 41.07143,
+    "offHandDamageMin": 21.07143,
+    "offHandDamageMax": 21.07143,
     "offHandSpeed": 2.0,
-    "offHandDps": 9.785715,
+    "offHandDps": 10.535715,
     "spellPower": 0,
     "spellPenetration": 0,
     "spellCrit": {
@@ -651,25 +651,25 @@
     "manaRegenCombat": 0.0,
     "armor": {
       "base": 0,
-      "effective": 1026
+      "effective": 1055
     },
     "dodge": {
-      "value": 4.6262,
+      "value": 4.7141,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "parry": {
-      "value": 5.9600005,
+      "value": 6.04,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "block": {
-      "value": 4.96,
+      "value": 5.04,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 1.7061999,
+      "value": 1.9541003,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -685,11 +685,11 @@
     },
     "spirit": {
       "base": 33,
-      "effective": 40
+      "effective": 36
     },
     "defense": {
-      "base": 122,
-      "effective": 124
+      "base": 129,
+      "effective": 131
     },
     "fireResistance": {
       "base": 0,
@@ -711,10 +711,10 @@
       "base": 0,
       "effective": 0
     },
-    "movementSpeed": 100.0,
-    "rangedAttackPower": 95,
-    "rangedDamageMin": 23.535715,
-    "rangedDamageMax": 32.535713,
+    "movementSpeed": 102.0,
+    "rangedAttackPower": 98,
+    "rangedDamageMin": 23.900002,
+    "rangedDamageMax": 32.9,
     "expertise": 0.0,
     "offHandExpertise": 0.0,
     "armorPenetration": 0.0,
@@ -744,7 +744,7 @@
     {
       "specId": 26,
       "specName": "Arms",
-      "spentPoints": 16,
+      "spentPoints": 17,
       "talents": [
         {
           "rank": 3,
@@ -783,12 +783,12 @@
           "castTime": "Passive"
         },
         {
-          "rank": 2,
+          "rank": 3,
           "talentId": 135485,
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136031.jpg",
           "spellId": 12295,
           "spellName": "Improved Tactical Mastery",
-          "description": "Tactical Mastery lets you retain up to an additional 10 Rage when you change stances.",
+          "description": "Tactical Mastery lets you retain up to an additional 15 Rage when you change stances.",
           "castTime": "Passive"
         },
         {
@@ -820,7 +820,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136248.jpg",
         "tiers": [
           {
-            "skillPoints": 148,
+            "skillPoints": 161,
             "maxSkillPoints": 225,
             "tierId": 2946,
             "tierName": "Mining",
@@ -867,7 +867,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136241.jpg",
         "tiers": [
           {
-            "skillPoints": 138,
+            "skillPoints": 153,
             "maxSkillPoints": 225,
             "tierId": 2938,
             "tierName": "Blacksmithing",
@@ -875,6 +875,14 @@
               {
                 "id": 1984,
                 "name": "Big Bronze Knife"
+              },
+              {
+                "id": 1993,
+                "name": "Green Iron Bracers"
+              },
+              {
+                "id": 1994,
+                "name": "Green Iron Helm"
               },
               {
                 "id": 1998,
@@ -1093,6 +1101,26 @@
                 "name": "Glowing Copper Boots"
               },
               {
+                "id": 54768,
+                "name": "Officer's Belt"
+              },
+              {
+                "id": 54769,
+                "name": "Sentinel's Belt"
+              },
+              {
+                "id": 54770,
+                "name": "Warder's Belt"
+              },
+              {
+                "id": 54771,
+                "name": "Prefect's Belt"
+              },
+              {
+                "id": 54772,
+                "name": "Justicar's Belt"
+              },
+              {
                 "id": 54212,
                 "name": "Copper Rod"
               }
@@ -1175,7 +1203,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135966.jpg",
         "tiers": [
           {
-            "skillPoints": 103,
+            "skillPoints": 130,
             "maxSkillPoints": 150,
             "tierId": 2942,
             "tierName": "First Aid",
@@ -1234,19 +1262,8 @@
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 2260,
-        "value": 2260,
-        "max": 3000,
-        "tier": 3,
-        "name": "Neutral"
-      }
-    },
-    {
-      "factionId": 349,
-      "factionName": "Ravenholdt",
-      "standing": {
-        "raw": 0,
-        "value": 0,
+        "raw": 2397,
+        "value": 2397,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1267,8 +1284,8 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 3572,
-        "value": 572,
+        "raw": 3860,
+        "value": 860,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1278,8 +1295,8 @@
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 3460,
-        "value": 460,
+        "raw": 3597,
+        "value": 597,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1302,6 +1319,17 @@
       "standing": {
         "raw": 285,
         "value": 285,
+        "max": 3000,
+        "tier": 3,
+        "name": "Neutral"
+      }
+    },
+    {
+      "factionId": 729,
+      "factionName": "Frostwolf Clan",
+      "standing": {
+        "raw": 0,
+        "value": 0,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1333,8 +1361,8 @@
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 14687,
-        "value": 5687,
+        "raw": 15087,
+        "value": 6087,
         "max": 12000,
         "tier": 5,
         "name": "Honored"

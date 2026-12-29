@@ -529,7 +529,7 @@
       "effective": 286
     },
     "dodge": {
-      "value": 4.9584002,
+      "value": 5.1183996,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -544,7 +544,7 @@
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 5.4784,
+      "value": 5.6384,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -563,8 +563,8 @@
       "effective": 69
     },
     "defense": {
-      "base": 97,
-      "effective": 97
+      "base": 101,
+      "effective": 101
     },
     "fireResistance": {
       "base": 0,
@@ -903,6 +903,10 @@
                 "name": "Roasted Boar Meat"
               },
               {
+                "id": 11977,
+                "name": "Gingerbread Cookie"
+              },
+              {
                 "id": 4786,
                 "name": "Herb Baked Egg"
               },
@@ -940,8 +944,8 @@
       "factionId": 577,
       "factionName": "Everlook",
       "standing": {
-        "raw": 2210,
-        "value": 2210,
+        "raw": 2272,
+        "value": 2272,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -951,8 +955,8 @@
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 4567,
-        "value": 1567,
+        "raw": 4767,
+        "value": 1767,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -962,8 +966,8 @@
       "factionId": 470,
       "factionName": "Ratchet",
       "standing": {
-        "raw": 4320,
-        "value": 1320,
+        "raw": 4445,
+        "value": 1445,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -973,8 +977,8 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 9901,
-        "value": 901,
+        "raw": 9970,
+        "value": 970,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -984,19 +988,19 @@
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 8987,
-        "value": 5987,
-        "max": 6000,
-        "tier": 4,
-        "name": "Friendly"
+        "raw": 9131,
+        "value": 131,
+        "max": 12000,
+        "tier": 5,
+        "name": "Honored"
       }
     },
     {
       "factionId": 21,
       "factionName": "Booty Bay",
       "standing": {
-        "raw": 2210,
-        "value": 2210,
+        "raw": 2272,
+        "value": 2272,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1028,8 +1032,8 @@
       "factionId": 369,
       "factionName": "Gadgetzan",
       "standing": {
-        "raw": 2210,
-        "value": 2210,
+        "raw": 2272,
+        "value": 2272,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1039,8 +1043,8 @@
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 1776,
-        "value": 1776,
+        "raw": 1845,
+        "value": 1845,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1050,8 +1054,8 @@
       "factionId": 2827,
       "factionName": "Powderfuse",
       "standing": {
-        "raw": 2210,
-        "value": 2210,
+        "raw": 2272,
+        "value": 2272,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"

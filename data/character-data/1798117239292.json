@@ -492,6 +492,47 @@
       ]
     },
     {
+      "slot": "Ring 2",
+      "name": "Zircon Band of the Eagle",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133349.jpg",
+      "itemId": 11967,
+      "quality": "UNCOMMON",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 0,
+        "name": "Miscellaneous"
+      },
+      "enchants": [],
+      "stats": [
+        {
+          "value": 3,
+          "displayString": "+3 Intellect",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 3,
+          "displayString": "+3 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
       "slot": "Trinket 1",
       "name": "Minor Recombobulator",
       "ilvl": null,
@@ -653,14 +694,14 @@
   ],
   "progress": {
     "pvp": {
-      "honorableKills": 65,
+      "honorableKills": 295,
       "pvpRank": 0
     }
   },
   "achievementPoints": 0,
   "stats": {
-    "health": 1499,
-    "power": 1087,
+    "health": 1544,
+    "power": 1132,
     "powerType": {
       "id": 0,
       "name": "Mana"
@@ -680,11 +721,11 @@
     },
     "intellect": {
       "base": 39,
-      "effective": 69
+      "effective": 72
     },
     "stamina": {
       "base": 31,
-      "effective": 86
+      "effective": 89
     },
     "meleeCrit": {
       "value": 5.2485,
@@ -728,7 +769,7 @@
     "spellPower": 57,
     "spellPenetration": 0,
     "spellCrit": {
-      "value": 5.84,
+      "value": 6.02,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -805,22 +846,22 @@
     "armorPenetration": 0.0,
     "spellHealing": 57,
     "meleeHit": {
-      "value": 5.0,
+      "value": 4.0,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "offHandHit": {
-      "value": 5.0,
+      "value": 4.0,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "rangedHit": {
-      "value": 5.0,
+      "value": 4.0,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "spellHit": {
-      "value": 5.0,
+      "value": 4.0,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     }
@@ -832,12 +873,12 @@
       "spentPoints": 14,
       "talents": [
         {
-          "rank": 5,
+          "rank": 4,
           "talentId": 135456,
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136230.jpg",
           "spellId": 18174,
           "spellName": "Suppression",
-          "description": "Improves your chance to hit by 5% and reduces all threat you generate by 20%.",
+          "description": "Improves your chance to hit by 4% and reduces all threat you generate by 16%.",
           "castTime": "Passive"
         },
         {
@@ -850,6 +891,15 @@
           "castTime": "Passive"
         },
         {
+          "rank": 2,
+          "talentId": 135454,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136127.jpg",
+          "spellId": 18218,
+          "spellName": "Grim Reach",
+          "description": "Increases the range of your Affliction spells by 20%.",
+          "castTime": "Passive"
+        },
+        {
           "rank": 1,
           "talentId": 135447,
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136132.jpg",
@@ -859,12 +909,12 @@
           "castTime": "Instant"
         },
         {
-          "rank": 3,
+          "rank": 2,
           "talentId": 135448,
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136227.jpg",
           "spellId": 427712,
           "spellName": "Pandemic",
-          "description": "Increases the critical strike damage bonus of your Corruption, Bane of Agony, Bane of Doom, Drain Soul, Drain Life, Siphon Life, and Wrack spells by 100%.",
+          "description": "Increases the critical strike damage bonus of your Corruption, Bane of Agony, Bane of Doom, Drain Soul, Drain Life, Siphon Life, and Wrack spells by 67%.",
           "castTime": "Passive"
         }
       ]
@@ -1297,7 +1347,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136245.jpg",
         "tiers": [
           {
-            "skillPoints": 20,
+            "skillPoints": 23,
             "maxSkillPoints": 75,
             "tierId": 2943,
             "tierName": "Fishing",
@@ -1320,11 +1370,15 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135966.jpg",
         "tiers": [
           {
-            "skillPoints": 155,
+            "skillPoints": 211,
             "maxSkillPoints": 225,
             "tierId": 2942,
             "tierName": "First Aid",
             "knownRecipes": [
+              {
+                "id": 4415,
+                "name": "Heavy Silk Bandage"
+              },
               {
                 "id": 4417,
                 "name": "Anti-Venom"
@@ -1346,6 +1400,10 @@
                 "name": "Heavy Wool Bandage"
               },
               {
+                "id": 5767,
+                "name": "Mageweave Bandage"
+              },
+              {
                 "id": 52641,
                 "name": "First Aid Kit"
               },
@@ -1360,6 +1418,10 @@
               {
                 "id": 54193,
                 "name": "Healing Potion"
+              },
+              {
+                "id": 54194,
+                "name": "Greater Healing Potion"
               },
               {
                 "id": 55743,
@@ -1446,8 +1508,8 @@
       "factionId": 889,
       "factionName": "Warsong Outriders",
       "standing": {
-        "raw": 45,
-        "value": 45,
+        "raw": 765,
+        "value": 765,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"

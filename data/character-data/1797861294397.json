@@ -286,7 +286,9 @@
         "id": 1,
         "name": "Axe"
       },
-      "enchants": [],
+      "enchants": [
+        "Flametongue 1"
+      ],
       "stats": [
         {
           "value": 5,

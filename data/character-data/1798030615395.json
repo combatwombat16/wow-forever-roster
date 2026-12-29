@@ -27,11 +27,11 @@
     },
     {
       "slot": "Shoulders",
-      "name": "Talbar Mantle",
+      "name": "Berylline Pads",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135040.jpg",
-      "itemId": 10657,
-      "quality": "UNCOMMON",
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135036.jpg",
+      "itemId": 4197,
+      "quality": "RARE",
       "itemClass": {
         "id": 4,
         "name": "Armor"
@@ -43,8 +43,8 @@
       "enchants": [],
       "stats": [
         {
-          "value": 4,
-          "displayString": "+4 Intellect",
+          "value": 10,
+          "displayString": "+10 Intellect",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -54,8 +54,8 @@
           }
         },
         {
-          "value": 2,
-          "displayString": "+2 Stamina",
+          "value": 5,
+          "displayString": "+5 Stamina",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -65,8 +65,8 @@
           }
         },
         {
-          "value": 1,
-          "displayString": "+1 Mana Regeneration per 5 sec",
+          "value": 7,
+          "displayString": "+7 Spell Power",
           "isEquipBonus": true,
           "color": {
             "r": 0,
@@ -253,11 +253,11 @@
     },
     {
       "slot": "Feet",
-      "name": "Warsong Boots",
+      "name": "Tundra Boots",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132539.jpg",
-      "itemId": 16977,
-      "quality": "RARE",
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132537.jpg",
+      "itemId": 15458,
+      "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
         "name": "Armor"
@@ -269,8 +269,8 @@
       "enchants": [],
       "stats": [
         {
-          "value": 8,
-          "displayString": "+8 Agility",
+          "value": 6,
+          "displayString": "+6 Intellect",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -280,13 +280,24 @@
           }
         },
         {
-          "value": 6,
-          "displayString": "+6 Stamina",
+          "value": 2,
+          "displayString": "+2 Stamina",
           "isEquipBonus": false,
           "color": {
             "r": 255,
             "g": 255,
             "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 3,
+          "displayString": "+3 Spirit",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
             "a": 1.0
           }
         }
@@ -409,10 +420,10 @@
     },
     {
       "slot": "Ring 1",
-      "name": "Sacred Band",
+      "name": "Tiger Band",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133354.jpg",
-      "itemId": 6669,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133355.jpg",
+      "itemId": 6749,
       "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
@@ -425,13 +436,54 @@
       "enchants": [],
       "stats": [
         {
-          "value": 2,
-          "displayString": "+2 Spell Power",
+          "value": 5,
+          "displayString": "+5 Strength",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 5,
+          "displayString": "+5 Spirit",
           "isEquipBonus": true,
           "color": {
             "r": 0,
             "g": 255,
             "b": 0,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "slot": "Ring 2",
+      "name": "Inventor's League Ring",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133364.jpg",
+      "itemId": 15467,
+      "quality": "UNCOMMON",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 0,
+        "name": "Miscellaneous"
+      },
+      "enchants": [],
+      "stats": [
+        {
+          "value": 4,
+          "displayString": "+4 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
             "a": 1.0
           }
         },
@@ -449,12 +501,12 @@
       ]
     },
     {
-      "slot": "Ring 2",
-      "name": "Harpy Claw Ring",
+      "slot": "Trinket 1",
+      "name": "Roogug's Severed Head",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133345.jpg",
-      "itemId": 281252,
-      "quality": "UNCOMMON",
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134172.jpg",
+      "itemId": 274152,
+      "quality": "RARE",
       "itemClass": {
         "id": 4,
         "name": "Armor"
@@ -466,8 +518,8 @@
       "enchants": [],
       "stats": [
         {
-          "value": 5,
-          "displayString": "+5 Spirit",
+          "value": 6,
+          "displayString": "+6 Spirit",
           "isEquipBonus": true,
           "color": {
             "r": 0,
@@ -532,10 +584,10 @@
     },
     {
       "slot": "Main Hand",
-      "name": "Reef Axe",
+      "name": "Corpsemaker",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135576.jpg",
-      "itemId": 6905,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135562.jpg",
+      "itemId": 6687,
       "quality": "RARE",
       "itemClass": {
         "id": 2,
@@ -545,13 +597,11 @@
         "id": 1,
         "name": "Axe"
       },
-      "enchants": [
-        "Windfury 1"
-      ],
+      "enchants": [],
       "stats": [
         {
-          "value": 8,
-          "displayString": "+8 Strength",
+          "value": 15,
+          "displayString": "+15 Strength",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -562,23 +612,12 @@
         },
         {
           "value": 8,
-          "displayString": "+8 Spell Damage",
-          "isEquipBonus": true,
+          "displayString": "+8 Stamina",
+          "isEquipBonus": false,
           "color": {
-            "r": 0,
+            "r": 255,
             "g": 255,
-            "b": 0,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 24,
-          "displayString": "+24 Spell Healing",
-          "isEquipBonus": true,
-          "color": {
-            "r": 0,
-            "g": 255,
-            "b": 0,
+            "b": 255,
             "a": 1.0
           }
         }
@@ -611,8 +650,8 @@
   },
   "achievementPoints": 0,
   "stats": {
-    "health": 1330,
-    "power": 1210,
+    "health": 1575,
+    "power": 1488,
     "powerType": {
       "id": 0,
       "name": "Mana"
@@ -623,23 +662,23 @@
       "ratingNormalized": 0
     },
     "strength": {
-      "base": 51,
-      "effective": 69
+      "base": 53,
+      "effective": 83
     },
     "agility": {
-      "base": 30,
-      "effective": 38
+      "base": 31,
+      "effective": 31
     },
     "intellect": {
-      "base": 44,
-      "effective": 55
+      "base": 46,
+      "effective": 69
     },
     "stamina": {
-      "base": 52,
-      "effective": 85
+      "base": 55,
+      "effective": 99
     },
     "meleeCrit": {
-      "value": 4.7184,
+      "value": 4.0426,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -668,30 +707,30 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "attackPower": 200,
-    "mainHandDamageMin": 106.14286,
-    "mainHandDamageMax": 136.14285,
-    "mainHandSpeed": 3.3,
-    "mainHandDps": 36.709957,
-    "offHandDamageMin": 14.785715,
-    "offHandDamageMax": 14.785715,
+    "attackPower": 232,
+    "mainHandDamageMin": 150.97144,
+    "mainHandDamageMax": 194.97144,
+    "mainHandSpeed": 3.8,
+    "mainHandDps": 45.5188,
+    "offHandDamageMin": 17.07143,
+    "offHandDamageMax": 17.07143,
     "offHandSpeed": 2.0,
-    "offHandDps": 7.3928576,
-    "spellPower": 34,
+    "offHandDps": 8.535715,
+    "spellPower": 31,
     "spellPenetration": 0,
     "spellCrit": {
-      "value": 4.2525,
+      "value": 4.5977,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "manaRegen": 82.0,
-    "manaRegenCombat": 1.0,
+    "manaRegen": 88.0,
+    "manaRegenCombat": 0.0,
     "armor": {
       "base": 0,
-      "effective": 544
+      "effective": 534
     },
     "dodge": {
-      "value": 4.6784,
+      "value": 3.8826003,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -701,12 +740,12 @@
       "ratingNormalized": 0
     },
     "block": {
-      "value": 4.6800003,
+      "value": 4.56,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 0.038400188,
+      "value": 0.0,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -721,12 +760,12 @@
       "ratingNormalized": 0
     },
     "spirit": {
-      "base": 56,
-      "effective": 80
+      "base": 59,
+      "effective": 92
     },
     "defense": {
-      "base": 142,
-      "effective": 142
+      "base": 149,
+      "effective": 149
     },
     "fireResistance": {
       "base": 0,
@@ -750,12 +789,12 @@
     },
     "movementSpeed": 100.0,
     "rangedAttackPower": 22,
-    "rangedDamageMin": 6.1857147,
-    "rangedDamageMax": 6.1857147,
+    "rangedDamageMin": 6.9714293,
+    "rangedDamageMax": 6.9714293,
     "expertise": 0.0,
     "offHandExpertise": 0.0,
     "armorPenetration": 0.0,
-    "spellHealing": 53,
+    "spellHealing": 34,
     "meleeHit": {
       "value": 0.0,
       "ratingBonus": 0.0,
@@ -781,7 +820,7 @@
     {
       "specId": 375,
       "specName": "Elemental Combat",
-      "spentPoints": 21,
+      "spentPoints": 23,
       "talents": [
         {
           "rank": 4,
@@ -862,6 +901,15 @@
           "spellId": 16120,
           "spellName": "Call of Thunder",
           "description": "Increases the critical strike chance of your Lightning Bolt and Chain Lightning spells by 5% and reduces their Mana cost by 50%.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 2,
+          "talentId": 134220,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136050.jpg",
+          "spellId": 408438,
+          "spellName": "Lightning Overload",
+          "description": "Gives your Lightning Bolt and Chain Lightning spells a 20% chance to cast a second, similar spell on the same target at no additional cost that causes half damage and no threat.\r\n",
           "castTime": "Passive"
         }
       ]
@@ -949,6 +997,10 @@
                 "name": "Elixir of Minor Defense"
               },
               {
+                "id": 4209,
+                "name": "Fire Protection Potion"
+              },
+              {
                 "id": 52646,
                 "name": "Mana Well"
               },
@@ -986,7 +1038,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136246.jpg",
         "tiers": [
           {
-            "skillPoints": 177,
+            "skillPoints": 182,
             "maxSkillPoints": 225,
             "tierId": 2944,
             "tierName": "Herbalism",
@@ -1043,6 +1095,10 @@
               {
                 "id": 52640,
                 "name": "Basic Campfire"
+              },
+              {
+                "id": 54504,
+                "name": "Tasty Raptor Bites"
               }
             ]
           }
@@ -1137,8 +1193,8 @@
       "factionId": 577,
       "factionName": "Everlook",
       "standing": {
-        "raw": 2512,
-        "value": 2512,
+        "raw": 2662,
+        "value": 2662,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1148,19 +1204,19 @@
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 8237,
-        "value": 5237,
-        "max": 6000,
-        "tier": 4,
-        "name": "Friendly"
+        "raw": 10056,
+        "value": 1056,
+        "max": 12000,
+        "tier": 5,
+        "name": "Honored"
       }
     },
     {
       "factionId": 470,
       "factionName": "Ratchet",
       "standing": {
-        "raw": 4899,
-        "value": 1899,
+        "raw": 5199,
+        "value": 2199,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1170,8 +1226,8 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 13815,
-        "value": 4815,
+        "raw": 14433,
+        "value": 5433,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -1181,8 +1237,8 @@
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 10307,
-        "value": 1307,
+        "raw": 10795,
+        "value": 1795,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -1192,8 +1248,8 @@
       "factionId": 21,
       "factionName": "Booty Bay",
       "standing": {
-        "raw": 2512,
-        "value": 2512,
+        "raw": 2662,
+        "value": 2662,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1203,11 +1259,11 @@
       "factionId": 2587,
       "factionName": "Durotar Supply and Logistics",
       "standing": {
-        "raw": 2000,
+        "raw": 5000,
         "value": 2000,
-        "max": 3000,
-        "tier": 3,
-        "name": "Neutral"
+        "max": 6000,
+        "tier": 4,
+        "name": "Friendly"
       }
     },
     {
@@ -1225,8 +1281,8 @@
       "factionId": 369,
       "factionName": "Gadgetzan",
       "standing": {
-        "raw": 2512,
-        "value": 2512,
+        "raw": 2662,
+        "value": 2662,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1236,8 +1292,8 @@
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 3437,
-        "value": 437,
+        "raw": 3925,
+        "value": 925,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1258,8 +1314,8 @@
       "factionId": 2827,
       "factionName": "Powderfuse",
       "standing": {
-        "raw": 2512,
-        "value": 2512,
+        "raw": 2662,
+        "value": 2662,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"

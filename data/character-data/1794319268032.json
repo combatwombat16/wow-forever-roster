@@ -1076,7 +1076,7 @@
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 6.4300003,
+      "value": 6.47,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -1430,6 +1430,10 @@
             "tierName": "Blacksmithing",
             "knownRecipes": [
               {
+                "id": 8216,
+                "name": "Dark Iron Plate"
+              },
+              {
                 "id": 1984,
                 "name": "Big Bronze Knife"
               },
@@ -1544,6 +1548,10 @@
               {
                 "id": 5329,
                 "name": "Mithril Coif"
+              },
+              {
+                "id": 5335,
+                "name": "Truesilver Breastplate"
               },
               {
                 "id": 6636,
@@ -1722,6 +1730,26 @@
                 "name": "Mithril Plate Pants"
               },
               {
+                "id": 5323,
+                "name": "Ornate Mithril Pants"
+              },
+              {
+                "id": 5324,
+                "name": "Ornate Mithril Gloves"
+              },
+              {
+                "id": 5325,
+                "name": "Ornate Mithril Shoulders"
+              },
+              {
+                "id": 5326,
+                "name": "Truesilver Gauntlets"
+              },
+              {
+                "id": 5327,
+                "name": "Orcish War Leggings"
+              },
+              {
                 "id": 5328,
                 "name": "Heavy Mithril Breastplate"
               },
@@ -1736,6 +1764,18 @@
               {
                 "id": 5333,
                 "name": "Heavy Mithril Helm"
+              },
+              {
+                "id": 5334,
+                "name": "Ornate Mithril Breastplate"
+              },
+              {
+                "id": 5336,
+                "name": "Ornate Mithril Boots"
+              },
+              {
+                "id": 5337,
+                "name": "Ornate Mithril Helm"
               },
               {
                 "id": 5338,
@@ -2279,8 +2319,8 @@
       "factionId": 529,
       "factionName": "Argent Dawn",
       "standing": {
-        "raw": 21899,
-        "value": 899,
+        "raw": 22586,
+        "value": 1586,
         "max": 21000,
         "tier": 6,
         "name": "Revered"
