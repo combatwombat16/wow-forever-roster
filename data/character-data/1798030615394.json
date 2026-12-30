@@ -8,6 +8,58 @@
   },
   "gear": [
     {
+      "slot": "Head",
+      "name": "Sage's Circlet of the Sorcerer",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133693.jpg",
+      "itemId": 10288,
+      "quality": "UNCOMMON",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 1,
+        "name": "Cloth"
+      },
+      "enchants": [],
+      "stats": [
+        {
+          "value": 9,
+          "displayString": "+9 Intellect",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 5,
+          "displayString": "+5 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 4,
+          "displayString": "+4 Spell Power",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
       "slot": "Shoulders",
       "name": "Ivycloth Mantle of Shadow Wrath",
       "ilvl": null,
@@ -302,10 +354,10 @@
     },
     {
       "slot": "Ring 1",
-      "name": "Volcanic Rock Ring",
+      "name": "Skull Ring",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133343.jpg",
-      "itemId": 12053,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132501.jpg",
+      "itemId": 3739,
       "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
@@ -329,8 +381,8 @@
           }
         },
         {
-          "value": 1,
-          "displayString": "+1 Stamina",
+          "value": 3,
+          "displayString": "+3 Stamina",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -439,7 +491,8 @@
         "name": "Staff"
       },
       "enchants": [
-        "Enchanted: Intellect +5"
+        "Enchanted: Intellect +5",
+        "Minor Wizard Oil"
       ],
       "stats": [
         {
@@ -468,10 +521,10 @@
     },
     {
       "slot": "Ranged",
-      "name": "Greater Magic Wand",
+      "name": "Wand of Eventide",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135144.jpg",
-      "itemId": 11288,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135463.jpg",
+      "itemId": 5214,
       "quality": "UNCOMMON",
       "itemClass": {
         "id": 2,
@@ -484,8 +537,8 @@
       "enchants": [],
       "stats": [
         {
-          "value": 2,
-          "displayString": "+2 Spell Power",
+          "value": 5,
+          "displayString": "+5 Spell Power",
           "isEquipBonus": true,
           "color": {
             "r": 0,
@@ -499,8 +552,8 @@
   ],
   "achievementPoints": 0,
   "stats": {
-    "health": 826,
-    "power": 1267,
+    "health": 1013,
+    "power": 1543,
     "powerType": {
       "id": 0,
       "name": "Mana"
@@ -511,23 +564,23 @@
       "ratingNormalized": 0
     },
     "strength": {
-      "base": 27,
-      "effective": 27
+      "base": 28,
+      "effective": 28
     },
     "agility": {
-      "base": 27,
-      "effective": 27
+      "base": 28,
+      "effective": 28
     },
     "intellect": {
-      "base": 47,
-      "effective": 72
+      "base": 51,
+      "effective": 85
     },
     "stamina": {
-      "base": 35,
-      "effective": 56
+      "base": 37,
+      "effective": 65
     },
     "meleeCrit": {
-      "value": 0.49360004,
+      "value": 0.18519998,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -556,30 +609,30 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "attackPower": 17,
-    "mainHandDamageMin": 37.157143,
-    "mainHandDamageMax": 55.157143,
+    "attackPower": 18,
+    "mainHandDamageMin": 37.342857,
+    "mainHandDamageMax": 55.342857,
     "mainHandSpeed": 2.6,
-    "mainHandDps": 17.752748,
-    "offHandDamageMin": 1.7142859,
-    "offHandDamageMax": 1.7142859,
+    "mainHandDps": 17.824177,
+    "offHandDamageMin": 1.7857144,
+    "offHandDamageMax": 1.7857144,
     "offHandSpeed": 2.0,
-    "offHandDps": 0.8571429,
-    "spellPower": 29,
+    "offHandDps": 0.8928572,
+    "spellPower": 44,
     "spellPenetration": 0,
     "spellCrit": {
-      "value": 4.9112,
+      "value": 5.083,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "manaRegen": 77.0,
+    "manaRegen": 80.0,
     "manaRegenCombat": 0.0,
     "armor": {
       "base": 48,
-      "effective": 303
+      "effective": 341
     },
     "dodge": {
-      "value": 4.4536,
+      "value": 4.3851995,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -594,7 +647,7 @@
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 4.0936003,
+      "value": 3.5452,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -609,12 +662,12 @@
       "ratingNormalized": 0
     },
     "spirit": {
-      "base": 55,
-      "effective": 74
+      "base": 59,
+      "effective": 78
     },
     "defense": {
-      "base": 116,
-      "effective": 116
+      "base": 131,
+      "effective": 131
     },
     "fireResistance": {
       "base": 0,
@@ -638,12 +691,12 @@
     },
     "movementSpeed": 104.0,
     "rangedAttackPower": 0,
-    "rangedDamageMin": 22.0,
-    "rangedDamageMax": 41.0,
+    "rangedDamageMin": 23.0,
+    "rangedDamageMax": 44.0,
     "expertise": 0.0,
     "offHandExpertise": 0.0,
     "armorPenetration": 0.0,
-    "spellHealing": 29,
+    "spellHealing": 44,
     "meleeHit": {
       "value": 2.0,
       "ratingBonus": 0.0,
@@ -669,7 +722,7 @@
     {
       "specId": 355,
       "specName": "Affliction",
-      "spentPoints": 19,
+      "spentPoints": 23,
       "talents": [
         {
           "rank": 2,
@@ -732,6 +785,33 @@
           "spellId": 17783,
           "spellName": "Fel Concentration",
           "description": "Gives your Drain Life, Drain Mana, Drain Soul, and Wrack spells a 70% chance to not lose casting time when you take damage.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 1,
+          "talentId": 135447,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136132.jpg",
+          "spellId": 18288,
+          "spellName": "Amplify Curse",
+          "description": "Increases the effect of your next Curse of Weakness or Bane of Agony by 50%, or your next Curse of Exhaustion by 20%.  Lasts 30 sec.",
+          "castTime": "Instant"
+        },
+        {
+          "rank": 1,
+          "talentId": 135443,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136188.jpg",
+          "spellId": 18265,
+          "spellName": "Siphon Life",
+          "description": "Transfers 16 health from the target to the caster every 3 sec.  Lasts 30 sec.",
+          "castTime": "Instant"
+        },
+        {
+          "rank": 2,
+          "talentId": 135442,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136169.jpg",
+          "spellId": 17804,
+          "spellName": "Soul Siphon",
+          "description": "Increases the damage done or health drained by your Drain Life, Drain Soul, and Wrack spells by 8% per each of your Corruption, Siphon Life, and Bane of Agony effects active on the target, up to a maximum increase of 24%.",
           "castTime": "Passive"
         }
       ]
@@ -967,8 +1047,8 @@
       "factionId": 577,
       "factionName": "Everlook",
       "standing": {
-        "raw": 1857,
-        "value": 1857,
+        "raw": 1882,
+        "value": 1882,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -978,19 +1058,19 @@
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 2976,
-        "value": 2976,
-        "max": 3000,
-        "tier": 3,
-        "name": "Neutral"
+        "raw": 3588,
+        "value": 588,
+        "max": 6000,
+        "tier": 4,
+        "name": "Friendly"
       }
     },
     {
       "factionId": 470,
       "factionName": "Ratchet",
       "standing": {
-        "raw": 3214,
-        "value": 214,
+        "raw": 3264,
+        "value": 264,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1000,8 +1080,8 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 5368,
-        "value": 2368,
+        "raw": 5925,
+        "value": 2925,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1011,8 +1091,8 @@
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 3767,
-        "value": 767,
+        "raw": 4211,
+        "value": 1211,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1022,8 +1102,8 @@
       "factionId": 21,
       "factionName": "Booty Bay",
       "standing": {
-        "raw": 1857,
-        "value": 1857,
+        "raw": 1882,
+        "value": 1882,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1044,8 +1124,8 @@
       "factionId": 369,
       "factionName": "Gadgetzan",
       "standing": {
-        "raw": 1857,
-        "value": 1857,
+        "raw": 1882,
+        "value": 1882,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1055,8 +1135,8 @@
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 10920,
-        "value": 1920,
+        "raw": 11888,
+        "value": 2888,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -1066,8 +1146,8 @@
       "factionId": 2827,
       "factionName": "Powderfuse",
       "standing": {
-        "raw": 1857,
-        "value": 1857,
+        "raw": 1882,
+        "value": 1882,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"

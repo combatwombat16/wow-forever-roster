@@ -1311,8 +1311,8 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133971.jpg",
         "tiers": [
           {
-            "skillPoints": 225,
-            "maxSkillPoints": 225,
+            "skillPoints": 235,
+            "maxSkillPoints": 300,
             "tierId": 2939,
             "tierName": "Cooking",
             "knownRecipes": [
@@ -1323,6 +1323,10 @@
               {
                 "id": 8619,
                 "name": "Hot Wolf Ribs"
+              },
+              {
+                "id": 12236,
+                "name": "Tender Wolf Steak"
               },
               {
                 "id": 1875,
@@ -1458,7 +1462,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136245.jpg",
         "tiers": [
           {
-            "skillPoints": 184,
+            "skillPoints": 187,
             "maxSkillPoints": 225,
             "tierId": 2943,
             "tierName": "Fishing",
@@ -1652,8 +1656,8 @@
       "factionId": 2587,
       "factionName": "Durotar Supply and Logistics",
       "standing": {
-        "raw": 175,
-        "value": 175,
+        "raw": 2175,
+        "value": 2175,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"

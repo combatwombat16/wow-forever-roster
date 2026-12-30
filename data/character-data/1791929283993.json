@@ -993,7 +993,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136248.jpg",
         "tiers": [
           {
-            "skillPoints": 294,
+            "skillPoints": 300,
             "maxSkillPoints": 300,
             "tierId": 2946,
             "tierName": "Mining",

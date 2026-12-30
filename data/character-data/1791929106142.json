@@ -1607,7 +1607,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136244.jpg",
         "tiers": [
           {
-            "skillPoints": 271,
+            "skillPoints": 273,
             "maxSkillPoints": 300,
             "tierId": 2940,
             "tierName": "Enchanting",

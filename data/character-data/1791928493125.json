@@ -183,26 +183,24 @@
     },
     {
       "slot": "Chest",
-      "name": "Cutthroat Chestguard",
+      "name": "Imperial Plate Chest",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132747.jpg",
-      "itemId": 276739,
-      "quality": "RARE",
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132745.jpg",
+      "itemId": 12422,
+      "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
         "name": "Armor"
       },
       "itemSubclass": {
-        "id": 3,
-        "name": "Mail"
+        "id": 4,
+        "name": "Plate"
       },
-      "enchants": [
-        "Enchanted: Stamina +5 and Armor +40"
-      ],
+      "enchants": [],
       "stats": [
         {
-          "value": 20,
-          "displayString": "+20 Stamina",
+          "value": 18,
+          "displayString": "+18 Strength",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -212,24 +210,13 @@
           }
         },
         {
-          "value": 10,
-          "displayString": "+10 Hit",
-          "isEquipBonus": true,
+          "value": 17,
+          "displayString": "+17 Stamina",
+          "isEquipBonus": false,
           "color": {
-            "r": 0,
+            "r": 255,
             "g": 255,
-            "b": 0,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 32,
-          "displayString": "+32 Attack Power",
-          "isEquipBonus": true,
-          "color": {
-            "r": 0,
-            "g": 255,
-            "b": 0,
+            "b": 255,
             "a": 1.0
           }
         }
@@ -330,10 +317,10 @@
     },
     {
       "slot": "Feet",
-      "name": "Officer's Boots",
+      "name": "Officer's Sabatons",
       "ilvl": null,
       "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/457761.jpg",
-      "itemId": 250546,
+      "itemId": 250561,
       "quality": "RARE",
       "itemClass": {
         "id": 4,
@@ -344,12 +331,12 @@
         "name": "Plate"
       },
       "enchants": [
-        "Enchanted: Mithril Spurs"
+        "Enchanted: Stamina +5 and Armor +40"
       ],
       "stats": [
         {
-          "value": 7,
-          "displayString": "+7 Agility",
+          "value": 9,
+          "displayString": "+9 Agility",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -370,8 +357,8 @@
           }
         },
         {
-          "value": 9,
-          "displayString": "+9 Stamina",
+          "value": 12,
+          "displayString": "+12 Stamina",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -510,6 +497,58 @@
     },
     {
       "slot": "Ring 1",
+      "name": "Zarmok's Plated Signet",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133359.jpg",
+      "itemId": 275000,
+      "quality": "RARE",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 0,
+        "name": "Miscellaneous"
+      },
+      "enchants": [],
+      "stats": [
+        {
+          "value": 9,
+          "displayString": "+9 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 5,
+          "displayString": "+5 Hit",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 11,
+          "displayString": "+11 Block Value",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "slot": "Ring 2",
       "name": "Ogre Horn Ring",
       "ilvl": null,
       "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133722.jpg",
@@ -572,63 +611,11 @@
       ]
     },
     {
-      "slot": "Ring 2",
-      "name": "Zarmok's Plated Signet",
-      "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133359.jpg",
-      "itemId": 275000,
-      "quality": "RARE",
-      "itemClass": {
-        "id": 4,
-        "name": "Armor"
-      },
-      "itemSubclass": {
-        "id": 0,
-        "name": "Miscellaneous"
-      },
-      "enchants": [],
-      "stats": [
-        {
-          "value": 9,
-          "displayString": "+9 Stamina",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 5,
-          "displayString": "+5 Hit",
-          "isEquipBonus": true,
-          "color": {
-            "r": 0,
-            "g": 255,
-            "b": 0,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 11,
-          "displayString": "+11 Block Value",
-          "isEquipBonus": true,
-          "color": {
-            "r": 0,
-            "g": 255,
-            "b": 0,
-            "a": 1.0
-          }
-        }
-      ]
-    },
-    {
       "slot": "Trinket 1",
-      "name": "Carrot on a Stick",
+      "name": "Mark of the Chosen",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134010.jpg",
-      "itemId": 11122,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133441.jpg",
+      "itemId": 17774,
       "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
@@ -881,6 +868,24 @@
       ]
     },
     {
+      "slot": "Tabard",
+      "name": "Guild Tabard",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135026.jpg",
+      "itemId": 5976,
+      "quality": "COMMON",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 0,
+        "name": "Miscellaneous"
+      },
+      "enchants": [],
+      "stats": []
+    },
+    {
       "slot": "Ammo",
       "name": "Heavy Shot",
       "ilvl": null,
@@ -907,7 +912,7 @@
   },
   "achievementPoints": 0,
   "stats": {
-    "health": 5973,
+    "health": 6078,
     "power": 100,
     "powerType": {
       "id": 1,
@@ -919,23 +924,23 @@
       "ratingNormalized": 0
     },
     "strength": {
-      "base": 123,
-      "effective": 218
+      "base": 125,
+      "effective": 238
     },
     "agility": {
-      "base": 74,
-      "effective": 121
+      "base": 75,
+      "effective": 124
     },
     "intellect": {
       "base": 25,
       "effective": 32
     },
     "stamina": {
-      "base": 110,
-      "effective": 290
+      "base": 112,
+      "effective": 292
     },
     "meleeCrit": {
-      "value": 11.130999,
+      "value": 11.0,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -964,11 +969,11 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "attackPower": 637,
-    "mainHandDamageMin": 184.41501,
-    "mainHandDamageMax": 244.91501,
+    "attackPower": 648,
+    "mainHandDamageMin": 186.40288,
+    "mainHandDamageMax": 246.90288,
     "mainHandSpeed": 2.3,
-    "mainHandDps": 93.33261,
+    "mainHandDps": 94.19691,
     "offHandDamageMin": 0.0,
     "offHandDamageMax": 0.0,
     "offHandSpeed": 2.0,
@@ -984,25 +989,25 @@
     "manaRegenCombat": 0.0,
     "armor": {
       "base": 100,
-      "effective": 5182
+      "effective": 5482
     },
     "dodge": {
-      "value": 7.451,
+      "value": 6.48,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "parry": {
-      "value": 6.2799997,
+      "value": 7.2799997,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "block": {
-      "value": 11.28,
+      "value": 10.28,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 4.851,
+      "value": 4.7200003,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -1017,12 +1022,12 @@
       "ratingNormalized": 0
     },
     "spirit": {
-      "base": 46,
-      "effective": 58
+      "base": 47,
+      "effective": 59
     },
     "defense": {
       "base": 294,
-      "effective": 327
+      "effective": 307
     },
     "fireResistance": {
       "base": 8,
@@ -1045,39 +1050,55 @@
       "effective": 0
     },
     "movementSpeed": 100.0,
-    "rangedAttackPower": 325,
-    "rangedDamageMin": 95.071434,
-    "rangedDamageMax": 134.67143,
+    "rangedAttackPower": 300,
+    "rangedDamageMin": 91.14286,
+    "rangedDamageMax": 130.74286,
     "expertise": 0.0,
     "offHandExpertise": 0.0,
     "armorPenetration": 0.0,
     "spellHealing": 0,
     "meleeHit": {
-      "value": 3.0,
-      "ratingBonus": 3.0,
-      "ratingNormalized": 30
+      "value": 2.0,
+      "ratingBonus": 2.0,
+      "ratingNormalized": 20
     },
     "offHandHit": {
-      "value": 3.0,
-      "ratingBonus": 3.0,
-      "ratingNormalized": 30
+      "value": 2.0,
+      "ratingBonus": 2.0,
+      "ratingNormalized": 20
     },
     "rangedHit": {
-      "value": 3.0,
-      "ratingBonus": 3.0,
-      "ratingNormalized": 30
+      "value": 2.0,
+      "ratingBonus": 2.0,
+      "ratingNormalized": 20
     },
     "spellHit": {
-      "value": 3.0,
-      "ratingBonus": 3.0,
-      "ratingNormalized": 30
+      "value": 2.0,
+      "ratingBonus": 2.0,
+      "ratingNormalized": 20
     }
   },
   "talents": [
     {
+      "specId": 26,
+      "specName": "Arms",
+      "spentPoints": 2,
+      "talents": [
+        {
+          "rank": 2,
+          "talentId": 135488,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132269.jpg",
+          "spellId": 16462,
+          "spellName": "Deflection",
+          "description": "Increases your Parry chance by 2%.",
+          "castTime": "Passive"
+        }
+      ]
+    },
+    {
       "specId": 256,
       "specName": "Fury",
-      "spentPoints": 8,
+      "spentPoints": 17,
       "talents": [
         {
           "rank": 5,
@@ -1089,30 +1110,48 @@
           "castTime": "Passive"
         },
         {
-          "rank": 3,
-          "talentId": 135468,
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136097.jpg",
-          "spellId": 12322,
-          "spellName": "Unbridled Wrath",
-          "description": "Gives you a 36% chance to generate 1 additional Rage when you deal melee damage with a weapon.",
+          "rank": 5,
+          "talentId": 142603,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132356.jpg",
+          "spellId": 1323964,
+          "spellName": "Lingering Rage",
+          "description": "Increases the time before your Rage begins to decay after leaving combat by 10 sec.",
           "castTime": "Passive"
+        },
+        {
+          "rank": 1,
+          "talentId": 135466,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136147.jpg",
+          "spellId": 12323,
+          "spellName": "Piercing Howl",
+          "description": "Causes all enemies within 10 yds to be Dazed, reducing movement speed by 50% for 6 sec.",
+          "castTime": "Instant"
+        },
+        {
+          "rank": 5,
+          "talentId": 135462,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136224.jpg",
+          "spellId": 12317,
+          "spellName": "Enrage",
+          "description": "Gives you a 30% chance to deal 10% increased Physical damage after being the victim of any damaging attack, and a 100% chance to deal 25% increased Physical damage after being the victim of a Critical Strike. Lasts 12 sec.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 1,
+          "talentId": 145966,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132334.jpg",
+          "spellId": 1329555,
+          "spellName": "Reckless Swings",
+          "description": "Your next 4 melee attacks generate 5 additional Rage. Lasts 8 sec.",
+          "castTime": "Instant"
         }
       ]
     },
     {
       "specId": 257,
       "specName": "Protection",
-      "spentPoints": 42,
+      "spentPoints": 32,
       "talents": [
-        {
-          "rank": 2,
-          "talentId": 135505,
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132277.jpg",
-          "spellId": 12301,
-          "spellName": "Improved Bloodrage",
-          "description": "Increases all the Rage generated by your Bloodrage ability by 50%.",
-          "castTime": "Passive"
-        },
         {
           "rank": 5,
           "talentId": 135507,
@@ -1120,15 +1159,6 @@
           "spellId": 12298,
           "spellName": "Shield Specialization",
           "description": "Increases your chance to Block attacks with your shield by 5% and grants you a 100% chance to generate 5 Rage when you Block.",
-          "castTime": "Passive"
-        },
-        {
-          "rank": 5,
-          "talentId": 135506,
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136056.jpg",
-          "spellId": 12297,
-          "spellName": "Anticipation",
-          "description": "Increases your Defense Skill by 20.",
           "castTime": "Passive"
         },
         {
@@ -1174,15 +1204,6 @@
           "spellId": 12792,
           "spellName": "Defiance",
           "description": "Increases all threat generated in Defensive stance by an additional 20% while a shield is equipped.",
-          "castTime": "Passive"
-        },
-        {
-          "rank": 3,
-          "talentId": 135499,
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132363.jpg",
-          "spellId": 12308,
-          "spellName": "Improved Sunder Armor",
-          "description": "Reduces the Rage cost of your Sunder Armor ability by 3.",
           "castTime": "Passive"
         },
         {
@@ -1296,7 +1317,7 @@
     {
       "specId": 256,
       "specName": "Fury",
-      "spentPoints": 37,
+      "spentPoints": 38,
       "talents": [
         {
           "rank": 5,
@@ -1335,12 +1356,12 @@
           "castTime": "Passive"
         },
         {
-          "rank": 4,
+          "rank": 5,
           "talentId": 135462,
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136224.jpg",
           "spellId": 12317,
           "spellName": "Enrage",
-          "description": "Gives you a 30% chance to deal 8% increased Physical damage after being the victim of any damaging attack, and a 100% chance to deal 20% increased Physical damage after being the victim of a Critical Strike. Lasts 12 sec.",
+          "description": "Gives you a 30% chance to deal 10% increased Physical damage after being the victim of any damaging attack, and a 100% chance to deal 25% increased Physical damage after being the victim of a Critical Strike. Lasts 12 sec.",
           "castTime": "Passive"
         },
         {
@@ -1442,7 +1463,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136248.jpg",
         "tiers": [
           {
-            "skillPoints": 297,
+            "skillPoints": 300,
             "maxSkillPoints": 300,
             "tierId": 2946,
             "tierName": "Mining",
@@ -1506,6 +1527,14 @@
               {
                 "id": 57016,
                 "name": "Rock Garden"
+              },
+              {
+                "id": 58875,
+                "name": "Smelt Heavy Thorium"
+              },
+              {
+                "id": 59104,
+                "name": "Smelt Azerothium"
               }
             ]
           }
@@ -1517,7 +1546,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136241.jpg",
         "tiers": [
           {
-            "skillPoints": 259,
+            "skillPoints": 281,
             "maxSkillPoints": 300,
             "tierId": 2938,
             "tierName": "Blacksmithing",
@@ -1577,6 +1606,10 @@
               {
                 "id": 5316,
                 "name": "Heavy Mithril Gauntlet"
+              },
+              {
+                "id": 9322,
+                "name": "Radiant Leggings"
               },
               {
                 "id": 1798,
@@ -1835,6 +1868,10 @@
                 "name": "Thorium Helm"
               },
               {
+                "id": 9181,
+                "name": "Imperial Plate Chest"
+              },
+              {
                 "id": 4206,
                 "name": "Golden Scale Bracers"
               },
@@ -1926,7 +1963,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133971.jpg",
         "tiers": [
           {
-            "skillPoints": 227,
+            "skillPoints": 286,
             "maxSkillPoints": 300,
             "tierId": 2939,
             "tierName": "Cooking",
@@ -1996,8 +2033,24 @@
                 "name": "Cooked Glossy Mightfish"
               },
               {
+                "id": 10244,
+                "name": "Spotted Yellowtail"
+              },
+              {
                 "id": 10245,
                 "name": "Filet of Redgill"
+              },
+              {
+                "id": 10246,
+                "name": "Grilled Squid"
+              },
+              {
+                "id": 10247,
+                "name": "Hot Smoked Bass"
+              },
+              {
+                "id": 10249,
+                "name": "Poached Sunscale Salmon"
               },
               {
                 "id": 57200,
@@ -2073,13 +2126,13 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136245.jpg",
         "tiers": [
           {
-            "skillPoints": 197,
-            "maxSkillPoints": 225,
+            "skillPoints": 225,
+            "maxSkillPoints": 300,
             "tierId": 2943,
             "tierName": "Fishing",
             "knownRecipes": [
               {
-                "id": 4346,
+                "id": 10242,
                 "name": "Fishing"
               },
               {
@@ -2331,8 +2384,8 @@
       "factionId": 529,
       "factionName": "Argent Dawn",
       "standing": {
-        "raw": 785,
-        "value": 785,
+        "raw": 815,
+        "value": 815,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"

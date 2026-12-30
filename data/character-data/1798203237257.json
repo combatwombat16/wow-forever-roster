@@ -45,11 +45,11 @@
     },
     {
       "slot": "Waist",
-      "name": "Ragged Leather Belt",
+      "name": "Binding Girdle",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132513.jpg",
-      "itemId": 1369,
-      "quality": "POOR",
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132490.jpg",
+      "itemId": 5275,
+      "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
         "name": "Armor"
@@ -59,7 +59,19 @@
         "name": "Leather"
       },
       "enchants": [],
-      "stats": []
+      "stats": [
+        {
+          "value": 3,
+          "displayString": "+3 Intellect",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        }
+      ]
     },
     {
       "slot": "Legs",
@@ -190,11 +202,11 @@
     },
     {
       "slot": "Back",
-      "name": "Lupine Cloak",
+      "name": "Buckskin Cape",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133762.jpg",
-      "itemId": 15015,
-      "quality": "COMMON",
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134354.jpg",
+      "itemId": 1355,
+      "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
         "name": "Armor"
@@ -204,15 +216,27 @@
         "name": "Cloth"
       },
       "enchants": [],
-      "stats": []
+      "stats": [
+        {
+          "value": 3,
+          "displayString": "+3 Agility",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        }
+      ]
     },
     {
       "slot": "Main Hand",
-      "name": "Stiletto",
+      "name": "Goblin Screwdriver",
       "ilvl": null,
       "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135641.jpg",
-      "itemId": 2494,
-      "quality": "COMMON",
+      "itemId": 1936,
+      "quality": "RARE",
       "itemClass": {
         "id": 2,
         "name": "Weapon"
@@ -224,27 +248,62 @@
       "enchants": [
         "Enchanted: Fiery Weapon"
       ],
-      "stats": []
+      "stats": [
+        {
+          "value": 4,
+          "displayString": "+4 Agility",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        }
+      ]
     },
     {
       "slot": "Off Hand",
-      "name": "Skinning Knife",
+      "name": "Hook Dagger of the Monkey",
       "ilvl": null,
       "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135637.jpg",
-      "itemId": 7005,
-      "quality": "COMMON",
+      "itemId": 3184,
+      "quality": "UNCOMMON",
       "itemClass": {
         "id": 2,
         "name": "Weapon"
       },
       "itemSubclass": {
-        "id": 14,
-        "name": "Miscellaneous"
+        "id": 15,
+        "name": "Dagger"
       },
       "enchants": [
         "Enchanted: Fiery Weapon"
       ],
-      "stats": []
+      "stats": [
+        {
+          "value": 2,
+          "displayString": "+2 Agility",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 2,
+          "displayString": "+2 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        }
+      ]
     },
     {
       "slot": "Ranged",
@@ -267,7 +326,7 @@
   ],
   "achievementPoints": 0,
   "stats": {
-    "health": 334,
+    "health": 403,
     "power": 100,
     "powerType": {
       "id": 3,
@@ -279,23 +338,23 @@
       "ratingNormalized": 0
     },
     "strength": {
-      "base": 33,
-      "effective": 34
+      "base": 34,
+      "effective": 35
     },
     "agility": {
-      "base": 36,
-      "effective": 37
+      "base": 39,
+      "effective": 49
     },
     "intellect": {
-      "base": 19,
-      "effective": 19
+      "base": 20,
+      "effective": 23
     },
     "stamina": {
-      "base": 31,
-      "effective": 31
+      "base": 32,
+      "effective": 34
     },
     "meleeCrit": {
-      "value": 7.5071006,
+      "value": 8.3676,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -324,15 +383,15 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "attackPower": 77,
-    "mainHandDamageMin": 11.250001,
-    "mainHandDamageMax": 15.250001,
-    "mainHandSpeed": 1.5,
-    "mainHandDps": 8.833334,
-    "offHandDamageMin": 4.9000006,
-    "offHandDamageMax": 5.9000006,
-    "offHandSpeed": 1.6,
-    "offHandDps": 3.3750002,
+    "attackPower": 94,
+    "mainHandDamageMin": 21.400002,
+    "mainHandDamageMax": 31.400002,
+    "mainHandSpeed": 1.4,
+    "mainHandDps": 18.857143,
+    "offHandDamageMin": 10.035715,
+    "offHandDamageMax": 15.035715,
+    "offHandSpeed": 1.5,
+    "offHandDps": 8.357143,
     "spellPower": 0,
     "spellPenetration": 0,
     "spellCrit": {
@@ -344,10 +403,10 @@
     "manaRegenCombat": 0.0,
     "armor": {
       "base": 1,
-      "effective": 230
+      "effective": 278
     },
     "dodge": {
-      "value": 15.177901,
+      "value": 16.6952,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -362,7 +421,7 @@
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 6.9471,
+      "value": 8.247601,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -377,12 +436,12 @@
       "ratingNormalized": 0
     },
     "spirit": {
-      "base": 27,
-      "effective": 27
+      "base": 28,
+      "effective": 28
     },
     "defense": {
-      "base": 59,
-      "effective": 59
+      "base": 70,
+      "effective": 70
     },
     "fireResistance": {
       "base": 0,
@@ -405,9 +464,9 @@
       "effective": 0
     },
     "movementSpeed": 104.0,
-    "rangedAttackPower": 67,
-    "rangedDamageMin": 10.571429,
-    "rangedDamageMax": 12.571429,
+    "rangedAttackPower": 93,
+    "rangedDamageMin": 14.285715,
+    "rangedDamageMax": 16.285715,
     "expertise": 0.0,
     "offHandExpertise": 0.0,
     "armorPenetration": 0.0,
@@ -418,7 +477,7 @@
       "ratingNormalized": 0
     },
     "offHandHit": {
-      "value": 0.0,
+      "value": 3.0,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -608,8 +667,8 @@
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 3250,
-        "value": 250,
+        "raw": 3487,
+        "value": 487,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -630,8 +689,8 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 7710,
-        "value": 4710,
+        "raw": 8322,
+        "value": 5322,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -641,8 +700,8 @@
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 6310,
-        "value": 3310,
+        "raw": 6491,
+        "value": 3491,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -674,8 +733,8 @@
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 725,
-        "value": 725,
+        "raw": 962,
+        "value": 962,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"

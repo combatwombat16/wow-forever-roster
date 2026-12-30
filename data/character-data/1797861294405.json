@@ -449,8 +449,8 @@
   },
   "achievementPoints": 0,
   "stats": {
-    "health": 774,
-    "power": 952,
+    "health": 796,
+    "power": 997,
     "powerType": {
       "id": 0,
       "name": "Mana"
@@ -461,23 +461,23 @@
       "ratingNormalized": 0
     },
     "strength": {
-      "base": 28,
-      "effective": 28
+      "base": 29,
+      "effective": 29
     },
     "agility": {
       "base": 31,
       "effective": 38
     },
     "intellect": {
-      "base": 43,
-      "effective": 52
+      "base": 45,
+      "effective": 54
     },
     "stamina": {
       "base": 35,
       "effective": 54
     },
     "meleeCrit": {
-      "value": 2.4784,
+      "value": 2.2784,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -506,30 +506,30 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "attackPower": 18,
-    "mainHandDamageMin": 38.728573,
-    "mainHandDamageMax": 56.728573,
+    "attackPower": 19,
+    "mainHandDamageMin": 38.935715,
+    "mainHandDamageMax": 56.935715,
     "mainHandSpeed": 2.9,
-    "mainHandDps": 16.458128,
-    "offHandDamageMin": 1.7857144,
-    "offHandDamageMax": 1.7857144,
+    "mainHandDps": 16.529556,
+    "offHandDamageMin": 1.8571429,
+    "offHandDamageMax": 1.8571429,
     "offHandSpeed": 2.0,
-    "offHandDps": 0.8928572,
+    "offHandDps": 0.92857146,
     "spellPower": 38,
     "spellPenetration": 0,
     "spellCrit": {
-      "value": 4.1492,
+      "value": 4.1084,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "manaRegen": 77.0,
+    "manaRegen": 78.0,
     "manaRegenCombat": 3.0,
     "armor": {
       "base": 33,
       "effective": 286
     },
     "dodge": {
-      "value": 5.1183996,
+      "value": 4.9584002,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -544,7 +544,7 @@
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 5.6384,
+      "value": 5.4784,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -559,12 +559,12 @@
       "ratingNormalized": 0
     },
     "spirit": {
-      "base": 50,
-      "effective": 69
+      "base": 51,
+      "effective": 70
     },
     "defense": {
-      "base": 101,
-      "effective": 101
+      "base": 102,
+      "effective": 102
     },
     "fireResistance": {
       "base": 0,
@@ -619,7 +619,7 @@
     {
       "specId": 355,
       "specName": "Affliction",
-      "spentPoints": 14,
+      "spentPoints": 15,
       "talents": [
         {
           "rank": 4,
@@ -649,12 +649,12 @@
           "castTime": "Passive"
         },
         {
-          "rank": 1,
+          "rank": 2,
           "talentId": 135451,
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136163.jpg",
           "spellId": 403511,
           "spellName": "Improved Drains",
-          "description": "Increases Health drained, damage done, or Mana drained by your Drain Life, Drain Soul, and Drain Mana spells by 7%.",
+          "description": "Increases Health drained, damage done, or Mana drained by your Drain Life, Drain Soul, and Drain Mana spells by 13%.",
           "castTime": "Passive"
         },
         {
@@ -944,8 +944,8 @@
       "factionId": 577,
       "factionName": "Everlook",
       "standing": {
-        "raw": 2272,
-        "value": 2272,
+        "raw": 2372,
+        "value": 2372,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -955,8 +955,8 @@
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 4767,
-        "value": 1767,
+        "raw": 4917,
+        "value": 1917,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -966,8 +966,8 @@
       "factionId": 470,
       "factionName": "Ratchet",
       "standing": {
-        "raw": 4445,
-        "value": 1445,
+        "raw": 4645,
+        "value": 1645,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -977,8 +977,8 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 9970,
-        "value": 970,
+        "raw": 10101,
+        "value": 1101,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -988,8 +988,8 @@
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 9131,
-        "value": 131,
+        "raw": 9187,
+        "value": 187,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -999,8 +999,8 @@
       "factionId": 21,
       "factionName": "Booty Bay",
       "standing": {
-        "raw": 2272,
-        "value": 2272,
+        "raw": 2372,
+        "value": 2372,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1032,8 +1032,8 @@
       "factionId": 369,
       "factionName": "Gadgetzan",
       "standing": {
-        "raw": 2272,
-        "value": 2272,
+        "raw": 2372,
+        "value": 2372,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1043,8 +1043,8 @@
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 1845,
-        "value": 1845,
+        "raw": 1901,
+        "value": 1901,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1054,8 +1054,8 @@
       "factionId": 2827,
       "factionName": "Powderfuse",
       "standing": {
-        "raw": 2272,
-        "value": 2272,
+        "raw": 2372,
+        "value": 2372,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"

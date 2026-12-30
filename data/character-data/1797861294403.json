@@ -61,11 +61,11 @@
     },
     {
       "slot": "Neck",
-      "name": "Necklace of Calisea",
+      "name": "Arctic Pendant of the Sorcerer",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133297.jpg",
-      "itemId": 1714,
-      "quality": "RARE",
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133294.jpg",
+      "itemId": 12044,
+      "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
         "name": "Armor"
@@ -77,8 +77,8 @@
       "enchants": [],
       "stats": [
         {
-          "value": 7,
-          "displayString": "+7 Intellect",
+          "value": 9,
+          "displayString": "+9 Intellect",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -88,8 +88,8 @@
           }
         },
         {
-          "value": 8,
-          "displayString": "+8 Stamina",
+          "value": 5,
+          "displayString": "+5 Stamina",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -99,8 +99,8 @@
           }
         },
         {
-          "value": 7,
-          "displayString": "+7 Spirit",
+          "value": 4,
+          "displayString": "+4 Spell Power",
           "isEquipBonus": true,
           "color": {
             "r": 0,
@@ -197,7 +197,7 @@
         "name": "Cloth"
       },
       "enchants": [
-        "Enchanted: Intellect +4"
+        "Enchanted: Spell Power +5 and Armor +32"
       ],
       "stats": [
         {
@@ -503,11 +503,11 @@
     },
     {
       "slot": "Ring 1",
-      "name": "Onyx Ring of the Sorcerer",
+      "name": "Freezing Band",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133343.jpg",
-      "itemId": 12001,
-      "quality": "UNCOMMON",
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133349.jpg",
+      "itemId": 942,
+      "quality": "EPIC",
       "itemClass": {
         "id": 4,
         "name": "Armor"
@@ -519,30 +519,8 @@
       "enchants": [],
       "stats": [
         {
-          "value": 9,
-          "displayString": "+9 Intellect",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 5,
-          "displayString": "+5 Stamina",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 4,
-          "displayString": "+4 Spell Power",
+          "value": 13,
+          "displayString": "+13 Frost Damage",
           "isEquipBonus": true,
           "color": {
             "r": 0,
@@ -555,11 +533,11 @@
     },
     {
       "slot": "Ring 2",
-      "name": "Runemender's Seal",
+      "name": "Freezing Band",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133370.jpg",
-      "itemId": 273031,
-      "quality": "RARE",
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133349.jpg",
+      "itemId": 942,
+      "quality": "EPIC",
       "itemClass": {
         "id": 4,
         "name": "Armor"
@@ -571,41 +549,8 @@
       "enchants": [],
       "stats": [
         {
-          "value": 6,
-          "displayString": "+6 Intellect",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 3,
-          "displayString": "+3 Spell Damage",
-          "isEquipBonus": true,
-          "color": {
-            "r": 0,
-            "g": 255,
-            "b": 0,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 9,
-          "displayString": "+9 Spell Healing",
-          "isEquipBonus": true,
-          "color": {
-            "r": 0,
-            "g": 255,
-            "b": 0,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 6,
-          "displayString": "+6 Spirit",
+          "value": 13,
+          "displayString": "+13 Frost Damage",
           "isEquipBonus": true,
           "color": {
             "r": 0,
@@ -763,10 +708,10 @@
     },
     {
       "slot": "Ranged",
-      "name": "Umbral Wand of Intellect",
+      "name": "Ivory Wand of the Sorcerer",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135468.jpg",
-      "itemId": 5216,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135469.jpg",
+      "itemId": 15279,
       "quality": "UNCOMMON",
       "itemClass": {
         "id": 2,
@@ -779,13 +724,35 @@
       "enchants": [],
       "stats": [
         {
-          "value": 6,
-          "displayString": "+6 Intellect",
+          "value": 5,
+          "displayString": "+5 Intellect",
           "isEquipBonus": false,
           "color": {
             "r": 255,
             "g": 255,
             "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 3,
+          "displayString": "+3 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 3,
+          "displayString": "+3 Spell Power",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
             "a": 1.0
           }
         }
@@ -800,8 +767,8 @@
   },
   "achievementPoints": 0,
   "stats": {
-    "health": 2213,
-    "power": 4389,
+    "health": 2182,
+    "power": 4170,
     "powerType": {
       "id": 0,
       "name": "Mana"
@@ -816,16 +783,16 @@
       "effective": 26
     },
     "agility": {
-      "base": 28,
-      "effective": 28
+      "base": 29,
+      "effective": 29
     },
     "intellect": {
-      "base": 91,
-      "effective": 246
+      "base": 93,
+      "effective": 230
     },
     "stamina": {
-      "base": 38,
-      "effective": 112
+      "base": 39,
+      "effective": 108
     },
     "meleeCrit": {
       "value": 1.0,
@@ -842,7 +809,7 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "bonusArmor": 96,
+    "bonusArmor": 128,
     "lifesteal": {
       "value": 0.0,
       "ratingBonus": 0.0,
@@ -866,21 +833,21 @@
     "offHandDamageMax": 1.6428572,
     "offHandSpeed": 2.0,
     "offHandDps": 0.8214286,
-    "spellPower": 123,
+    "spellPower": 128,
     "spellPenetration": 0,
     "spellCrit": {
-      "value": 6.8826,
+      "value": 6.375,
       "ratingBonus": 1.0,
       "ratingNormalized": 14
     },
-    "manaRegen": 103.0,
+    "manaRegen": 96.0,
     "manaRegenCombat": 0.0,
     "armor": {
-      "base": 96,
-      "effective": 558
+      "base": 128,
+      "effective": 592
     },
     "dodge": {
-      "value": 4.6400003,
+      "value": 4.6049004,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -895,7 +862,7 @@
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 5.72,
+      "value": 5.7249002,
       "ratingBonus": 1.0,
       "ratingNormalized": 14
     },
@@ -910,12 +877,12 @@
       "ratingNormalized": 0
     },
     "spirit": {
-      "base": 95,
-      "effective": 115
+      "base": 97,
+      "effective": 104
     },
     "defense": {
-      "base": 224,
-      "effective": 224
+      "base": 228,
+      "effective": 228
     },
     "fireResistance": {
       "base": 0,
@@ -939,12 +906,12 @@
     },
     "movementSpeed": 100.0,
     "rangedAttackPower": 0,
-    "rangedDamageMin": 37.0,
-    "rangedDamageMax": 70.0,
+    "rangedDamageMin": 41.0,
+    "rangedDamageMax": 77.0,
     "expertise": 0.0,
     "offHandExpertise": 0.0,
     "armorPenetration": 0.0,
-    "spellHealing": 151,
+    "spellHealing": 150,
     "meleeHit": {
       "value": 0.0,
       "ratingBonus": 0.0,
@@ -970,7 +937,7 @@
     {
       "specId": 6,
       "specName": "Frost",
-      "spentPoints": 37,
+      "spentPoints": 38,
       "talents": [
         {
           "rank": 5,
@@ -1037,6 +1004,15 @@
         },
         {
           "rank": 1,
+          "talentId": 135300,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136141.jpg",
+          "spellId": 16757,
+          "spellName": "Arctic Reach",
+          "description": "Increases the range of your Frostbolt, Ice Lance, and Blizzard spells and the radius of your Frost Nova and Cone of Cold spells by 10%.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 1,
           "talentId": 135299,
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135841.jpg",
           "spellId": 11958,
@@ -1095,7 +1071,7 @@
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135988.jpg",
           "spellId": 11426,
           "spellName": "Ice Barrier",
-          "description": "Shield yourself, absorbing 550 damage and increasing your Frost damage by 15% for 1 min. While shielded, your Frost damage is increased by an additional 5% and you do not lose casting time when you take damage.",
+          "description": "Shield yourself, absorbing 553 damage and increasing your Frost damage by 15% for 1 min. While shielded, your Frost damage is increased by an additional 5% and you do not lose casting time when you take damage.",
           "castTime": "Instant"
         }
       ]
@@ -1109,7 +1085,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136249.jpg",
         "tiers": [
           {
-            "skillPoints": 234,
+            "skillPoints": 235,
             "maxSkillPoints": 300,
             "tierId": 2948,
             "tierName": "Tailoring",
@@ -1161,6 +1137,10 @@
               {
                 "id": 6619,
                 "name": "Cindercloth Boots"
+              },
+              {
+                "id": 6623,
+                "name": "Dreamweave Circlet"
               },
               {
                 "id": 2397,
@@ -1659,8 +1639,8 @@
       "factionId": 577,
       "factionName": "Everlook",
       "standing": {
-        "raw": 4845,
-        "value": 1845,
+        "raw": 5067,
+        "value": 2067,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1670,8 +1650,8 @@
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 7497,
-        "value": 4497,
+        "raw": 7697,
+        "value": 4697,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1692,8 +1672,8 @@
       "factionId": 87,
       "factionName": "Bloodsail Buccaneers",
       "standing": {
-        "raw": -18025,
-        "value": 23975,
+        "raw": -18525,
+        "value": 23475,
         "max": 36000,
         "tier": 0,
         "name": "Hated"
@@ -1703,8 +1683,8 @@
       "factionId": 470,
       "factionName": "Ratchet",
       "standing": {
-        "raw": 5780,
-        "value": 2780,
+        "raw": 6002,
+        "value": 3002,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1714,8 +1694,8 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 10007,
-        "value": 1007,
+        "raw": 10282,
+        "value": 1282,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -1725,8 +1705,8 @@
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 8055,
-        "value": 5055,
+        "raw": 8480,
+        "value": 5480,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1736,8 +1716,8 @@
       "factionId": 21,
       "factionName": "Booty Bay",
       "standing": {
-        "raw": 6177,
-        "value": 3177,
+        "raw": 6450,
+        "value": 3450,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1758,8 +1738,8 @@
       "factionId": 369,
       "factionName": "Gadgetzan",
       "standing": {
-        "raw": 6137,
-        "value": 3137,
+        "raw": 6422,
+        "value": 3422,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1780,8 +1760,8 @@
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 18416,
-        "value": 9416,
+        "raw": 18916,
+        "value": 9916,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -1813,8 +1793,8 @@
       "factionId": 2827,
       "factionName": "Powderfuse",
       "standing": {
-        "raw": 5630,
-        "value": 2630,
+        "raw": 5962,
+        "value": 2962,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"

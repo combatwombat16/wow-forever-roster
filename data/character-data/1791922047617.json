@@ -369,24 +369,24 @@
     },
     {
       "slot": "Wrist",
-      "name": "Cultist's Armguards",
+      "name": "Revelosh's Armguards of the Bandit",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132611.jpg",
-      "itemId": 270032,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132615.jpg",
+      "itemId": 9388,
       "quality": "RARE",
       "itemClass": {
         "id": 4,
         "name": "Armor"
       },
       "itemSubclass": {
-        "id": 2,
-        "name": "Leather"
+        "id": 3,
+        "name": "Mail"
       },
       "enchants": [],
       "stats": [
         {
-          "value": 7,
-          "displayString": "+7 Stamina",
+          "value": 4,
+          "displayString": "+4 Agility",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -396,8 +396,19 @@
           }
         },
         {
-          "value": 10,
-          "displayString": "+10 Attack Power",
+          "value": 9,
+          "displayString": "+9 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 11,
+          "displayString": "+11 Attack Power",
           "isEquipBonus": true,
           "color": {
             "r": 0,
@@ -640,11 +651,11 @@
     },
     {
       "slot": "Ranged",
-      "name": "Master Hunter's Bow",
+      "name": "Baelog's Shortbow",
       "ilvl": null,
       "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135499.jpg",
-      "itemId": 17686,
-      "quality": "UNCOMMON",
+      "itemId": 9400,
+      "quality": "RARE",
       "itemClass": {
         "id": 2,
         "name": "Weapon"
@@ -656,8 +667,19 @@
       "enchants": [],
       "stats": [
         {
-          "value": 6,
-          "displayString": "+6 Agility",
+          "value": 5,
+          "displayString": "+5 Strength",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 5,
+          "displayString": "+5 Stamina",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -689,8 +711,8 @@
   ],
   "achievementPoints": 0,
   "stats": {
-    "health": 2760,
-    "power": 1725,
+    "health": 2908,
+    "power": 1770,
     "powerType": {
       "id": 0,
       "name": "Mana"
@@ -701,23 +723,23 @@
       "ratingNormalized": 0
     },
     "strength": {
-      "base": 45,
-      "effective": 48
+      "base": 46,
+      "effective": 54
     },
     "agility": {
-      "base": 82,
+      "base": 84,
       "effective": 165
     },
     "intellect": {
-      "base": 43,
-      "effective": 53
+      "base": 44,
+      "effective": 54
     },
     "stamina": {
-      "base": 68,
-      "effective": 151
+      "base": 69,
+      "effective": 159
     },
     "meleeCrit": {
-      "value": 6.0435,
+      "value": 7.0879993,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -746,19 +768,19 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "attackPower": 348,
-    "mainHandDamageMin": 100.685715,
-    "mainHandDamageMax": 140.68571,
+    "attackPower": 357,
+    "mainHandDamageMin": 102.100006,
+    "mainHandDamageMax": 142.1,
     "mainHandSpeed": 2.2,
-    "mainHandDps": 54.857143,
-    "offHandDamageMin": 44.857147,
-    "offHandDamageMax": 62.357147,
+    "mainHandDps": 55.5,
+    "offHandDamageMin": 45.500004,
+    "offHandDamageMax": 63.000004,
     "offHandSpeed": 2.0,
-    "offHandDps": 26.803574,
+    "offHandDps": 27.125002,
     "spellPower": 0,
     "spellPenetration": 0,
     "spellCrit": {
-      "value": 7.819,
+      "value": 8.820399,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -766,15 +788,15 @@
     "manaRegenCombat": 0.0,
     "armor": {
       "base": 0,
-      "effective": 1112
+      "effective": 1183
     },
     "dodge": {
-      "value": 7.5435,
+      "value": 7.1594996,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "parry": {
-      "value": 3.32,
+      "value": 3.2,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -784,7 +806,7 @@
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 7.5635,
+      "value": 8.288,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -799,12 +821,12 @@
       "ratingNormalized": 0
     },
     "spirit": {
-      "base": 55,
-      "effective": 62
+      "base": 56,
+      "effective": 63
     },
     "defense": {
-      "base": 173,
-      "effective": 173
+      "base": 175,
+      "effective": 175
     },
     "fireResistance": {
       "base": 0,
@@ -827,9 +849,9 @@
       "effective": 0
     },
     "movementSpeed": 100.0,
-    "rangedAttackPower": 465,
-    "rangedDamageMin": 142.7143,
-    "rangedDamageMax": 171.7143,
+    "rangedAttackPower": 468,
+    "rangedDamageMin": 141.88573,
+    "rangedDamageMax": 174.88573,
     "expertise": 0.0,
     "offHandExpertise": 0.0,
     "armorPenetration": 0.0,
@@ -974,15 +996,15 @@
     {
       "specId": 163,
       "specName": "Marksmanship",
-      "spentPoints": 3,
+      "spentPoints": 4,
       "talents": [
         {
-          "rank": 3,
+          "rank": 4,
           "talentId": 134476,
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132312.jpg",
           "spellId": 19426,
           "spellName": "Lethal Attacks",
-          "description": "Increases your critical strike chance with all attacks by 3%.",
+          "description": "Increases your critical strike chance with all attacks by 4%.",
           "castTime": "Passive"
         }
       ]

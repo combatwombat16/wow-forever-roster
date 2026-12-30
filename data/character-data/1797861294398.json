@@ -47,10 +47,10 @@
     },
     {
       "slot": "Legs",
-      "name": "Patchwing Pants",
+      "name": "Ancestral Woollies",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134582.jpg",
-      "itemId": 281283,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134706.jpg",
+      "itemId": 3291,
       "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
@@ -60,18 +60,16 @@
         "id": 1,
         "name": "Cloth"
       },
-      "enchants": [
-        "Enchanted: Stamina +1 and Armor +8"
-      ],
+      "enchants": [],
       "stats": [
         {
-          "value": 2,
-          "displayString": "+2 Intellect",
-          "isEquipBonus": false,
+          "value": 3,
+          "displayString": "+3 Spirit",
+          "isEquipBonus": true,
           "color": {
-            "r": 255,
+            "r": 0,
             "g": 255,
-            "b": 255,
+            "b": 0,
             "a": 1.0
           }
         }
@@ -117,11 +115,11 @@
     },
     {
       "slot": "Hands",
-      "name": "Flax Gloves",
+      "name": "Aboriginal Gloves of Arcane Protection",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132939.jpg",
-      "itemId": 3275,
-      "quality": "COMMON",
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132952.jpg",
+      "itemId": 14117,
+      "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
         "name": "Armor"
@@ -130,17 +128,38 @@
         "id": 1,
         "name": "Cloth"
       },
-      "enchants": [
-        "Enchanted: Stamina +1 and Armor +8"
-      ],
-      "stats": []
+      "enchants": [],
+      "stats": [
+        {
+          "value": 2,
+          "displayString": "+2 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 2,
+          "displayString": "+2 Arcane Resistance",
+          "isEquipBonus": false,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        }
+      ]
     },
     {
       "slot": "Back",
-      "name": "Thrice-Stitched Flesh",
+      "name": "Mystic's Cape",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133759.jpg",
-      "itemId": 286744,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133768.jpg",
+      "itemId": 14365,
       "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
@@ -162,15 +181,26 @@
             "b": 255,
             "a": 1.0
           }
+        },
+        {
+          "value": 1,
+          "displayString": "+1 Spirit",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
         }
       ]
     },
     {
       "slot": "Main Hand",
-      "name": "Tim's Lost Rib",
+      "name": "Curved Dagger of the Eagle",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135651.jpg",
-      "itemId": 282064,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135637.jpg",
+      "itemId": 2632,
       "quality": "UNCOMMON",
       "itemClass": {
         "id": 2,
@@ -184,7 +214,7 @@
       "stats": [
         {
           "value": 1,
-          "displayString": "+1 Agility",
+          "displayString": "+1 Intellect",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -208,11 +238,11 @@
     },
     {
       "slot": "Ranged",
-      "name": "Lesser Magic Wand",
+      "name": "Skycaller",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135139.jpg",
-      "itemId": 11287,
-      "quality": "UNCOMMON",
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135464.jpg",
+      "itemId": 12984,
+      "quality": "RARE",
       "itemClass": {
         "id": 2,
         "name": "Weapon"
@@ -224,8 +254,8 @@
       "enchants": [],
       "stats": [
         {
-          "value": 1,
-          "displayString": "+1 Spell Power",
+          "value": 6,
+          "displayString": "+6 Arcane Damage",
           "isEquipBonus": true,
           "color": {
             "r": 0,
@@ -245,8 +275,8 @@
   },
   "achievementPoints": 0,
   "stats": {
-    "health": 398,
-    "power": 553,
+    "health": 413,
+    "power": 575,
     "powerType": {
       "id": 0,
       "name": "Mana"
@@ -257,15 +287,15 @@
       "ratingNormalized": 0
     },
     "strength": {
-      "base": 23,
-      "effective": 23
+      "base": 24,
+      "effective": 24
     },
     "agility": {
-      "base": 23,
+      "base": 24,
       "effective": 25
     },
     "intellect": {
-      "base": 35,
+      "base": 36,
       "effective": 37
     },
     "stamina": {
@@ -273,7 +303,7 @@
       "effective": 35
     },
     "meleeCrit": {
-      "value": 3.2450001,
+      "value": 2.9775002,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -287,7 +317,7 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "bonusArmor": 32,
+    "bonusArmor": 16,
     "lifesteal": {
       "value": 0.0,
       "ratingBonus": 0.0,
@@ -302,30 +332,30 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "attackPower": 13,
-    "mainHandDamageMin": 8.578571,
-    "mainHandDamageMax": 15.578571,
-    "mainHandSpeed": 1.7,
-    "mainHandDps": 7.105042,
-    "offHandDamageMin": 1.4285715,
-    "offHandDamageMax": 1.4285715,
+    "attackPower": 14,
+    "mainHandDamageMin": 9.6,
+    "mainHandDamageMax": 16.6,
+    "mainHandSpeed": 1.6,
+    "mainHandDps": 8.1875,
+    "offHandDamageMin": 1.5,
+    "offHandDamageMax": 1.5,
     "offHandSpeed": 2.0,
-    "offHandDps": 0.71428573,
-    "spellPower": 1,
+    "offHandDps": 0.75,
+    "spellPower": 0,
     "spellPenetration": 0,
     "spellCrit": {
-      "value": 4.3529,
+      "value": 4.2456,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "manaRegen": 53.0,
+    "manaRegen": 60.0,
     "manaRegenCombat": 0.0,
     "armor": {
-      "base": 32,
-      "effective": 145
+      "base": 16,
+      "effective": 147
     },
     "dodge": {
-      "value": 4.405,
+      "value": 4.2174997,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -340,7 +370,7 @@
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 4.685,
+      "value": 4.7775,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -355,12 +385,12 @@
       "ratingNormalized": 0
     },
     "spirit": {
-      "base": 43,
-      "effective": 43
+      "base": 44,
+      "effective": 48
     },
     "defense": {
-      "base": 63,
-      "effective": 63
+      "base": 66,
+      "effective": 66
     },
     "fireResistance": {
       "base": 0,
@@ -375,8 +405,8 @@
       "effective": 0
     },
     "arcaneResistance": {
-      "base": 0,
-      "effective": 0
+      "base": 2,
+      "effective": 2
     },
     "frostResistance": {
       "base": 0,
@@ -384,12 +414,12 @@
     },
     "movementSpeed": 100.0,
     "rangedAttackPower": 0,
-    "rangedDamageMin": 12.0,
-    "rangedDamageMax": 22.0,
+    "rangedDamageMin": 24.0,
+    "rangedDamageMax": 45.0,
     "expertise": 0.0,
     "offHandExpertise": 0.0,
     "armorPenetration": 0.0,
-    "spellHealing": 1,
+    "spellHealing": 0,
     "meleeHit": {
       "value": 0.0,
       "ratingBonus": 0.0,
@@ -415,15 +445,15 @@
     {
       "specId": 355,
       "specName": "Affliction",
-      "spentPoints": 2,
+      "spentPoints": 5,
       "talents": [
         {
-          "rank": 2,
+          "rank": 5,
           "talentId": 135455,
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136118.jpg",
           "spellId": 17810,
           "spellName": "Improved Corruption",
-          "description": "Reduces the casting time of your Corruption spell by 0.8 sec and increases the damage it deals by 4%.",
+          "description": "Reduces the casting time of your Corruption spell by 2 sec and increases the damage it deals by 10%.",
           "castTime": "Passive"
         }
       ]
@@ -500,7 +530,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134366.jpg",
         "tiers": [
           {
-            "skillPoints": 88,
+            "skillPoints": 120,
             "maxSkillPoints": 150,
             "tierId": 2947,
             "tierName": "Skinning",
@@ -572,8 +602,8 @@
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 862,
-        "value": 862,
+        "raw": 1100,
+        "value": 1100,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -594,19 +624,19 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 2437,
-        "value": 2437,
-        "max": 3000,
-        "tier": 3,
-        "name": "Neutral"
+        "raw": 3050,
+        "value": 50,
+        "max": 6000,
+        "tier": 4,
+        "name": "Friendly"
       }
     },
     {
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 2212,
-        "value": 2212,
+        "raw": 2393,
+        "value": 2393,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -649,8 +679,8 @@
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 8260,
-        "value": 5260,
+        "raw": 8497,
+        "value": 5497,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
