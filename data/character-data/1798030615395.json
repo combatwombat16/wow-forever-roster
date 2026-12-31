@@ -9,10 +9,10 @@
   "gear": [
     {
       "slot": "Head",
-      "name": "Taurajo Headband",
+      "name": "Hooded Cowl",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133693.jpg",
-      "itemId": 279391,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133136.jpg",
+      "itemId": 3732,
       "quality": "COMMON",
       "itemClass": {
         "id": 4,
@@ -601,7 +601,9 @@
         "id": 1,
         "name": "Axe"
       },
-      "enchants": [],
+      "enchants": [
+        "Windfury 1"
+      ],
       "stats": [
         {
           "value": 15,
@@ -654,8 +656,8 @@
   },
   "achievementPoints": 0,
   "stats": {
-    "health": 1704,
-    "power": 1552,
+    "health": 1744,
+    "power": 1586,
     "powerType": {
       "id": 0,
       "name": "Mana"
@@ -666,23 +668,23 @@
       "ratingNormalized": 0
     },
     "strength": {
-      "base": 54,
-      "effective": 84
+      "base": 55,
+      "effective": 85
     },
     "agility": {
-      "base": 31,
-      "effective": 31
+      "base": 32,
+      "effective": 32
     },
     "intellect": {
-      "base": 48,
-      "effective": 71
+      "base": 49,
+      "effective": 72
     },
     "stamina": {
-      "base": 56,
-      "effective": 106
+      "base": 57,
+      "effective": 107
     },
     "meleeCrit": {
-      "value": 3.7775002,
+      "value": 4.0200005,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -711,30 +713,30 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "attackPower": 236,
-    "mainHandDamageMin": 152.05714,
-    "mainHandDamageMax": 196.05714,
+    "attackPower": 240,
+    "mainHandDamageMin": 153.14285,
+    "mainHandDamageMax": 197.14285,
     "mainHandSpeed": 3.8,
-    "mainHandDps": 45.804512,
-    "offHandDamageMin": 17.357143,
-    "offHandDamageMax": 17.357143,
+    "mainHandDps": 46.090225,
+    "offHandDamageMin": 17.642859,
+    "offHandDamageMax": 17.642859,
     "offHandSpeed": 2.0,
-    "offHandDps": 8.678572,
+    "offHandDps": 8.821429,
     "spellPower": 31,
     "spellPenetration": 0,
     "spellCrit": {
-      "value": 4.5791,
+      "value": 4.5608,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "manaRegen": 89.0,
+    "manaRegen": 90.0,
     "manaRegenCombat": 0.0,
     "armor": {
       "base": 48,
-      "effective": 582
+      "effective": 589
     },
     "dodge": {
-      "value": 3.6175,
+      "value": 3.94,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -744,7 +746,7 @@
       "ratingNormalized": 0
     },
     "block": {
-      "value": 4.36,
+      "value": 4.6,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -764,12 +766,12 @@
       "ratingNormalized": 0
     },
     "spirit": {
-      "base": 60,
-      "effective": 93
+      "base": 61,
+      "effective": 94
     },
     "defense": {
-      "base": 149,
-      "effective": 149
+      "base": 160,
+      "effective": 160
     },
     "fireResistance": {
       "base": 0,
@@ -824,7 +826,7 @@
     {
       "specId": 375,
       "specName": "Elemental Combat",
-      "spentPoints": 24,
+      "spentPoints": 25,
       "talents": [
         {
           "rank": 4,
@@ -881,12 +883,12 @@
           "castTime": "Passive"
         },
         {
-          "rank": 2,
+          "rank": 3,
           "talentId": 134224,
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136032.jpg",
           "spellId": 29062,
           "spellName": "Eye of the Storm",
-          "description": "Gives your Lightning Bolt and Chain Lightning spells a 47% chance to not lose casting time when you take damage.",
+          "description": "Gives your Lightning Bolt and Chain Lightning spells a 70% chance to not lose casting time when you take damage.",
           "castTime": "Passive"
         },
         {
@@ -927,11 +929,15 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136240.jpg",
         "tiers": [
           {
-            "skillPoints": 191,
+            "skillPoints": 215,
             "maxSkillPoints": 225,
             "tierId": 2937,
             "tierName": "Alchemy",
             "knownRecipes": [
+              {
+                "id": 12322,
+                "name": "Draught of Greater Water Breathing"
+              },
               {
                 "id": 1814,
                 "name": "Elixir of Wisdom"
@@ -985,6 +991,22 @@
                 "name": "Elixir of Agility"
               },
               {
+                "id": 5998,
+                "name": "Elixir of Defense"
+              },
+              {
+                "id": 5999,
+                "name": "Oil of Immolation"
+              },
+              {
+                "id": 6000,
+                "name": "Greater Mana Potion"
+              },
+              {
+                "id": 6848,
+                "name": "Catseye Draught"
+              },
+              {
                 "id": 4393,
                 "name": "Blackmouth Oil"
               },
@@ -1021,6 +1043,10 @@
                 "name": "Nature Protection Potion"
               },
               {
+                "id": 4213,
+                "name": "Shadow Protection Potion"
+              },
+              {
                 "id": 52646,
                 "name": "Mana Well"
               },
@@ -1031,6 +1057,10 @@
               {
                 "id": 54454,
                 "name": "Magenta Dye"
+              },
+              {
+                "id": 54455,
+                "name": "Viridian Dye"
               },
               {
                 "id": 54456,
@@ -1058,7 +1088,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136246.jpg",
         "tiers": [
           {
-            "skillPoints": 182,
+            "skillPoints": 212,
             "maxSkillPoints": 225,
             "tierId": 2944,
             "tierName": "Herbalism",
@@ -1217,8 +1247,8 @@
       "factionId": 577,
       "factionName": "Everlook",
       "standing": {
-        "raw": 2662,
-        "value": 2662,
+        "raw": 2712,
+        "value": 2712,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1228,8 +1258,8 @@
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 10181,
-        "value": 1181,
+        "raw": 10456,
+        "value": 1456,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -1239,8 +1269,8 @@
       "factionId": 470,
       "factionName": "Ratchet",
       "standing": {
-        "raw": 5199,
-        "value": 2199,
+        "raw": 5249,
+        "value": 2249,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1250,8 +1280,8 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 14502,
-        "value": 5502,
+        "raw": 14777,
+        "value": 5777,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -1261,8 +1291,8 @@
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 10863,
-        "value": 1863,
+        "raw": 11213,
+        "value": 2213,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -1272,8 +1302,8 @@
       "factionId": 21,
       "factionName": "Booty Bay",
       "standing": {
-        "raw": 2662,
-        "value": 2662,
+        "raw": 2712,
+        "value": 2712,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1283,8 +1313,8 @@
       "factionId": 2587,
       "factionName": "Durotar Supply and Logistics",
       "standing": {
-        "raw": 5000,
-        "value": 2000,
+        "raw": 5350,
+        "value": 2350,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1305,8 +1335,8 @@
       "factionId": 369,
       "factionName": "Gadgetzan",
       "standing": {
-        "raw": 2662,
-        "value": 2662,
+        "raw": 2712,
+        "value": 2712,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1316,8 +1346,8 @@
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 4293,
-        "value": 1293,
+        "raw": 5318,
+        "value": 2318,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1338,8 +1368,8 @@
       "factionId": 2827,
       "factionName": "Powderfuse",
       "standing": {
-        "raw": 2662,
-        "value": 2662,
+        "raw": 2712,
+        "value": 2712,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"

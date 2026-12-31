@@ -9,10 +9,10 @@
   "gear": [
     {
       "slot": "Head",
-      "name": "Gossamer Headpiece of the Sorcerer",
+      "name": "Opulent Crown of the Sorcerer",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133111.jpg",
-      "itemId": 7520,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132505.jpg",
+      "itemId": 14281,
       "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
@@ -25,8 +25,8 @@
       "enchants": [],
       "stats": [
         {
-          "value": 15,
-          "displayString": "+15 Intellect",
+          "value": 17,
+          "displayString": "+17 Intellect",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -36,8 +36,8 @@
           }
         },
         {
-          "value": 8,
-          "displayString": "+8 Stamina",
+          "value": 9,
+          "displayString": "+9 Stamina",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -47,8 +47,8 @@
           }
         },
         {
-          "value": 7,
-          "displayString": "+7 Spell Power",
+          "value": 9,
+          "displayString": "+9 Spell Power",
           "isEquipBonus": true,
           "color": {
             "r": 0,
@@ -708,10 +708,10 @@
     },
     {
       "slot": "Ranged",
-      "name": "Ivory Wand of the Sorcerer",
+      "name": "Wizard's Hand of the Sorcerer",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135469.jpg",
-      "itemId": 15279,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135468.jpg",
+      "itemId": 15280,
       "quality": "UNCOMMON",
       "itemClass": {
         "id": 2,
@@ -767,8 +767,8 @@
   },
   "achievementPoints": 0,
   "stats": {
-    "health": 2182,
-    "power": 4170,
+    "health": 2237,
+    "power": 4266,
     "powerType": {
       "id": 0,
       "name": "Mana"
@@ -787,12 +787,12 @@
       "effective": 29
     },
     "intellect": {
-      "base": 93,
-      "effective": 230
+      "base": 96,
+      "effective": 235
     },
     "stamina": {
       "base": 39,
-      "effective": 108
+      "effective": 109
     },
     "meleeCrit": {
       "value": 1.0,
@@ -833,21 +833,21 @@
     "offHandDamageMax": 1.6428572,
     "offHandSpeed": 2.0,
     "offHandDps": 0.8214286,
-    "spellPower": 128,
+    "spellPower": 130,
     "spellPenetration": 0,
     "spellCrit": {
-      "value": 6.375,
+      "value": 6.37,
       "ratingBonus": 1.0,
       "ratingNormalized": 14
     },
-    "manaRegen": 96.0,
+    "manaRegen": 97.0,
     "manaRegenCombat": 0.0,
     "armor": {
       "base": 128,
-      "effective": 592
+      "effective": 598
     },
     "dodge": {
-      "value": 4.6049004,
+      "value": 4.4049,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -862,7 +862,7 @@
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 5.7249002,
+      "value": 5.5649004,
       "ratingBonus": 1.0,
       "ratingNormalized": 14
     },
@@ -877,8 +877,8 @@
       "ratingNormalized": 0
     },
     "spirit": {
-      "base": 97,
-      "effective": 104
+      "base": 99,
+      "effective": 106
     },
     "defense": {
       "base": 228,
@@ -906,12 +906,12 @@
     },
     "movementSpeed": 100.0,
     "rangedAttackPower": 0,
-    "rangedDamageMin": 41.0,
-    "rangedDamageMax": 77.0,
+    "rangedDamageMin": 56.0,
+    "rangedDamageMax": 104.0,
     "expertise": 0.0,
     "offHandExpertise": 0.0,
     "armorPenetration": 0.0,
-    "spellHealing": 150,
+    "spellHealing": 152,
     "meleeHit": {
       "value": 0.0,
       "ratingBonus": 0.0,
@@ -937,7 +937,7 @@
     {
       "specId": 6,
       "specName": "Frost",
-      "spentPoints": 38,
+      "spentPoints": 39,
       "talents": [
         {
           "rank": 5,
@@ -1003,12 +1003,12 @@
           "castTime": "Instant"
         },
         {
-          "rank": 1,
+          "rank": 2,
           "talentId": 135300,
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136141.jpg",
           "spellId": 16757,
           "spellName": "Arctic Reach",
-          "description": "Increases the range of your Frostbolt, Ice Lance, and Blizzard spells and the radius of your Frost Nova and Cone of Cold spells by 10%.",
+          "description": "Increases the range of your Frostbolt, Ice Lance, and Blizzard spells and the radius of your Frost Nova and Cone of Cold spells by 20%.",
           "castTime": "Passive"
         },
         {
@@ -1463,6 +1463,10 @@
                 "name": "Radiant Slippers"
               },
               {
+                "id": 55519,
+                "name": "Earthenweave Cord"
+              },
+              {
                 "id": 55366,
                 "name": "Linen Reagent Bag"
               },
@@ -1650,8 +1654,8 @@
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 7697,
-        "value": 4697,
+        "raw": 7732,
+        "value": 4732,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1694,8 +1698,8 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 10282,
-        "value": 1282,
+        "raw": 10310,
+        "value": 1310,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -1705,8 +1709,8 @@
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 8480,
-        "value": 5480,
+        "raw": 8507,
+        "value": 5507,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1760,8 +1764,8 @@
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 18916,
-        "value": 9916,
+        "raw": 19018,
+        "value": 10018,
         "max": 12000,
         "tier": 5,
         "name": "Honored"

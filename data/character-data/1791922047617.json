@@ -739,7 +739,7 @@
       "effective": 159
     },
     "meleeCrit": {
-      "value": 7.0879993,
+      "value": 7.368,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -791,12 +791,12 @@
       "effective": 1183
     },
     "dodge": {
-      "value": 7.1594996,
+      "value": 7.2394996,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "parry": {
-      "value": 3.2,
+      "value": 3.28,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -806,7 +806,7 @@
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 8.288,
+      "value": 8.448,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -825,8 +825,8 @@
       "effective": 63
     },
     "defense": {
-      "base": 175,
-      "effective": 175
+      "base": 177,
+      "effective": 177
     },
     "fireResistance": {
       "base": 0,
@@ -1227,8 +1227,8 @@
       "factionId": 577,
       "factionName": "Everlook",
       "standing": {
-        "raw": 2669,
-        "value": 2669,
+        "raw": 2744,
+        "value": 2744,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1238,8 +1238,8 @@
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 10653,
-        "value": 1653,
+        "raw": 10857,
+        "value": 1857,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -1249,8 +1249,8 @@
       "factionId": 87,
       "factionName": "Bloodsail Buccaneers",
       "standing": {
-        "raw": -9875,
-        "value": 32125,
+        "raw": -10625,
+        "value": 31375,
         "max": 36000,
         "tier": 0,
         "name": "Hated"
@@ -1260,8 +1260,8 @@
       "factionId": 470,
       "factionName": "Ratchet",
       "standing": {
-        "raw": 4554,
-        "value": 1554,
+        "raw": 4629,
+        "value": 1629,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1271,8 +1271,8 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 15522,
-        "value": 6522,
+        "raw": 15662,
+        "value": 6662,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -1282,8 +1282,8 @@
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 12240,
-        "value": 3240,
+        "raw": 12323,
+        "value": 3323,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -1293,8 +1293,8 @@
       "factionId": 21,
       "factionName": "Booty Bay",
       "standing": {
-        "raw": 3092,
-        "value": 92,
+        "raw": 3242,
+        "value": 242,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1326,8 +1326,8 @@
       "factionId": 369,
       "factionName": "Gadgetzan",
       "standing": {
-        "raw": 2669,
-        "value": 2669,
+        "raw": 2744,
+        "value": 2744,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1337,8 +1337,8 @@
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 7632,
-        "value": 4632,
+        "raw": 7791,
+        "value": 4791,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1370,8 +1370,8 @@
       "factionId": 2827,
       "factionName": "Powderfuse",
       "standing": {
-        "raw": 2632,
-        "value": 2632,
+        "raw": 2707,
+        "value": 2707,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"

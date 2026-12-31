@@ -676,7 +676,7 @@
     },
     "agility": {
       "base": 98,
-      "effective": 334
+      "effective": 291
     },
     "intellect": {
       "base": 50,
@@ -687,7 +687,7 @@
       "effective": 107
     },
     "meleeCrit": {
-      "value": 14.183,
+      "value": 13.129499,
       "ratingBonus": 1.0,
       "ratingNormalized": 14
     },
@@ -716,15 +716,15 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "attackPower": 557,
-    "mainHandDamageMin": 139.83179,
-    "mainHandDamageMax": 186.9818,
+    "attackPower": 514,
+    "mainHandDamageMin": 133.12071,
+    "mainHandDamageMax": 180.2707,
     "mainHandSpeed": 1.863,
-    "mainHandDps": 87.71165,
-    "offHandDamageMin": 104.87384,
-    "offHandDamageMax": 140.23634,
+    "mainHandDps": 84.109344,
+    "offHandDamageMin": 99.84053,
+    "offHandDamageMax": 135.20303,
     "offHandSpeed": 1.863,
-    "offHandDps": 65.78373,
+    "offHandDps": 63.08201,
     "spellPower": 0,
     "spellPenetration": 0,
     "spellCrit": {
@@ -736,15 +736,15 @@
     "manaRegenCombat": 0.0,
     "armor": {
       "base": 32,
-      "effective": 2019
+      "effective": 1933
     },
     "dodge": {
-      "value": 16.366001,
+      "value": 14.259,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "parry": {
-      "value": 5.0,
+      "value": 9.999999,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -754,7 +754,7 @@
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 14.103,
+      "value": 13.0494995,
       "ratingBonus": 1.0,
       "ratingNormalized": 14
     },
@@ -797,9 +797,9 @@
       "effective": 0
     },
     "movementSpeed": 100.0,
-    "rangedAttackPower": 844,
-    "rangedDamageMin": 286.58716,
-    "rangedDamageMax": 336.03717,
+    "rangedAttackPower": 758,
+    "rangedDamageMin": 267.51358,
+    "rangedDamageMax": 316.9636,
     "expertise": 0.0,
     "offHandExpertise": 0.0,
     "armorPenetration": 0.0,
@@ -863,24 +863,24 @@
     {
       "specId": 51,
       "specName": "Survival",
-      "spentPoints": 33,
+      "spentPoints": 30,
       "talents": [
         {
           "rank": 5,
-          "talentId": 134461,
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134154.jpg",
-          "spellId": 24293,
-          "spellName": "Improved Tracking",
-          "description": "While tracking Beasts, Demons, Dragonkin, Elementals, Giants, Humanoids, or Undead, all damage you deal to the tracked creature type is increased by 5%.",
+          "talentId": 134460,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132269.jpg",
+          "spellId": 19295,
+          "spellName": "Deflection",
+          "description": "Increases your Parry chance by 5%.",
           "castTime": "Passive"
         },
         {
-          "rank": 3,
+          "rank": 5,
           "talentId": 134459,
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136100.jpg",
           "spellId": 19184,
           "spellName": "Entrapment",
-          "description": "When your traps are triggered, all affected targets are Entrapped, preventing them from moving for 3 sec.",
+          "description": "When your traps are triggered, all affected targets are Entrapped, preventing them from moving for 5 sec.",
           "castTime": "Passive"
         },
         {
@@ -920,21 +920,21 @@
           "castTime": "Instant"
         },
         {
+          "rank": 2,
+          "talentId": 134453,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132149.jpg",
+          "spellId": 19376,
+          "spellName": "Survival Tactics",
+          "description": "Increases your chance to hit with your Trap and Feign Death abilities by 10%.",
+          "castTime": "Passive"
+        },
+        {
           "rank": 5,
           "talentId": 142607,
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132147.jpg",
           "spellId": 1310627,
           "spellName": "Predator's Edge",
           "description": "Increases your melee ability critical strike damage by 30% and your Off Hand weapon damage by 50%.",
-          "castTime": "Passive"
-        },
-        {
-          "rank": 1,
-          "talentId": 134448,
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132207.jpg",
-          "spellId": 440529,
-          "spellName": "Resourcefulness",
-          "description": "Reduces the Mana cost of your Trap and melee abilities by 30%, and grants your melee and ranged ability Critical Strikes a 50% chance to allow 50% of your Mana Regeneration to continue while casting for 30 sec.",
           "castTime": "Passive"
         },
         {
@@ -963,24 +963,6 @@
           "spellName": "Strider Kick",
           "description": "A powerful kick that deals 100% melee weapon damage and increases movement speed by 30% for 3 sec. Strider Kick shares its cooldown with Aimed Shot and Multi-Shot.\r\n",
           "castTime": "Instant"
-        },
-        {
-          "rank": 5,
-          "talentId": 142605,
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136047.jpg",
-          "spellId": 19168,
-          "spellName": "Lightning Reflexes",
-          "description": "Increases your Agility by 15%.",
-          "castTime": "Passive"
-        },
-        {
-          "rank": 1,
-          "talentId": 134449,
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132155.jpg",
-          "spellId": 1310533,
-          "spellName": "Lacerating Strikes",
-          "description": "Your Mongoose Bite also causes the target to Bleed for damage equal to 40% of the damage done by Mongoose Bite over 21 sec",
-          "castTime": "Passive"
         }
       ]
     }

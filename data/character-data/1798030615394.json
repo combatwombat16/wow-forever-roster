@@ -632,7 +632,7 @@
       "effective": 341
     },
     "dodge": {
-      "value": 4.3851995,
+      "value": 4.4251995,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -666,8 +666,8 @@
       "effective": 78
     },
     "defense": {
-      "base": 131,
-      "effective": 131
+      "base": 132,
+      "effective": 132
     },
     "fireResistance": {
       "base": 0,
@@ -1058,8 +1058,8 @@
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 3588,
-        "value": 588,
+        "raw": 3638,
+        "value": 638,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"

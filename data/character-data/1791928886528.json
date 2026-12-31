@@ -768,7 +768,7 @@
       "effective": 201
     },
     "meleeCrit": {
-      "value": 4.7439995,
+      "value": 4.784,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -820,17 +820,17 @@
       "effective": 4383
     },
     "dodge": {
-      "value": 6.5439997,
+      "value": 6.5839996,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "parry": {
-      "value": 10.679999,
+      "value": 10.719999,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "block": {
-      "value": 6.68,
+      "value": 6.72,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -854,8 +854,8 @@
       "effective": 74
     },
     "defense": {
-      "base": 214,
-      "effective": 262
+      "base": 215,
+      "effective": 263
     },
     "fireResistance": {
       "base": 0,
@@ -1763,6 +1763,10 @@
                 "name": "Healing Potion"
               },
               {
+                "id": 54194,
+                "name": "Greater Healing Potion"
+              },
+              {
                 "id": 55743,
                 "name": "Woolen Tourniquet"
               },
@@ -1792,8 +1796,8 @@
       "factionId": 577,
       "factionName": "Everlook",
       "standing": {
-        "raw": 1667,
-        "value": 1667,
+        "raw": 1867,
+        "value": 1867,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1814,8 +1818,8 @@
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 5193,
-        "value": 2193,
+        "raw": 5218,
+        "value": 2218,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1836,8 +1840,8 @@
       "factionId": 470,
       "factionName": "Ratchet",
       "standing": {
-        "raw": 1830,
-        "value": 1830,
+        "raw": 2030,
+        "value": 2030,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1847,8 +1851,8 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 7320,
-        "value": 4320,
+        "raw": 7345,
+        "value": 4345,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1858,8 +1862,8 @@
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 6542,
-        "value": 3542,
+        "raw": 6567,
+        "value": 3567,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1869,8 +1873,8 @@
       "factionId": 21,
       "factionName": "Booty Bay",
       "standing": {
-        "raw": 1667,
-        "value": 1667,
+        "raw": 1867,
+        "value": 1867,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1913,8 +1917,8 @@
       "factionId": 369,
       "factionName": "Gadgetzan",
       "standing": {
-        "raw": 1717,
-        "value": 1717,
+        "raw": 1917,
+        "value": 1917,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1935,8 +1939,8 @@
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 19238,
-        "value": 10238,
+        "raw": 19338,
+        "value": 10338,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -1979,8 +1983,8 @@
       "factionId": 2827,
       "factionName": "Powderfuse",
       "standing": {
-        "raw": 2597,
-        "value": 2597,
+        "raw": 2797,
+        "value": 2797,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"

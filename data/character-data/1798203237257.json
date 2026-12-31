@@ -354,7 +354,7 @@
       "effective": 34
     },
     "meleeCrit": {
-      "value": 8.3676,
+      "value": 8.4076,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -406,7 +406,7 @@
       "effective": 278
     },
     "dodge": {
-      "value": 16.6952,
+      "value": 16.7752,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -421,7 +421,7 @@
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 8.247601,
+      "value": 8.3276005,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -440,8 +440,8 @@
       "effective": 28
     },
     "defense": {
-      "base": 70,
-      "effective": 70
+      "base": 72,
+      "effective": 72
     },
     "fireResistance": {
       "base": 0,

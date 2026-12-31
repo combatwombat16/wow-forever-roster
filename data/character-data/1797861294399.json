@@ -8,6 +8,47 @@
   },
   "gear": [
     {
+      "slot": "Head",
+      "name": "Green Iron Helm",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133071.jpg",
+      "itemId": 3836,
+      "quality": "UNCOMMON",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 3,
+        "name": "Mail"
+      },
+      "enchants": [],
+      "stats": [
+        {
+          "value": 5,
+          "displayString": "+5 Strength",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 11,
+          "displayString": "+11 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
       "slot": "Neck",
       "name": "Roadwatcher's Confidence",
       "ilvl": null,
@@ -109,10 +150,10 @@
     },
     {
       "slot": "Chest",
-      "name": "Shining Silver Breastplate",
+      "name": "Brutal Hauberk",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132750.jpg",
-      "itemId": 2870,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132629.jpg",
+      "itemId": 7133,
       "quality": "RARE",
       "itemClass": {
         "id": 4,
@@ -122,13 +163,11 @@
         "id": 3,
         "name": "Mail"
       },
-      "enchants": [
-        "Enchanted: Stamina +3 and Armor +24"
-      ],
+      "enchants": [],
       "stats": [
         {
-          "value": 14,
-          "displayString": "+14 Strength",
+          "value": 5,
+          "displayString": "+5 Strength",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -138,8 +177,8 @@
           }
         },
         {
-          "value": 6,
-          "displayString": "+6 Stamina",
+          "value": 14,
+          "displayString": "+14 Stamina",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -152,11 +191,11 @@
     },
     {
       "slot": "Waist",
-      "name": "Battleforge Girdle of the Champion",
+      "name": "Officer's Belt",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132500.jpg",
-      "itemId": 6594,
-      "quality": "UNCOMMON",
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132509.jpg",
+      "itemId": 250556,
+      "quality": "RARE",
       "itemClass": {
         "id": 4,
         "name": "Armor"
@@ -168,19 +207,8 @@
       "enchants": [],
       "stats": [
         {
-          "value": 3,
-          "displayString": "+3 Strength",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
           "value": 6,
-          "displayString": "+6 Stamina",
+          "displayString": "+6 Agility",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -190,13 +218,24 @@
           }
         },
         {
-          "value": 2,
-          "displayString": "+2 Defense",
-          "isEquipBonus": true,
+          "value": 10,
+          "displayString": "+10 Strength",
+          "isEquipBonus": false,
           "color": {
-            "r": 0,
+            "r": 255,
             "g": 255,
-            "b": 0,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 7,
+          "displayString": "+7 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
             "a": 1.0
           }
         }
@@ -247,11 +286,11 @@
     },
     {
       "slot": "Feet",
-      "name": "Gemmed Copper Boots",
+      "name": "Banded Boots of the Beast",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132554.jpg",
-      "itemId": 250620,
-      "quality": "RARE",
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132535.jpg",
+      "itemId": 10409,
+      "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
         "name": "Armor"
@@ -264,7 +303,7 @@
       "stats": [
         {
           "value": 4,
-          "displayString": "+4 Strength",
+          "displayString": "+4 Agility",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -274,8 +313,19 @@
           }
         },
         {
-          "value": 4,
-          "displayString": "+4 Stamina",
+          "value": 3,
+          "displayString": "+3 Strength",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 7,
+          "displayString": "+7 Stamina",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -340,11 +390,11 @@
     },
     {
       "slot": "Hands",
-      "name": "Thorbia's Gauntlets",
+      "name": "Brutal Gauntlets",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132945.jpg",
-      "itemId": 12994,
-      "quality": "RARE",
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132938.jpg",
+      "itemId": 7129,
+      "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
         "name": "Armor"
@@ -356,8 +406,8 @@
       "enchants": [],
       "stats": [
         {
-          "value": 8,
-          "displayString": "+8 Strength",
+          "value": 6,
+          "displayString": "+6 Strength",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -367,8 +417,8 @@
           }
         },
         {
-          "value": 3,
-          "displayString": "+3 Stamina",
+          "value": 6,
+          "displayString": "+6 Stamina",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -504,10 +554,10 @@
     },
     {
       "slot": "Main Hand",
-      "name": "Forsaken Greataxe",
+      "name": "Corpsemaker",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132409.jpg",
-      "itemId": 251533,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135562.jpg",
+      "itemId": 6687,
       "quality": "RARE",
       "itemClass": {
         "id": 2,
@@ -520,8 +570,8 @@
       "enchants": [],
       "stats": [
         {
-          "value": 8,
-          "displayString": "+8 Strength",
+          "value": 15,
+          "displayString": "+15 Strength",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -531,8 +581,8 @@
           }
         },
         {
-          "value": 4,
-          "displayString": "+4 Stamina",
+          "value": 8,
+          "displayString": "+8 Stamina",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -618,7 +668,7 @@
   },
   "achievementPoints": 0,
   "stats": {
-    "health": 1748,
+    "health": 2239,
     "power": 100,
     "powerType": {
       "id": 1,
@@ -630,23 +680,23 @@
       "ratingNormalized": 0
     },
     "strength": {
-      "base": 57,
-      "effective": 112
+      "base": 61,
+      "effective": 123
     },
     "agility": {
-      "base": 40,
-      "effective": 50
+      "base": 42,
+      "effective": 62
     },
     "intellect": {
       "base": 22,
       "effective": 27
     },
     "stamina": {
-      "base": 55,
-      "effective": 113
+      "base": 58,
+      "effective": 143
     },
     "meleeCrit": {
-      "value": 5.1,
+      "value": 5.9644,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -660,7 +710,7 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "bonusArmor": 48,
+    "bonusArmor": 24,
     "lifesteal": {
       "value": 0.0,
       "ratingBonus": 0.0,
@@ -675,15 +725,15 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "attackPower": 294,
-    "mainHandDamageMin": 114.24,
-    "mainHandDamageMax": 139.73999,
-    "mainHandSpeed": 3.0,
-    "mainHandDps": 42.329998,
-    "offHandDamageMin": 21.500002,
-    "offHandDamageMax": 21.500002,
+    "attackPower": 322,
+    "mainHandDamageMin": 182.416,
+    "mainHandDamageMax": 228.176,
+    "mainHandSpeed": 3.8,
+    "mainHandDps": 54.02526,
+    "offHandDamageMin": 23.500002,
+    "offHandDamageMax": 23.500002,
     "offHandSpeed": 2.0,
-    "offHandDps": 10.750001,
+    "offHandDps": 11.750001,
     "spellPower": 0,
     "spellPenetration": 0,
     "spellCrit": {
@@ -694,26 +744,26 @@
     "manaRegen": 0.0,
     "manaRegenCombat": 0.0,
     "armor": {
-      "base": 48,
-      "effective": 1125
+      "base": 24,
+      "effective": 1359
     },
     "dodge": {
-      "value": 5.14,
+      "value": 5.9244003,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "parry": {
-      "value": 6.04,
+      "value": 5.9600005,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "block": {
-      "value": 5.04,
+      "value": 4.96,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 2.34,
+      "value": 3.8043997,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -728,12 +778,12 @@
       "ratingNormalized": 0
     },
     "spirit": {
-      "base": 34,
-      "effective": 37
+      "base": 35,
+      "effective": 38
     },
     "defense": {
-      "base": 139,
-      "effective": 141
+      "base": 149,
+      "effective": 149
     },
     "fireResistance": {
       "base": 0,
@@ -755,10 +805,10 @@
       "base": 0,
       "effective": 0
     },
-    "movementSpeed": 102.0,
-    "rangedAttackPower": 114,
-    "rangedDamageMin": 25.842857,
-    "rangedDamageMax": 34.842857,
+    "movementSpeed": 100.0,
+    "rangedAttackPower": 140,
+    "rangedDamageMin": 29.000002,
+    "rangedDamageMax": 38.0,
     "expertise": 0.0,
     "offHandExpertise": 0.0,
     "armorPenetration": 0.0,
@@ -788,7 +838,7 @@
     {
       "specId": 26,
       "specName": "Arms",
-      "spentPoints": 19,
+      "spentPoints": 20,
       "talents": [
         {
           "rank": 3,
@@ -863,12 +913,28 @@
           "castTime": "Passive"
         },
         {
-          "rank": 1,
+          "rank": 2,
           "talentId": 135479,
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132400.jpg",
           "spellId": 12163,
           "spellName": "Two-Handed Weapon Specialization",
-          "description": "Increases the damage you deal with two-handed melee weapons by 2%.",
+          "description": "Increases the damage you deal with two-handed melee weapons by 4%.",
+          "castTime": "Passive"
+        }
+      ]
+    },
+    {
+      "specId": 257,
+      "specName": "Protection",
+      "spentPoints": 1,
+      "talents": [
+        {
+          "rank": 1,
+          "talentId": 135505,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132277.jpg",
+          "spellId": 12301,
+          "spellName": "Improved Bloodrage",
+          "description": "Increases all the Rage generated by your Bloodrage ability by 25%.",
           "castTime": "Passive"
         }
       ]
@@ -882,7 +948,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136248.jpg",
         "tiers": [
           {
-            "skillPoints": 174,
+            "skillPoints": 185,
             "maxSkillPoints": 225,
             "tierId": 2946,
             "tierName": "Mining",
@@ -924,6 +990,10 @@
                 "name": "Smelt Copper"
               },
               {
+                "id": 5387,
+                "name": "Smelt Mithril"
+              },
+              {
                 "id": 52643,
                 "name": "Lodestone"
               }
@@ -937,7 +1007,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136241.jpg",
         "tiers": [
           {
-            "skillPoints": 164,
+            "skillPoints": 171,
             "maxSkillPoints": 225,
             "tierId": 2938,
             "tierName": "Blacksmithing",
@@ -953,6 +1023,10 @@
               {
                 "id": 1994,
                 "name": "Green Iron Helm"
+              },
+              {
+                "id": 1995,
+                "name": "Golden Scale Coif"
               },
               {
                 "id": 1998,
@@ -1285,7 +1359,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135966.jpg",
         "tiers": [
           {
-            "skillPoints": 136,
+            "skillPoints": 148,
             "maxSkillPoints": 150,
             "tierId": 2942,
             "tierName": "First Aid",
@@ -1307,6 +1381,10 @@
                 "name": "Wool Bandage"
               },
               {
+                "id": 1841,
+                "name": "Heavy Wool Bandage"
+              },
+              {
                 "id": 52641,
                 "name": "First Aid Kit"
               },
@@ -1317,6 +1395,14 @@
               {
                 "id": 54192,
                 "name": "Lesser Healing Potion"
+              },
+              {
+                "id": 54193,
+                "name": "Healing Potion"
+              },
+              {
+                "id": 55743,
+                "name": "Woolen Tourniquet"
               },
               {
                 "id": 55747,
@@ -1333,8 +1419,8 @@
       "factionId": 577,
       "factionName": "Everlook",
       "standing": {
-        "raw": 525,
-        "value": 525,
+        "raw": 687,
+        "value": 687,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1344,19 +1430,30 @@
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 3772,
-        "value": 772,
+        "raw": 3810,
+        "value": 810,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
       }
     },
     {
+      "factionId": 87,
+      "factionName": "Bloodsail Buccaneers",
+      "standing": {
+        "raw": -6625,
+        "value": 35375,
+        "max": 36000,
+        "tier": 0,
+        "name": "Hated"
+      }
+    },
+    {
       "factionId": 470,
       "factionName": "Ratchet",
       "standing": {
-        "raw": 550,
-        "value": 550,
+        "raw": 862,
+        "value": 862,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1366,8 +1463,8 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 4203,
-        "value": 1203,
+        "raw": 4241,
+        "value": 1241,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1377,8 +1474,8 @@
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 3941,
-        "value": 941,
+        "raw": 3978,
+        "value": 978,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1388,8 +1485,8 @@
       "factionId": 21,
       "factionName": "Booty Bay",
       "standing": {
-        "raw": 525,
-        "value": 525,
+        "raw": 700,
+        "value": 700,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1421,8 +1518,8 @@
       "factionId": 369,
       "factionName": "Gadgetzan",
       "standing": {
-        "raw": 525,
-        "value": 525,
+        "raw": 687,
+        "value": 687,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1432,8 +1529,8 @@
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 15431,
-        "value": 6431,
+        "raw": 15581,
+        "value": 6581,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -1443,8 +1540,8 @@
       "factionId": 2827,
       "factionName": "Powderfuse",
       "standing": {
-        "raw": 525,
-        "value": 525,
+        "raw": 687,
+        "value": 687,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"

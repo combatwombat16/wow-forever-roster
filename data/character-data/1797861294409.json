@@ -8,11 +8,41 @@
   },
   "gear": [
     {
-      "slot": "Chest",
-      "name": "Ancestral Robe",
+      "slot": "Neck",
+      "name": "Roadwatcher's Confidence",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132654.jpg",
-      "itemId": 6527,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133288.jpg",
+      "itemId": 281265,
+      "quality": "UNCOMMON",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 0,
+        "name": "Miscellaneous"
+      },
+      "enchants": [],
+      "stats": [
+        {
+          "value": 3,
+          "displayString": "+3 Spirit",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "slot": "Shoulders",
+      "name": "Double-Stitched Woolen Shoulders",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135037.jpg",
+      "itemId": 4314,
       "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
@@ -25,8 +55,8 @@
       "enchants": [],
       "stats": [
         {
-          "value": 2,
-          "displayString": "+2 Intellect",
+          "value": 4,
+          "displayString": "+4 Stamina",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -36,13 +66,54 @@
           }
         },
         {
-          "value": 1,
-          "displayString": "+1 Stamina",
+          "value": 4,
+          "displayString": "+4 Spell Power",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "slot": "Chest",
+      "name": "White Woolen Dress",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135016.jpg",
+      "itemId": 6787,
+      "quality": "UNCOMMON",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 1,
+        "name": "Cloth"
+      },
+      "enchants": [],
+      "stats": [
+        {
+          "value": 5,
+          "displayString": "+5 Stamina",
           "isEquipBonus": false,
           "color": {
             "r": 255,
             "g": 255,
             "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 4,
+          "displayString": "+4 Spirit",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
             "a": 1.0
           }
         }
@@ -375,8 +446,8 @@
   ],
   "achievementPoints": 0,
   "stats": {
-    "health": 478,
-    "power": 823,
+    "health": 614,
+    "power": 832,
     "powerType": {
       "id": 0,
       "name": "Mana"
@@ -395,15 +466,15 @@
       "effective": 29
     },
     "intellect": {
-      "base": 37,
-      "effective": 53
+      "base": 38,
+      "effective": 52
     },
     "stamina": {
       "base": 32,
-      "effective": 39
+      "effective": 47
     },
     "meleeCrit": {
-      "value": 4.5419,
+      "value": 4.3419,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -441,21 +512,21 @@
     "offHandDamageMax": 1.7857144,
     "offHandSpeed": 2.0,
     "offHandDps": 0.8928572,
-    "spellPower": 28,
+    "spellPower": 32,
     "spellPenetration": 0,
     "spellCrit": {
-      "value": 5.0655,
+      "value": 4.82,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "manaRegen": 56.0,
+    "manaRegen": 64.0,
     "manaRegenCombat": 0.0,
     "armor": {
       "base": 1,
-      "effective": 186
+      "effective": 224
     },
     "dodge": {
-      "value": 4.5819,
+      "value": 4.9419003,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -470,7 +541,7 @@
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 4.4219,
+      "value": 5.1819,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -485,12 +556,12 @@
       "ratingNormalized": 0
     },
     "spirit": {
-      "base": 44,
-      "effective": 45
+      "base": 45,
+      "effective": 53
     },
     "defense": {
-      "base": 69,
-      "effective": 69
+      "base": 83,
+      "effective": 83
     },
     "fireResistance": {
       "base": 0,
@@ -519,7 +590,7 @@
     "expertise": 0.0,
     "offHandExpertise": 0.0,
     "armorPenetration": 0.0,
-    "spellHealing": 28,
+    "spellHealing": 32,
     "meleeHit": {
       "value": 0.0,
       "ratingBonus": 0.0,
@@ -545,7 +616,7 @@
     {
       "specId": 355,
       "specName": "Affliction",
-      "spentPoints": 8,
+      "spentPoints": 9,
       "talents": [
         {
           "rank": 5,
@@ -566,12 +637,12 @@
           "castTime": "Passive"
         },
         {
-          "rank": 1,
+          "rank": 2,
           "talentId": 135451,
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136163.jpg",
           "spellId": 403511,
           "spellName": "Improved Drains",
-          "description": "Increases Health drained, damage done, or Mana drained by your Drain Life, Drain Soul, and Drain Mana spells by 7%.",
+          "description": "Increases Health drained, damage done, or Mana drained by your Drain Life, Drain Soul, and Drain Mana spells by 13%.",
           "castTime": "Passive"
         }
       ]
@@ -816,8 +887,8 @@
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 3842,
-        "value": 842,
+        "raw": 3986,
+        "value": 986,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -838,8 +909,8 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 8222,
-        "value": 5222,
+        "raw": 8366,
+        "value": 5366,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -849,8 +920,8 @@
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 6635,
-        "value": 3635,
+        "raw": 6778,
+        "value": 3778,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -871,11 +942,11 @@
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 2670,
-        "value": 2670,
-        "max": 3000,
-        "tier": 3,
-        "name": "Neutral"
+        "raw": 3245,
+        "value": 245,
+        "max": 6000,
+        "tier": 4,
+        "name": "Friendly"
       }
     }
   ],
