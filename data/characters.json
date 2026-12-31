@@ -590,17 +590,19 @@
     },
     {
       "id": "1797861294401",
-      "player": "Gnaw",
+      "player": "Neil",
       "name": "Gnaw Braw",
       "track": "alts",
-      "role": "None",
+      "role": "DPS",
       "roleSec": "None",
-      "prof1": "None",
-      "prof2": "None",
+      "prof1": "Alchemy",
+      "prof2": "Herbalism",
       "guild": "Flowmasters",
       "validation": {
         "state": "pending"
-      }
+      },
+      "race": "Undead",
+      "class": "Warlock"
     },
     {
       "id": "1797861294402",
