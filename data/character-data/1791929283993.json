@@ -8,47 +8,6 @@
   },
   "gear": [
     {
-      "slot": "Head",
-      "name": "Tough Scorpid Helm",
-      "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133122.jpg",
-      "itemId": 8208,
-      "quality": "UNCOMMON",
-      "itemClass": {
-        "id": 4,
-        "name": "Armor"
-      },
-      "itemSubclass": {
-        "id": 3,
-        "name": "Mail"
-      },
-      "enchants": [],
-      "stats": [
-        {
-          "value": 14,
-          "displayString": "+14 Intellect",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 14,
-          "displayString": "+14 Agility",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        }
-      ]
-    },
-    {
       "slot": "Neck",
       "name": "Onyx Choker of Agility",
       "ilvl": null,
@@ -68,152 +27,6 @@
         {
           "value": 11,
           "displayString": "+11 Agility",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        }
-      ]
-    },
-    {
-      "slot": "Shoulders",
-      "name": "Righteous Spaulders of the Falcon",
-      "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135044.jpg",
-      "itemId": 10075,
-      "quality": "UNCOMMON",
-      "itemClass": {
-        "id": 4,
-        "name": "Armor"
-      },
-      "itemSubclass": {
-        "id": 2,
-        "name": "Leather"
-      },
-      "enchants": [],
-      "stats": [
-        {
-          "value": 11,
-          "displayString": "+11 Intellect",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 11,
-          "displayString": "+11 Agility",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        }
-      ]
-    },
-    {
-      "slot": "Chest",
-      "name": "Rageclaw Chestguard of the Falcon",
-      "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132720.jpg",
-      "itemId": 15381,
-      "quality": "UNCOMMON",
-      "itemClass": {
-        "id": 4,
-        "name": "Armor"
-      },
-      "itemSubclass": {
-        "id": 2,
-        "name": "Leather"
-      },
-      "enchants": [
-        "Enchanted: All Stats +2"
-      ],
-      "stats": [
-        {
-          "value": 15,
-          "displayString": "+15 Intellect",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 15,
-          "displayString": "+15 Agility",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        }
-      ]
-    },
-    {
-      "slot": "Waist",
-      "name": "Formidable Belt of Agility",
-      "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132524.jpg",
-      "itemId": 15636,
-      "quality": "UNCOMMON",
-      "itemClass": {
-        "id": 4,
-        "name": "Armor"
-      },
-      "itemSubclass": {
-        "id": 3,
-        "name": "Mail"
-      },
-      "enchants": [],
-      "stats": [
-        {
-          "value": 15,
-          "displayString": "+15 Agility",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        }
-      ]
-    },
-    {
-      "slot": "Legs",
-      "name": "Lord's Legguards of Agility",
-      "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134584.jpg",
-      "itemId": 10084,
-      "quality": "UNCOMMON",
-      "itemClass": {
-        "id": 4,
-        "name": "Armor"
-      },
-      "itemSubclass": {
-        "id": 3,
-        "name": "Mail"
-      },
-      "enchants": [
-        "Enchanted: Attack Power +8 and Armor +32"
-      ],
-      "stats": [
-        {
-          "value": 22,
-          "displayString": "+22 Agility",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -268,103 +81,6 @@
         {
           "value": 7,
           "displayString": "+7 Spirit",
-          "isEquipBonus": true,
-          "color": {
-            "r": 0,
-            "g": 255,
-            "b": 0,
-            "a": 1.0
-          }
-        }
-      ]
-    },
-    {
-      "slot": "Wrist",
-      "name": "Oathbound Bracers",
-      "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132611.jpg",
-      "itemId": 274599,
-      "quality": "RARE",
-      "itemClass": {
-        "id": 4,
-        "name": "Armor"
-      },
-      "itemSubclass": {
-        "id": 2,
-        "name": "Leather"
-      },
-      "enchants": [
-        "Enchanted: Agility +4"
-      ],
-      "stats": [
-        {
-          "value": 6,
-          "displayString": "+6 Agility",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 9,
-          "displayString": "+9 Hit",
-          "isEquipBonus": true,
-          "color": {
-            "r": 0,
-            "g": 255,
-            "b": 0,
-            "a": 1.0
-          }
-        }
-      ]
-    },
-    {
-      "slot": "Hands",
-      "name": "Dragonscale Gauntlets",
-      "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132944.jpg",
-      "itemId": 8347,
-      "quality": "RARE",
-      "itemClass": {
-        "id": 4,
-        "name": "Armor"
-      },
-      "itemSubclass": {
-        "id": 3,
-        "name": "Mail"
-      },
-      "enchants": [
-        "Enchanted: Agility +7"
-      ],
-      "stats": [
-        {
-          "value": 6,
-          "displayString": "+6 Agility",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 7,
-          "displayString": "+7 Stamina",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 14,
-          "displayString": "+14 Critical Strike",
           "isEquipBonus": true,
           "color": {
             "r": 0,
@@ -659,8 +375,8 @@
   },
   "achievementPoints": 0,
   "stats": {
-    "health": 2280,
-    "power": 2460,
+    "health": 2145,
+    "power": 1830,
     "powerType": {
       "id": 0,
       "name": "Mana"
@@ -672,24 +388,24 @@
     },
     "strength": {
       "base": 42,
-      "effective": 47
+      "effective": 45
     },
     "agility": {
       "base": 98,
-      "effective": 291
+      "effective": 189
     },
     "intellect": {
       "base": 50,
-      "effective": 92
+      "effective": 50
     },
     "stamina": {
       "base": 73,
-      "effective": 107
+      "effective": 98
     },
     "meleeCrit": {
-      "value": 13.129499,
-      "ratingBonus": 1.0,
-      "ratingNormalized": 14
+      "value": 9.6305,
+      "ratingBonus": 0.0,
+      "ratingNormalized": 0
     },
     "meleeHaste": {
       "value": 1.9999981,
@@ -701,7 +417,7 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "bonusArmor": 32,
+    "bonusArmor": 0,
     "lifesteal": {
       "value": 0.0,
       "ratingBonus": 0.0,
@@ -716,30 +432,30 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "attackPower": 514,
-    "mainHandDamageMin": 133.12071,
-    "mainHandDamageMax": 180.2707,
+    "attackPower": 360,
+    "mainHandDamageMin": 109.08572,
+    "mainHandDamageMax": 156.23572,
     "mainHandSpeed": 1.863,
-    "mainHandDps": 84.109344,
-    "offHandDamageMin": 99.84053,
-    "offHandDamageMax": 135.20303,
+    "mainHandDps": 71.208115,
+    "offHandDamageMin": 81.814285,
+    "offHandDamageMax": 117.17679,
     "offHandSpeed": 1.863,
-    "offHandDps": 63.08201,
+    "offHandDps": 53.406086,
     "spellPower": 0,
     "spellPenetration": 0,
     "spellCrit": {
-      "value": 11.4952,
-      "ratingBonus": 1.0,
-      "ratingNormalized": 14
+      "value": 9.629999,
+      "ratingBonus": 0.0,
+      "ratingNormalized": 0
     },
-    "manaRegen": 74.0,
+    "manaRegen": 73.0,
     "manaRegenCombat": 0.0,
     "armor": {
-      "base": 32,
-      "effective": 1933
+      "base": 0,
+      "effective": 617
     },
     "dodge": {
-      "value": 14.259,
+      "value": 9.261,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -754,9 +470,9 @@
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 13.0494995,
-      "ratingBonus": 1.0,
-      "ratingNormalized": 14
+      "value": 9.5505,
+      "ratingBonus": 0.0,
+      "ratingNormalized": 0
     },
     "rangedHaste": {
       "value": 14.999998,
@@ -770,7 +486,7 @@
     },
     "spirit": {
       "base": 60,
-      "effective": 69
+      "effective": 67
     },
     "defense": {
       "base": 240,
@@ -797,32 +513,32 @@
       "effective": 0
     },
     "movementSpeed": 100.0,
-    "rangedAttackPower": 758,
-    "rangedDamageMin": 267.51358,
-    "rangedDamageMax": 316.9636,
+    "rangedAttackPower": 504,
+    "rangedDamageMin": 211.18001,
+    "rangedDamageMax": 260.63,
     "expertise": 0.0,
     "offHandExpertise": 0.0,
     "armorPenetration": 0.0,
     "spellHealing": 0,
     "meleeHit": {
-      "value": 3.9,
-      "ratingBonus": 0.9,
-      "ratingNormalized": 9
+      "value": 3.0,
+      "ratingBonus": 0.0,
+      "ratingNormalized": 0
     },
     "offHandHit": {
-      "value": 3.9,
-      "ratingBonus": 0.9,
-      "ratingNormalized": 9
+      "value": 3.0,
+      "ratingBonus": 0.0,
+      "ratingNormalized": 0
     },
     "rangedHit": {
-      "value": 3.9,
-      "ratingBonus": 0.9,
-      "ratingNormalized": 9
+      "value": 3.0,
+      "ratingBonus": 0.0,
+      "ratingNormalized": 0
     },
     "spellHit": {
-      "value": 3.9,
-      "ratingBonus": 0.9,
-      "ratingNormalized": 9
+      "value": 3.0,
+      "ratingBonus": 0.0,
+      "ratingNormalized": 0
     }
   },
   "talents": [

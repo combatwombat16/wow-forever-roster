@@ -310,10 +310,10 @@
     },
     {
       "slot": "Feet",
-      "name": "Gravewalker Boots",
+      "name": "Sentinel Boots of the Owl",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132542.jpg",
-      "itemId": 251963,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132592.jpg",
+      "itemId": 7444,
       "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
@@ -324,12 +324,12 @@
         "name": "Leather"
       },
       "enchants": [
-        "Enchanted: Stamina +3 and Armor +24"
+        "Enchanted: Stamina +4 and Armor +32"
       ],
       "stats": [
         {
-          "value": 5,
-          "displayString": "+5 Agility",
+          "value": 7,
+          "displayString": "+7 Intellect",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -340,18 +340,7 @@
         },
         {
           "value": 7,
-          "displayString": "+7 Stamina",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 5,
-          "displayString": "+5 Spirit",
+          "displayString": "+7 Spirit",
           "isEquipBonus": true,
           "color": {
             "r": 0,
@@ -448,11 +437,11 @@
     },
     {
       "slot": "Ring 1",
-      "name": "Seal of Sylvanas",
+      "name": "Apology Ring",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133357.jpg",
-      "itemId": 6414,
-      "quality": "RARE",
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133344.jpg",
+      "itemId": 278019,
+      "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
         "name": "Armor"
@@ -464,8 +453,8 @@
       "enchants": [],
       "stats": [
         {
-          "value": 8,
-          "displayString": "+8 Stamina",
+          "value": 6,
+          "displayString": "+6 Stamina",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -475,8 +464,8 @@
           }
         },
         {
-          "value": 6,
-          "displayString": "+6 Attack Power",
+          "value": 4,
+          "displayString": "+4 Spell Power",
           "isEquipBonus": true,
           "color": {
             "r": 0,
@@ -548,10 +537,10 @@
     },
     {
       "slot": "Back",
-      "name": "Hillman's Cloak",
+      "name": "Guardian Cloak",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133759.jpg",
-      "itemId": 3719,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133755.jpg",
+      "itemId": 5965,
       "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
@@ -564,8 +553,8 @@
       "enchants": [],
       "stats": [
         {
-          "value": 4,
-          "displayString": "+4 Stamina",
+          "value": 5,
+          "displayString": "+5 Intellect",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -575,8 +564,8 @@
           }
         },
         {
-          "value": 5,
-          "displayString": "+5 Spell Power",
+          "value": 6,
+          "displayString": "+6 Spell Power",
           "isEquipBonus": true,
           "color": {
             "r": 0,
@@ -589,10 +578,10 @@
     },
     {
       "slot": "Main Hand",
-      "name": "Spine of the Devourer",
+      "name": "Illusionary Rod",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135144.jpg",
-      "itemId": 273040,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135466.jpg",
+      "itemId": 7713,
       "quality": "RARE",
       "itemClass": {
         "id": 2,
@@ -605,8 +594,8 @@
       "enchants": [],
       "stats": [
         {
-          "value": 14,
-          "displayString": "+14 Stamina",
+          "value": 6,
+          "displayString": "+6 Intellect",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -616,8 +605,30 @@
           }
         },
         {
-          "value": 3,
-          "displayString": "+3 Spell Piercing",
+          "value": 10,
+          "displayString": "+10 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 14,
+          "displayString": "+14 Critical Strike",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 7,
+          "displayString": "+7 Spirit",
           "isEquipBonus": true,
           "color": {
             "r": 0,
@@ -649,8 +660,8 @@
   ],
   "achievementPoints": 0,
   "stats": {
-    "health": 2042,
-    "power": 2149,
+    "health": 1845,
+    "power": 2468,
     "powerType": {
       "id": 0,
       "name": "Mana"
@@ -661,25 +672,25 @@
       "ratingNormalized": 0
     },
     "strength": {
-      "base": 51,
-      "effective": 51
+      "base": 52,
+      "effective": 52
     },
     "agility": {
-      "base": 39,
-      "effective": 53
+      "base": 40,
+      "effective": 49
     },
     "intellect": {
-      "base": 53,
-      "effective": 105
-    },
-    "stamina": {
-      "base": 58,
+      "base": 54,
       "effective": 124
     },
+    "stamina": {
+      "base": 59,
+      "effective": 109
+    },
     "meleeCrit": {
-      "value": 5.4451003,
-      "ratingBonus": 0.0,
-      "ratingNormalized": 0
+      "value": 6.1383,
+      "ratingBonus": 1.0,
+      "ratingNormalized": 14
     },
     "meleeHaste": {
       "value": 1.9999981,
@@ -691,7 +702,7 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "bonusArmor": 96,
+    "bonusArmor": 104,
     "lifesteal": {
       "value": 0.0,
       "ratingBonus": 0.0,
@@ -706,30 +717,30 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "attackPower": 160,
-    "mainHandDamageMin": 100.14286,
-    "mainHandDamageMax": 131.14285,
-    "mainHandSpeed": 3.529,
-    "mainHandDps": 32.7693,
-    "offHandDamageMin": 11.928573,
-    "offHandDamageMax": 11.928573,
+    "attackPower": 158,
+    "mainHandDamageMin": 108.37143,
+    "mainHandDamageMax": 143.37143,
+    "mainHandSpeed": 3.333,
+    "mainHandDps": 37.765205,
+    "offHandDamageMin": 11.785716,
+    "offHandDamageMax": 11.785716,
     "offHandSpeed": 1.961,
-    "offHandDps": 6.082903,
-    "spellPower": 82,
-    "spellPenetration": 3,
+    "offHandDps": 6.010054,
+    "spellPower": 95,
+    "spellPenetration": 0,
     "spellCrit": {
-      "value": 5.3765,
-      "ratingBonus": 0.0,
-      "ratingNormalized": 0
+      "value": 6.8588004,
+      "ratingBonus": 1.0,
+      "ratingNormalized": 14
     },
-    "manaRegen": 76.0,
+    "manaRegen": 82.0,
     "manaRegenCombat": 0.0,
     "armor": {
-      "base": 96,
-      "effective": 756
+      "base": 104,
+      "effective": 760
     },
     "dodge": {
-      "value": 5.2451005,
+      "value": 4.8183002,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -739,14 +750,14 @@
       "ratingNormalized": 0
     },
     "block": {
-      "value": 4.48,
+      "value": 4.36,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 0.0,
-      "ratingBonus": 0.0,
-      "ratingNormalized": 0
+      "value": 1.0,
+      "ratingBonus": 1.0,
+      "ratingNormalized": 14
     },
     "rangedHaste": {
       "value": 1.9999981,
@@ -759,12 +770,12 @@
       "ratingNormalized": 0
     },
     "spirit": {
-      "base": 64,
-      "effective": 72
+      "base": 65,
+      "effective": 82
     },
     "defense": {
-      "base": 167,
-      "effective": 167
+      "base": 169,
+      "effective": 169
     },
     "fireResistance": {
       "base": 0,
@@ -787,13 +798,13 @@
       "effective": 0
     },
     "movementSpeed": 100.0,
-    "rangedAttackPower": 6,
-    "rangedDamageMin": 2.5428572,
-    "rangedDamageMax": 2.5428572,
+    "rangedAttackPower": 0,
+    "rangedDamageMin": 1.0,
+    "rangedDamageMax": 1.0,
     "expertise": 0.0,
     "offHandExpertise": 0.0,
     "armorPenetration": 0.0,
-    "spellHealing": 104,
+    "spellHealing": 117,
     "meleeHit": {
       "value": 0.0,
       "ratingBonus": 0.0,
@@ -819,7 +830,7 @@
     {
       "specId": 375,
       "specName": "Elemental Combat",
-      "spentPoints": 27,
+      "spentPoints": 28,
       "talents": [
         {
           "rank": 5,
@@ -900,6 +911,15 @@
           "spellId": 16120,
           "spellName": "Call of Thunder",
           "description": "Increases the critical strike chance of your Lightning Bolt and Chain Lightning spells by 5% and reduces their Mana cost by 50%.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 1,
+          "talentId": 134220,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136050.jpg",
+          "spellId": 408438,
+          "spellName": "Lightning Overload",
+          "description": "Gives your Lightning Bolt and Chain Lightning spells a 10% chance to cast a second, similar spell on the same target at no additional cost that causes half damage and no threat.\r\n",
           "castTime": "Passive"
         }
       ]
@@ -1064,7 +1084,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136246.jpg",
         "tiers": [
           {
-            "skillPoints": 256,
+            "skillPoints": 258,
             "maxSkillPoints": 300,
             "tierId": 2944,
             "tierName": "Herbalism",
@@ -1097,7 +1117,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133971.jpg",
         "tiers": [
           {
-            "skillPoints": 225,
+            "skillPoints": 234,
             "maxSkillPoints": 300,
             "tierId": 2939,
             "tierName": "Cooking",
@@ -1161,6 +1181,10 @@
               {
                 "id": 3927,
                 "name": "Scorpid Surprise"
+              },
+              {
+                "id": 11997,
+                "name": "Spider Sausage"
               },
               {
                 "id": 8620,
@@ -1260,7 +1284,7 @@
         "tiers": [
           {
             "skillPoints": 225,
-            "maxSkillPoints": 225,
+            "maxSkillPoints": 300,
             "tierId": 2942,
             "tierName": "First Aid",
             "knownRecipes": [
@@ -1342,8 +1366,8 @@
       "factionId": 577,
       "factionName": "Everlook",
       "standing": {
-        "raw": 2227,
-        "value": 2227,
+        "raw": 2232,
+        "value": 2232,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1353,8 +1377,8 @@
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 8442,
-        "value": 5442,
+        "raw": 8507,
+        "value": 5507,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1375,8 +1399,8 @@
       "factionId": 470,
       "factionName": "Ratchet",
       "standing": {
-        "raw": 3570,
-        "value": 570,
+        "raw": 3575,
+        "value": 575,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1386,8 +1410,8 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 7995,
-        "value": 4995,
+        "raw": 8123,
+        "value": 5123,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1397,8 +1421,8 @@
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 5332,
-        "value": 2332,
+        "raw": 5416,
+        "value": 2416,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1408,8 +1432,8 @@
       "factionId": 21,
       "factionName": "Booty Bay",
       "standing": {
-        "raw": 2612,
-        "value": 2612,
+        "raw": 2617,
+        "value": 2617,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1430,8 +1454,8 @@
       "factionId": 369,
       "factionName": "Gadgetzan",
       "standing": {
-        "raw": 2227,
-        "value": 2227,
+        "raw": 2232,
+        "value": 2232,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1441,8 +1465,8 @@
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 4882,
-        "value": 1882,
+        "raw": 5060,
+        "value": 2060,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1474,8 +1498,8 @@
       "factionId": 2827,
       "factionName": "Powderfuse",
       "standing": {
-        "raw": 2227,
-        "value": 2227,
+        "raw": 2237,
+        "value": 2237,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"

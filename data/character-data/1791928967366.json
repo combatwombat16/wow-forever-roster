@@ -660,8 +660,8 @@
   ],
   "achievementPoints": 0,
   "stats": {
-    "health": 2434,
-    "power": 1369,
+    "health": 2476,
+    "power": 1414,
     "powerType": {
       "id": 0,
       "name": "Mana"
@@ -672,23 +672,23 @@
       "ratingNormalized": 0
     },
     "strength": {
-      "base": 39,
-      "effective": 74
+      "base": 40,
+      "effective": 75
     },
     "agility": {
-      "base": 43,
-      "effective": 76
+      "base": 44,
+      "effective": 77
     },
     "intellect": {
-      "base": 60,
-      "effective": 60
+      "base": 61,
+      "effective": 61
     },
     "stamina": {
-      "base": 45,
-      "effective": 143
+      "base": 46,
+      "effective": 144
     },
     "meleeCrit": {
-      "value": 1.0504005,
+      "value": 0.84759986,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -717,30 +717,30 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "attackPower": 166,
-    "mainHandDamageMin": 113.75714,
-    "mainHandDamageMax": 153.75714,
+    "attackPower": 168,
+    "mainHandDamageMin": 114.200005,
+    "mainHandDamageMax": 154.20001,
     "mainHandSpeed": 3.039,
-    "mainHandDps": 44.01354,
-    "offHandDamageMin": 12.357143,
-    "offHandDamageMax": 12.357143,
+    "mainHandDps": 44.159267,
+    "offHandDamageMin": 12.500001,
+    "offHandDamageMax": 12.500001,
     "offHandSpeed": 1.961,
-    "offHandDps": 6.3014503,
+    "offHandDps": 6.3742995,
     "spellPower": 0,
     "spellPenetration": 0,
     "spellCrit": {
-      "value": 3.576,
+      "value": 3.5568,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "manaRegen": 87.0,
+    "manaRegen": 88.0,
     "manaRegenCombat": 0.0,
     "armor": {
       "base": 154,
-      "effective": 922
+      "effective": 924
     },
     "dodge": {
-      "value": 14.810401,
+      "value": 16.8876,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -755,7 +755,7 @@
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 0.25040045,
+      "value": 0.007599866,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -770,12 +770,12 @@
       "ratingNormalized": 0
     },
     "spirit": {
-      "base": 69,
-      "effective": 90
+      "base": 71,
+      "effective": 92
     },
     "defense": {
-      "base": 175,
-      "effective": 175
+      "base": 183,
+      "effective": 183
     },
     "fireResistance": {
       "base": 0,
@@ -830,7 +830,7 @@
     {
       "specId": 134,
       "specName": "Feral Combat",
-      "spentPoints": 27,
+      "spentPoints": 28,
       "talents": [
         {
           "rank": 5,
@@ -932,12 +932,12 @@
           "castTime": "Passive"
         },
         {
-          "rank": 2,
+          "rank": 3,
           "talentId": 134415,
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132091.jpg",
           "spellId": 417051,
           "spellName": "Natural Reaction",
-          "description": "Increases your dodge chance by 4%, and gives you a 40% chance to gain 5 Rage each time you dodge.",
+          "description": "Increases your dodge chance by 6%, and gives you a 60% chance to gain 5 Rage each time you dodge.",
           "castTime": "Passive"
         }
       ]
@@ -951,7 +951,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136247.jpg",
         "tiers": [
           {
-            "skillPoints": 162,
+            "skillPoints": 170,
             "maxSkillPoints": 225,
             "tierId": 2945,
             "tierName": "Leatherworking",
@@ -1286,7 +1286,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134366.jpg",
         "tiers": [
           {
-            "skillPoints": 258,
+            "skillPoints": 259,
             "maxSkillPoints": 300,
             "tierId": 2947,
             "tierName": "Skinning",
@@ -1311,7 +1311,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133971.jpg",
         "tiers": [
           {
-            "skillPoints": 235,
+            "skillPoints": 244,
             "maxSkillPoints": 300,
             "tierId": 2939,
             "tierName": "Cooking",
@@ -1375,6 +1375,10 @@
               {
                 "id": 3927,
                 "name": "Scorpid Surprise"
+              },
+              {
+                "id": 11997,
+                "name": "Spider Sausage"
               },
               {
                 "id": 8620,
@@ -1485,8 +1489,8 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135966.jpg",
         "tiers": [
           {
-            "skillPoints": 218,
-            "maxSkillPoints": 225,
+            "skillPoints": 228,
+            "maxSkillPoints": 300,
             "tierId": 2942,
             "tierName": "First Aid",
             "knownRecipes": [
@@ -1568,8 +1572,8 @@
       "factionId": 577,
       "factionName": "Everlook",
       "standing": {
-        "raw": 2165,
-        "value": 2165,
+        "raw": 2170,
+        "value": 2170,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1579,8 +1583,8 @@
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 8717,
-        "value": 5717,
+        "raw": 8782,
+        "value": 5782,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1612,8 +1616,8 @@
       "factionId": 470,
       "factionName": "Ratchet",
       "standing": {
-        "raw": 3446,
-        "value": 446,
+        "raw": 3451,
+        "value": 451,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1623,8 +1627,8 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 8138,
-        "value": 5138,
+        "raw": 8267,
+        "value": 5267,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1634,8 +1638,8 @@
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 5401,
-        "value": 2401,
+        "raw": 5485,
+        "value": 2485,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1645,8 +1649,8 @@
       "factionId": 21,
       "factionName": "Booty Bay",
       "standing": {
-        "raw": 2550,
-        "value": 2550,
+        "raw": 2555,
+        "value": 2555,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1667,8 +1671,8 @@
       "factionId": 369,
       "factionName": "Gadgetzan",
       "standing": {
-        "raw": 2165,
-        "value": 2165,
+        "raw": 2170,
+        "value": 2170,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1678,8 +1682,8 @@
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 4951,
-        "value": 1951,
+        "raw": 5128,
+        "value": 2128,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1711,8 +1715,8 @@
       "factionId": 2827,
       "factionName": "Powderfuse",
       "standing": {
-        "raw": 2165,
-        "value": 2165,
+        "raw": 2175,
+        "value": 2175,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"

@@ -111,10 +111,10 @@
     },
     {
       "slot": "Feet",
-      "name": "Disciple's Boots",
+      "name": "Reconnaissance Boots",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132543.jpg",
-      "itemId": 7351,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132539.jpg",
+      "itemId": 3454,
       "quality": "COMMON",
       "itemClass": {
         "id": 4,
@@ -259,6 +259,47 @@
       ]
     },
     {
+      "slot": "Off Hand",
+      "name": "Simple Branch of the Monkey",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135139.jpg",
+      "itemId": 15933,
+      "quality": "UNCOMMON",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 0,
+        "name": "Miscellaneous"
+      },
+      "enchants": [],
+      "stats": [
+        {
+          "value": 1,
+          "displayString": "+1 Agility",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 1,
+          "displayString": "+1 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
       "slot": "Ranged",
       "name": "Lesser Magic Wand",
       "ilvl": null,
@@ -291,8 +332,8 @@
   ],
   "achievementPoints": 0,
   "stats": {
-    "health": 383,
-    "power": 553,
+    "health": 433,
+    "power": 628,
     "powerType": {
       "id": 0,
       "name": "Mana"
@@ -303,23 +344,23 @@
       "ratingNormalized": 0
     },
     "strength": {
-      "base": 23,
-      "effective": 23
+      "base": 24,
+      "effective": 24
     },
     "agility": {
-      "base": 23,
-      "effective": 23
+      "base": 24,
+      "effective": 25
     },
     "intellect": {
-      "base": 35,
-      "effective": 37
+      "base": 38,
+      "effective": 40
     },
     "stamina": {
-      "base": 30,
-      "effective": 34
+      "base": 31,
+      "effective": 36
     },
     "meleeCrit": {
-      "value": 3.4542003,
+      "value": 3.4975,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -348,30 +389,30 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "attackPower": 13,
-    "mainHandDamageMin": 10.485714,
-    "mainHandDamageMax": 18.485714,
+    "attackPower": 14,
+    "mainHandDamageMin": 10.6,
+    "mainHandDamageMax": 18.6,
     "mainHandSpeed": 1.6,
-    "mainHandDps": 9.053571,
-    "offHandDamageMin": 1.4285715,
-    "offHandDamageMax": 1.4285715,
+    "mainHandDps": 9.125,
+    "offHandDamageMin": 0.0,
+    "offHandDamageMax": 0.0,
     "offHandSpeed": 2.0,
-    "offHandDps": 0.71428573,
+    "offHandDps": 0.0,
     "spellPower": 6,
     "spellPenetration": 0,
     "spellCrit": {
-      "value": 4.3529,
+      "value": 4.2400002,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "manaRegen": 63.0,
+    "manaRegen": 65.0,
     "manaRegenCombat": 0.0,
     "armor": {
       "base": 0,
-      "effective": 156
+      "effective": 163
     },
     "dodge": {
-      "value": 4.1342,
+      "value": 4.2575,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -386,7 +427,7 @@
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 4.6142,
+      "value": 4.5375,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -401,12 +442,12 @@
       "ratingNormalized": 0
     },
     "spirit": {
-      "base": 43,
-      "effective": 52
+      "base": 46,
+      "effective": 55
     },
     "defense": {
-      "base": 62,
-      "effective": 62
+      "base": 72,
+      "effective": 72
     },
     "fireResistance": {
       "base": 0,
@@ -437,22 +478,22 @@
     "armorPenetration": 0.0,
     "spellHealing": 6,
     "meleeHit": {
-      "value": 1.0,
+      "value": 3.0,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "offHandHit": {
-      "value": 1.0,
+      "value": 3.0,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "rangedHit": {
-      "value": 1.0,
+      "value": 3.0,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "spellHit": {
-      "value": 1.0,
+      "value": 3.0,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     }
@@ -461,15 +502,15 @@
     {
       "specId": 355,
       "specName": "Affliction",
-      "spentPoints": 6,
+      "spentPoints": 8,
       "talents": [
         {
-          "rank": 1,
+          "rank": 3,
           "talentId": 135456,
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136230.jpg",
           "spellId": 18174,
           "spellName": "Suppression",
-          "description": "Improves your chance to hit by 1% and reduces all threat you generate by 4%.",
+          "description": "Improves your chance to hit by 3% and reduces all threat you generate by 12%.",
           "castTime": "Passive"
         },
         {
@@ -479,6 +520,22 @@
           "spellId": 17810,
           "spellName": "Improved Corruption",
           "description": "Reduces the casting time of your Corruption spell by 2 sec and increases the damage it deals by 10%.",
+          "castTime": "Passive"
+        }
+      ]
+    },
+    {
+      "specId": 354,
+      "specName": "Demonology",
+      "spentPoints": 1,
+      "talents": [
+        {
+          "rank": 1,
+          "talentId": 135437,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136206.jpg",
+          "spellId": 18769,
+          "spellName": "Unholy Power",
+          "description": "Increases all damage done by your Imp, Voidwalker, Succubus, Incubus, and Felhunter pets by 2%.",
           "castTime": "Passive"
         }
       ]
@@ -492,62 +549,78 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136240.jpg",
         "tiers": [
           {
-            "skillPoints": 80,
+            "skillPoints": 101,
             "maxSkillPoints": 150,
             "tierId": 2937,
             "tierName": "Alchemy",
             "knownRecipes": [
               {
-                "id": 52646,
-                "name": "Mana Well"
+                "id": 2907,
+                "name": "Minor Discolored Healing Potion"
               },
               {
-                "id": 1380,
-                "name": "Minor Rejuvenation Potion"
-              },
-              {
-                "id": 54210,
-                "name": "Minor Arcane Elixir"
-              },
-              {
-                "id": 4178,
-                "name": "Elixir of Minor Defense"
-              },
-              {
-                "id": 1378,
-                "name": "Elixir of Minor Strength"
-              },
-              {
-                "id": 1833,
-                "name": "Elixir of Minor Agility"
-              },
-              {
-                "id": 54211,
-                "name": "Elixir of Minor Force"
-              },
-              {
-                "id": 1379,
-                "name": "Minor Mana Potion"
-              },
-              {
-                "id": 54453,
-                "name": "Cerulean Dye"
-              },
-              {
-                "id": 4393,
-                "name": "Blackmouth Oil"
+                "id": 1814,
+                "name": "Elixir of Wisdom"
               },
               {
                 "id": 1832,
                 "name": "Minor Troll's Blood Elixir"
               },
               {
+                "id": 1833,
+                "name": "Elixir of Minor Agility"
+              },
+              {
+                "id": 1378,
+                "name": "Elixir of Minor Strength"
+              },
+              {
+                "id": 1379,
+                "name": "Minor Mana Potion"
+              },
+              {
+                "id": 1380,
+                "name": "Minor Rejuvenation Potion"
+              },
+              {
                 "id": 1382,
                 "name": "Elixir of Minor Fortitude"
               },
               {
+                "id": 4393,
+                "name": "Blackmouth Oil"
+              },
+              {
+                "id": 4395,
+                "name": "Swim Speed Potion"
+              },
+              {
+                "id": 4176,
+                "name": "Draught of Water Breathing"
+              },
+              {
+                "id": 4178,
+                "name": "Elixir of Minor Defense"
+              },
+              {
+                "id": 52646,
+                "name": "Mana Well"
+              },
+              {
+                "id": 54453,
+                "name": "Cerulean Dye"
+              },
+              {
                 "id": 54456,
                 "name": "Sulfuric Acid"
+              },
+              {
+                "id": 54210,
+                "name": "Minor Arcane Elixir"
+              },
+              {
+                "id": 54211,
+                "name": "Elixir of Minor Force"
               }
             ]
           }
@@ -559,15 +632,11 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136246.jpg",
         "tiers": [
           {
-            "skillPoints": 92,
+            "skillPoints": 102,
             "maxSkillPoints": 150,
             "tierId": 2944,
             "tierName": "Herbalism",
             "knownRecipes": [
-              {
-                "id": 52642,
-                "name": "Incense Candle"
-              },
               {
                 "id": 1419,
                 "name": "Herbalism"
@@ -575,6 +644,10 @@
               {
                 "id": 54115,
                 "name": "Herbalism"
+              },
+              {
+                "id": 52642,
+                "name": "Incense Candle"
               }
             ]
           }
@@ -588,31 +661,11 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133971.jpg",
         "tiers": [
           {
-            "skillPoints": 39,
+            "skillPoints": 51,
             "maxSkillPoints": 75,
             "tierId": 2939,
             "tierName": "Cooking",
             "knownRecipes": [
-              {
-                "id": 4354,
-                "name": "Slitherskin Mackerel"
-              },
-              {
-                "id": 4786,
-                "name": "Herb Baked Egg"
-              },
-              {
-                "id": 52640,
-                "name": "Basic Campfire"
-              },
-              {
-                "id": 1536,
-                "name": "Spiced Wolf Meat"
-              },
-              {
-                "id": 4353,
-                "name": "Brilliant Smallfish"
-              },
               {
                 "id": 8616,
                 "name": "Crispy Bat Wing"
@@ -622,8 +675,32 @@
                 "name": "Charred Wolf Meat"
               },
               {
+                "id": 1536,
+                "name": "Spiced Wolf Meat"
+              },
+              {
                 "id": 1537,
                 "name": "Roasted Boar Meat"
+              },
+              {
+                "id": 4353,
+                "name": "Brilliant Smallfish"
+              },
+              {
+                "id": 4354,
+                "name": "Slitherskin Mackerel"
+              },
+              {
+                "id": 4355,
+                "name": "Longjaw Mud Snapper"
+              },
+              {
+                "id": 4786,
+                "name": "Herb Baked Egg"
+              },
+              {
+                "id": 52640,
+                "name": "Basic Campfire"
               }
             ]
           }
@@ -654,14 +731,14 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135966.jpg",
         "tiers": [
           {
-            "skillPoints": 76,
+            "skillPoints": 92,
             "maxSkillPoints": 150,
             "tierId": 2942,
             "tierName": "First Aid",
             "knownRecipes": [
               {
-                "id": 54192,
-                "name": "Lesser Healing Potion"
+                "id": 1838,
+                "name": "Linen Bandage"
               },
               {
                 "id": 1839,
@@ -672,12 +749,12 @@
                 "name": "First Aid Kit"
               },
               {
-                "id": 1838,
-                "name": "Linen Bandage"
-              },
-              {
                 "id": 54191,
                 "name": "Minor Healing Potion"
+              },
+              {
+                "id": 54192,
+                "name": "Lesser Healing Potion"
               }
             ]
           }
@@ -690,8 +767,8 @@
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 606,
-        "value": 606,
+        "raw": 823,
+        "value": 823,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -701,8 +778,8 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 2106,
-        "value": 2106,
+        "raw": 2323,
+        "value": 2323,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -712,8 +789,8 @@
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 2106,
-        "value": 2106,
+        "raw": 2323,
+        "value": 2323,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -734,8 +811,8 @@
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 9160,
-        "value": 160,
+        "raw": 10030,
+        "value": 1030,
         "max": 12000,
         "tier": 5,
         "name": "Honored"

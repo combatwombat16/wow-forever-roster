@@ -213,10 +213,10 @@
     },
     {
       "slot": "Waist",
-      "name": "Larcenist's Belt",
+      "name": "Tracker's Belt of the Tiger",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132493.jpg",
-      "itemId": 279846,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132506.jpg",
+      "itemId": 9916,
       "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
@@ -229,8 +229,8 @@
       "enchants": [],
       "stats": [
         {
-          "value": 6,
-          "displayString": "+6 Agility",
+          "value": 9,
+          "displayString": "+9 Agility",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -240,8 +240,8 @@
           }
         },
         {
-          "value": 8,
-          "displayString": "+8 Stamina",
+          "value": 9,
+          "displayString": "+9 Strength",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -503,10 +503,10 @@
     },
     {
       "slot": "Ring 2",
-      "name": "Signet of the Zhevra",
+      "name": "Archaedic Stone of the Falcon",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133345.jpg",
-      "itemId": 285330,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135241.jpg",
+      "itemId": 11118,
       "quality": "RARE",
       "itemClass": {
         "id": 4,
@@ -519,8 +519,8 @@
       "enchants": [],
       "stats": [
         {
-          "value": 6,
-          "displayString": "+6 Agility",
+          "value": 8,
+          "displayString": "+8 Intellect",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -530,8 +530,19 @@
           }
         },
         {
-          "value": 2,
-          "displayString": "+2 Spirit",
+          "value": 8,
+          "displayString": "+8 Agility",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 50,
+          "displayString": "+50 Bonus Armor",
           "isEquipBonus": true,
           "color": {
             "r": 0,
@@ -603,51 +614,55 @@
     },
     {
       "slot": "Main Hand",
-      "name": "Vanquisher's Sword",
+      "name": "Grimlok's Charge",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135345.jpg",
-      "itemId": 10823,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135131.jpg",
+      "itemId": 9416,
       "quality": "RARE",
       "itemClass": {
         "id": 2,
         "name": "Weapon"
       },
       "itemSubclass": {
-        "id": 7,
-        "name": "Sword"
+        "id": 6,
+        "name": "Polearm"
       },
       "enchants": [],
       "stats": [
         {
-          "value": 22,
-          "displayString": "+22 Attack Power",
-          "isEquipBonus": true,
+          "value": 15,
+          "displayString": "+15 Agility",
+          "isEquipBonus": false,
           "color": {
-            "r": 0,
+            "r": 255,
             "g": 255,
-            "b": 0,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 10,
+          "displayString": "+10 Strength",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 15,
+          "displayString": "+15 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
             "a": 1.0
           }
         }
       ]
-    },
-    {
-      "slot": "Off Hand",
-      "name": "Glutton's Cleaver",
-      "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132417.jpg",
-      "itemId": 10772,
-      "quality": "RARE",
-      "itemClass": {
-        "id": 2,
-        "name": "Weapon"
-      },
-      "itemSubclass": {
-        "id": 0,
-        "name": "Axe"
-      },
-      "enchants": [],
-      "stats": []
     },
     {
       "slot": "Ranged",
@@ -711,8 +726,8 @@
   ],
   "achievementPoints": 0,
   "stats": {
-    "health": 2908,
-    "power": 1770,
+    "health": 3013,
+    "power": 1890,
     "powerType": {
       "id": 0,
       "name": "Mana"
@@ -724,22 +739,22 @@
     },
     "strength": {
       "base": 46,
-      "effective": 54
+      "effective": 73
     },
     "agility": {
       "base": 84,
-      "effective": 165
+      "effective": 185
     },
     "intellect": {
       "base": 44,
-      "effective": 54
+      "effective": 62
     },
     "stamina": {
       "base": 69,
-      "effective": 159
+      "effective": 166
     },
     "meleeCrit": {
-      "value": 7.368,
+      "value": 7.9919996,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -753,7 +768,7 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "bonusArmor": 0,
+    "bonusArmor": 50,
     "lifesteal": {
       "value": 0.0,
       "ratingBonus": 0.0,
@@ -768,35 +783,35 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "attackPower": 357,
-    "mainHandDamageMin": 102.100006,
-    "mainHandDamageMax": 142.1,
-    "mainHandSpeed": 2.2,
-    "mainHandDps": 55.5,
-    "offHandDamageMin": 45.500004,
-    "offHandDamageMax": 63.000004,
+    "attackPower": 374,
+    "mainHandDamageMin": 160.12857,
+    "mainHandDamageMax": 205.12857,
+    "mainHandSpeed": 2.7,
+    "mainHandDps": 67.64021,
+    "offHandDamageMin": 27.214287,
+    "offHandDamageMax": 27.214287,
     "offHandSpeed": 2.0,
-    "offHandDps": 27.125002,
+    "offHandDps": 13.607143,
     "spellPower": 0,
     "spellPenetration": 0,
     "spellCrit": {
-      "value": 8.820399,
+      "value": 9.0012,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "manaRegen": 70.0,
+    "manaRegen": 69.0,
     "manaRegenCombat": 0.0,
     "armor": {
-      "base": 0,
-      "effective": 1183
+      "base": 50,
+      "effective": 1282
     },
     "dodge": {
-      "value": 7.2394996,
+      "value": 8.6055,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "parry": {
-      "value": 3.28,
+      "value": 3.5600002,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -806,7 +821,7 @@
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 8.448,
+      "value": 8.992,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -822,11 +837,11 @@
     },
     "spirit": {
       "base": 56,
-      "effective": 63
+      "effective": 61
     },
     "defense": {
-      "base": 177,
-      "effective": 177
+      "base": 184,
+      "effective": 184
     },
     "fireResistance": {
       "base": 0,
@@ -849,9 +864,9 @@
       "effective": 0
     },
     "movementSpeed": 100.0,
-    "rangedAttackPower": 468,
-    "rangedDamageMin": 141.88573,
-    "rangedDamageMax": 174.88573,
+    "rangedAttackPower": 486,
+    "rangedDamageMin": 144.84286,
+    "rangedDamageMax": 177.84286,
     "expertise": 0.0,
     "offHandExpertise": 0.0,
     "armorPenetration": 0.0,
@@ -961,7 +976,7 @@
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132158.jpg",
           "spellId": 1293241,
           "spellName": "Summon Hawk",
-          "description": "Command a hawk to dive-bomb your targeted enemy, dealing 65 Physical damage and continuing its assault for 18 sec. Only 2 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot.",
+          "description": "Command a hawk to dive-bomb your targeted enemy, dealing 67 Physical damage and continuing its assault for 18 sec. Only 2 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot.",
           "castTime": "Instant"
         },
         {
@@ -1238,8 +1253,8 @@
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 10857,
-        "value": 1857,
+        "raw": 10966,
+        "value": 1966,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -1271,8 +1286,8 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 15662,
-        "value": 6662,
+        "raw": 15865,
+        "value": 6865,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -1282,8 +1297,8 @@
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 12323,
-        "value": 3323,
+        "raw": 12665,
+        "value": 3665,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -1337,8 +1352,8 @@
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 7791,
-        "value": 4791,
+        "raw": 7900,
+        "value": 4900,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"

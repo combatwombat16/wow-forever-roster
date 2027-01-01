@@ -8,6 +8,24 @@
   },
   "gear": [
     {
+      "slot": "Shoulders",
+      "name": "Aboriginal Shoulder Pads",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135037.jpg",
+      "itemId": 14169,
+      "quality": "COMMON",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 1,
+        "name": "Cloth"
+      },
+      "enchants": [],
+      "stats": []
+    },
+    {
       "slot": "Chest",
       "name": "Flax Vest",
       "ilvl": null,
@@ -156,10 +174,10 @@
     },
     {
       "slot": "Back",
-      "name": "Mystic's Cape",
+      "name": "Barkeeper's Cloak",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133768.jpg",
-      "itemId": 14365,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133755.jpg",
+      "itemId": 5343,
       "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
@@ -172,8 +190,8 @@
       "enchants": [],
       "stats": [
         {
-          "value": 1,
-          "displayString": "+1 Agility",
+          "value": 3,
+          "displayString": "+3 Stamina",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -181,26 +199,15 @@
             "b": 255,
             "a": 1.0
           }
-        },
-        {
-          "value": 1,
-          "displayString": "+1 Spirit",
-          "isEquipBonus": true,
-          "color": {
-            "r": 0,
-            "g": 255,
-            "b": 0,
-            "a": 1.0
-          }
         }
       ]
     },
     {
       "slot": "Main Hand",
-      "name": "Curved Dagger of the Eagle",
+      "name": "Keen Skinning Knife",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135637.jpg",
-      "itemId": 2632,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135641.jpg",
+      "itemId": 269716,
       "quality": "UNCOMMON",
       "itemClass": {
         "id": 2,
@@ -213,8 +220,8 @@
       "enchants": [],
       "stats": [
         {
-          "value": 1,
-          "displayString": "+1 Intellect",
+          "value": 2,
+          "displayString": "+2 Intellect",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -224,13 +231,13 @@
           }
         },
         {
-          "value": 1,
-          "displayString": "+1 Stamina",
-          "isEquipBonus": false,
+          "value": 3,
+          "displayString": "+3 Skinning Skill",
+          "isEquipBonus": true,
           "color": {
-            "r": 255,
+            "r": 0,
             "g": 255,
-            "b": 255,
+            "b": 0,
             "a": 1.0
           }
         }
@@ -275,8 +282,8 @@
   },
   "achievementPoints": 0,
   "stats": {
-    "health": 413,
-    "power": 575,
+    "health": 546,
+    "power": 707,
     "powerType": {
       "id": 0,
       "name": "Mana"
@@ -287,23 +294,23 @@
       "ratingNormalized": 0
     },
     "strength": {
-      "base": 24,
-      "effective": 24
+      "base": 25,
+      "effective": 25
     },
     "agility": {
-      "base": 24,
+      "base": 25,
       "effective": 25
     },
     "intellect": {
-      "base": 36,
-      "effective": 37
+      "base": 40,
+      "effective": 42
     },
     "stamina": {
-      "base": 30,
-      "effective": 35
+      "base": 32,
+      "effective": 42
     },
     "meleeCrit": {
-      "value": 2.9775002,
+      "value": 2.5175,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -332,30 +339,30 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "attackPower": 14,
-    "mainHandDamageMin": 9.6,
-    "mainHandDamageMax": 16.6,
-    "mainHandSpeed": 1.6,
-    "mainHandDps": 8.1875,
-    "offHandDamageMin": 1.5,
-    "offHandDamageMax": 1.5,
+    "attackPower": 15,
+    "mainHandDamageMin": 7.607143,
+    "mainHandDamageMax": 13.607143,
+    "mainHandSpeed": 1.5,
+    "mainHandDps": 7.071429,
+    "offHandDamageMin": 1.5714287,
+    "offHandDamageMax": 1.5714287,
     "offHandSpeed": 2.0,
-    "offHandDps": 0.75,
-    "spellPower": 0,
+    "offHandDps": 0.7857143,
+    "spellPower": 10,
     "spellPenetration": 0,
     "spellCrit": {
-      "value": 4.2456,
+      "value": 4.0898004,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "manaRegen": 60.0,
+    "manaRegen": 63.0,
     "manaRegenCombat": 0.0,
     "armor": {
       "base": 16,
-      "effective": 147
+      "effective": 174
     },
     "dodge": {
-      "value": 4.2174997,
+      "value": 3.9975,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -370,7 +377,7 @@
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 4.7775,
+      "value": 4.4775,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -385,12 +392,12 @@
       "ratingNormalized": 0
     },
     "spirit": {
-      "base": 44,
-      "effective": 48
+      "base": 48,
+      "effective": 51
     },
     "defense": {
-      "base": 66,
-      "effective": 66
+      "base": 78,
+      "effective": 78
     },
     "fireResistance": {
       "base": 0,
@@ -419,7 +426,7 @@
     "expertise": 0.0,
     "offHandExpertise": 0.0,
     "armorPenetration": 0.0,
-    "spellHealing": 0,
+    "spellHealing": 10,
     "meleeHit": {
       "value": 0.0,
       "ratingBonus": 0.0,
@@ -461,8 +468,17 @@
     {
       "specId": 354,
       "specName": "Demonology",
-      "spentPoints": 2,
+      "spentPoints": 5,
       "talents": [
+        {
+          "rank": 3,
+          "talentId": 135438,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136172.jpg",
+          "spellId": 18697,
+          "spellName": "Demonic Embrace",
+          "description": "Increases your total Stamina by 9%.",
+          "castTime": "Passive"
+        },
         {
           "rank": 2,
           "talentId": 135437,
@@ -483,8 +499,8 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136247.jpg",
         "tiers": [
           {
-            "skillPoints": 39,
-            "maxSkillPoints": 75,
+            "skillPoints": 50,
+            "maxSkillPoints": 150,
             "tierId": 2945,
             "tierName": "Leatherworking",
             "knownRecipes": [
@@ -513,6 +529,14 @@
                 "name": "Handstitched Leather Bracers"
               },
               {
+                "id": 4990,
+                "name": "Small Leather Ammo Pouch"
+              },
+              {
+                "id": 2195,
+                "name": "Cured Light Hide"
+              },
+              {
                 "id": 4156,
                 "name": "Handstitched Leather Vest"
               },
@@ -530,13 +554,13 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134366.jpg",
         "tiers": [
           {
-            "skillPoints": 120,
-            "maxSkillPoints": 150,
+            "skillPoints": 131,
+            "maxSkillPoints": 225,
             "tierId": 2947,
             "tierName": "Skinning",
             "knownRecipes": [
               {
-                "id": 4767,
+                "id": 4768,
                 "name": "Skinning"
               },
               {
@@ -591,8 +615,8 @@
       "factionId": 577,
       "factionName": "Everlook",
       "standing": {
-        "raw": 925,
-        "value": 925,
+        "raw": 1540,
+        "value": 1540,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -602,8 +626,8 @@
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 1100,
-        "value": 1100,
+        "raw": 1452,
+        "value": 1452,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -613,8 +637,8 @@
       "factionId": 470,
       "factionName": "Ratchet",
       "standing": {
-        "raw": 1325,
-        "value": 1325,
+        "raw": 2555,
+        "value": 2555,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -624,8 +648,8 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 3050,
-        "value": 50,
+        "raw": 4085,
+        "value": 1085,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -635,8 +659,8 @@
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 2393,
-        "value": 2393,
+        "raw": 2671,
+        "value": 2671,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -646,8 +670,8 @@
       "factionId": 21,
       "factionName": "Booty Bay",
       "standing": {
-        "raw": 925,
-        "value": 925,
+        "raw": 1540,
+        "value": 1540,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -668,8 +692,8 @@
       "factionId": 369,
       "factionName": "Gadgetzan",
       "standing": {
-        "raw": 925,
-        "value": 925,
+        "raw": 1540,
+        "value": 1540,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -679,8 +703,8 @@
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 8497,
-        "value": 5497,
+        "raw": 8775,
+        "value": 5775,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -690,8 +714,8 @@
       "factionId": 2827,
       "factionName": "Powderfuse",
       "standing": {
-        "raw": 925,
-        "value": 925,
+        "raw": 1540,
+        "value": 1540,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"

@@ -619,7 +619,7 @@
       "effective": 117
     },
     "meleeCrit": {
-      "value": 5.8512,
+      "value": 6.0112,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -671,12 +671,12 @@
       "effective": 1037
     },
     "dodge": {
-      "value": 11.9824,
+      "value": 12.0624,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "parry": {
-      "value": 4.2400002,
+      "value": 4.32,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -686,7 +686,7 @@
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 6.1312003,
+      "value": 6.3312,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -705,8 +705,8 @@
       "effective": 60
     },
     "defense": {
-      "base": 156,
-      "effective": 156
+      "base": 158,
+      "effective": 158
     },
     "fireResistance": {
       "base": 0,
@@ -1342,8 +1342,8 @@
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 9547,
-        "value": 547,
+        "raw": 9585,
+        "value": 585,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -1375,8 +1375,8 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 14810,
-        "value": 5810,
+        "raw": 14847,
+        "value": 5847,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -1386,8 +1386,8 @@
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 10671,
-        "value": 1671,
+        "raw": 10708,
+        "value": 1708,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -1419,8 +1419,8 @@
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 6563,
-        "value": 3563,
+        "raw": 6713,
+        "value": 3713,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"

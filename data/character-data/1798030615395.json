@@ -601,9 +601,7 @@
         "id": 1,
         "name": "Axe"
       },
-      "enchants": [
-        "Windfury 1"
-      ],
+      "enchants": [],
       "stats": [
         {
           "value": 15,
@@ -650,7 +648,7 @@
   ],
   "progress": {
     "pvp": {
-      "honorableKills": 13,
+      "honorableKills": 53,
       "pvpRank": 0
     }
   },
@@ -684,7 +682,7 @@
       "effective": 107
     },
     "meleeCrit": {
-      "value": 4.0200005,
+      "value": 4.0600004,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -736,7 +734,7 @@
       "effective": 589
     },
     "dodge": {
-      "value": 3.94,
+      "value": 4.0200005,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -746,7 +744,7 @@
       "ratingNormalized": 0
     },
     "block": {
-      "value": 4.6,
+      "value": 4.6800003,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -770,8 +768,8 @@
       "effective": 94
     },
     "defense": {
-      "base": 160,
-      "effective": 160
+      "base": 162,
+      "effective": 162
     },
     "fireResistance": {
       "base": 0,
@@ -1088,7 +1086,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136246.jpg",
         "tiers": [
           {
-            "skillPoints": 212,
+            "skillPoints": 217,
             "maxSkillPoints": 225,
             "tierId": 2944,
             "tierName": "Herbalism",
@@ -1258,8 +1256,8 @@
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 10456,
-        "value": 1456,
+        "raw": 10637,
+        "value": 1637,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -1280,8 +1278,8 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 14777,
-        "value": 5777,
+        "raw": 14883,
+        "value": 5883,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -1291,8 +1289,8 @@
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 11213,
-        "value": 2213,
+        "raw": 11320,
+        "value": 2320,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -1346,8 +1344,8 @@
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 5318,
-        "value": 2318,
+        "raw": 5668,
+        "value": 2668,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1359,6 +1357,17 @@
       "standing": {
         "raw": 150,
         "value": 150,
+        "max": 3000,
+        "tier": 3,
+        "name": "Neutral"
+      }
+    },
+    {
+      "factionId": 2798,
+      "factionName": "Darkspear Raiders",
+      "standing": {
+        "raw": 80,
+        "value": 80,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"

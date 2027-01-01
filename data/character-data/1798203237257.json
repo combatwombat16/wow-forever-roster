@@ -154,11 +154,11 @@
     },
     {
       "slot": "Hands",
-      "name": "Veiled Grips",
+      "name": "Foreman's Enforcers",
       "ilvl": null,
       "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132939.jpg",
-      "itemId": 4940,
-      "quality": "COMMON",
+      "itemId": 285351,
+      "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
         "name": "Armor"
@@ -168,7 +168,30 @@
         "name": "Leather"
       },
       "enchants": [],
-      "stats": []
+      "stats": [
+        {
+          "value": 3,
+          "displayString": "+3 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 7,
+          "displayString": "+7 Attack Power",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        }
+      ]
     },
     {
       "slot": "Ring 1",
@@ -326,7 +349,7 @@
   ],
   "achievementPoints": 0,
   "stats": {
-    "health": 403,
+    "health": 520,
     "power": 100,
     "powerType": {
       "id": 3,
@@ -338,23 +361,23 @@
       "ratingNormalized": 0
     },
     "strength": {
-      "base": 34,
-      "effective": 35
+      "base": 37,
+      "effective": 38
     },
     "agility": {
-      "base": 39,
-      "effective": 49
+      "base": 43,
+      "effective": 53
     },
     "intellect": {
       "base": 20,
       "effective": 23
     },
     "stamina": {
-      "base": 32,
-      "effective": 34
+      "base": 35,
+      "effective": 40
     },
     "meleeCrit": {
-      "value": 8.4076,
+      "value": 7.2624006,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -383,15 +406,15 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "attackPower": 94,
-    "mainHandDamageMin": 21.400002,
-    "mainHandDamageMax": 31.400002,
+    "attackPower": 114,
+    "mainHandDamageMin": 23.400002,
+    "mainHandDamageMax": 33.4,
     "mainHandSpeed": 1.4,
-    "mainHandDps": 18.857143,
-    "offHandDamageMin": 10.035715,
-    "offHandDamageMax": 15.035715,
+    "mainHandDps": 20.285715,
+    "offHandDamageMin": 11.107143,
+    "offHandDamageMax": 16.107143,
     "offHandSpeed": 1.5,
-    "offHandDps": 8.357143,
+    "offHandDps": 9.071429,
     "spellPower": 0,
     "spellPenetration": 0,
     "spellCrit": {
@@ -403,15 +426,15 @@
     "manaRegenCombat": 0.0,
     "armor": {
       "base": 1,
-      "effective": 278
+      "effective": 302
     },
     "dodge": {
-      "value": 16.7752,
+      "value": 14.6901,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "parry": {
-      "value": 0.0,
+      "value": 10.76,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -421,7 +444,7 @@
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 8.3276005,
+      "value": 7.0224004,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -436,12 +459,12 @@
       "ratingNormalized": 0
     },
     "spirit": {
-      "base": 28,
-      "effective": 28
+      "base": 29,
+      "effective": 29
     },
     "defense": {
-      "base": 72,
-      "effective": 72
+      "base": 84,
+      "effective": 84
     },
     "fireResistance": {
       "base": 0,
@@ -464,9 +487,9 @@
       "effective": 0
     },
     "movementSpeed": 104.0,
-    "rangedAttackPower": 93,
-    "rangedDamageMin": 14.285715,
-    "rangedDamageMax": 16.285715,
+    "rangedAttackPower": 111,
+    "rangedDamageMin": 16.857145,
+    "rangedDamageMax": 18.857145,
     "expertise": 0.0,
     "offHandExpertise": 0.0,
     "armorPenetration": 0.0,
@@ -496,7 +519,7 @@
     {
       "specId": 38,
       "specName": "Combat",
-      "spentPoints": 8,
+      "spentPoints": 12,
       "talents": [
         {
           "rank": 3,
@@ -518,12 +541,30 @@
         },
         {
           "rank": 3,
+          "talentId": 135268,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132269.jpg",
+          "spellId": 13713,
+          "spellName": "Deflection",
+          "description": "Increases your Parry chance by 6%.",
+          "castTime": "Passive"
+        },
+        {
+          "rank": 3,
           "talentId": 135267,
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132222.jpg",
           "spellId": 13705,
           "spellName": "Precision",
           "description": "Improves your chance to hit by 3%.",
           "castTime": "Passive"
+        },
+        {
+          "rank": 1,
+          "talentId": 135265,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132336.jpg",
+          "spellId": 14251,
+          "spellName": "Riposte",
+          "description": "A strike that becomes active after parrying an opponent's attack.  This attack deals 150% weapon damage and disarms the target for 6 sec.",
+          "castTime": "Instant"
         }
       ]
     }
@@ -536,7 +577,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136246.jpg",
         "tiers": [
           {
-            "skillPoints": 8,
+            "skillPoints": 9,
             "maxSkillPoints": 75,
             "tierId": 2944,
             "tierName": "Herbalism",
@@ -656,8 +697,8 @@
       "factionId": 577,
       "factionName": "Everlook",
       "standing": {
-        "raw": 897,
-        "value": 897,
+        "raw": 1387,
+        "value": 1387,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -667,8 +708,8 @@
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 3487,
-        "value": 487,
+        "raw": 3865,
+        "value": 865,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -678,8 +719,8 @@
       "factionId": 470,
       "factionName": "Ratchet",
       "standing": {
-        "raw": 1295,
-        "value": 1295,
+        "raw": 2275,
+        "value": 2275,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -689,19 +730,19 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 8322,
-        "value": 5322,
-        "max": 6000,
-        "tier": 4,
-        "name": "Friendly"
+        "raw": 9682,
+        "value": 682,
+        "max": 12000,
+        "tier": 5,
+        "name": "Honored"
       }
     },
     {
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 6491,
-        "value": 3491,
+        "raw": 7018,
+        "value": 4018,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -711,8 +752,8 @@
       "factionId": 21,
       "factionName": "Booty Bay",
       "standing": {
-        "raw": 897,
-        "value": 897,
+        "raw": 1387,
+        "value": 1387,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -722,8 +763,8 @@
       "factionId": 369,
       "factionName": "Gadgetzan",
       "standing": {
-        "raw": 897,
-        "value": 897,
+        "raw": 1387,
+        "value": 1387,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -733,8 +774,8 @@
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 962,
-        "value": 962,
+        "raw": 1265,
+        "value": 1265,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -744,8 +785,8 @@
       "factionId": 2827,
       "factionName": "Powderfuse",
       "standing": {
-        "raw": 897,
-        "value": 897,
+        "raw": 1387,
+        "value": 1387,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"

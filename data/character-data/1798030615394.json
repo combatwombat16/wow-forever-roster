@@ -60,6 +60,36 @@
       ]
     },
     {
+      "slot": "Neck",
+      "name": "Cerulean Talisman of Intellect",
+      "ilvl": null,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133288.jpg",
+      "itemId": 12019,
+      "quality": "UNCOMMON",
+      "itemClass": {
+        "id": 4,
+        "name": "Armor"
+      },
+      "itemSubclass": {
+        "id": 0,
+        "name": "Miscellaneous"
+      },
+      "enchants": [],
+      "stats": [
+        {
+          "value": 7,
+          "displayString": "+7 Intellect",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
       "slot": "Shoulders",
       "name": "Ivycloth Mantle of Shadow Wrath",
       "ilvl": null,
@@ -109,10 +139,10 @@
     },
     {
       "slot": "Chest",
-      "name": "Greenweave Robe of the Elder",
+      "name": "Sage's Cloth of Magic",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132656.jpg",
-      "itemId": 9773,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135012.jpg",
+      "itemId": 6609,
       "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
@@ -127,30 +157,8 @@
       ],
       "stats": [
         {
-          "value": 7,
-          "displayString": "+7 Intellect",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 4,
-          "displayString": "+4 Spell Power",
-          "isEquipBonus": true,
-          "color": {
-            "r": 0,
-            "g": 255,
-            "b": 0,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 4,
-          "displayString": "+4 Spirit",
+          "value": 14,
+          "displayString": "+14 Spell Power",
           "isEquipBonus": true,
           "color": {
             "r": 0,
@@ -311,10 +319,10 @@
     },
     {
       "slot": "Hands",
-      "name": "Gloves of Meditation",
+      "name": "Hands of Darkness",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132939.jpg",
-      "itemId": 4318,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132956.jpg",
+      "itemId": 7047,
       "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
@@ -330,7 +338,7 @@
       "stats": [
         {
           "value": 5,
-          "displayString": "+5 Spell Power",
+          "displayString": "+5 Spirit",
           "isEquipBonus": true,
           "color": {
             "r": 0,
@@ -340,8 +348,8 @@
           }
         },
         {
-          "value": 7,
-          "displayString": "+7 Spirit",
+          "value": 9,
+          "displayString": "+9 Shadow Damage",
           "isEquipBonus": true,
           "color": {
             "r": 0,
@@ -395,10 +403,10 @@
     },
     {
       "slot": "Ring 2",
-      "name": "Volcanic Rock Ring",
+      "name": "Cobalt Ring of the Channeler",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133343.jpg",
-      "itemId": 12053,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133352.jpg",
+      "itemId": 11984,
       "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
@@ -411,8 +419,8 @@
       "enchants": [],
       "stats": [
         {
-          "value": 3,
-          "displayString": "+3 Intellect",
+          "value": 4,
+          "displayString": "+4 Stamina",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -422,13 +430,24 @@
           }
         },
         {
-          "value": 1,
-          "displayString": "+1 Stamina",
-          "isEquipBonus": false,
+          "value": 2,
+          "displayString": "+2 Spell Power",
+          "isEquipBonus": true,
           "color": {
-            "r": 255,
+            "r": 0,
             "g": 255,
-            "b": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 2,
+          "displayString": "+2 Spirit",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
             "a": 1.0
           }
         }
@@ -552,8 +571,8 @@
   ],
   "achievementPoints": 0,
   "stats": {
-    "health": 1013,
-    "power": 1543,
+    "health": 1089,
+    "power": 1547,
     "powerType": {
       "id": 0,
       "name": "Mana"
@@ -568,19 +587,19 @@
       "effective": 28
     },
     "agility": {
-      "base": 28,
-      "effective": 28
+      "base": 29,
+      "effective": 29
     },
     "intellect": {
-      "base": 51,
-      "effective": 85
+      "base": 52,
+      "effective": 83
     },
     "stamina": {
-      "base": 37,
-      "effective": 65
+      "base": 38,
+      "effective": 69
     },
     "meleeCrit": {
-      "value": 0.18519998,
+      "value": 0.077800035,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -618,21 +637,21 @@
     "offHandDamageMax": 1.7857144,
     "offHandSpeed": 2.0,
     "offHandDps": 0.8928572,
-    "spellPower": 44,
+    "spellPower": 51,
     "spellPenetration": 0,
     "spellCrit": {
-      "value": 5.083,
+      "value": 4.8872004,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "manaRegen": 80.0,
+    "manaRegen": 78.0,
     "manaRegenCombat": 0.0,
     "armor": {
       "base": 48,
-      "effective": 341
+      "effective": 347
     },
     "dodge": {
-      "value": 4.4251995,
+      "value": 4.3578,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -647,7 +666,7 @@
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 3.5452,
+      "value": 3.3578,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -662,12 +681,12 @@
       "ratingNormalized": 0
     },
     "spirit": {
-      "base": 59,
-      "effective": 78
+      "base": 61,
+      "effective": 76
     },
     "defense": {
-      "base": 132,
-      "effective": 132
+      "base": 135,
+      "effective": 135
     },
     "fireResistance": {
       "base": 0,
@@ -696,7 +715,7 @@
     "expertise": 0.0,
     "offHandExpertise": 0.0,
     "armorPenetration": 0.0,
-    "spellHealing": 44,
+    "spellHealing": 51,
     "meleeHit": {
       "value": 2.0,
       "ratingBonus": 0.0,
@@ -722,7 +741,7 @@
     {
       "specId": 355,
       "specName": "Affliction",
-      "spentPoints": 23,
+      "spentPoints": 24,
       "talents": [
         {
           "rank": 2,
@@ -806,12 +825,12 @@
           "castTime": "Instant"
         },
         {
-          "rank": 2,
+          "rank": 3,
           "talentId": 135442,
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136169.jpg",
           "spellId": 17804,
           "spellName": "Soul Siphon",
-          "description": "Increases the damage done or health drained by your Drain Life, Drain Soul, and Wrack spells by 8% per each of your Corruption, Siphon Life, and Bane of Agony effects active on the target, up to a maximum increase of 24%.",
+          "description": "Increases the damage done or health drained by your Drain Life, Drain Soul, and Wrack spells by 12% per each of your Corruption, Siphon Life, and Bane of Agony effects active on the target, up to a maximum increase of 36%.",
           "castTime": "Passive"
         }
       ]
@@ -1058,8 +1077,8 @@
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 3638,
-        "value": 638,
+        "raw": 3963,
+        "value": 963,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1080,8 +1099,8 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 5925,
-        "value": 2925,
+        "raw": 6006,
+        "value": 3006,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1091,8 +1110,8 @@
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 4211,
-        "value": 1211,
+        "raw": 4292,
+        "value": 1292,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1135,8 +1154,8 @@
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 11888,
-        "value": 2888,
+        "raw": 11970,
+        "value": 2970,
         "max": 12000,
         "tier": 5,
         "name": "Honored"

@@ -847,7 +847,7 @@
       "effective": 598
     },
     "dodge": {
-      "value": 4.4049,
+      "value": 4.4449,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -881,8 +881,8 @@
       "effective": 106
     },
     "defense": {
-      "base": 228,
-      "effective": 228
+      "base": 229,
+      "effective": 229
     },
     "fireResistance": {
       "base": 0,

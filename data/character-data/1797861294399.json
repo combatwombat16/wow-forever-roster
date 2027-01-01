@@ -9,11 +9,11 @@
   "gear": [
     {
       "slot": "Head",
-      "name": "Green Iron Helm",
+      "name": "Polished Skullcap",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133071.jpg",
-      "itemId": 3836,
-      "quality": "UNCOMMON",
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133118.jpg",
+      "itemId": 274291,
+      "quality": "RARE",
       "itemClass": {
         "id": 4,
         "name": "Armor"
@@ -25,8 +25,8 @@
       "enchants": [],
       "stats": [
         {
-          "value": 5,
-          "displayString": "+5 Strength",
+          "value": 7,
+          "displayString": "+7 Strength",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -36,13 +36,24 @@
           }
         },
         {
-          "value": 11,
-          "displayString": "+11 Stamina",
+          "value": 8,
+          "displayString": "+8 Stamina",
           "isEquipBonus": false,
           "color": {
             "r": 255,
             "g": 255,
             "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 14,
+          "displayString": "+14 Shadow Resistance",
+          "isEquipBonus": false,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
             "a": 1.0
           }
         }
@@ -80,10 +91,10 @@
     },
     {
       "slot": "Shoulders",
-      "name": "Spiked Chain Shoulder Pads of the Beast",
+      "name": "Renegade Pauldrons of the Knight",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135050.jpg",
-      "itemId": 15523,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135040.jpg",
+      "itemId": 9872,
       "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
@@ -96,35 +107,35 @@
       "enchants": [],
       "stats": [
         {
-          "value": 3,
-          "displayString": "+3 Agility",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 2,
-          "displayString": "+2 Strength",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
           "value": 5,
-          "displayString": "+5 Stamina",
+          "displayString": "+5 Strength",
           "isEquipBonus": false,
           "color": {
             "r": 255,
             "g": 255,
             "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 8,
+          "displayString": "+8 Stamina",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 4,
+          "displayString": "+4 Spell Power",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
             "a": 1.0
           }
         }
@@ -150,10 +161,10 @@
     },
     {
       "slot": "Chest",
-      "name": "Brutal Hauberk",
+      "name": "Green Iron Hauberk",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132629.jpg",
-      "itemId": 7133,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132624.jpg",
+      "itemId": 3844,
       "quality": "RARE",
       "itemClass": {
         "id": 4,
@@ -166,8 +177,8 @@
       "enchants": [],
       "stats": [
         {
-          "value": 5,
-          "displayString": "+5 Strength",
+          "value": 7,
+          "displayString": "+7 Strength",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -177,13 +188,24 @@
           }
         },
         {
-          "value": 14,
-          "displayString": "+14 Stamina",
+          "value": 11,
+          "displayString": "+11 Stamina",
           "isEquipBonus": false,
           "color": {
             "r": 255,
             "g": 255,
             "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 120,
+          "displayString": "+120 Bonus Armor",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
             "a": 1.0
           }
         }
@@ -338,10 +360,10 @@
     },
     {
       "slot": "Wrist",
-      "name": "Grimtoll Wristguards",
+      "name": "Golden Scale Bracers",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132601.jpg",
-      "itemId": 15459,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132609.jpg",
+      "itemId": 6040,
       "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
@@ -354,8 +376,8 @@
       "enchants": [],
       "stats": [
         {
-          "value": 1,
-          "displayString": "+1 Agility",
+          "value": 6,
+          "displayString": "+6 Strength",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -366,18 +388,7 @@
         },
         {
           "value": 5,
-          "displayString": "+5 Strength",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 2,
-          "displayString": "+2 Stamina",
+          "displayString": "+5 Stamina",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -595,29 +606,40 @@
     },
     {
       "slot": "Ranged",
-      "name": "Light Bow",
+      "name": "Quilboar Blaster",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135495.jpg",
-      "itemId": 4576,
-      "quality": "UNCOMMON",
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135614.jpg",
+      "itemId": 274084,
+      "quality": "RARE",
       "itemClass": {
         "id": 2,
         "name": "Weapon"
       },
       "itemSubclass": {
-        "id": 2,
-        "name": "Bow"
+        "id": 3,
+        "name": "Gun"
       },
       "enchants": [],
       "stats": [
         {
-          "value": 2,
-          "displayString": "+2 Agility",
+          "value": 4,
+          "displayString": "+4 Agility",
           "isEquipBonus": false,
           "color": {
             "r": 255,
             "g": 255,
             "b": 255,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 4,
+          "displayString": "+4 Spirit",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
             "a": 1.0
           }
         }
@@ -668,7 +690,7 @@
   },
   "achievementPoints": 0,
   "stats": {
-    "health": 2239,
+    "health": 2329,
     "power": 100,
     "powerType": {
       "id": 1,
@@ -680,11 +702,11 @@
       "ratingNormalized": 0
     },
     "strength": {
-      "base": 61,
-      "effective": 123
+      "base": 64,
+      "effective": 134
     },
     "agility": {
-      "base": 42,
+      "base": 44,
       "effective": 62
     },
     "intellect": {
@@ -692,11 +714,11 @@
       "effective": 27
     },
     "stamina": {
-      "base": 58,
-      "effective": 143
+      "base": 61,
+      "effective": 146
     },
     "meleeCrit": {
-      "value": 5.9644,
+      "value": 5.7412004,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -710,7 +732,7 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "bonusArmor": 24,
+    "bonusArmor": 144,
     "lifesteal": {
       "value": 0.0,
       "ratingBonus": 0.0,
@@ -725,16 +747,16 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "attackPower": 322,
-    "mainHandDamageMin": 182.416,
-    "mainHandDamageMax": 228.176,
+    "attackPower": 350,
+    "mainHandDamageMin": 193.98,
+    "mainHandDamageMax": 240.61998,
     "mainHandSpeed": 3.8,
-    "mainHandDps": 54.02526,
-    "offHandDamageMin": 23.500002,
-    "offHandDamageMax": 23.500002,
+    "mainHandDps": 57.184208,
+    "offHandDamageMin": 25.500002,
+    "offHandDamageMax": 25.500002,
     "offHandSpeed": 2.0,
-    "offHandDps": 11.750001,
-    "spellPower": 0,
+    "offHandDps": 12.750001,
+    "spellPower": 4,
     "spellPenetration": 0,
     "spellCrit": {
       "value": 0.0,
@@ -744,26 +766,26 @@
     "manaRegen": 0.0,
     "manaRegenCombat": 0.0,
     "armor": {
-      "base": 24,
-      "effective": 1359
+      "base": 144,
+      "effective": 1555
     },
     "dodge": {
-      "value": 5.9244003,
+      "value": 5.4612,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "parry": {
-      "value": 5.9600005,
+      "value": 5.72,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "block": {
-      "value": 4.96,
+      "value": 4.7200003,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 3.8043997,
+      "value": 0.0,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -778,20 +800,20 @@
       "ratingNormalized": 0
     },
     "spirit": {
-      "base": 35,
-      "effective": 38
+      "base": 36,
+      "effective": 43
     },
     "defense": {
-      "base": 149,
-      "effective": 149
+      "base": 153,
+      "effective": 153
     },
     "fireResistance": {
       "base": 0,
       "effective": 0
     },
     "shadowResistance": {
-      "base": 0,
-      "effective": 0
+      "base": 14,
+      "effective": 14
     },
     "natureResistance": {
       "base": 0,
@@ -806,13 +828,13 @@
       "effective": 0
     },
     "movementSpeed": 100.0,
-    "rangedAttackPower": 140,
-    "rangedDamageMin": 29.000002,
-    "rangedDamageMax": 38.0,
+    "rangedAttackPower": 142,
+    "rangedDamageMin": 64.4,
+    "rangedDamageMax": 96.4,
     "expertise": 0.0,
     "offHandExpertise": 0.0,
     "armorPenetration": 0.0,
-    "spellHealing": 0,
+    "spellHealing": 4,
     "meleeHit": {
       "value": 0.0,
       "ratingBonus": 0.0,
@@ -838,7 +860,7 @@
     {
       "specId": 26,
       "specName": "Arms",
-      "spentPoints": 20,
+      "spentPoints": 21,
       "talents": [
         {
           "rank": 3,
@@ -913,12 +935,28 @@
           "castTime": "Passive"
         },
         {
-          "rank": 2,
+          "rank": 3,
           "talentId": 135479,
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132400.jpg",
           "spellId": 12163,
           "spellName": "Two-Handed Weapon Specialization",
-          "description": "Increases the damage you deal with two-handed melee weapons by 4%.",
+          "description": "Increases the damage you deal with two-handed melee weapons by 6%.",
+          "castTime": "Passive"
+        }
+      ]
+    },
+    {
+      "specId": 256,
+      "specName": "Fury",
+      "spentPoints": 1,
+      "talents": [
+        {
+          "rank": 1,
+          "talentId": 135469,
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136075.jpg",
+          "spellId": 12321,
+          "spellName": "Booming Voice",
+          "description": "Increases the area of effect of your Shouts by 10% and reduces the Rage cost by of your Shouts and Howls by 5%.",
           "castTime": "Passive"
         }
       ]
@@ -948,7 +986,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136248.jpg",
         "tiers": [
           {
-            "skillPoints": 185,
+            "skillPoints": 193,
             "maxSkillPoints": 225,
             "tierId": 2946,
             "tierName": "Mining",
@@ -1039,6 +1077,10 @@
               {
                 "id": 7836,
                 "name": "Golden Rod"
+              },
+              {
+                "id": 12136,
+                "name": "Edge of Winter"
               },
               {
                 "id": 1798,
@@ -1359,11 +1401,15 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135966.jpg",
         "tiers": [
           {
-            "skillPoints": 148,
+            "skillPoints": 150,
             "maxSkillPoints": 150,
             "tierId": 2942,
             "tierName": "First Aid",
             "knownRecipes": [
+              {
+                "id": 4414,
+                "name": "Silk Bandage"
+              },
               {
                 "id": 4417,
                 "name": "Anti-Venom"
@@ -1430,8 +1476,8 @@
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 3810,
-        "value": 810,
+        "raw": 4110,
+        "value": 1110,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1463,8 +1509,8 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 4241,
-        "value": 1241,
+        "raw": 4391,
+        "value": 1391,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1474,8 +1520,8 @@
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 3978,
-        "value": 978,
+        "raw": 4128,
+        "value": 1128,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1529,8 +1575,8 @@
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 15581,
-        "value": 6581,
+        "raw": 16181,
+        "value": 7181,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
