@@ -353,24 +353,35 @@
     },
     {
       "slot": "Wrist",
-      "name": "Inscribed Leather Bracers",
+      "name": "Darkspear Cuffs",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132606.jpg",
-      "itemId": 3205,
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132609.jpg",
+      "itemId": 4133,
       "quality": "UNCOMMON",
       "itemClass": {
         "id": 4,
         "name": "Armor"
       },
       "itemSubclass": {
-        "id": 2,
-        "name": "Leather"
+        "id": 1,
+        "name": "Cloth"
       },
       "enchants": [],
       "stats": [
         {
+          "value": 7,
+          "displayString": "+7 Intellect",
+          "isEquipBonus": false,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1.0
+          }
+        },
+        {
           "value": 3,
-          "displayString": "+3 Intellect",
+          "displayString": "+3 Stamina",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -591,7 +602,9 @@
         "id": 10,
         "name": "Staff"
       },
-      "enchants": [],
+      "enchants": [
+        "Flametongue 3"
+      ],
       "stats": [
         {
           "value": 6,
@@ -660,8 +673,8 @@
   ],
   "achievementPoints": 0,
   "stats": {
-    "health": 1845,
-    "power": 2468,
+    "health": 1939,
+    "power": 2577,
     "powerType": {
       "id": 0,
       "name": "Mana"
@@ -672,23 +685,23 @@
       "ratingNormalized": 0
     },
     "strength": {
-      "base": 52,
-      "effective": 52
+      "base": 53,
+      "effective": 53
     },
     "agility": {
       "base": 40,
       "effective": 49
     },
     "intellect": {
-      "base": 54,
-      "effective": 124
+      "base": 55,
+      "effective": 129
     },
     "stamina": {
-      "base": 59,
-      "effective": 109
+      "base": 61,
+      "effective": 114
     },
     "meleeCrit": {
-      "value": 6.1383,
+      "value": 6.135,
       "ratingBonus": 1.0,
       "ratingNormalized": 14
     },
@@ -717,30 +730,30 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "attackPower": 158,
-    "mainHandDamageMin": 108.37143,
-    "mainHandDamageMax": 143.37143,
+    "attackPower": 162,
+    "mainHandDamageMin": 109.342865,
+    "mainHandDamageMax": 144.34286,
     "mainHandSpeed": 3.333,
-    "mainHandDps": 37.765205,
-    "offHandDamageMin": 11.785716,
-    "offHandDamageMax": 11.785716,
+    "mainHandDps": 38.056667,
+    "offHandDamageMin": 12.071429,
+    "offHandDamageMax": 12.071429,
     "offHandSpeed": 1.961,
-    "offHandDps": 6.010054,
+    "offHandDps": 6.1557517,
     "spellPower": 95,
     "spellPenetration": 0,
     "spellCrit": {
-      "value": 6.8588004,
+      "value": 6.8862,
       "ratingBonus": 1.0,
       "ratingNormalized": 14
     },
-    "manaRegen": 82.0,
+    "manaRegen": 83.0,
     "manaRegenCombat": 0.0,
     "armor": {
       "base": 104,
-      "effective": 760
+      "effective": 749
     },
     "dodge": {
-      "value": 4.8183002,
+      "value": 4.7750006,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -750,7 +763,7 @@
       "ratingNormalized": 0
     },
     "block": {
-      "value": 4.36,
+      "value": 4.4,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -770,12 +783,12 @@
       "ratingNormalized": 0
     },
     "spirit": {
-      "base": 65,
-      "effective": 82
+      "base": 67,
+      "effective": 84
     },
     "defense": {
-      "base": 169,
-      "effective": 169
+      "base": 175,
+      "effective": 175
     },
     "fireResistance": {
       "base": 0,
@@ -830,7 +843,7 @@
     {
       "specId": 375,
       "specName": "Elemental Combat",
-      "spentPoints": 28,
+      "spentPoints": 29,
       "talents": [
         {
           "rank": 5,
@@ -914,12 +927,12 @@
           "castTime": "Passive"
         },
         {
-          "rank": 1,
+          "rank": 2,
           "talentId": 134220,
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136050.jpg",
           "spellId": 408438,
           "spellName": "Lightning Overload",
-          "description": "Gives your Lightning Bolt and Chain Lightning spells a 10% chance to cast a second, similar spell on the same target at no additional cost that causes half damage and no threat.\r\n",
+          "description": "Gives your Lightning Bolt and Chain Lightning spells a 20% chance to cast a second, similar spell on the same target at no additional cost that causes half damage and no threat.\r\n",
           "castTime": "Passive"
         }
       ]
@@ -1084,7 +1097,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136246.jpg",
         "tiers": [
           {
-            "skillPoints": 258,
+            "skillPoints": 259,
             "maxSkillPoints": 300,
             "tierId": 2944,
             "tierName": "Herbalism",
@@ -1377,8 +1390,8 @@
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 8507,
-        "value": 5507,
+        "raw": 8557,
+        "value": 5557,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1410,8 +1423,8 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 8123,
-        "value": 5123,
+        "raw": 8173,
+        "value": 5173,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1421,8 +1434,8 @@
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 5416,
-        "value": 2416,
+        "raw": 5616,
+        "value": 2616,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1465,8 +1478,8 @@
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 5060,
-        "value": 2060,
+        "raw": 5110,
+        "value": 2110,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"

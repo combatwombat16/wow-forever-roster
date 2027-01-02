@@ -510,8 +510,7 @@
         "name": "Staff"
       },
       "enchants": [
-        "Enchanted: Intellect +5",
-        "Minor Wizard Oil"
+        "Enchanted: Intellect +5"
       ],
       "stats": [
         {
@@ -637,7 +636,7 @@
     "offHandDamageMax": 1.7857144,
     "offHandSpeed": 2.0,
     "offHandDps": 0.8928572,
-    "spellPower": 51,
+    "spellPower": 43,
     "spellPenetration": 0,
     "spellCrit": {
       "value": 4.8872004,
@@ -651,7 +650,7 @@
       "effective": 347
     },
     "dodge": {
-      "value": 4.3578,
+      "value": 4.4378,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -685,8 +684,8 @@
       "effective": 76
     },
     "defense": {
-      "base": 135,
-      "effective": 135
+      "base": 137,
+      "effective": 137
     },
     "fireResistance": {
       "base": 0,
@@ -715,7 +714,7 @@
     "expertise": 0.0,
     "offHandExpertise": 0.0,
     "armorPenetration": 0.0,
-    "spellHealing": 51,
+    "spellHealing": 43,
     "meleeHit": {
       "value": 2.0,
       "ratingBonus": 0.0,
@@ -1077,8 +1076,8 @@
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 3963,
-        "value": 963,
+        "raw": 4438,
+        "value": 1438,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1099,8 +1098,8 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 6006,
-        "value": 3006,
+        "raw": 6125,
+        "value": 3125,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1110,8 +1109,8 @@
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 4292,
-        "value": 1292,
+        "raw": 4411,
+        "value": 1411,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1154,8 +1153,8 @@
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 11970,
-        "value": 2970,
+        "raw": 12088,
+        "value": 3088,
         "max": 12000,
         "tier": 5,
         "name": "Honored"

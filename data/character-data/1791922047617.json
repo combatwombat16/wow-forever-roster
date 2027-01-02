@@ -726,8 +726,8 @@
   ],
   "achievementPoints": 0,
   "stats": {
-    "health": 3013,
-    "power": 1890,
+    "health": 3082,
+    "power": 1935,
     "powerType": {
       "id": 0,
       "name": "Mana"
@@ -742,19 +742,19 @@
       "effective": 73
     },
     "agility": {
-      "base": 84,
-      "effective": 185
+      "base": 86,
+      "effective": 187
     },
     "intellect": {
-      "base": 44,
-      "effective": 62
+      "base": 45,
+      "effective": 63
     },
     "stamina": {
-      "base": 69,
-      "effective": 166
+      "base": 71,
+      "effective": 168
     },
     "meleeCrit": {
-      "value": 7.9919996,
+      "value": 8.755501,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -783,35 +783,35 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "attackPower": 374,
-    "mainHandDamageMin": 160.12857,
-    "mainHandDamageMax": 205.12857,
+    "attackPower": 378,
+    "mainHandDamageMin": 160.90001,
+    "mainHandDamageMax": 205.90001,
     "mainHandSpeed": 2.7,
-    "mainHandDps": 67.64021,
-    "offHandDamageMin": 27.214287,
-    "offHandDamageMax": 27.214287,
+    "mainHandDps": 67.92593,
+    "offHandDamageMin": 27.500002,
+    "offHandDamageMax": 27.500002,
     "offHandSpeed": 2.0,
-    "offHandDps": 13.607143,
+    "offHandDps": 13.750001,
     "spellPower": 0,
     "spellPenetration": 0,
     "spellCrit": {
-      "value": 9.0012,
+      "value": 9.979699,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "manaRegen": 69.0,
+    "manaRegen": 70.0,
     "manaRegenCombat": 0.0,
     "armor": {
       "base": 50,
-      "effective": 1282
+      "effective": 1286
     },
     "dodge": {
-      "value": 8.6055,
+      "value": 8.2523,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "parry": {
-      "value": 3.5600002,
+      "value": 3.3600001,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -821,7 +821,7 @@
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 8.992,
+      "value": 9.7555,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -836,8 +836,8 @@
       "ratingNormalized": 0
     },
     "spirit": {
-      "base": 56,
-      "effective": 61
+      "base": 57,
+      "effective": 62
     },
     "defense": {
       "base": 184,
@@ -864,9 +864,9 @@
       "effective": 0
     },
     "movementSpeed": 100.0,
-    "rangedAttackPower": 486,
-    "rangedDamageMin": 144.84286,
-    "rangedDamageMax": 177.84286,
+    "rangedAttackPower": 492,
+    "rangedDamageMin": 145.82858,
+    "rangedDamageMax": 178.82858,
     "expertise": 0.0,
     "offHandExpertise": 0.0,
     "armorPenetration": 0.0,
@@ -1011,15 +1011,15 @@
     {
       "specId": 163,
       "specName": "Marksmanship",
-      "spentPoints": 4,
+      "spentPoints": 5,
       "talents": [
         {
-          "rank": 4,
+          "rank": 5,
           "talentId": 134476,
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132312.jpg",
           "spellId": 19426,
           "spellName": "Lethal Attacks",
-          "description": "Increases your critical strike chance with all attacks by 4%.",
+          "description": "Increases your critical strike chance with all attacks by 5%.",
           "castTime": "Passive"
         }
       ]
@@ -1129,12 +1129,12 @@
         "tiers": [
           {
             "skillPoints": 225,
-            "maxSkillPoints": 225,
+            "maxSkillPoints": 300,
             "tierId": 2947,
             "tierName": "Skinning",
             "knownRecipes": [
               {
-                "id": 4768,
+                "id": 5746,
                 "name": "Skinning"
               },
               {
@@ -1313,6 +1313,17 @@
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
+      }
+    },
+    {
+      "factionId": 59,
+      "factionName": "Thorium Brotherhood",
+      "standing": {
+        "raw": 0,
+        "value": 0,
+        "max": 3000,
+        "tier": 3,
+        "name": "Neutral"
       }
     },
     {

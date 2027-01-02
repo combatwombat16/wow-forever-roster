@@ -38,60 +38,6 @@
       ]
     },
     {
-      "slot": "Feet",
-      "name": "Elven Chain Boots",
-      "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132535.jpg",
-      "itemId": 13125,
-      "quality": "RARE",
-      "itemClass": {
-        "id": 4,
-        "name": "Armor"
-      },
-      "itemSubclass": {
-        "id": 3,
-        "name": "Mail"
-      },
-      "enchants": [
-        "Enchanted: Agility +5"
-      ],
-      "stats": [
-        {
-          "value": 18,
-          "displayString": "+18 Agility",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 3,
-          "displayString": "+3 Stamina",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 7,
-          "displayString": "+7 Spirit",
-          "isEquipBonus": true,
-          "color": {
-            "r": 0,
-            "g": 255,
-            "b": 0,
-            "a": 1.0
-          }
-        }
-      ]
-    },
-    {
       "slot": "Ring 1",
       "name": "Topaz Ring of Agility",
       "ilvl": null,
@@ -220,135 +166,6 @@
       ]
     },
     {
-      "slot": "Main Hand",
-      "name": "Axe of Rin'ji",
-      "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132415.jpg",
-      "itemId": 13014,
-      "quality": "RARE",
-      "itemClass": {
-        "id": 2,
-        "name": "Weapon"
-      },
-      "itemSubclass": {
-        "id": 0,
-        "name": "Axe"
-      },
-      "enchants": [
-        "Enchanted: Fiery Weapon"
-      ],
-      "stats": [
-        {
-          "value": 5,
-          "displayString": "+5 Agility",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 11,
-          "displayString": "+11 Stamina",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        }
-      ]
-    },
-    {
-      "slot": "Off Hand",
-      "name": "Axe of Rin'ji",
-      "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132415.jpg",
-      "itemId": 13014,
-      "quality": "RARE",
-      "itemClass": {
-        "id": 2,
-        "name": "Weapon"
-      },
-      "itemSubclass": {
-        "id": 0,
-        "name": "Axe"
-      },
-      "enchants": [
-        "Enchanted: Fiery Weapon"
-      ],
-      "stats": [
-        {
-          "value": 5,
-          "displayString": "+5 Agility",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 11,
-          "displayString": "+11 Stamina",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        }
-      ]
-    },
-    {
-      "slot": "Ranged",
-      "name": "Guttbuster",
-      "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135617.jpg",
-      "itemId": 13139,
-      "quality": "RARE",
-      "itemClass": {
-        "id": 2,
-        "name": "Weapon"
-      },
-      "itemSubclass": {
-        "id": 3,
-        "name": "Gun"
-      },
-      "enchants": [
-        "Enchanted: Scope (+7 Damage)"
-      ],
-      "stats": [
-        {
-          "value": 8,
-          "displayString": "+8 Agility",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 3,
-          "displayString": "+3 Strength",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        }
-      ]
-    },
-    {
       "slot": "Ammo",
       "name": "Accurate Slugs",
       "ilvl": null,
@@ -375,7 +192,7 @@
   },
   "achievementPoints": 0,
   "stats": {
-    "health": 2145,
+    "health": 1770,
     "power": 1830,
     "powerType": {
       "id": 0,
@@ -388,11 +205,11 @@
     },
     "strength": {
       "base": 42,
-      "effective": 45
+      "effective": 42
     },
     "agility": {
       "base": 98,
-      "effective": 189
+      "effective": 148
     },
     "intellect": {
       "base": 50,
@@ -400,10 +217,10 @@
     },
     "stamina": {
       "base": 73,
-      "effective": 98
+      "effective": 73
     },
     "meleeCrit": {
-      "value": 9.6305,
+      "value": 7.3859997,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -432,15 +249,15 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "attackPower": 360,
-    "mainHandDamageMin": 109.08572,
-    "mainHandDamageMax": 156.23572,
-    "mainHandSpeed": 1.863,
-    "mainHandDps": 71.208115,
-    "offHandDamageMin": 81.814285,
-    "offHandDamageMax": 117.17679,
-    "offHandSpeed": 1.863,
-    "offHandDps": 53.406086,
+    "attackPower": 316,
+    "mainHandDamageMin": 53.064293,
+    "mainHandDamageMax": 53.064293,
+    "mainHandSpeed": 1.961,
+    "mainHandDps": 27.059813,
+    "offHandDamageMin": 39.798218,
+    "offHandDamageMax": 39.798218,
+    "offHandSpeed": 1.961,
+    "offHandDps": 20.294859,
     "spellPower": 0,
     "spellPenetration": 0,
     "spellCrit": {
@@ -448,14 +265,14 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "manaRegen": 73.0,
+    "manaRegen": 68.0,
     "manaRegenCombat": 0.0,
     "armor": {
       "base": 0,
-      "effective": 617
+      "effective": 329
     },
     "dodge": {
-      "value": 9.261,
+      "value": 7.2520003,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -470,12 +287,12 @@
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 9.5505,
+      "value": 7.3859997,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "rangedHaste": {
-      "value": 14.999998,
+      "value": 1.9999981,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -486,7 +303,7 @@
     },
     "spirit": {
       "base": 60,
-      "effective": 67
+      "effective": 60
     },
     "defense": {
       "base": 240,
@@ -513,9 +330,9 @@
       "effective": 0
     },
     "movementSpeed": 100.0,
-    "rangedAttackPower": 504,
-    "rangedDamageMin": 211.18001,
-    "rangedDamageMax": 260.63,
+    "rangedAttackPower": 422,
+    "rangedDamageMin": 70.47858,
+    "rangedDamageMax": 70.47858,
     "expertise": 0.0,
     "offHandExpertise": 0.0,
     "armorPenetration": 0.0,

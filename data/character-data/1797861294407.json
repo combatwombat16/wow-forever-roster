@@ -6,593 +6,11 @@
     "surname": "Aggro",
     "href": "https://us.api.blizzard.com/profile/wow/character/pappy-aggro?namespace=profile-forever-us"
   },
-  "gear": [
-    {
-      "slot": "Head",
-      "name": "Brawler's Leather Helm",
-      "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133117.jpg",
-      "itemId": 252512,
-      "quality": "RARE",
-      "itemClass": {
-        "id": 4,
-        "name": "Armor"
-      },
-      "itemSubclass": {
-        "id": 2,
-        "name": "Leather"
-      },
-      "enchants": [],
-      "stats": [
-        {
-          "value": 10,
-          "displayString": "+10 Agility",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 13,
-          "displayString": "+13 Stamina",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        }
-      ]
-    },
-    {
-      "slot": "Neck",
-      "name": "Greenstone Talisman of the Monkey",
-      "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133288.jpg",
-      "itemId": 12029,
-      "quality": "UNCOMMON",
-      "itemClass": {
-        "id": 4,
-        "name": "Armor"
-      },
-      "itemSubclass": {
-        "id": 0,
-        "name": "Miscellaneous"
-      },
-      "enchants": [],
-      "stats": [
-        {
-          "value": 5,
-          "displayString": "+5 Agility",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 5,
-          "displayString": "+5 Stamina",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        }
-      ]
-    },
-    {
-      "slot": "Shoulders",
-      "name": "Infiltrator Shoulders of the Monkey",
-      "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135039.jpg",
-      "itemId": 7408,
-      "quality": "UNCOMMON",
-      "itemClass": {
-        "id": 4,
-        "name": "Armor"
-      },
-      "itemSubclass": {
-        "id": 2,
-        "name": "Leather"
-      },
-      "enchants": [],
-      "stats": [
-        {
-          "value": 6,
-          "displayString": "+6 Agility",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 6,
-          "displayString": "+6 Stamina",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        }
-      ]
-    },
-    {
-      "slot": "Shirt",
-      "name": "Trapper's Shirt",
-      "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135011.jpg",
-      "itemId": 127,
-      "quality": "COMMON",
-      "itemClass": {
-        "id": 4,
-        "name": "Armor"
-      },
-      "itemSubclass": {
-        "id": 0,
-        "name": "Miscellaneous"
-      },
-      "enchants": [],
-      "stats": []
-    },
-    {
-      "slot": "Chest",
-      "name": "Dusky Leather Armor",
-      "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132718.jpg",
-      "itemId": 7374,
-      "quality": "UNCOMMON",
-      "itemClass": {
-        "id": 4,
-        "name": "Armor"
-      },
-      "itemSubclass": {
-        "id": 2,
-        "name": "Leather"
-      },
-      "enchants": [],
-      "stats": [
-        {
-          "value": 14,
-          "displayString": "+14 Agility",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        }
-      ]
-    },
-    {
-      "slot": "Waist",
-      "name": "Dusky Belt",
-      "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132495.jpg",
-      "itemId": 7387,
-      "quality": "UNCOMMON",
-      "itemClass": {
-        "id": 4,
-        "name": "Armor"
-      },
-      "itemSubclass": {
-        "id": 2,
-        "name": "Leather"
-      },
-      "enchants": [],
-      "stats": [
-        {
-          "value": 8,
-          "displayString": "+8 Agility",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 8,
-          "displayString": "+8 Stamina",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        }
-      ]
-    },
-    {
-      "slot": "Legs",
-      "name": "Dusky Leather Leggings",
-      "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134587.jpg",
-      "itemId": 7373,
-      "quality": "UNCOMMON",
-      "itemClass": {
-        "id": 4,
-        "name": "Armor"
-      },
-      "itemSubclass": {
-        "id": 2,
-        "name": "Leather"
-      },
-      "enchants": [
-        "Enchanted: Stamina +4 and Armor +32"
-      ],
-      "stats": [
-        {
-          "value": 13,
-          "displayString": "+13 Agility",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        }
-      ]
-    },
-    {
-      "slot": "Feet",
-      "name": "Warsong Boots",
-      "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132539.jpg",
-      "itemId": 16977,
-      "quality": "RARE",
-      "itemClass": {
-        "id": 4,
-        "name": "Armor"
-      },
-      "itemSubclass": {
-        "id": 2,
-        "name": "Leather"
-      },
-      "enchants": [],
-      "stats": [
-        {
-          "value": 8,
-          "displayString": "+8 Agility",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 6,
-          "displayString": "+6 Stamina",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        }
-      ]
-    },
-    {
-      "slot": "Wrist",
-      "name": "Dusky Bracers",
-      "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132606.jpg",
-      "itemId": 7378,
-      "quality": "UNCOMMON",
-      "itemClass": {
-        "id": 4,
-        "name": "Armor"
-      },
-      "itemSubclass": {
-        "id": 2,
-        "name": "Leather"
-      },
-      "enchants": [],
-      "stats": [
-        {
-          "value": 8,
-          "displayString": "+8 Agility",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        }
-      ]
-    },
-    {
-      "slot": "Hands",
-      "name": "Cartilage Shapers",
-      "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132952.jpg",
-      "itemId": 273054,
-      "quality": "RARE",
-      "itemClass": {
-        "id": 4,
-        "name": "Armor"
-      },
-      "itemSubclass": {
-        "id": 2,
-        "name": "Leather"
-      },
-      "enchants": [
-        "Enchanted: Stamina +4 and Armor +32"
-      ],
-      "stats": [
-        {
-          "value": 9,
-          "displayString": "+9 Agility",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 8,
-          "displayString": "+8 Spirit",
-          "isEquipBonus": true,
-          "color": {
-            "r": 0,
-            "g": 255,
-            "b": 0,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 4,
-          "displayString": "+4 Skinning Skill",
-          "isEquipBonus": true,
-          "color": {
-            "r": 0,
-            "g": 255,
-            "b": 0,
-            "a": 1.0
-          }
-        }
-      ]
-    },
-    {
-      "slot": "Ring 1",
-      "name": "Ivory Band of the Monkey",
-      "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133347.jpg",
-      "itemId": 11995,
-      "quality": "UNCOMMON",
-      "itemClass": {
-        "id": 4,
-        "name": "Armor"
-      },
-      "itemSubclass": {
-        "id": 0,
-        "name": "Miscellaneous"
-      },
-      "enchants": [],
-      "stats": [
-        {
-          "value": 4,
-          "displayString": "+4 Agility",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 4,
-          "displayString": "+4 Stamina",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        }
-      ]
-    },
-    {
-      "slot": "Ring 2",
-      "name": "Fen Ring of the Monkey",
-      "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133346.jpg",
-      "itemId": 12010,
-      "quality": "UNCOMMON",
-      "itemClass": {
-        "id": 4,
-        "name": "Armor"
-      },
-      "itemSubclass": {
-        "id": 0,
-        "name": "Miscellaneous"
-      },
-      "enchants": [],
-      "stats": [
-        {
-          "value": 5,
-          "displayString": "+5 Agility",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 5,
-          "displayString": "+5 Stamina",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        }
-      ]
-    },
-    {
-      "slot": "Back",
-      "name": "Conjurer's Cloak of the Monkey",
-      "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133769.jpg",
-      "itemId": 9847,
-      "quality": "UNCOMMON",
-      "itemClass": {
-        "id": 4,
-        "name": "Armor"
-      },
-      "itemSubclass": {
-        "id": 1,
-        "name": "Cloth"
-      },
-      "enchants": [],
-      "stats": [
-        {
-          "value": 5,
-          "displayString": "+5 Agility",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 5,
-          "displayString": "+5 Stamina",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        }
-      ]
-    },
-    {
-      "slot": "Main Hand",
-      "name": "Stonecutter Claymore of Agility",
-      "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135357.jpg",
-      "itemId": 3197,
-      "quality": "UNCOMMON",
-      "itemClass": {
-        "id": 2,
-        "name": "Weapon"
-      },
-      "itemSubclass": {
-        "id": 8,
-        "name": "Sword"
-      },
-      "enchants": [],
-      "stats": [
-        {
-          "value": 14,
-          "displayString": "+14 Agility",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        }
-      ]
-    },
-    {
-      "slot": "Ranged",
-      "name": "Quilboar Blaster",
-      "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135614.jpg",
-      "itemId": 274084,
-      "quality": "RARE",
-      "itemClass": {
-        "id": 2,
-        "name": "Weapon"
-      },
-      "itemSubclass": {
-        "id": 3,
-        "name": "Gun"
-      },
-      "enchants": [],
-      "stats": [
-        {
-          "value": 4,
-          "displayString": "+4 Agility",
-          "isEquipBonus": false,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 1.0
-          }
-        },
-        {
-          "value": 4,
-          "displayString": "+4 Spirit",
-          "isEquipBonus": true,
-          "color": {
-            "r": 0,
-            "g": 255,
-            "b": 0,
-            "a": 1.0
-          }
-        }
-      ]
-    },
-    {
-      "slot": "Ammo",
-      "name": "Crafted Solid Shot",
-      "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132384.jpg",
-      "itemId": 8069,
-      "quality": "COMMON",
-      "itemClass": {
-        "id": 6,
-        "name": "Projectile"
-      },
-      "itemSubclass": {
-        "id": 3,
-        "name": "Bullet"
-      },
-      "enchants": [],
-      "stats": []
-    }
-  ],
+  "gear": [],
   "achievementPoints": 0,
   "stats": {
-    "health": 2002,
-    "power": 1215,
+    "health": 2157,
+    "power": 1260,
     "powerType": {
       "id": 0,
       "name": "Mana"
@@ -603,23 +21,23 @@
       "ratingNormalized": 0
     },
     "strength": {
-      "base": 40,
-      "effective": 40
+      "base": 41,
+      "effective": 41
     },
     "agility": {
-      "base": 68,
-      "effective": 181
+      "base": 70,
+      "effective": 185
     },
     "intellect": {
-      "base": 37,
-      "effective": 37
+      "base": 38,
+      "effective": 38
     },
     "stamina": {
-      "base": 57,
-      "effective": 117
+      "base": 59,
+      "effective": 126
     },
     "meleeCrit": {
-      "value": 6.0112,
+      "value": 5.927,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -633,7 +51,7 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "bonusArmor": 64,
+    "bonusArmor": 32,
     "lifesteal": {
       "value": 0.0,
       "ratingBonus": 0.0,
@@ -648,35 +66,35 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "attackPower": 271,
-    "mainHandDamageMin": 119.00715,
-    "mainHandDamageMax": 149.00714,
+    "attackPower": 278,
+    "mainHandDamageMin": 120.557144,
+    "mainHandDamageMax": 150.55714,
     "mainHandSpeed": 3.1,
-    "mainHandDps": 43.22811,
-    "offHandDamageMin": 19.857145,
-    "offHandDamageMax": 19.857145,
+    "mainHandDps": 43.72811,
+    "offHandDamageMin": 20.357143,
+    "offHandDamageMax": 20.357143,
     "offHandSpeed": 2.0,
-    "offHandDps": 9.928573,
+    "offHandDps": 10.178572,
     "spellPower": 0,
     "spellPenetration": 0,
     "spellCrit": {
-      "value": 4.5952997,
+      "value": 4.6032,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "manaRegen": 68.0,
+    "manaRegen": 75.0,
     "manaRegenCombat": 0.0,
     "armor": {
-      "base": 64,
-      "effective": 1037
+      "base": 32,
+      "effective": 1033
     },
     "dodge": {
-      "value": 12.0624,
+      "value": 11.9125,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
     "parry": {
-      "value": 4.32,
+      "value": 4.2400002,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -686,7 +104,7 @@
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 6.3312,
+      "value": 6.287,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -701,12 +119,12 @@
       "ratingNormalized": 0
     },
     "spirit": {
-      "base": 48,
-      "effective": 60
+      "base": 49,
+      "effective": 70
     },
     "defense": {
-      "base": 158,
-      "effective": 158
+      "base": 161,
+      "effective": 161
     },
     "fireResistance": {
       "base": 0,
@@ -729,9 +147,9 @@
       "effective": 0
     },
     "movementSpeed": 100.0,
-    "rangedAttackPower": 412,
-    "rangedDamageMin": 143.4,
-    "rangedDamageMax": 175.4,
+    "rangedAttackPower": 422,
+    "rangedDamageMin": 145.40001,
+    "rangedDamageMax": 177.40001,
     "expertise": 0.0,
     "offHandExpertise": 0.0,
     "armorPenetration": 0.0,
@@ -761,7 +179,7 @@
     {
       "specId": 50,
       "specName": "Beast Mastery",
-      "spentPoints": 26,
+      "spentPoints": 27,
       "talents": [
         {
           "rank": 5,
@@ -832,7 +250,7 @@
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132158.jpg",
           "spellId": 1293241,
           "spellName": "Summon Hawk",
-          "description": "Command a hawk to dive-bomb your targeted enemy, dealing 65 Physical damage and continuing its assault for 18 sec. Only 2 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot.",
+          "description": "Command a hawk to dive-bomb your targeted enemy, dealing 66 Physical damage and continuing its assault for 18 sec. Only 2 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot.",
           "castTime": "Instant"
         },
         {
@@ -845,12 +263,12 @@
           "castTime": "Instant"
         },
         {
-          "rank": 1,
+          "rank": 2,
           "talentId": 134424,
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134296.jpg",
           "spellId": 19621,
           "spellName": "Frenzy",
-          "description": "Gives your pet a 20% chance to gain a 30% attack speed increase for 8 sec after dealing a critical strike.",
+          "description": "Gives your pet a 40% chance to gain a 30% attack speed increase for 8 sec after dealing a critical strike.",
           "castTime": "Passive"
         }
       ]
@@ -1331,8 +749,8 @@
       "factionId": 577,
       "factionName": "Everlook",
       "standing": {
-        "raw": 1853,
-        "value": 1853,
+        "raw": 2003,
+        "value": 2003,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1364,8 +782,8 @@
       "factionId": 470,
       "factionName": "Ratchet",
       "standing": {
-        "raw": 3419,
-        "value": 419,
+        "raw": 3569,
+        "value": 569,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1397,8 +815,8 @@
       "factionId": 21,
       "factionName": "Booty Bay",
       "standing": {
-        "raw": 1941,
-        "value": 1941,
+        "raw": 2116,
+        "value": 2116,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1408,8 +826,8 @@
       "factionId": 369,
       "factionName": "Gadgetzan",
       "standing": {
-        "raw": 1853,
-        "value": 1853,
+        "raw": 2003,
+        "value": 2003,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1430,8 +848,8 @@
       "factionId": 2827,
       "factionName": "Powderfuse",
       "standing": {
-        "raw": 1853,
-        "value": 1853,
+        "raw": 1978,
+        "value": 1978,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"

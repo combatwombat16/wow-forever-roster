@@ -1,11 +1,11 @@
 {
   "schemaVersion": 3,
-  "syncedAt": "2027-01-01T14:26:52Z",
+  "syncedAt": "2027-01-02T13:03:42Z",
   "triggeredBy": "schedule",
   "characters": {
     "1791919748959": {
       "status": "ok",
-      "fetchedAt": "2027-01-01T14:17:04Z",
+      "fetchedAt": "2027-01-02T12:52:37Z",
       "level": 60,
       "guild": "Flowmasters",
       "activeSpec": "Balance",
@@ -22,16 +22,16 @@
     },
     "1791919870010": {
       "status": "not_found",
-      "fetchedAt": "2027-01-01T14:17:04Z"
+      "fetchedAt": "2027-01-02T12:52:37Z"
     },
     "1791919950805": {
       "status": "not_found",
-      "fetchedAt": "2027-01-01T14:17:04Z"
+      "fetchedAt": "2027-01-02T12:52:37Z"
     },
     "1791922047617": {
       "status": "ok",
-      "fetchedAt": "2027-01-01T14:17:25Z",
-      "level": 44,
+      "fetchedAt": "2027-01-02T12:52:58Z",
+      "level": 45,
       "guild": "Heghmoh",
       "activeSpec": "Beast Mastery",
       "classIconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/626000.jpg",
@@ -47,7 +47,7 @@
     },
     "1791928493125": {
       "status": "ok",
-      "fetchedAt": "2027-01-01T14:17:59Z",
+      "fetchedAt": "2027-01-02T12:53:31Z",
       "level": 60,
       "guild": "Flowmasters",
       "activeSpec": "Arms",
@@ -64,16 +64,16 @@
     },
     "1791928548067": {
       "status": "not_found",
-      "fetchedAt": "2027-01-01T14:17:59Z"
+      "fetchedAt": "2027-01-02T12:53:31Z"
     },
     "1791928613248": {
       "status": "not_found",
-      "fetchedAt": "2027-01-01T14:17:59Z"
+      "fetchedAt": "2027-01-02T12:53:31Z"
     },
     "1791928813281": {
       "status": "ok",
-      "fetchedAt": "2027-01-01T14:18:19Z",
-      "level": 37,
+      "fetchedAt": "2027-01-02T12:53:50Z",
+      "level": 38,
       "guild": "Flowmasters",
       "activeSpec": "Elemental Combat",
       "classIconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/626006.jpg",
@@ -89,7 +89,7 @@
     },
     "1791928886528": {
       "status": "ok",
-      "fetchedAt": "2027-01-01T14:19:26Z",
+      "fetchedAt": "2027-01-02T12:54:19Z",
       "level": 44,
       "guild": "Flowmasters",
       "activeSpec": "Protection",
@@ -106,8 +106,8 @@
     },
     "1791928967366": {
       "status": "ok",
-      "fetchedAt": "2027-01-01T14:19:41Z",
-      "level": 37,
+      "fetchedAt": "2027-01-02T12:54:33Z",
+      "level": 38,
       "guild": "Flowmasters",
       "activeSpec": "Feral Combat",
       "classIconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/625999.jpg",
@@ -123,7 +123,7 @@
     },
     "1791929106142": {
       "status": "ok",
-      "fetchedAt": "2027-01-01T14:20:13Z",
+      "fetchedAt": "2027-01-02T12:55:05Z",
       "level": 60,
       "guild": "Flowmasters",
       "activeSpec": "Discipline",
@@ -140,7 +140,7 @@
     },
     "1791929283993": {
       "status": "ok",
-      "fetchedAt": "2027-01-01T14:20:29Z",
+      "fetchedAt": "2027-01-02T12:55:20Z",
       "level": 48,
       "guild": "Flowmasters",
       "activeSpec": "Marksmanship",
@@ -157,23 +157,23 @@
     },
     "1791929660455": {
       "status": "not_found",
-      "fetchedAt": "2027-01-01T14:20:29Z"
+      "fetchedAt": "2027-01-02T12:55:20Z"
     },
     "1791945705052": {
       "status": "not_found",
-      "fetchedAt": "2027-01-01T14:20:29Z"
+      "fetchedAt": "2027-01-02T12:55:20Z"
     },
     "1791945790634": {
       "status": "not_found",
-      "fetchedAt": "2027-01-01T14:20:29Z"
+      "fetchedAt": "2027-01-02T12:55:20Z"
     },
     "1793073514718": {
       "status": "not_found",
-      "fetchedAt": "2027-01-01T14:20:29Z"
+      "fetchedAt": "2027-01-02T12:55:20Z"
     },
     "1794163010636": {
       "status": "ok",
-      "fetchedAt": "2027-01-01T14:20:41Z",
+      "fetchedAt": "2027-01-02T12:55:31Z",
       "level": 13,
       "itemLevel": 4,
       "guild": "Flowmasters",
@@ -191,11 +191,11 @@
     },
     "1794166751512": {
       "status": "not_found",
-      "fetchedAt": "2027-01-01T14:20:41Z"
+      "fetchedAt": "2027-01-02T12:55:31Z"
     },
     "1794319268032": {
       "status": "ok",
-      "fetchedAt": "2027-01-01T14:20:55Z",
+      "fetchedAt": "2027-01-02T12:55:47Z",
       "level": 60,
       "guild": "Slayers Rising",
       "activeSpec": "Arms",
@@ -212,7 +212,7 @@
     },
     "1794319268033": {
       "status": "ok",
-      "fetchedAt": "2027-01-01T14:21:24Z",
+      "fetchedAt": "2027-01-02T12:56:16Z",
       "level": 50,
       "guild": "Heghmoh",
       "activeSpec": "Arcane",
@@ -229,7 +229,7 @@
     },
     "1794319268034": {
       "status": "ok",
-      "fetchedAt": "2027-01-01T14:21:35Z",
+      "fetchedAt": "2027-01-02T12:56:28Z",
       "level": 19,
       "itemLevel": 12,
       "guild": "Heghmoh",
@@ -247,7 +247,7 @@
     },
     "1794319268035": {
       "status": "ok",
-      "fetchedAt": "2027-01-01T14:21:59Z",
+      "fetchedAt": "2027-01-02T12:56:52Z",
       "level": 52,
       "guild": "Heghmoh",
       "activeSpec": "Assassination",
@@ -264,11 +264,11 @@
     },
     "1794319268036": {
       "status": "not_found",
-      "fetchedAt": "2027-01-01T14:21:59Z"
+      "fetchedAt": "2027-01-02T12:56:52Z"
     },
     "1794319268037": {
       "status": "ok",
-      "fetchedAt": "2027-01-01T14:22:25Z",
+      "fetchedAt": "2027-01-02T12:57:17Z",
       "level": 60,
       "guild": "Heghmoh",
       "activeSpec": "Elemental Combat",
@@ -285,7 +285,7 @@
     },
     "1794319268038": {
       "status": "ok",
-      "fetchedAt": "2027-01-01T14:22:34Z",
+      "fetchedAt": "2027-01-02T12:57:27Z",
       "level": 11,
       "guild": "Heghmoh",
       "activeSpec": "Balance",
@@ -302,7 +302,7 @@
     },
     "1794319268039": {
       "status": "ok",
-      "fetchedAt": "2027-01-01T14:22:46Z",
+      "fetchedAt": "2027-01-02T12:57:38Z",
       "level": 27,
       "guild": "Heghmoh",
       "activeSpec": "Enhancement",
@@ -319,15 +319,15 @@
     },
     "1794319268040": {
       "status": "not_found",
-      "fetchedAt": "2027-01-01T14:22:46Z"
+      "fetchedAt": "2027-01-02T12:57:38Z"
     },
     "1794319268041": {
       "status": "not_found",
-      "fetchedAt": "2027-01-01T14:22:46Z"
+      "fetchedAt": "2027-01-02T12:57:38Z"
     },
     "1794319268042": {
       "status": "ok",
-      "fetchedAt": "2027-01-01T14:22:54Z",
+      "fetchedAt": "2027-01-02T12:57:46Z",
       "level": 23,
       "itemLevel": 12,
       "guild": "Heghmoh",
@@ -345,11 +345,11 @@
     },
     "1794692685089": {
       "status": "not_found",
-      "fetchedAt": "2027-01-01T14:22:54Z"
+      "fetchedAt": "2027-01-02T12:57:46Z"
     },
     "1794692685090": {
       "status": "ok",
-      "fetchedAt": "2027-01-01T14:23:07Z",
+      "fetchedAt": "2027-01-02T12:58:29Z",
       "level": 25,
       "guild": "Flowmasters",
       "activeSpec": "Beast Mastery",
@@ -366,7 +366,7 @@
     },
     "1794692685091": {
       "status": "ok",
-      "fetchedAt": "2027-01-01T14:23:16Z",
+      "fetchedAt": "2027-01-02T12:58:39Z",
       "level": 17,
       "itemLevel": 8,
       "guild": "Flowmasters",
@@ -384,7 +384,7 @@
     },
     "1794839024861": {
       "status": "ok",
-      "fetchedAt": "2027-01-01T14:23:27Z",
+      "fetchedAt": "2027-01-02T12:58:49Z",
       "level": 36,
       "guild": "Flowmasters",
       "activeSpec": "Elemental Combat",
@@ -401,11 +401,11 @@
     },
     "1794839024862": {
       "status": "not_found",
-      "fetchedAt": "2027-01-01T14:23:27Z"
+      "fetchedAt": "2027-01-02T12:58:49Z"
     },
     "1797861294395": {
       "status": "ok",
-      "fetchedAt": "2027-01-01T14:24:08Z",
+      "fetchedAt": "2027-01-02T12:58:59Z",
       "level": 12,
       "guild": "Flowmasters",
       "activeSpec": "Holy",
@@ -422,7 +422,7 @@
     },
     "1797861294396": {
       "status": "ok",
-      "fetchedAt": "2027-01-01T14:24:19Z",
+      "fetchedAt": "2027-01-02T12:59:10Z",
       "level": 11,
       "guild": "Flowmasters",
       "classIconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/626000.jpg",
@@ -438,7 +438,7 @@
     },
     "1797861294397": {
       "status": "ok",
-      "fetchedAt": "2027-01-01T14:24:27Z",
+      "fetchedAt": "2027-01-02T12:59:19Z",
       "level": 17,
       "guild": "Flowmasters",
       "activeSpec": "Enhancement",
@@ -455,8 +455,8 @@
     },
     "1797861294398": {
       "status": "ok",
-      "fetchedAt": "2027-01-01T14:24:38Z",
-      "level": 19,
+      "fetchedAt": "2027-01-02T13:00:01Z",
+      "level": 20,
       "guild": "Flowmasters",
       "activeSpec": "Affliction",
       "classIconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/626007.jpg",
@@ -472,8 +472,8 @@
     },
     "1797861294399": {
       "status": "ok",
-      "fetchedAt": "2027-01-01T14:24:52Z",
-      "level": 32,
+      "fetchedAt": "2027-01-02T13:00:17Z",
+      "level": 34,
       "guild": "Flowmasters",
       "activeSpec": "Arms",
       "classIconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/626008.jpg",
@@ -489,7 +489,7 @@
     },
     "1797861294400": {
       "status": "ok",
-      "fetchedAt": "2027-01-01T14:25:02Z",
+      "fetchedAt": "2027-01-02T13:00:27Z",
       "level": 10,
       "guild": "Flowmasters",
       "classIconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/626007.jpg",
@@ -505,7 +505,7 @@
     },
     "1797861294401": {
       "status": "ok",
-      "fetchedAt": "2027-01-01T14:25:11Z",
+      "fetchedAt": "2027-01-02T13:01:06Z",
       "level": 17,
       "guild": "Flowmasters",
       "activeSpec": "Affliction",
@@ -522,11 +522,11 @@
     },
     "1797861294402": {
       "status": "not_found",
-      "fetchedAt": "2027-01-01T14:25:11Z"
+      "fetchedAt": "2027-01-02T13:01:06Z"
     },
     "1797861294403": {
       "status": "ok",
-      "fetchedAt": "2027-01-01T14:25:25Z",
+      "fetchedAt": "2027-01-02T13:01:19Z",
       "level": 48,
       "guild": "Flowmasters",
       "activeSpec": "Frost",
@@ -543,11 +543,11 @@
     },
     "1797861294404": {
       "status": "not_found",
-      "fetchedAt": "2027-01-01T14:25:25Z"
+      "fetchedAt": "2027-01-02T13:01:19Z"
     },
     "1797861294405": {
       "status": "ok",
-      "fetchedAt": "2027-01-01T14:25:36Z",
+      "fetchedAt": "2027-01-02T13:01:30Z",
       "level": 24,
       "guild": "Flowmasters",
       "activeSpec": "Affliction",
@@ -564,7 +564,7 @@
     },
     "1797861294406": {
       "status": "ok",
-      "fetchedAt": "2027-01-01T14:25:46Z",
+      "fetchedAt": "2027-01-02T13:01:40Z",
       "level": 13,
       "guild": "Flowmasters",
       "activeSpec": "Protection",
@@ -581,8 +581,8 @@
     },
     "1797861294407": {
       "status": "ok",
-      "fetchedAt": "2027-01-01T14:25:58Z",
-      "level": 35,
+      "fetchedAt": "2027-01-02T13:02:15Z",
+      "level": 36,
       "guild": "Flowmasters",
       "activeSpec": "Beast Mastery",
       "classIconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/626000.jpg",
@@ -598,12 +598,12 @@
     },
     "1797861294408": {
       "status": "not_found",
-      "fetchedAt": "2027-01-01T14:25:58Z"
+      "fetchedAt": "2027-01-02T13:02:15Z"
     },
     "1797861294409": {
       "status": "ok",
-      "fetchedAt": "2027-01-01T14:26:07Z",
-      "level": 22,
+      "fetchedAt": "2027-01-02T13:02:26Z",
+      "level": 23,
       "guild": "Flowmasters",
       "activeSpec": "Affliction",
       "classIconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/626007.jpg",
@@ -619,7 +619,7 @@
     },
     "1798030615394": {
       "status": "ok",
-      "fetchedAt": "2027-01-01T14:26:21Z",
+      "fetchedAt": "2027-01-02T13:02:40Z",
       "level": 28,
       "guild": "Flowmasters",
       "activeSpec": "Affliction",
@@ -636,8 +636,8 @@
     },
     "1798030615395": {
       "status": "ok",
-      "fetchedAt": "2027-01-01T14:26:31Z",
-      "level": 34,
+      "fetchedAt": "2027-01-02T13:02:51Z",
+      "level": 36,
       "guild": "Flowmasters",
       "activeSpec": "Elemental Combat",
       "classIconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/626006.jpg",
@@ -653,7 +653,7 @@
     },
     "1798117239292": {
       "status": "ok",
-      "fetchedAt": "2027-01-01T14:26:42Z",
+      "fetchedAt": "2027-01-02T13:03:02Z",
       "level": 19,
       "guild": "Flowmasters",
       "activeSpec": "Affliction",
@@ -670,10 +670,9 @@
     },
     "1798203237257": {
       "status": "ok",
-      "fetchedAt": "2027-01-01T14:26:52Z",
-      "level": 18,
+      "fetchedAt": "2027-01-02T13:03:42Z",
+      "level": 20,
       "guild": "Flowmasters",
-      "activeSpec": "Combat",
       "classIconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/626005.jpg",
       "race": {
         "id": 2,

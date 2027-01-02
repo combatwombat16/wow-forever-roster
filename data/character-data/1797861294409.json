@@ -80,11 +80,11 @@
     },
     {
       "slot": "Chest",
-      "name": "White Woolen Dress",
+      "name": "Robe of the Moccasin",
       "ilvl": null,
-      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135016.jpg",
-      "itemId": 6787,
-      "quality": "UNCOMMON",
+      "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132677.jpg",
+      "itemId": 6465,
+      "quality": "RARE",
       "itemClass": {
         "id": 4,
         "name": "Armor"
@@ -96,8 +96,8 @@
       "enchants": [],
       "stats": [
         {
-          "value": 5,
-          "displayString": "+5 Stamina",
+          "value": 3,
+          "displayString": "+3 Strength",
           "isEquipBonus": false,
           "color": {
             "r": 255,
@@ -107,8 +107,30 @@
           }
         },
         {
-          "value": 4,
-          "displayString": "+4 Spirit",
+          "value": 3,
+          "displayString": "+3 Spell Damage",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 9,
+          "displayString": "+9 Spell Healing",
+          "isEquipBonus": true,
+          "color": {
+            "r": 0,
+            "g": 255,
+            "b": 0,
+            "a": 1.0
+          }
+        },
+        {
+          "value": 10,
+          "displayString": "+10 Spirit",
           "isEquipBonus": true,
           "color": {
             "r": 0,
@@ -479,10 +501,10 @@
     },
     {
       "slot": "Ranged",
-      "name": "Lesser Magic Wand",
+      "name": "Sizzle Stick",
       "ilvl": null,
       "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135139.jpg",
-      "itemId": 11287,
+      "itemId": 8071,
       "quality": "UNCOMMON",
       "itemClass": {
         "id": 2,
@@ -495,8 +517,8 @@
       "enchants": [],
       "stats": [
         {
-          "value": 1,
-          "displayString": "+1 Spell Power",
+          "value": 2,
+          "displayString": "+2 Spell Power",
           "isEquipBonus": true,
           "color": {
             "r": 0,
@@ -510,8 +532,8 @@
   ],
   "achievementPoints": 0,
   "stats": {
-    "health": 823,
-    "power": 848,
+    "health": 774,
+    "power": 892,
     "powerType": {
       "id": 0,
       "name": "Mana"
@@ -523,22 +545,22 @@
     },
     "strength": {
       "base": 30,
-      "effective": 30
+      "effective": 33
     },
     "agility": {
-      "base": 25,
-      "effective": 25
+      "base": 26,
+      "effective": 26
     },
     "intellect": {
-      "base": 43,
-      "effective": 47
+      "base": 44,
+      "effective": 48
     },
     "stamina": {
-      "base": 35,
-      "effective": 58
+      "base": 36,
+      "effective": 54
     },
     "meleeCrit": {
-      "value": 3.26,
+      "value": 3.2367997,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -567,30 +589,30 @@
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "attackPower": 20,
-    "mainHandDamageMin": 38.0,
-    "mainHandDamageMax": 55.0,
+    "attackPower": 23,
+    "mainHandDamageMin": 38.6,
+    "mainHandDamageMax": 55.6,
     "mainHandSpeed": 2.8,
-    "mainHandDps": 16.607143,
-    "offHandDamageMin": 1.9285716,
-    "offHandDamageMax": 1.9285716,
+    "mainHandDps": 16.821428,
+    "offHandDamageMin": 2.1428573,
+    "offHandDamageMax": 2.1428573,
     "offHandSpeed": 2.0,
-    "offHandDps": 0.9642858,
-    "spellPower": 55,
+    "offHandDps": 1.0714287,
+    "spellPower": 59,
     "spellPenetration": 0,
     "spellCrit": {
-      "value": 4.0171003,
+      "value": 3.9608002,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
-    "manaRegen": 81.0,
+    "manaRegen": 86.0,
     "manaRegenCombat": 0.0,
     "armor": {
       "base": 1,
-      "effective": 246
+      "effective": 252
     },
     "dodge": {
-      "value": 3.8600001,
+      "value": 4.0768,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -605,7 +627,7 @@
       "ratingNormalized": 0
     },
     "rangedCrit": {
-      "value": 4.14,
+      "value": 4.1568,
       "ratingBonus": 0.0,
       "ratingNormalized": 0
     },
@@ -620,12 +642,12 @@
       "ratingNormalized": 0
     },
     "spirit": {
-      "base": 50,
-      "effective": 80
+      "base": 52,
+      "effective": 88
     },
     "defense": {
-      "base": 93,
-      "effective": 94
+      "base": 103,
+      "effective": 104
     },
     "fireResistance": {
       "base": 0,
@@ -649,12 +671,12 @@
     },
     "movementSpeed": 100.0,
     "rangedAttackPower": 0,
-    "rangedDamageMin": 12.0,
-    "rangedDamageMax": 22.0,
+    "rangedDamageMin": 21.0,
+    "rangedDamageMax": 39.0,
     "expertise": 0.0,
     "offHandExpertise": 0.0,
     "armorPenetration": 0.0,
-    "spellHealing": 55,
+    "spellHealing": 65,
     "meleeHit": {
       "value": 0.0,
       "ratingBonus": 0.0,
@@ -680,7 +702,7 @@
     {
       "specId": 355,
       "specName": "Affliction",
-      "spentPoints": 13,
+      "spentPoints": 14,
       "talents": [
         {
           "rank": 5,
@@ -701,12 +723,12 @@
           "castTime": "Passive"
         },
         {
-          "rank": 1,
+          "rank": 2,
           "talentId": 135453,
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132851.jpg",
           "spellId": 437032,
           "spellName": "Soul Harvest",
-          "description": "Killing a non-trivial target afflicted by your Drain Soul increases your Mana regeneration by 50% for 10 sec and allows 50% of normal Mana regeneration to continue while casting.",
+          "description": "Killing a non-trivial target afflicted by your Drain Soul increases your Mana regeneration by 100% for 10 sec and allows 100% of normal Mana regeneration to continue while casting.",
           "castTime": "Passive"
         },
         {
@@ -738,7 +760,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136249.jpg",
         "tiers": [
           {
-            "skillPoints": 150,
+            "skillPoints": 154,
             "maxSkillPoints": 225,
             "tierId": 2948,
             "tierName": "Tailoring",
@@ -873,7 +895,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/136244.jpg",
         "tiers": [
           {
-            "skillPoints": 53,
+            "skillPoints": 55,
             "maxSkillPoints": 75,
             "tierId": 2940,
             "tierName": "Enchanting",
@@ -976,7 +998,7 @@
         "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135966.jpg",
         "tiers": [
           {
-            "skillPoints": 75,
+            "skillPoints": 120,
             "maxSkillPoints": 150,
             "tierId": 2942,
             "tierName": "First Aid",
@@ -990,8 +1012,20 @@
                 "name": "Heavy Linen Bandage"
               },
               {
+                "id": 1840,
+                "name": "Wool Bandage"
+              },
+              {
+                "id": 1841,
+                "name": "Heavy Wool Bandage"
+              },
+              {
                 "id": 52641,
                 "name": "First Aid Kit"
+              },
+              {
+                "id": 54193,
+                "name": "Healing Potion"
               }
             ]
           }
@@ -1004,8 +1038,8 @@
       "factionId": 577,
       "factionName": "Everlook",
       "standing": {
-        "raw": 1304,
-        "value": 1304,
+        "raw": 1441,
+        "value": 1441,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1015,8 +1049,8 @@
       "factionId": 81,
       "factionName": "Thunder Bluff",
       "standing": {
-        "raw": 4283,
-        "value": 1283,
+        "raw": 4677,
+        "value": 1677,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1026,8 +1060,8 @@
       "factionId": 470,
       "factionName": "Ratchet",
       "standing": {
-        "raw": 2508,
-        "value": 2508,
+        "raw": 2783,
+        "value": 2783,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1037,8 +1071,8 @@
       "factionId": 76,
       "factionName": "Orgrimmar",
       "standing": {
-        "raw": 9256,
-        "value": 256,
+        "raw": 9518,
+        "value": 518,
         "max": 12000,
         "tier": 5,
         "name": "Honored"
@@ -1048,8 +1082,8 @@
       "factionId": 530,
       "factionName": "Darkspear Trolls",
       "standing": {
-        "raw": 7368,
-        "value": 4368,
+        "raw": 7612,
+        "value": 4612,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1059,8 +1093,8 @@
       "factionId": 21,
       "factionName": "Booty Bay",
       "standing": {
-        "raw": 1304,
-        "value": 1304,
+        "raw": 1441,
+        "value": 1441,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1092,8 +1126,8 @@
       "factionId": 369,
       "factionName": "Gadgetzan",
       "standing": {
-        "raw": 1304,
-        "value": 1304,
+        "raw": 1441,
+        "value": 1441,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
@@ -1103,8 +1137,8 @@
       "factionId": 68,
       "factionName": "Undercity",
       "standing": {
-        "raw": 4397,
-        "value": 1397,
+        "raw": 4678,
+        "value": 1678,
         "max": 6000,
         "tier": 4,
         "name": "Friendly"
@@ -1114,8 +1148,8 @@
       "factionId": 2827,
       "factionName": "Powderfuse",
       "standing": {
-        "raw": 1304,
-        "value": 1304,
+        "raw": 1441,
+        "value": 1441,
         "max": 3000,
         "tier": 3,
         "name": "Neutral"
